@@ -1,0 +1,424 @@
+[
+ {
+  "ABCDE": "10000",
+  "after": [
+   264,
+   327,
+   0
+  ],
+  "before": [
+   263,
+   327,
+   0
+  ],
+  "changed_contacts": [],
+  "drc_sha": "a0e7bf74f9ff424ee2e5eb8aaae8e22ed7d484c0f0ff6c02cf3fa83322e6f457",
+  "id": "CRImier__MyKiCad__protoesp",
+  "new": [
+   [
+    [
+     "error",
+     "clearance",
+     [
+      "130f4ff1-94c1-48f9-b61e-33d8acaaa14b",
+      "ae002f7e-9715-4be8-91d3-2bcf15540040"
+     ],
+     "Clearance violation ( clearance 0.2000 mm; actual 0.1942 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "clearance",
+     [
+      "ae002f7e-9715-4be8-91d3-2bcf15540040",
+      "bb62851a-b0f4-4ac3-93e2-763373381102"
+     ],
+     "Clearance violation ( clearance 0.2000 mm; actual 0.1480 mm)"
+    ],
+    1
+   ]
+  ],
+  "reason": "new markers, no net reduction",
+  "removed": [
+   [
+    [
+     "error",
+     "courtyards_overlap",
+     [
+      "00000000-0000-0000-0000-000061c7fa61",
+      "00000000-0000-0000-0000-000061c7fb0b"
+     ],
+     "Courtyards overlap"
+    ],
+    1
+   ]
+  ],
+  "task": 3,
+  "x": 0,
+  "y": -3
+ },
+ {
+  "ABCDE": "11000",
+  "after": [
+   67,
+   309,
+   0
+  ],
+  "before": [
+   68,
+   309,
+   0
+  ],
+  "changed_contacts": [
+   "eafb9099-f4eb-4dd0-968d-7ebad2e4a5c7"
+  ],
+  "drc_sha": "dfa0cb1275a05d3746139e43c2c8539fac73a63cf697dd78883c69c5c28f3edc",
+  "id": "AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi",
+  "new": [],
+  "reason": "pad contacts",
+  "removed": [
+   [
+    [
+     "error",
+     "courtyards_overlap",
+     [
+      "3cdfe782-22d9-4d40-9acb-aa64126cac2f",
+      "d7951167-1b98-43ea-adde-33045d00eb44"
+     ],
+     "Courtyards overlap"
+    ],
+    1
+   ]
+  ],
+  "task": 1,
+  "x": -7,
+  "y": 2
+ },
+ {
+  "ABCDE": "01100",
+  "after": [
+   383,
+   825,
+   0
+  ],
+  "before": [
+   384,
+   825,
+   0
+  ],
+  "changed_contacts": [],
+  "drc_sha": "894017c351b2963c3605c0a19957d2b9c55bad64bf302bfd1a1cb66382591142",
+  "id": "byrantech__laptop__power",
+  "new": [],
+  "reason": "target persists",
+  "removed": [
+   [
+    [
+     "error",
+     "malformed_courtyard",
+     [
+      "a4ff24f2-3b9b-41be-a9bc-4857d54e8014"
+     ],
+     "Footprint has malformed courtyard (self-intersecting)"
+    ],
+    1
+   ]
+  ],
+  "task": 8,
+  "x": 0,
+  "y": -1
+ },
+ {
+  "ABCDE": "11100",
+  "after": [
+   27,
+   223,
+   0
+  ],
+  "before": [
+   28,
+   223,
+   0
+  ],
+  "changed_contacts": [],
+  "drc_sha": "f3bf5d1ae24e3b1dc11d504456e2bda023fd24008eac55bf3870daf80a041a2a",
+  "id": "ziteh__moco__moco-sc1",
+  "new": [
+   [
+    [
+     "warning",
+     "connection_width",
+     [
+      "67f397dd-f7b4-4aeb-a35b-eb73de54804e",
+      "e79e3e8c-b21b-433c-a58b-e08d4daaa4d4"
+     ],
+     "Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.0473 mm) (F.Cu)"
+    ],
+    1
+   ]
+  ],
+  "reason": "new markers",
+  "removed": [
+   [
+    [
+     "error",
+     "courtyards_overlap",
+     [
+      "5bbfad35-bba0-4a8a-8e90-619cb9c6e76b",
+      "df5b4db3-5f6f-4326-af3b-375a7ec3eb81"
+     ],
+     "Courtyards overlap"
+    ],
+    1
+   ],
+   [
+    [
+     "warning",
+     "connection_width",
+     [
+      "67f397dd-f7b4-4aeb-a35b-eb73de54804e",
+      "af638ab6-27c6-4bec-a5a3-d4fa2b46e587"
+     ],
+     "Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.0473 mm) (F.Cu)"
+    ],
+    1
+   ]
+  ],
+  "task": 14,
+  "x": 0,
+  "y": -18
+ },
+ {
+  "ABCDE": "11110",
+  "after": [
+   12,
+   45,
+   0
+  ],
+  "before": [
+   13,
+   45,
+   0
+  ],
+  "changed_contacts": [],
+  "drc_sha": "26ba719c62637d14537ba0411c2e2c9bd6f6d9128adf7f2700102197528943c5",
+  "id": "siderakb__rp-micro__rp-micro",
+  "new": [],
+  "reason": "verified local improvement",
+  "removed": [
+   [
+    [
+     "error",
+     "courtyards_overlap",
+     [
+      "1f731631-7f8c-489f-901b-df0e911e204e",
+      "365e4feb-f8ce-4a87-a63f-abd06f5f9356"
+     ],
+     "Courtyards overlap"
+    ],
+    1
+   ]
+  ],
+  "task": 11,
+  "x": 0,
+  "y": -1
+ },
+ {
+  "ABCDE": "10000",
+  "after": [
+   221,
+   461,
+   0
+  ],
+  "before": [
+   220,
+   459,
+   0
+  ],
+  "changed_contacts": [
+   "0674c5a1-ca4b-4b6b-aa60-3847e1a37d52",
+   "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+  ],
+  "drc_sha": "b5b230b64f591449d7d48dfcf5fbef95db996d80866643ac80e1a75fbe7defca",
+  "id": "Ottercast__OtterCastAudioV2__OtterCastAudioV2",
+  "new": [
+   [
+    [
+     "error",
+     "clearance",
+     [
+      "05fda319-28dc-4877-8331-02cb10501361",
+      "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+     ],
+     "Clearance violation ( clearance 0.1100 mm; actual 0.0351 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "clearance",
+     [
+      "835d4ac3-3fb1-48d9-8c28-6093fe917376",
+      "9cdc04e7-a7c1-410b-8dd7-1b5a287afb98"
+     ],
+     "Clearance violation ( clearance 0.1100 mm; actual 0.0351 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "hole_clearance",
+     [
+      "4373547b-d3a9-4735-9a12-7e388d4b1d9d",
+      "b7bf6e08-7978-4190-aff5-c90d967f0f9c"
+     ],
+     "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2350 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "hole_clearance",
+     [
+      "4373547b-d3a9-4735-9a12-7e388d4b1d9d",
+      "88cb65f4-7e9e-44eb-8692-3b6e2e788a94"
+     ],
+     "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2350 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "warning",
+     "silk_overlap",
+     [
+      "2be498d5-e7b2-4098-b853-d60412f65c3b",
+      "f2a44eaf-666f-422c-bb4d-a717499c3d1a"
+     ],
+     "Silkscreen overlap"
+    ],
+    1
+   ],
+   [
+    [
+     "warning",
+     "silk_over_copper",
+     [
+      "f2a44eaf-666f-422c-bb4d-a717499c3d1a"
+     ],
+     "Silkscreen clipped by solder mask"
+    ],
+    1
+   ]
+  ],
+  "reason": "pad contacts, new markers, no net reduction",
+  "removed": [
+   [
+    [
+     "error",
+     "courtyards_overlap",
+     [
+      "00000000-0000-0000-0000-00005fb3fb72",
+      "00000000-0000-0000-0000-00005fb3fba6"
+     ],
+     "Courtyards overlap"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "hole_clearance",
+     [
+      "0366978a-3e89-4bad-abec-cf07fade1137",
+      "8a2747cd-9545-4996-b99f-a27623db4e36"
+     ],
+     "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2350 mm)"
+    ],
+    1
+   ],
+   [
+    [
+     "error",
+     "hole_clearance",
+     [
+      "7cb6b52f-a428-4a6e-b5b7-84f253789f4d",
+      "9c3da690-2fa9-46db-8a28-a3110e00961e"
+     ],
+     "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2431 mm)"
+    ],
+    1
+   ]
+  ],
+  "task": 5,
+  "x": 0,
+  "y": -5
+ },
+ {
+  "ABCDE": "01000",
+  "after": [
+   383,
+   825,
+   0
+  ],
+  "before": [
+   384,
+   825,
+   0
+  ],
+  "changed_contacts": [
+   "07f0d9cc-5602-4f79-ae84-ec7fcaae9125",
+   "b9b8b63e-51e7-4dc8-82f8-6e3095c01024"
+  ],
+  "drc_sha": "e82ab781444d0a54bedfdbe5cb0c72cdb484ea7fe2f6706a6a9a9c2342b0de50",
+  "id": "byrantech__laptop__power",
+  "new": [
+   [
+    [
+     "warning",
+     "silk_overlap",
+     [
+      "b97dfce5-68d3-47b6-a7f5-c740f8ce630b",
+      "d868f562-dcda-4b9a-bb01-63e41d6a0541"
+     ],
+     "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.1272 mm)"
+    ],
+    1
+   ]
+  ],
+  "reason": "pad contacts, target persists, new markers",
+  "removed": [
+   [
+    [
+     "error",
+     "malformed_courtyard",
+     [
+      "a4ff24f2-3b9b-41be-a9bc-4857d54e8014"
+     ],
+     "Footprint has malformed courtyard (self-intersecting)"
+    ],
+    1
+   ],
+   [
+    [
+     "warning",
+     "silk_overlap",
+     [
+      "b97dfce5-68d3-47b6-a7f5-c740f8ce630b",
+      "d868f562-dcda-4b9a-bb01-63e41d6a0541"
+     ],
+     "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.1495 mm)"
+    ],
+    1
+   ]
+  ],
+  "task": 8,
+  "x": 0,
+  "y": -5
+ }
+]

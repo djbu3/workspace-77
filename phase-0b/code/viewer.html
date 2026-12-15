@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movement feasibility · Phase 0B</title>
+<style>
+:root{color-scheme:light;--ink:#142839;--teal:#006b64;--muted:#425c71;--line:#d7e0e6}*{box-sizing:border-box}body{margin:0;background:#eff3f6;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1260px;margin:auto;padding:24px 14px 60px}header{display:flex;align-items:center;gap:1em;justify-content:space-between;flex-wrap:wrap}h1{margin:0;line-height:1.15;font-size:clamp(26px,3vw,36px);letter-spacing:-.035em}h2{font-size:19px;margin:0 0 7px}p{margin:8px 0;color:var(--muted)}a{color:var(--teal);text-underline-offset:3px}nav,.picker,#reader,details,.plots,.matrix{background:white;border:1px solid var(--line);border-radius:12px}nav,.picker{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 14px;margin:14px 0 10px}button,select,input,.file{font:inherit;color:var(--ink);background:white;border:1px solid #a5b9c7;border-radius:7px;padding:6px 10px;max-width:100%;min-height:37px}select{min-width:0;flex:1;font-weight:600}button,.file{cursor:pointer}.file{color:var(--teal);font-weight:600;text-decoration:none}button:hover,button.on,.file:hover{background:var(--teal);color:white}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #de8625}#reader{padding:12px 16px;margin:8px 0 10px;display:grid;grid-template-columns:minmax(188px,1fr) 2fr 1.3fr;gap:14px;color:var(--muted);font-size:14px}#reader strong{display:block;color:var(--ink);font-size:16px}#reader div{min-width:0;overflow-wrap:anywhere}.plots{overflow:auto;display:flex}svg{display:block;width:100%;height:auto;user-select:none}input{width:70px;font-variant-numeric:tabular-nums}.picker{font-size:14px}.picker strong{margin-right:6px}.picker button{font-size:14px}#buttons{display:flex;gap:6px;flex-wrap:wrap}details{padding:14px 16px;margin-top:15px}summary{font-weight:650;cursor:pointer}small{color:var(--muted)}.matrix{margin-top:18px;overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:8px 15px;border-bottom:1px solid #e0e8ed}th{background:#e5edf1}td:first-child,th:first-child{text-align:left}td button{border:0;min-height:26px;padding:0 6px;font-weight:600;color:var(--teal)}tr.active{background:#e2f3ef}tr:last-child td{border:0}code{color:var(--muted)}#move{font-variant-numeric:tabular-nums}
+@media(max-width:780px){nav select{flex-basis:100%;order:-1}.plots svg{min-width:960px}#reader{grid-template-columns:1fr;gap:7px}main{padding:16px 9px}.picker strong{width:100%}#reader strong{font-size:14px}.plots{display:block}header{gap:.4rem}}
+</style></head>
+<body><main><header><h1>Where can a component move?</h1><small>GEOMETRIC OPTIMIZATION &nbsp; / &nbsp; PHASE 0B</small></header>
+<p>Each cell moves one component from the same routed board. Inspect a cell in either panel or choose a method. On a small screen, scroll the figure sideways.</p>
+<nav aria-label="Board selection"><button id="prev" aria-label="Previous board">←</button><select aria-label="Board" id="board"></select><button id="next" aria-label="Next board">→</button><a class="file" id="svg" download>SVG ↓</a><a class="file" id="png" download>PNG ↓</a></nav>
+<div class="picker"><strong>Grid steps</strong><label>dx <input id="x" type="number" min="-20" max="20" step="1" value="0"></label><label>dy <input id="y" type="number" min="-20" max="20" step="1" value="0"></label><div id="buttons"></div></div>
+<div id="reader" role="status"><div id="move"></div><div id="note"></div><div id="reward"></div></div>
+<div class="plots" id="plot"></div>
+<details hidden id="sensitive"><summary>Reference-sensitive results on moco-sc1</summary>
+<p>The original run above rejected every move. The same placement can pass under another comparison because the item IDs on a distant connection-width warning change. The sensitivity run below covers every site that survived the necessary tests. The baseline is (0, −0.450) mm. Keep these outcomes separate from the original counts.</p>
+<p id="alternate"></p>
+<div id="aux" class="plots"></div><p><a href="figures/14b.svg" download>Alternate SVG</a> · <a href="figures/14b.png" download>Alternate PNG</a> · <a href="data/sc1.csv">Repeat records</a> · <a href="REWARD_DISAGREEMENT.md">Reliability analysis</a></p></details>
+<details><summary>How to read the panels and rewards</summary>
+<p>At left, the outline takes priority. Then come the target pair, lost original pad contacts, new courtyard or copper conflicts and surviving positions. A site can have several rejection reasons. At right, a pale cell has a negative witness only. It has no measured board error count. Colored results come from the frozen verifier. A connectivity failure takes priority if the target also persists. The origin is the unchanged reference.</p>
+<p>For fully checked moves, the five digits record acceptance under A through E. A requires removal of the target. B requires a lower whole-board error count. C also requires unchanged pad contacts and no opens. D applies the complete frozen gate. E withholds D credit for matching project waivers. A pass remains a local engineering proxy. The primary verifier and independent replay are recorded separately.</p>
+<p>Rings identify method selections. Tied methods share a ring. The cross includes identity and any abstentions. The plotted dy axis increases up, with coordinates added to the stored KiCad position. Figure downloads use the adjacent <code>figures</code> directory.</p></details>
+<div class="matrix"><table><thead><tr><th>Board and mover</th><th>Waiver</th><th>Pair clear</th><th>Full DRC</th><th>Verified</th><th>4-neighbor regions</th><th>Min mm</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p><a href="FEASIBILITY_CEILING.md">Feasibility and proofs</a> · <a href="EXHAUSTIVE_RESULTS.csv">Per-task results</a> · <a href="data/lattice.csv">Site data</a> · <a href="data/nearest.csv">Baseline distances</a> · <a href="REWARD_DISAGREEMENT.md">Reward audit</a></p>
+</main><script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),num=k=>String(k+1).padStart(2,'0');
+let cur=0,board=$('board'),plot=$('plot');
+const labels={pair:'target persists',lost:'original pad contact lost',other:'new courtyard collision',copper:'new copper or hole clearance conflict',outside:'outside inset outline'};
+const fmt=v=>(v/40).toFixed(3);
+function cell(x,y){
+ if(!Number.isInteger(x)||!Number.isInteger(y)||Math.max(Math.abs(x),Math.abs(y))>20)return;
+ const b=data[cur],s=b.summary,a=b.cells[(x+20)*41+20+y],r=Object.fromEntries(b.fields.map((k,j)=>[k,a[j]]));
+ $('x').value=x;$('y').value=y;
+ $('move').innerHTML='<strong>('+fmt(x)+', '+fmt(y)+') mm</strong>'+(r.proposals||'No baseline selection');
+ let info=r.witnesses.split(' ').filter(Boolean).map(f=>labels[f]).join(' · ');
+ let name={reference:'Reference',checked:'Whole-board check',witness:'Negative witness only',outside:'Outline rejection',pending:'Awaiting full check'}[r.status];
+ $('note').innerHTML='<strong>'+name+'</strong>'+(r.status==='reference'?s.id:r.status==='checked'?r.reason:info||'Unresolved');
+ let heading=r.status==='checked'?'A–E &nbsp; '+[r.A,r.B,r.C,r.D,r.E].join(' '):r.status==='reference'?s.id.split('__')[0]:'DRC rewards unobserved';
+ $('reward').innerHTML='<strong>'+heading+'</strong>'+(r.status==='checked'?r.errors+' errors · '+r.warnings+' warnings · '+r.opens+' opens · '+r.changed_pads+' changed pads':r.status==='reference'?s.waiver==='1'?'Waiver matched':'Unwaived':r.status==='pending'?'Unknown outcome':'No full report');
+ if(b.second){
+   const v=b.second.find(t=>+t.x===x&&+t.y===y)
+   $('alternate').textContent=v?'Selected point ('+fmt(x)+', '+fmt(y)+') mm. Second run — '+v.second_reason+'. Third run — '+(v.third_reason||'no replay required')+'.':'This position is outside the secondary set of surviving moves.'
+   if(v&&v.second_D!==r.D)$('note').innerHTML+=' <b>Decision changed on replay. See below.</b>'
+ }
+ for(let [i,X] of [83,691].entries())$('cross'+i).setAttribute('transform','translate('+(X+246+12*x)+' '+(396-12*y)+')')
+ for(let z of $('buttons').children)z.classList.toggle('on',z.dataset.xy===x+','+y);
+}
+function draw(k){
+ cur=(k+data.length)%data.length;board.value=cur;
+ let b=data[cur],s=b.summary;plot.innerHTML=b.picture;
+ $('sensitive').hidden=!b.other;$('sensitive').open=!!b.other;$('aux').innerHTML=b.other||'';
+ let pic=plot.querySelector('svg');
+ for(let idx of [0,1])pic.insertAdjacentHTML('beforeend','<g id="cross'+idx+'" pointer-events="none"><rect x="-9" y="-9" width="18" height="18" stroke="white" stroke-width="4" fill="none"/><rect x="-9" y="-9" width="18" height="18" stroke="#162634" stroke-width="2" fill="none"/></g>');
+ for(let ext of ['svg','png'])$(ext).href='figures/'+num(cur)+'.'+ext;
+ $('buttons').replaceChildren();
+ b.cells.forEach((a,j)=>{
+ let code=a[a.length-1];if(!code)return;
+ let x=Math.floor(j/41)-20,y=j%41-20;
+ let z=document.createElement('button');z.textContent=code;z.dataset.xy=[x,y];z.onclick=()=>cell(x,y);$('buttons').append(z);
+ });
+ for(let [idx,tr] of Array.from($('rows').children).entries())tr.classList.toggle('active',idx===cur);
+ cell(0,0);
+ if(location.hash!=='#'+num(cur))history.replaceState(null,'','#'+num(cur))
+}
+for(const target of [plot,$('aux')])target.addEventListener('click',e=>{
+ let p=new DOMPoint(e.clientX,e.clientY).matrixTransform(target.querySelector('svg').getScreenCTM().inverse());
+ for(let u of [83,691])if(p.x>=u&&p.x<u+492&&p.y>=150&&p.y<642)cell(Math.floor((p.x-u)/12)-20,20-Math.floor((p.y-150)/12));
+});
+for(let [i,b] of data.entries()){
+ let s=b.summary,txt=num(i)+'   '+b.name+' · '+s.ref+' / '+s.other+(b.other?'  ·  reference sensitive':'');
+ board.add(new Option(txt,i));
+ let tr=$('rows').insertRow(),btn=document.createElement('button');btn.textContent=txt;btn.onclick=()=>{draw(i);board.focus();window.scrollTo(0,0)};
+ tr.insertCell().append(btn);
+ for(let v of [s.waiver==='1'?'Matched':'—',s.target_removing_native,s.full_drc,s.fully_verified,s.verified_topology_complete==='1'?s.verified_4:'Open',s.min_verified_mm||'—'])tr.insertCell().textContent=v;
+}
+board.onchange=()=>draw(+board.value);$('prev').onclick=()=>draw(cur-1);$('next').onclick=()=>draw(cur+1);
+for(let i of ['x','y'])$(i).oninput=()=>cell($('x').valueAsNumber,$('y').valueAsNumber);
+draw(/^#(0[1-9]|1[0-4])$/.test(location.hash)?+location.hash.slice(1)-1:0);
+</script></body></html>

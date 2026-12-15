@@ -1,0 +1,17 @@
+stratum,code,method,seed,n,abstentions,solved,at_minimum,sum_mm,max_excess_mm
+unwaived,I,identity,,12,12,0,0,,
+unwaived,M,minimum_L2,,12,3,4,4,0.275,0.0
+unwaived,G,greedy,,12,2,4,3,0.3,0.025
+unwaived,A17,annealing,17,12,2,4,3,0.3,0.025
+unwaived,A42,annealing,42,12,2,4,3,0.3,0.025
+unwaived,A91,annealing,91,12,2,4,3,0.3,0.025
+unwaived,L,MILP_L1,,12,4,4,3,0.3,0.025
+unwaived,T,Tetris_rows,,12,3,4,3,0.3,0.025
+matched,I,identity,,2,2,0,0,,
+matched,M,minimum_L2,,2,1,1,1,0.025,0.0
+matched,G,greedy,,2,1,0,0,,
+matched,A17,annealing,17,2,1,0,0,,
+matched,A42,annealing,42,2,1,0,0,,
+matched,A91,annealing,91,2,1,0,0,,
+matched,L,MILP_L1,,2,2,0,0,,
+matched,T,Tetris_rows,,2,2,0,0,,
