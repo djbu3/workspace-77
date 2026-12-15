@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maze 1 · A priority swap in synchronized time</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f8;color:#142e43;margin:0;font:16px/1.5 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:24px}h1{line-height:1.15;letter-spacing:-.035em;margin:10px 0}small{color:#50687a;font-size:14px}header{color:#00786f;font-weight:700;letter-spacing:.09em;font-size:.85rem}p{margin:10px 0}section{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}article{background:white;border:1px solid #d6e1e4;border-radius:12px;padding:16px;min-width:0}h2{font-size:1.18rem;margin:0}canvas{width:100%;display:block}button{color:#19364c;border:1px solid #bfd1d9;background:white;border-radius:6px;padding:7px 12px;margin:3px 2px;font-size:14px;cursor:pointer}button:hover,button:focus{background:#dcebee}input{accent-color:#00786f;cursor:pointer}#bar{flex:1;min-width:120px}#play{background:#143f51;color:white}nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}output{font-variant-numeric:tabular-nums;min-width:8em}aside{border-left:4px solid #00786f;padding:10px 15px;background:#fff;margin:16px 0}b{font-variant-numeric:tabular-nums}.legend{display:flex;gap:16px;flex-wrap:wrap}code{font-size:14px}label{white-space:nowrap}.live{font-size:14px;margin-top:6px} @media(max-width:730px){main{padding:14px}section{grid-template-columns:1fr}#bar{order:2;min-width:85%}}
+</style>
+<main>
+<header>STEP 3 &nbsp; / &nbsp; MAZE 1 &nbsp; / &nbsp; GROUP 12</header>
+<h1>Who gets to stay at the goal?</h1>
+<p>Follow the same 60 robots under two priority lists. Only 37 and 56 exchange places in the list. Both repairs start from the same plan.</p>
+<nav><button id="play">Play</button><button id="prev" aria-label="Previous tick">−1</button><button id="next" aria-label="Next tick">+1</button><output id="clock"></output><input type="range" id="bar" aria-label="Synchronized tick" min="0" value="107"></nav>
+<nav id="jumps">Jump to <label><input id="zoom" type="checkbox" checked> Goal area</label><label><input id="history" type="checkbox" checked> Recent trails</label></nav>
+<section><article><h2>37 goes first · 62 steps saved</h2><small>26 → 5 → <b>37 → 56</b> → 25 → 45 → 50 → 58</small><canvas aria-label="37 stays at the goal, 56 takes a detour"></canvas><div class="live"></div></article>
+<article><h2>56 goes first · 6 steps saved</h2><small>26 → 5 → <b>56 → 37</b> → 25 → 45 → 50 → 58</small><canvas aria-label="56 crosses the goal at tick 107 and 37 returns at tick 108"></canvas><div class="live"></div></article></section>
+<div class="legend"><b style="color:#00786f">● Robot 37</b><b style="color:#bd4826">● Robot 56</b><b style="color:#986301">● Robot 25</b><span>Other robots in gray</span><span>□ Goal of 37 at (27, 26)</span></div>
+<aside id="note"></aside>
+<small>The axes are zero-based column and row. Positions are discrete. Each robot stays at the end of its stored route. The cost counts every tick through its final arrival, including waits. The zoom can hide robots outside the goal area. The full grid displays every robot. No interpolation or new planning is used.</small>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=id=>document.getElementById(id), bar=$('bar'), ink='#142e43',colors={37:'#00786f',56:'#bd4826',25:'#986301'};
+const end=Math.max(...data.cases.flatMap(x=>x.paths.map(p=>p.length-1)));
+bar.max=end;
+let job=null;
+function frame(){
+ const t=Number(bar.value), zoom=$('zoom').checked;
+ $('clock').textContent='Tick '+t+' of '+end;
+ const x0=zoom?22:0,y0=zoom?22:0,len=32-x0,s=960/len;
+ const cell=v=>[(v%32-x0+.5)*s+40,(Math.floor(v/32)-y0+.5)*s+40];
+ const point=(p,j)=>p[Math.min(p.length-1,j)];
+ document.querySelectorAll('canvas').forEach((el,i)=>{
+  const ctx=el.getContext('2d'),plans=data.cases[i].paths;
+  el.width=el.height=1010;
+  ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='22px system-ui';ctx.fillStyle='#637c8e';
+  for(let a=0;a<len;a++){if(zoom||!(a%2)){ctx.fillText(a+x0,40+(a+.5)*s,19);ctx.fillText(a+y0,18,40+(a+.5)*s)}}
+  ctx.save();ctx.beginPath();ctx.rect(40,40,960,960);ctx.clip();
+  for(let r=y0;r<32;r++)for(let c=x0;c<32;c++){
+   ctx.fillStyle=data.rows[r][c]==='.'?'#f3f8fa':'#c4d2db';
+   ctx.fillRect(40+(c-x0)*s,40+(r-y0)*s,s-1.5,s-1.5);
+  }
+  const [x,y]=cell(859);
+  ctx.strokeStyle='#bd4826';ctx.fillStyle='#fff1dd';ctx.lineWidth=4;ctx.fillRect(x-s/2,y-s/2,s,s);ctx.strokeRect(x-s/2+2,y-s/2+2,s-4,s-4);
+  if($('history').checked)for(const id of [25,37,56]){
+   ctx.beginPath();ctx.strokeStyle=colors[id];ctx.lineWidth=s*.1;ctx.globalAlpha=.65;
+   for(let u=Math.max(0,t-10);u<=t;u++)ctx.lineTo(...cell(point(plans[id],u)));
+   ctx.stroke();ctx.globalAlpha=1;
+  }
+  plans.forEach((p,id)=>{
+   const [a,b]=cell(point(p,t));ctx.beginPath();ctx.fillStyle=colors[id]||'#688094';ctx.arc(a,b,s*(colors[id]?.43:.28),0,Math.PI*2);ctx.fill();
+   if(zoom||colors[id]){ctx.fillStyle='white';ctx.font='bold '+s*(colors[id]?.37:.26)+'px system-ui';ctx.fillText(id,a,b)}
+  });ctx.restore();
+  const txt=[37,56,25].map(j=>{const p=plans[j],v=point(p,t);return '<b style="color:'+colors[j]+'">'+j+'</b> at ('+v%32+', '+Math.floor(v/32)+')'+(t>=p.length-1?' ✓':'')});
+  document.querySelectorAll('.live')[i].innerHTML=txt.join(' &nbsp; · &nbsp; ');
+ });
+ $('note').textContent=t<48?'Both plans take 37 toward the same goal. Its route first reaches the goal at tick 48.':t===48?'Robot 37 reaches the goal in both plans. Only the first plan lets it stay.':t<107?'On the right, 37 moves one cell up and waits. Its planner already knows that 56 will need the goal at tick 107.':t===107?'On the left, 56 steps up to take a detour. On the right, 56 is on the goal and 37 must stay out.':'Robot 37 settles at tick 108 on the right. Its 60 extra steps outweigh the two steps each saved by 56 and 25. Check marks show final arrival.';
+}
+function stop(){clearInterval(job);job=null;$('play').textContent='Play'}
+function go(t){bar.value=t;frame()}
+bar.oninput=()=>{stop();frame()};$('zoom').onchange=$('history').onchange=frame;
+$('prev').onclick=()=>{stop();go(+bar.value-1)};$('next').onclick=()=>{stop();go(+bar.value+1)};
+$('play').onclick=()=>{if(job)return stop();if(+bar.value>=end)go(0);$('play').textContent='Pause';job=setInterval(()=>{go(+bar.value+1);if(+bar.value>=end)stop()},240)};
+for(const t of [0,48,49,81,106,107,108,124]){
+ const b=document.createElement('button');b.textContent=t;b.onclick=()=>{stop();go(t)};$('jumps').appendChild(b)
+}
+frame();
+</script></html>
