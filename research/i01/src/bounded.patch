@@ -1,0 +1,30 @@
+--- repair.cpp
++++ bounded.cpp
+@@ -40 +39,0 @@
+-  vector<vector<pair<int, int>>> visits;
+@@ -62,5 +60,0 @@
+-    visits.resize(n);
+-    for (int i = 0; i < (int)parent.size(); i++)
+-      for (int t = 0; t < (int)parent[i].size(); t++)
+-        visits[parent[i][t]].emplace_back(i, t);
+-#ifdef TIME_ASTAR
+@@ -68 +61,0 @@
+-#endif
+@@ -121,3 +113,0 @@
+-#ifndef TIME_ASTAR
+-#include "sipp.inc"
+-#else
+@@ -217 +206,0 @@
+-#endif
+@@ -396,5 +384,0 @@
+-#ifndef TIME_ASTAR
+-    independent.resize(k);
+-    for (int i = 0; i < k; i++)
+-      independent[i] = low(i, independent, 0);
+-#endif
+@@ -412 +395,0 @@
+-#ifdef TIME_ASTAR
+@@ -414,3 +396,0 @@
+-#else
+-      root[a] = independent[a];
+-#endif

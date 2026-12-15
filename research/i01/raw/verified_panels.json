@@ -1,0 +1,59 @@
+{
+ "empty1-early": {
+  "states": 1,
+  "routes": 579,
+  "groups": 39,
+  "pp_ok": 4279,
+  "pbs_ok": 39,
+  "cbs_optimal": 36,
+  "pp_low_cap": 83,
+  "cbs_low_cap": 2,
+  "pp_no_path": 7,
+  "cbs_cbs_cap": 1
+ },
+ "maze1-early": {
+  "states": 1,
+  "routes": 1599,
+  "groups": 40,
+  "pp_ok": 2502,
+  "pp_low_cap": 2060,
+  "pbs_ok": 40,
+  "cbs_optimal": 16,
+  "cbs_cbs_cap": 16,
+  "cbs_low_cap": 8
+ },
+ "random1-early": {
+  "states": 1,
+  "routes": 630,
+  "groups": 36,
+  "pp_ok": 3703,
+  "pbs_ok": 36,
+  "cbs_optimal": 32,
+  "pp_low_cap": 421,
+  "cbs_low_cap": 1,
+  "cbs_cbs_cap": 3
+ },
+ "room1-early": {
+  "states": 1,
+  "routes": 846,
+  "groups": 38,
+  "pp_ok": 2911,
+  "pbs_ok": 38,
+  "cbs_optimal": 22,
+  "pp_low_cap": 1340,
+  "cbs_low_cap": 7,
+  "cbs_cbs_cap": 9,
+  "pp_no_path": 90
+ },
+ "warehouse1-early": {
+  "states": 1,
+  "routes": 356,
+  "groups": 35,
+  "pp_low_cap": 2639,
+  "pbs_root_incomplete": 24,
+  "cbs_root_incomplete": 24,
+  "pp_ok": 940,
+  "pbs_ok": 11,
+  "cbs_optimal": 11
+ }
+}

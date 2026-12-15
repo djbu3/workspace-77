@@ -1,0 +1,62 @@
+--- bounded.cpp
++++ unbounded.cpp
+@@ -43,2 +42,0 @@
+-  vector<unsigned> visited;
+-  unsigned stamp = 0;
+@@ -61 +58,0 @@
+-    visited.resize(min<long long>(12000000, (long long)n * (h + 24)));
+@@ -119,2 +116 @@
+-  Path low(int a, const Plan &p, int higher, const vector<Ban> &bs = {},
+-           int maxcost = INT_MAX) {
++  Path low(int a, const Plan &p, int higher, const vector<Ban> &bs = {}) {
+@@ -123,7 +119 @@
+-    int hold = last[a] + 1, stop = m.h - 1;
+-    for (auto c : bs)
+-      if (c.i == a)
+-        stop = max(stop, c.t);
+-    for (int b = 0; b < k; b++)
+-      if (higher >> b & 1)
+-        stop = max(stop, int(p[b].size() - 1));
++    int hold = last[a] + 1;
+@@ -148,5 +137,0 @@
+-    // Beyond the last dynamic event, earlier arrival at a cell dominates later
+-    // arrival.
+-    unordered_set<int> tail;
+-    if (++m.stamp == 0)
+-      throw runtime_error("stamp overflow");
+@@ -157,2 +141,0 @@
+-      if (t >= stop && !tail.insert(x).second)
+-        continue;
+@@ -172,2 +155 @@
+-        if (u + d[y] > maxcost || m.fixed(y, u) >= 0 ||
+-            (other >= 0 && m.fixed(y, t) == other))
++        if (m.fixed(y, u) >= 0 || (other >= 0 && m.fixed(y, t) == other))
+@@ -191,8 +173 @@
+-        if (!ok)
+-          continue;
+-        size_t key = (size_t)u * m.n + y;
+-        if (key < m.visited.size()) {
+-          if (m.visited[key] == m.stamp)
+-            continue;
+-          m.visited[key] = m.stamp;
+-        } else if (!seen.insert(key).second)
++        if (!ok || !seen.insert((long long)u * m.n + y).second)
+@@ -238,5 +212,0 @@
+-    // Each as-yet-unplanned agent must pay at least its free-grid shortest
+-    // distance.
+-    int slack = old;
+-    for (int b = 0; b < k; b++)
+-      slack -= m.distances(ids[b])[orig[b].front()];
+@@ -247,2 +217 @@
+-        p[a] =
+-            low(a, p, mask, {}, slack + m.distances(ids[a])[orig[a].front()]);
++        p[a] = low(a, p, mask);
+@@ -250 +219 @@
+-          return result(p, cut ? "low_cap" : "over_incumbent_or_blocked");
++          return result(p, cut ? "low_cap" : "no_path");
+@@ -255 +223,0 @@
+-      slack -= int(p[a].size()) - 1 - m.distances(ids[a])[orig[a].front()];
+@@ -350,2 +318 @@
+-        auto r =
+-            low(i, s.p, 0, bs, upper - 1 - s.cost + int(s.p[i].size()) - 1);
++        auto r = low(i, s.p, 0, bs);
