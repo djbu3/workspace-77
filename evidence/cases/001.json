@@ -1,0 +1,67 @@
+{
+ "fallback": {},
+ "id": "GuitarML__GuitarPedalSTM32__STM32H7_GuitarPedal",
+ "index": 6,
+ "marker": {
+  "description": "Annular width (board setup constraints min annular width 0.2000 mm; actual 0.1750 mm)",
+  "items": [
+   {
+    "description": "Via [GND] on F.Cu - B.Cu",
+    "pos": {
+     "x": 129.8,
+     "y": 54.81
+    },
+    "uuid": "6bbd4422-cff1-45fa-9391-c019d699fa7c"
+   }
+  ],
+  "severity": "error",
+  "type": "annular_width"
+ },
+ "objects": {
+  "6bbd4422-cff1-45fa-9391-c019d699fa7c": {
+   "drill": 0.25,
+   "end": [
+    129.8,
+    54.81
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "GND",
+   "start": [
+    129.8,
+    54.81
+   ],
+   "width": 0.6
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.5,
+  "min_microvia_diameter": 0.4,
+  "min_microvia_drill": 0.2,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.6,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.1,
+  "min_via_annular_width": 0.2,
+  "min_via_diameter": 0.4,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/GuitarML/GuitarPedalSTM32/blob/72dfd26114fa515f8440eb86c7d32173be304a98/hardware/STM32H7B0_GuitarPedal/STM32H7_GuitarPedal.kicad_pcb"
+}

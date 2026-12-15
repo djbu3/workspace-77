@@ -1,0 +1,4959 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:50+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VCC] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 120.935,
+                        "y": 15.27
+                    },
+                    "uuid": "187f38fa-f9d2-45ba-ba57-9e8769998efc"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 136.03,
+                        "y": 92.99
+                    },
+                    "uuid": "f39d381a-7d7a-453d-a2d9-2e9bd4cde4cb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VDD] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 225.165,
+                        "y": 15.310466
+                    },
+                    "uuid": "710d2c8d-6fdc-48d3-80df-16c05e17942c"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 84.925
+                    },
+                    "uuid": "6245eee5-c8a5-4616-be4e-9f223f72c07e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of U4 on B.Cu",
+                    "pos": {
+                        "x": 196.083227,
+                        "y": 144.219415
+                    },
+                    "uuid": "91fe5c64-0131-4beb-880c-6a56ddc8f378"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VCC] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 120.935,
+                        "y": 15.27
+                    },
+                    "uuid": "187f38fa-f9d2-45ba-ba57-9e8769998efc"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 97.885,
+                        "y": 123.095
+                    },
+                    "uuid": "bcb4a7fc-504e-4382-b8ae-12c1c96df3f0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad 24 [GNDA] of U3",
+                    "pos": {
+                        "x": 180.1558,
+                        "y": 79.755
+                    },
+                    "uuid": "599b1777-8316-4fbe-af0a-03d17c453600"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 24 [GNDA] of U3 on B.Cu",
+                    "pos": {
+                        "x": 180.1558,
+                        "y": 79.755
+                    },
+                    "uuid": "255a7bfe-cf4a-47eb-b151-3f468cb82ee3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 215.510564,
+                        "y": 41.778624
+                    },
+                    "uuid": "5e15f363-ca3e-4653-9e49-05eaca9dea1b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini53 on B.Cu",
+                    "pos": {
+                        "x": 291.710564,
+                        "y": 70.328624
+                    },
+                    "uuid": "fe0f51b1-d500-4fe9-aac5-72663fd04628"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad C [GNDA] of SW49",
+                    "pos": {
+                        "x": 308.0372,
+                        "y": 120.85
+                    },
+                    "uuid": "cdf06d0b-ebd5-4778-8599-76aa204b38f7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 23 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 82.295
+                    },
+                    "uuid": "18156b1c-0b9f-43b1-86eb-2ec5a38b6516"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U1",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 69.595
+                    },
+                    "uuid": "0345285a-d70e-4299-b2c1-907aa9c19748"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 28 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 69.595
+                    },
+                    "uuid": "80430181-026b-4a8a-a33a-dc41a540df67"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini71 on B.Cu",
+                    "pos": {
+                        "x": 216.914672,
+                        "y": 130.68587
+                    },
+                    "uuid": "521b32e4-7f45-4c79-a1cb-7995de666626"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "PTH pad C [GND] of SW30",
+                    "pos": {
+                        "x": 158.8586,
+                        "y": 110.75
+                    },
+                    "uuid": "6dc1a29f-a7d8-431a-ad1f-7b733499ef63"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad C [GNDA] of SW60",
+                    "pos": {
+                        "x": 187.2786,
+                        "y": 110.75
+                    },
+                    "uuid": "ba7b027e-6f9e-4f50-8029-e095f15d4e40"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini9 on B.Cu",
+                    "pos": {
+                        "x": 136.067764,
+                        "y": 41.778624
+                    },
+                    "uuid": "8f9075f7-49ba-411a-ba50-841faaadb71c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3491 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 135.017764,
+                        "y": 98.178624
+                    },
+                    "uuid": "14ac152b-fb29-4120-90a0-e92540240f8f"
+                },
+                {
+                    "description": "Track [row3] on F.Cu, length 25.8349 mm",
+                    "pos": {
+                        "x": 126.480637,
+                        "y": 96.104501
+                    },
+                    "uuid": "20f61718-8eb6-402a-b841-04462f6c1b5b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3564 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini36",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 109.228624
+                    },
+                    "uuid": "398dd8ea-20c2-4bdd-96d0-bd721ac1599a"
+                },
+                {
+                    "description": "Track [row4] on F.Cu, length 13.3029 mm",
+                    "pos": {
+                        "x": 90.64,
+                        "y": 111.31
+                    },
+                    "uuid": "840276b9-fc00-4d51-bbc0-6c03bd590348"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3796 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini33",
+                    "pos": {
+                        "x": 150.839579,
+                        "y": 130.443659
+                    },
+                    "uuid": "9daaa9f1-b7e1-4b73-9953-b4e35be80c66"
+                },
+                {
+                    "description": "Track [row4] on B.Cu, length 1.7900 mm",
+                    "pos": {
+                        "x": 151.535,
+                        "y": 132.26
+                    },
+                    "uuid": "31adf584-f6d0-4586-8263-6060eb12cfd6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3796 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini33",
+                    "pos": {
+                        "x": 150.839579,
+                        "y": 130.443659
+                    },
+                    "uuid": "9daaa9f1-b7e1-4b73-9953-b4e35be80c66"
+                },
+                {
+                    "description": "Track [row4] on B.Cu, length 2.3688 mm",
+                    "pos": {
+                        "x": 151.535,
+                        "y": 130.47
+                    },
+                    "uuid": "818503a8-3820-476a-9512-dcc400039839"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3836 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 49.078624
+                    },
+                    "uuid": "6b087429-b2b2-40f7-9b9b-7ed561505206"
+                },
+                {
+                    "description": "Track [row0_r] on F.Cu, length 12.8821 mm",
+                    "pos": {
+                        "x": 282.157938,
+                        "y": 48.42
+                    },
+                    "uuid": "5b7bfd60-b4f1-4747-8bb4-46052f1e568d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 57.105
+                    },
+                    "uuid": "4786e778-4454-4980-a816-c9db62130119"
+                },
+                {
+                    "description": "Track [row1_r] on F.Cu, length 16.5500 mm",
+                    "pos": {
+                        "x": 206.177938,
+                        "y": 57.75
+                    },
+                    "uuid": "67845c62-78b3-4427-970c-e6d39ca1ec41"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3300 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini53",
+                    "pos": {
+                        "x": 290.660564,
+                        "y": 69.578624
+                    },
+                    "uuid": "96965bd1-9d85-4926-bf40-01d4fb6e4f22"
+                },
+                {
+                    "description": "Track [row1_r] on F.Cu, length 10.2793 mm",
+                    "pos": {
+                        "x": 282.104314,
+                        "y": 67.523624
+                    },
+                    "uuid": "d2a0f40e-3cea-4815-b0e6-117332f339fe"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4705 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Track [row3_r] on F.Cu, length 16.5500 mm",
+                    "pos": {
+                        "x": 206.137439,
+                        "y": 95.890499
+                    },
+                    "uuid": "45eb4398-3e25-48b3-a486-8e66a2578170"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3686 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini30",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 90.178624
+                    },
+                    "uuid": "2bd4c9d4-2f82-4248-a4f8-90018f7fa9d0"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 6.7300 mm",
+                    "pos": {
+                        "x": 97.55,
+                        "y": 87.96
+                    },
+                    "uuid": "2df00a09-3d1a-45f1-8bc2-4a8d22725ed6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4604 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 139.996382,
+                        "y": 142.953612
+                    },
+                    "uuid": "bf07a00a-8eeb-4b16-965a-0444467ddf7e"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini1-DOUT)] on F.Cu, length 1.4232 mm",
+                    "pos": {
+                        "x": 141.709994,
+                        "y": 143.93
+                    },
+                    "uuid": "2fe9eb8f-e2d9-4638-82a6-82c2706a078b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 93.535,
+                        "y": 123.835
+                    },
+                    "uuid": "5e868693-a006-49be-9d3b-a575a2795398"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini1-DOUT)] on F.Cu, length 1.1384 mm",
+                    "pos": {
+                        "x": 92.505,
+                        "y": 122.425
+                    },
+                    "uuid": "c6b30315-7fee-4026-9af2-1b3a24ee765a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4900 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 93.535,
+                        "y": 123.835
+                    },
+                    "uuid": "5e868693-a006-49be-9d3b-a575a2795398"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini1-DOUT)] on F.Cu, length 9.1900 mm",
+                    "pos": {
+                        "x": 93.31,
+                        "y": 121.62
+                    },
+                    "uuid": "c71a897c-2fee-4ffd-ba3d-3e5e347aea45"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 139.996382,
+                        "y": 140.053612
+                    },
+                    "uuid": "57a38149-f6e5-40b4-8ce9-feff54308691"
+                },
+                {
+                    "description": "Track [Net-(JP1-B)] on F.Cu, length 0.9668 mm",
+                    "pos": {
+                        "x": 137.316382,
+                        "y": 140.093612
+                    },
+                    "uuid": "4cb788bd-abc7-48a8-8fe4-bfa8660a5437"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3686 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 140.016382,
+                        "y": 141.503612
+                    },
+                    "uuid": "22e60e21-7421-4eb6-aea9-db00671442d7"
+                },
+                {
+                    "description": "Track [Net-(JP1-B)] on F.Cu, length 7.4141 mm",
+                    "pos": {
+                        "x": 137.999994,
+                        "y": 139.41
+                    },
+                    "uuid": "6b89075f-c8ae-49a3-a193-502455ffbb0a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 84.28
+                    },
+                    "uuid": "355cb309-fe9e-4ee2-8ca8-a0d79ef2dee9"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini3-DOUT)] on F.Cu, length 1.3011 mm",
+                    "pos": {
+                        "x": 92.55,
+                        "y": 84.32
+                    },
+                    "uuid": "021cbec4-dc68-44d2-a5cd-89e8d861e9ae"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3612 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 131.68,
+                        "y": 93.73
+                    },
+                    "uuid": "3d4e7b6e-50b9-4d9c-984a-7d75016f0824"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini3-DOUT)] on F.Cu, length 1.5878 mm",
+                    "pos": {
+                        "x": 129.803503,
+                        "y": 91.713125
+                    },
+                    "uuid": "541e20bb-bffb-492b-8313-bde364eec213"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3612 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 131.68,
+                        "y": 93.73
+                    },
+                    "uuid": "3d4e7b6e-50b9-4d9c-984a-7d75016f0824"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini3-DOUT)] on F.Cu, length 0.0610 mm",
+                    "pos": {
+                        "x": 131.391276,
+                        "y": 91.713125
+                    },
+                    "uuid": "6c1b2215-07e0-435d-8f86-b8271e5cdcc8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3350 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 131.68,
+                        "y": 93.73
+                    },
+                    "uuid": "3d4e7b6e-50b9-4d9c-984a-7d75016f0824"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini3-DOUT)] on F.Cu, length 6.2256 mm",
+                    "pos": {
+                        "x": 131.434401,
+                        "y": 91.67
+                    },
+                    "uuid": "74f532da-cd33-4696-98eb-2f76813287a8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4950 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 87.18
+                    },
+                    "uuid": "00c9d654-4263-4c36-9287-e52c14010237"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini4-DOUT)] on F.Cu, length 19.7357 mm",
+                    "pos": {
+                        "x": 77.41431,
+                        "y": 87.95
+                    },
+                    "uuid": "27b94267-6d06-4edc-8c58-fa819ab851a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4604 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 87.18
+                    },
+                    "uuid": "00c9d654-4263-4c36-9287-e52c14010237"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini4-DOUT)] on F.Cu, length 1.1314 mm",
+                    "pos": {
+                        "x": 97.95,
+                        "y": 87.15
+                    },
+                    "uuid": "935b15e6-a074-44ce-ab37-8244328c6759"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3750 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Track [VDD] on B.Cu, length 4.0108 mm",
+                    "pos": {
+                        "x": 210.819188,
+                        "y": 95.92
+                    },
+                    "uuid": "675edaeb-70c2-4d3b-b223-74b8318bc894"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3849 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 252.465,
+                        "y": 47.625
+                    },
+                    "uuid": "3ec02798-7abd-494b-a051-3bb264ab6181"
+                },
+                {
+                    "description": "Track [VDD] on B.Cu, length 3.0406 mm",
+                    "pos": {
+                        "x": 254.96,
+                        "y": 47.69
+                    },
+                    "uuid": "7ca84fc5-6a44-4bd7-98b5-f2101237a20c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4399 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 214.4172,
+                        "y": 93.695
+                    },
+                    "uuid": "ae4e37ef-f3dd-47d1-9f4b-ddfe5e991e6e"
+                },
+                {
+                    "description": "Track [VDD] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 214.83,
+                        "y": 95.92
+                    },
+                    "uuid": "8924ce61-bc8e-4f33-b8c4-0201cd688435"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3650 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 249.165,
+                        "y": 47.625
+                    },
+                    "uuid": "1503d2bd-4211-4dcd-8243-c00b2c78eeda"
+                },
+                {
+                    "description": "Track [VDD] on B.Cu, length 6.4081 mm",
+                    "pos": {
+                        "x": 252.81,
+                        "y": 49.84
+                    },
+                    "uuid": "a354c883-5090-4429-a5bb-57f2912aa65a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4303 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Track [VDD] on B.Cu, length 1.0304 mm",
+                    "pos": {
+                        "x": 210.090564,
+                        "y": 96.648624
+                    },
+                    "uuid": "e6f9b794-a910-424f-be23-719d9ef0aae7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4037 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini38",
+                    "pos": {
+                        "x": 204.544654,
+                        "y": 141.601288
+                    },
+                    "uuid": "b876d48b-34f8-481d-9fad-5584f7f5371c"
+                },
+                {
+                    "description": "Track [col3_r] on F.Cu, length 15.6686 mm",
+                    "pos": {
+                        "x": 209.20862,
+                        "y": 143.73
+                    },
+                    "uuid": "3f0a7231-6ef1-4301-b14a-81cff3b54e57"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 135.135,
+                        "y": 55.585
+                    },
+                    "uuid": "4c574936-1704-437d-b578-b6d32da373ad"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini8-DOUT)] on B.Cu, length 3.6907 mm",
+                    "pos": {
+                        "x": 135.182764,
+                        "y": 53.102764
+                    },
+                    "uuid": "85709063-24e2-40b4-8f4d-9f00d7320684"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3468 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 57.578624
+                    },
+                    "uuid": "816efc02-914b-43cf-9ff0-5eec6d59f55a"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini16-DOUT)] on F.Cu, length 2.2942 mm",
+                    "pos": {
+                        "x": 80.095,
+                        "y": 57.55
+                    },
+                    "uuid": "3a8b82e3-4af4-4f5e-8e17-b58a5be2fb6c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3468 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 57.578624
+                    },
+                    "uuid": "816efc02-914b-43cf-9ff0-5eec6d59f55a"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini16-DOUT)] on F.Cu, length 0.1070 mm",
+                    "pos": {
+                        "x": 78.472764,
+                        "y": 59.172236
+                    },
+                    "uuid": "3d4f39f3-a907-4d85-bae6-e62282d5e7ed"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3300 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 57.578624
+                    },
+                    "uuid": "816efc02-914b-43cf-9ff0-5eec6d59f55a"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini16-DOUT)] on F.Cu, length 0.8779 mm",
+                    "pos": {
+                        "x": 78.472764,
+                        "y": 59.279223
+                    },
+                    "uuid": "96444e52-22fe-4c9f-b7ad-92cf6187f923"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4437 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini16",
+                    "pos": {
+                        "x": 55.517764,
+                        "y": 69.578624
+                    },
+                    "uuid": "8cbf04de-3066-4fe1-8f67-1ad49f4526d5"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini16-DOUT)] on F.Cu, length 3.7986 mm",
+                    "pos": {
+                        "x": 55.880998,
+                        "y": 66.749002
+                    },
+                    "uuid": "c8e3be34-5386-489c-a0a9-67c9451d6f2b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4736 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini18",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 52.078624
+                    },
+                    "uuid": "a1088c23-62c1-43f1-8d78-af19628c24dd"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini17-DOUT)] on F.Cu, length 2.7019 mm",
+                    "pos": {
+                        "x": 97.294501,
+                        "y": 54.210499
+                    },
+                    "uuid": "0e38a85a-eb9a-4e22-8e1d-e8ecadefdd74"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4069 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini18",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 52.078624
+                    },
+                    "uuid": "a1088c23-62c1-43f1-8d78-af19628c24dd"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini17-DOUT)] on F.Cu, length 21.9536 mm",
+                    "pos": {
+                        "x": 75.340881,
+                        "y": 54.210499
+                    },
+                    "uuid": "89d2f67a-d0b3-436f-a4b1-a9a6ed8bfb3a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4826 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini18",
+                    "pos": {
+                        "x": 95.267764,
+                        "y": 50.628624
+                    },
+                    "uuid": "ddb0310b-e9e6-451a-a9f7-9dcd716c56f6"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini18-DOUT)] on F.Cu, length 2.9133 mm",
+                    "pos": {
+                        "x": 93.355,
+                        "y": 49.82
+                    },
+                    "uuid": "05e727d4-f40c-4c17-a586-6988e7860156"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4810 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini19",
+                    "pos": {
+                        "x": 112.667764,
+                        "y": 57.578624
+                    },
+                    "uuid": "c9ef91eb-a1e5-4141-a0eb-d0d38fec189c"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini19-DOUT)] on F.Cu, length 0.4667 mm",
+                    "pos": {
+                        "x": 112.29,
+                        "y": 59.72
+                    },
+                    "uuid": "85ae1312-8515-4ae8-9bbb-6a021cdec0f1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4900 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 131.835,
+                        "y": 55.585
+                    },
+                    "uuid": "4a4f693a-cfca-41bb-9d43-d0c489593a72"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini19-DOUT)] on F.Cu, length 13.3950 mm",
+                    "pos": {
+                        "x": 135.425,
+                        "y": 57.8
+                    },
+                    "uuid": "8ffd4acf-56b6-4883-a301-1c78295083fe"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4164 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini19",
+                    "pos": {
+                        "x": 115.967764,
+                        "y": 57.578624
+                    },
+                    "uuid": "b64bd9f5-6a1b-4485-9924-760ad42fe782"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini19-DOUT)] on F.Cu, length 7.8200 mm",
+                    "pos": {
+                        "x": 120.11,
+                        "y": 59.72
+                    },
+                    "uuid": "9fc533b3-9e77-4884-a38c-31d72274e7f2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4747 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini19",
+                    "pos": {
+                        "x": 113.017764,
+                        "y": 57.578624
+                    },
+                    "uuid": "ae9619f8-81e0-4197-a060-b56659158046"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini19-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.96,
+                        "y": 59.39
+                    },
+                    "uuid": "90c7d76a-2cd9-45d1-b7bb-dbc4408e1d6f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4205 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini29",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 95.678624
+                    },
+                    "uuid": "f6bcc13e-4fde-4106-93b7-eb087b8a1b95"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini28-DOUT)] on F.Cu, length 3.0901 mm",
+                    "pos": {
+                        "x": 77.9,
+                        "y": 98.08
+                    },
+                    "uuid": "393d6adb-76fe-4dae-983b-a05b1e32ba1e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4134 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini30",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 90.178624
+                    },
+                    "uuid": "2bd4c9d4-2f82-4248-a4f8-90018f7fa9d0"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini29-DOUT)] on F.Cu, length 3.1325 mm",
+                    "pos": {
+                        "x": 99.425,
+                        "y": 90.095
+                    },
+                    "uuid": "6d0fddc3-56bf-420c-aad4-09b90ad3b2d9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4048 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini29",
+                    "pos": {
+                        "x": 76.217764,
+                        "y": 94.228624
+                    },
+                    "uuid": "a6eb332c-cf63-4c99-982b-4dddf3e06698"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini29-DOUT)] on F.Cu, length 4.8225 mm",
+                    "pos": {
+                        "x": 75.525,
+                        "y": 92.31
+                    },
+                    "uuid": "9dbf177a-dcf2-4b5f-be16-7a45cdaea94e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4064 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini30",
+                    "pos": {
+                        "x": 96.917764,
+                        "y": 90.178624
+                    },
+                    "uuid": "2bd4c9d4-2f82-4248-a4f8-90018f7fa9d0"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini29-DOUT)] on F.Cu, length 21.6850 mm",
+                    "pos": {
+                        "x": 97.21,
+                        "y": 92.31
+                    },
+                    "uuid": "9eddfd23-b8a9-4ad0-9003-4ecdca0b1a30"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3624 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini31",
+                    "pos": {
+                        "x": 115.967764,
+                        "y": 95.678624
+                    },
+                    "uuid": "3180fea7-891c-4761-9292-6119dcab3edf"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini30-DOUT)] on F.Cu, length 3.4185 mm",
+                    "pos": {
+                        "x": 118.415,
+                        "y": 95.582764
+                    },
+                    "uuid": "ff04483a-93a9-4aa2-80cf-f9e1ccd835d3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3750 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 135.017764,
+                        "y": 98.178624
+                    },
+                    "uuid": "14ac152b-fb29-4120-90a0-e92540240f8f"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini31-DOUT)] on F.Cu, length 9.6576 mm",
+                    "pos": {
+                        "x": 125.697244,
+                        "y": 100.278624
+                    },
+                    "uuid": "83aebc74-465e-4b8b-b07c-c9933ead556f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4230 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 135.017764,
+                        "y": 98.178624
+                    },
+                    "uuid": "14ac152b-fb29-4120-90a0-e92540240f8f"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini31-DOUT)] on F.Cu, length 2.7933 mm",
+                    "pos": {
+                        "x": 135.354871,
+                        "y": 100.278624
+                    },
+                    "uuid": "ae497ed4-2dff-42e7-b437-2390c07d8f41"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini39-DOUT)] on F.Cu, length 1.2219 mm",
+                    "pos": {
+                        "x": 210.0872,
+                        "y": 92.285
+                    },
+                    "uuid": "44713f90-8aa6-4415-96c0-8eb7600c7abd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4100 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini41",
+                    "pos": {
+                        "x": 252.1672,
+                        "y": 85.665
+                    },
+                    "uuid": "e9454b2b-abd6-48d9-a269-8f27e062c383"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini39-DOUT)] on F.Cu, length 13.6100 mm",
+                    "pos": {
+                        "x": 245.78,
+                        "y": 83.53
+                    },
+                    "uuid": "a729f72e-c7c1-4204-959b-6fd86cf423da"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3941 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 250.4812,
+                        "y": 135.4623
+                    },
+                    "uuid": "2d08aa7a-44c7-4056-bf35-190b7209e5f8"
+                },
+                {
+                    "description": "Track [SW49A] on F.Cu, length 7.6225 mm",
+                    "pos": {
+                        "x": 201.410379,
+                        "y": 39.645745
+                    },
+                    "uuid": "3fbc89e9-ff59-4cbc-9fd1-5d90d2deec4b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3941 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 250.4812,
+                        "y": 135.4623
+                    },
+                    "uuid": "2d08aa7a-44c7-4056-bf35-190b7209e5f8"
+                },
+                {
+                    "description": "Track [SW49A] on F.Cu, length 18.7171 mm",
+                    "pos": {
+                        "x": 206.800315,
+                        "y": 34.255809
+                    },
+                    "uuid": "e98adc98-09ae-4a43-8a6c-8662c1f7703e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3975 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini57",
+                    "pos": {
+                        "x": 212.790564,
+                        "y": 60.078624
+                    },
+                    "uuid": "3261d4fe-fc80-48fc-8538-c28f5f11da19"
+                },
+                {
+                    "description": "Track [SW60A] on F.Cu, length 18.6338 mm",
+                    "pos": {
+                        "x": 198.161924,
+                        "y": 62.201124
+                    },
+                    "uuid": "11a23922-82b6-4152-954e-696b0fd296fc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4779 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 65.14
+                    },
+                    "uuid": "6b2698cf-9d34-4421-9440-a5b1c8c8d547"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 10.3266 mm",
+                    "pos": {
+                        "x": 286.144123,
+                        "y": 67.074123
+                    },
+                    "uuid": "0d2cdf19-a0d3-446e-96c0-c0b308e89810"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 249.165,
+                        "y": 47.625
+                    },
+                    "uuid": "1503d2bd-4211-4dcd-8243-c00b2c78eeda"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 0.9687 mm",
+                    "pos": {
+                        "x": 248.135,
+                        "y": 46.215
+                    },
+                    "uuid": "2fc54107-9e20-44e8-811a-2d5558843a43"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 249.165,
+                        "y": 47.625
+                    },
+                    "uuid": "1503d2bd-4211-4dcd-8243-c00b2c78eeda"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 4.9700 mm",
+                    "pos": {
+                        "x": 248.82,
+                        "y": 45.53
+                    },
+                    "uuid": "405a8258-5556-4550-b53d-0b1331828842"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4779 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 65.14
+                    },
+                    "uuid": "6b2698cf-9d34-4421-9440-a5b1c8c8d547"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 0.1709 mm",
+                    "pos": {
+                        "x": 296.470724,
+                        "y": 67.074123
+                    },
+                    "uuid": "5c40796f-ffdb-4993-88f8-b8cd7515c939"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4023 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 300.1422,
+                        "y": 65.14
+                    },
+                    "uuid": "6148b68d-d961-4fbc-9f7c-15f42b284bb0"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 1.0143 mm",
+                    "pos": {
+                        "x": 300.495,
+                        "y": 67.195
+                    },
+                    "uuid": "ca293326-f580-428d-9292-458162e8bb7d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3300 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 298.5122,
+                        "y": 65.14
+                    },
+                    "uuid": "e757428e-b352-4434-a153-b3ba324840c2"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 3.9034 mm",
+                    "pos": {
+                        "x": 296.591601,
+                        "y": 67.195
+                    },
+                    "uuid": "dc702164-8a02-469d-bad7-d153a3cc55bf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4236 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini54",
+                    "pos": {
+                        "x": 271.610564,
+                        "y": 57.578624
+                    },
+                    "uuid": "825c71be-c37a-46c7-934a-e0ccd59f825e"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini43-DOUT)] on F.Cu, length 10.8100 mm",
+                    "pos": {
+                        "x": 263.69,
+                        "y": 55.43
+                    },
+                    "uuid": "e7e6160d-287d-4cc2-b4bb-b88385090253"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 55.655
+                    },
+                    "uuid": "06345099-b79a-4cee-a0d1-6b53fe46736e"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 0.9122 mm",
+                    "pos": {
+                        "x": 210.0872,
+                        "y": 54.245
+                    },
+                    "uuid": "04c4c5e3-e6e8-4b7b-8cc5-b3098b6b7f95"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3696 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 54.205
+                    },
+                    "uuid": "4082292c-5847-4dc1-8bb0-21be2976ab46"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 23.3323 mm",
+                    "pos": {
+                        "x": 214.687799,
+                        "y": 53.62
+                    },
+                    "uuid": "16481270-9060-47a9-b6a6-7b170a784399"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3300 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 55.655
+                    },
+                    "uuid": "06345099-b79a-4cee-a0d1-6b53fe46736e"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 3.9356 mm",
+                    "pos": {
+                        "x": 210.7322,
+                        "y": 53.6
+                    },
+                    "uuid": "1f8fbc66-a19b-4bb3-a5e6-0707dc8aa3d5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4604 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 252.465,
+                        "y": 47.625
+                    },
+                    "uuid": "3ec02798-7abd-494b-a051-3bb264ab6181"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 1.2374 mm",
+                    "pos": {
+                        "x": 252.66,
+                        "y": 49.92
+                    },
+                    "uuid": "794435ff-e2ad-421e-b45b-824368d19843"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3696 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 54.205
+                    },
+                    "uuid": "4082292c-5847-4dc1-8bb0-21be2976ab46"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 0.0283 mm",
+                    "pos": {
+                        "x": 214.667799,
+                        "y": 53.6
+                    },
+                    "uuid": "b63f704d-51f0-4cef-85b0-effa2fa2d3ec"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4336 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini55",
+                    "pos": {
+                        "x": 250.910564,
+                        "y": 50.628624
+                    },
+                    "uuid": "332666dd-7307-4eed-888d-54c2055208ce"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini44-DOUT)] on F.Cu, length 10.9399 mm",
+                    "pos": {
+                        "x": 241.720108,
+                        "y": 49.92
+                    },
+                    "uuid": "dca8e896-e4d8-41f8-a018-df7c50032e8b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4164 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini48",
+                    "pos": {
+                        "x": 252.210564,
+                        "y": 33.028624
+                    },
+                    "uuid": "88c36db1-8f39-489d-b36a-d9f06d0ff5f9"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini47-DOUT)] on F.Cu, length 22.2258 mm",
+                    "pos": {
+                        "x": 230.979188,
+                        "y": 35.17
+                    },
+                    "uuid": "d5cf620b-5829-4b21-9f08-a77d7d6e73dc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3690 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini49",
+                    "pos": {
+                        "x": 271.610564,
+                        "y": 38.528624
+                    },
+                    "uuid": "80ca26ed-0f7a-4210-989e-cb50b7d7f7cd"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini48-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 272.2,
+                        "y": 36.51
+                    },
+                    "uuid": "208438f9-2cb0-40ec-9067-bb71fea8edb5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4566 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini49",
+                    "pos": {
+                        "x": 271.610564,
+                        "y": 38.528624
+                    },
+                    "uuid": "80ca26ed-0f7a-4210-989e-cb50b7d7f7cd"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini49-DOUT)] on F.Cu, length 15.4600 mm",
+                    "pos": {
+                        "x": 267.900223,
+                        "y": 40.710223
+                    },
+                    "uuid": "86efd7a8-a9f9-48a5-9f0d-77c68c000ff4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3923 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini49",
+                    "pos": {
+                        "x": 269.960564,
+                        "y": 39.978624
+                    },
+                    "uuid": "86f3a828-231f-43cd-9f58-18c774472a0a"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini49-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 267.57,
+                        "y": 40.38
+                    },
+                    "uuid": "3844c34f-7f7d-4b35-a999-f15160da0fe7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4802 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 49.078624
+                    },
+                    "uuid": "6b087429-b2b2-40f7-9b9b-7ed561505206"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini49-DOUT)] on B.Cu, length 11.7809 mm",
+                    "pos": {
+                        "x": 291.690564,
+                        "y": 49.040564
+                    },
+                    "uuid": "6faa035d-b3c0-4d21-9159-fbca0346b304"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4117 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini59",
+                    "pos": {
+                        "x": 233.510564,
+                        "y": 76.628624
+                    },
+                    "uuid": "e08fafac-68de-41ce-a605-baf63db56682"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini58-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 233.66,
+                        "y": 74.33
+                    },
+                    "uuid": "bb699f80-1498-42bd-91ca-4615a1b615c0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4307 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini59",
+                    "pos": {
+                        "x": 233.510564,
+                        "y": 76.628624
+                    },
+                    "uuid": "e08fafac-68de-41ce-a605-baf63db56682"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini58-DOUT)] on B.Cu, length 1.2453 mm",
+                    "pos": {
+                        "x": 234.540564,
+                        "y": 75.210564
+                    },
+                    "uuid": "2540b957-2bdd-4cef-9a09-587b1ffa3427"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4236 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini60",
+                    "pos": {
+                        "x": 252.560564,
+                        "y": 71.128624
+                    },
+                    "uuid": "e850450e-acf3-492c-b71e-68bad16da954"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini59-DOUT)] on F.Cu, length 5.7000 mm",
+                    "pos": {
+                        "x": 247.34,
+                        "y": 68.98
+                    },
+                    "uuid": "59761da8-d4d3-44ff-8f03-28167367731f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini59",
+                    "pos": {
+                        "x": 231.860564,
+                        "y": 78.078624
+                    },
+                    "uuid": "a242cfbd-e1f3-4cec-b0f6-9f28d5c40331"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini59-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.99,
+                        "y": 78.98
+                    },
+                    "uuid": "13c2c838-54db-44af-b8cd-dfb86dc970f9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3973 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini60",
+                    "pos": {
+                        "x": 252.560564,
+                        "y": 71.128624
+                    },
+                    "uuid": "e850450e-acf3-492c-b71e-68bad16da954"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini59-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 253.039999,
+                        "y": 68.979999
+                    },
+                    "uuid": "a52f4ad5-edc1-42e8-9651-41f2ce36e605"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4456 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini60",
+                    "pos": {
+                        "x": 252.560564,
+                        "y": 71.128624
+                    },
+                    "uuid": "e850450e-acf3-492c-b71e-68bad16da954"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini60-DOUT)] on F.Cu, length 22.1800 mm",
+                    "pos": {
+                        "x": 270.91922,
+                        "y": 73.29922
+                    },
+                    "uuid": "1872a543-57c9-41d9-b327-edb64e836c60"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3936 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini61",
+                    "pos": {
+                        "x": 271.610564,
+                        "y": 76.628624
+                    },
+                    "uuid": "9f656865-bd2f-4719-aef1-c271916fabb4"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini60-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 272.15,
+                        "y": 74.53
+                    },
+                    "uuid": "98314a04-30d5-4be3-a564-03b3d24a96f9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4863 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini60",
+                    "pos": {
+                        "x": 250.910564,
+                        "y": 72.578624
+                    },
+                    "uuid": "878a65f2-f21e-4d7c-a954-f30d33b60750"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini60-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 248.41,
+                        "y": 72.97
+                    },
+                    "uuid": "e230140f-2500-47b2-9ff7-2484658dba15"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3536 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini63",
+                    "pos": {
+                        "x": 309.710564,
+                        "y": 88.628624
+                    },
+                    "uuid": "6637a287-1ef4-4ccb-ba07-785ba2d6fbb7"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini62-DOUT)] on F.Cu, length 5.8600 mm",
+                    "pos": {
+                        "x": 304.42,
+                        "y": 86.55
+                    },
+                    "uuid": "3aae88fd-52d9-473a-835f-dbe4e0035c9d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3973 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini63",
+                    "pos": {
+                        "x": 309.710564,
+                        "y": 88.628624
+                    },
+                    "uuid": "6637a287-1ef4-4ccb-ba07-785ba2d6fbb7"
+                },
+                {
+                    "description": "Via [Net-(SK68XX_Mini62-DOUT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 310.32,
+                        "y": 86.59
+                    },
+                    "uuid": "68818f4b-c5a0-4b20-bea6-0813f493e000"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4921 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 103.22
+                    },
+                    "uuid": "3b20e8e2-fea1-4b79-abf4-4709195d16de"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini64-DOUT)] on F.Cu, length 2.2438 mm",
+                    "pos": {
+                        "x": 296.715,
+                        "y": 105.33
+                    },
+                    "uuid": "688127e5-0849-4ec9-8d01-4d7559c9c011"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3850 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 103.22
+                    },
+                    "uuid": "3b20e8e2-fea1-4b79-abf4-4709195d16de"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini64-DOUT)] on F.Cu, length 4.6450 mm",
+                    "pos": {
+                        "x": 301.36,
+                        "y": 105.33
+                    },
+                    "uuid": "f0075a34-1252-44ac-a9da-e64df0d7c41f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3996 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini70",
+                    "pos": {
+                        "x": 197.366723,
+                        "y": 131.567672
+                    },
+                    "uuid": "4bc5daf0-efb4-4795-a6d0-d9e34d18a22c"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini69-DOUT)] on B.Cu, length 1.2969 mm",
+                    "pos": {
+                        "x": 198.447956,
+                        "y": 132.241716
+                    },
+                    "uuid": "bfc452fb-69ce-4d3b-8c77-ff1abf7ea2fe"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4845 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini70",
+                    "pos": {
+                        "x": 197.235611,
+                        "y": 131.243158
+                    },
+                    "uuid": "66d58e41-722c-420c-b1ad-80b0d725f001"
+                },
+                {
+                    "description": "Track [Net-(SK68XX_Mini69-DOUT)] on B.Cu, length 19.1147 mm",
+                    "pos": {
+                        "x": 199.365,
+                        "y": 131.324672
+                    },
+                    "uuid": "ee0c2ee7-045e-423c-ad90-11801b54e66b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini39",
+                    "pos": {
+                        "x": 250.8672,
+                        "y": 122.365
+                    },
+                    "uuid": "78204368-7fe6-4244-891b-93f356583d0b"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini39 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 123.075
+                    },
+                    "uuid": "f8387653-4e27-4dbd-a422-6d96903749b5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini39",
+                    "pos": {
+                        "x": 252.5172,
+                        "y": 123.815
+                    },
+                    "uuid": "e3dc15b3-8354-49ec-a2a3-23b65cb4b486"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini39-DOUT)] of SK68XX_Mini39 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 124.575
+                    },
+                    "uuid": "f2f86be7-950d-42ac-84cc-7982882e224b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini39",
+                    "pos": {
+                        "x": 249.2172,
+                        "y": 123.815
+                    },
+                    "uuid": "1f8f18c2-e7ab-44f8-acc5-52ae5b56bcc7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini39 on F.Cu",
+                    "pos": {
+                        "x": 248.1672,
+                        "y": 124.565
+                    },
+                    "uuid": "ce7e1ec5-038c-4a42-bc47-a2cf1935731d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini39",
+                    "pos": {
+                        "x": 249.2172,
+                        "y": 123.815
+                    },
+                    "uuid": "1f8f18c2-e7ab-44f8-acc5-52ae5b56bcc7"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini38-DOUT)] of SK68XX_Mini39 on F.Cu",
+                    "pos": {
+                        "x": 248.1672,
+                        "y": 123.065
+                    },
+                    "uuid": "2cd4c042-e991-4244-8de3-99c04996a756"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini41",
+                    "pos": {
+                        "x": 252.1672,
+                        "y": 85.665
+                    },
+                    "uuid": "e9454b2b-abd6-48d9-a269-8f27e062c383"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 84.925
+                    },
+                    "uuid": "6245eee5-c8a5-4616-be4e-9f223f72c07e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini41",
+                    "pos": {
+                        "x": 250.8672,
+                        "y": 87.115
+                    },
+                    "uuid": "af719c1a-73d3-4fcf-966d-18862cd9c40f"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini41-DOUT)] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 86.425
+                    },
+                    "uuid": "e537e6fe-07fc-4bec-b3f8-b4ada37c7cfe"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini41",
+                    "pos": {
+                        "x": 250.8672,
+                        "y": 87.115
+                    },
+                    "uuid": "af719c1a-73d3-4fcf-966d-18862cd9c40f"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 248.1672,
+                        "y": 86.415
+                    },
+                    "uuid": "eebb94b9-852e-4e5d-9c3b-964f5cfed4f8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini41",
+                    "pos": {
+                        "x": 249.2172,
+                        "y": 85.665
+                    },
+                    "uuid": "6df89c50-f66e-4c6b-9ede-db22387a5c32"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini40-DOUT)] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 248.1672,
+                        "y": 84.915
+                    },
+                    "uuid": "293cafaf-aa43-4137-b91a-13602c76e529"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 92.245
+                    },
+                    "uuid": "e7bd92cd-1f2d-4112-9091-06edcec585c9"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini40 on F.Cu",
+                    "pos": {
+                        "x": 215.4672,
+                        "y": 92.955
+                    },
+                    "uuid": "d8d8a5df-ba17-488b-b0b7-ebcc04e399cf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 214.0672,
+                        "y": 93.695
+                    },
+                    "uuid": "d31ffe03-e69b-4990-af6f-d64ab1ac9e43"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini40-DOUT)] of SK68XX_Mini40 on F.Cu",
+                    "pos": {
+                        "x": 215.4672,
+                        "y": 94.455
+                    },
+                    "uuid": "52e0c067-c68c-4ec7-9cf3-217aef40a9f3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini40 on F.Cu",
+                    "pos": {
+                        "x": 210.0672,
+                        "y": 94.445
+                    },
+                    "uuid": "2aa45aea-6493-42bd-bb83-bd59e9e63666"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini40",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 93.695
+                    },
+                    "uuid": "3a6c0ccf-4fdd-4d0e-a9bc-0fd0139ce372"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini39-DOUT)] of SK68XX_Mini40 on F.Cu",
+                    "pos": {
+                        "x": 210.0672,
+                        "y": 92.945
+                    },
+                    "uuid": "71794d7d-5d02-4915-b2fb-778b90818f73"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2103 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 140.016382,
+                        "y": 141.503612
+                    },
+                    "uuid": "22e60e21-7421-4eb6-aea9-db00671442d7"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini1 on F.Cu",
+                    "pos": {
+                        "x": 142.696382,
+                        "y": 140.763612
+                    },
+                    "uuid": "e62e76b2-5f26-4893-b057-064a3f43393a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 139.996382,
+                        "y": 142.953612
+                    },
+                    "uuid": "bf07a00a-8eeb-4b16-965a-0444467ddf7e"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini1-DOUT)] of SK68XX_Mini1 on F.Cu",
+                    "pos": {
+                        "x": 142.696382,
+                        "y": 142.263612
+                    },
+                    "uuid": "fc730e39-0ddb-4dc1-9b31-dc7c89b8acd7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 139.996382,
+                        "y": 142.953612
+                    },
+                    "uuid": "bf07a00a-8eeb-4b16-965a-0444467ddf7e"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini1 on F.Cu",
+                    "pos": {
+                        "x": 137.296382,
+                        "y": 142.253612
+                    },
+                    "uuid": "0a58823b-2dab-47e0-b73a-a7d75a81a6a3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2515 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini1",
+                    "pos": {
+                        "x": 140.016382,
+                        "y": 141.503612
+                    },
+                    "uuid": "22e60e21-7421-4eb6-aea9-db00671442d7"
+                },
+                {
+                    "description": "Pad 4 [Net-(JP1-B)] of SK68XX_Mini1 on F.Cu",
+                    "pos": {
+                        "x": 137.296382,
+                        "y": 140.753612
+                    },
+                    "uuid": "c11de409-0fce-4c9f-9375-06287058f5f8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini38",
+                    "pos": {
+                        "x": 206.194654,
+                        "y": 140.151288
+                    },
+                    "uuid": "4534fd2b-4ede-4737-ba28-6e08a5e0801d"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini38 on F.Cu",
+                    "pos": {
+                        "x": 208.894654,
+                        "y": 140.861288
+                    },
+                    "uuid": "dcfa8e4b-abc1-4115-ba41-77c9436db752"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini38",
+                    "pos": {
+                        "x": 206.194654,
+                        "y": 143.051288
+                    },
+                    "uuid": "31669c03-df3a-4627-ae02-e95b057c4ef1"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini38-DOUT)] of SK68XX_Mini38 on F.Cu",
+                    "pos": {
+                        "x": 208.894654,
+                        "y": 142.361288
+                    },
+                    "uuid": "65a07fe6-9a52-4c68-b1c3-e92ca4f8acfb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini38",
+                    "pos": {
+                        "x": 204.544654,
+                        "y": 141.601288
+                    },
+                    "uuid": "b876d48b-34f8-481d-9fad-5584f7f5371c"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini38 on F.Cu",
+                    "pos": {
+                        "x": 203.494654,
+                        "y": 142.351288
+                    },
+                    "uuid": "d471cc50-146b-4084-9ea5-fd8ae896ccfc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini38",
+                    "pos": {
+                        "x": 204.544654,
+                        "y": 141.601288
+                    },
+                    "uuid": "b876d48b-34f8-481d-9fad-5584f7f5371c"
+                },
+                {
+                    "description": "Pad 4 [Net-(JP2-B)] of SK68XX_Mini38 on F.Cu",
+                    "pos": {
+                        "x": 203.494654,
+                        "y": 140.851288
+                    },
+                    "uuid": "6cca6332-913a-4d25-a28f-cae133f94921"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini7",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 46.145
+                    },
+                    "uuid": "800aac9d-bf80-412c-a5bf-40791afd6575"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini7 on F.Cu",
+                    "pos": {
+                        "x": 97.93,
+                        "y": 46.855
+                    },
+                    "uuid": "5a6e3a41-64f2-468d-8c60-247e9f868e2a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini7",
+                    "pos": {
+                        "x": 96.88,
+                        "y": 47.595
+                    },
+                    "uuid": "22609c34-d0e6-4be0-b29a-5e0e68d1b9ec"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini7-DOUT)] of SK68XX_Mini7 on F.Cu",
+                    "pos": {
+                        "x": 97.93,
+                        "y": 48.355
+                    },
+                    "uuid": "403b2159-02c8-45cb-97e3-566eddb35362"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini7",
+                    "pos": {
+                        "x": 93.93,
+                        "y": 47.595
+                    },
+                    "uuid": "d5cce4eb-1941-42ce-839b-cc067c796405"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini7 on F.Cu",
+                    "pos": {
+                        "x": 92.53,
+                        "y": 48.345
+                    },
+                    "uuid": "4c1e16ce-c0fb-4e9f-9839-bdadd30071a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini7",
+                    "pos": {
+                        "x": 93.93,
+                        "y": 47.595
+                    },
+                    "uuid": "d5cce4eb-1941-42ce-839b-cc067c796405"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini6-DOUT)] of SK68XX_Mini7 on F.Cu",
+                    "pos": {
+                        "x": 92.53,
+                        "y": 46.845
+                    },
+                    "uuid": "f34305c1-8225-48e6-a911-1352386e5e4d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 298.4922,
+                        "y": 101.77
+                    },
+                    "uuid": "6767b9d3-0bfd-469d-b452-d881c2d872db"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini42 on F.Cu",
+                    "pos": {
+                        "x": 301.1922,
+                        "y": 102.48
+                    },
+                    "uuid": "e249ef76-ab5e-4fc4-9d23-10bf161a3834"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 300.1422,
+                        "y": 103.22
+                    },
+                    "uuid": "8f3f691e-1ba1-4c9d-b05f-71bed5726c1d"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini42-DOUT)] of SK68XX_Mini42 on F.Cu",
+                    "pos": {
+                        "x": 301.1922,
+                        "y": 103.98
+                    },
+                    "uuid": "f85b061c-91e1-4cea-9129-0f64379929dc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 103.22
+                    },
+                    "uuid": "3b20e8e2-fea1-4b79-abf4-4709195d16de"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini42 on F.Cu",
+                    "pos": {
+                        "x": 295.7922,
+                        "y": 103.97
+                    },
+                    "uuid": "b5e583a4-4e1e-4977-ad36-090ee07d09d2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini42",
+                    "pos": {
+                        "x": 297.1922,
+                        "y": 103.22
+                    },
+                    "uuid": "3b20e8e2-fea1-4b79-abf4-4709195d16de"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini41-DOUT)] of SK68XX_Mini42 on F.Cu",
+                    "pos": {
+                        "x": 295.7922,
+                        "y": 102.47
+                    },
+                    "uuid": "9e8b8429-76b1-4567-a8c0-09c71c96438d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 133.33,
+                        "y": 92.28
+                    },
+                    "uuid": "ec1d2b6f-5015-497f-8b68-29efd43beb3a"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 136.03,
+                        "y": 92.99
+                    },
+                    "uuid": "f39d381a-7d7a-453d-a2d9-2e9bd4cde4cb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 133.33,
+                        "y": 95.18
+                    },
+                    "uuid": "dd7348c3-c927-43db-86bf-4242c4e3b87c"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini3-DOUT)] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 136.03,
+                        "y": 94.49
+                    },
+                    "uuid": "749edd85-36f2-41b8-9a8f-b15b05f76053"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 131.68,
+                        "y": 93.73
+                    },
+                    "uuid": "3d4e7b6e-50b9-4d9c-984a-7d75016f0824"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 130.63,
+                        "y": 94.48
+                    },
+                    "uuid": "146c01f8-1f1a-4776-8b73-3b9c001901c8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini3",
+                    "pos": {
+                        "x": 131.68,
+                        "y": 93.73
+                    },
+                    "uuid": "3d4e7b6e-50b9-4d9c-984a-7d75016f0824"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini2-DOUT)] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 130.63,
+                        "y": 92.98
+                    },
+                    "uuid": "f9722812-30d0-4a43-93a8-e63e12f2faf0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini6",
+                    "pos": {
+                        "x": 49.255,
+                        "y": 65.1
+                    },
+                    "uuid": "27941a93-7626-48a6-8a62-18f10754c31d"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini6 on F.Cu",
+                    "pos": {
+                        "x": 50.305,
+                        "y": 64.36
+                    },
+                    "uuid": "3f5d2fbc-4f75-49b0-bc5c-640edef9e51e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini6",
+                    "pos": {
+                        "x": 47.605,
+                        "y": 66.55
+                    },
+                    "uuid": "e829152e-4415-4501-a1fb-95ff77e00cf9"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini6-DOUT)] of SK68XX_Mini6 on F.Cu",
+                    "pos": {
+                        "x": 50.305,
+                        "y": 65.86
+                    },
+                    "uuid": "0da7fbaa-8566-414e-8a59-60d132d9fec2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini6",
+                    "pos": {
+                        "x": 45.955,
+                        "y": 65.1
+                    },
+                    "uuid": "42036c89-efb5-4195-be23-de6e28d9cfd7"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini6 on F.Cu",
+                    "pos": {
+                        "x": 44.905,
+                        "y": 65.85
+                    },
+                    "uuid": "cf0dec81-9e6d-405b-8a98-5d4e456c31e2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini6",
+                    "pos": {
+                        "x": 45.955,
+                        "y": 65.1
+                    },
+                    "uuid": "42036c89-efb5-4195-be23-de6e28d9cfd7"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini5-DOUT)] of SK68XX_Mini6 on F.Cu",
+                    "pos": {
+                        "x": 44.905,
+                        "y": 64.35
+                    },
+                    "uuid": "3d4a18c0-3f10-49c7-aa9d-cc2b89832545"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 54.205
+                    },
+                    "uuid": "4082292c-5847-4dc1-8bb0-21be2976ab46"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini45 on F.Cu",
+                    "pos": {
+                        "x": 215.4672,
+                        "y": 54.915
+                    },
+                    "uuid": "d6148f05-7294-4799-ae17-16328c49f527"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 57.105
+                    },
+                    "uuid": "4786e778-4454-4980-a816-c9db62130119"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini45-DOUT)] of SK68XX_Mini45 on F.Cu",
+                    "pos": {
+                        "x": 215.4672,
+                        "y": 56.415
+                    },
+                    "uuid": "116f921e-ccfa-4e79-9031-5af19abc3020"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 212.7672,
+                        "y": 57.105
+                    },
+                    "uuid": "4786e778-4454-4980-a816-c9db62130119"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini45 on F.Cu",
+                    "pos": {
+                        "x": 210.0672,
+                        "y": 56.405
+                    },
+                    "uuid": "ab7e24e8-5878-47ad-80ed-e263ddff187d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini45",
+                    "pos": {
+                        "x": 211.1172,
+                        "y": 55.655
+                    },
+                    "uuid": "06345099-b79a-4cee-a0d1-6b53fe46736e"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini44-DOUT)] of SK68XX_Mini45 on F.Cu",
+                    "pos": {
+                        "x": 210.0672,
+                        "y": 54.905
+                    },
+                    "uuid": "a5787d8e-94c4-482a-8a5f-aa0d611f9ca5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2103 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 250.835,
+                        "y": 47.625
+                    },
+                    "uuid": "9d53e7c5-f869-40cf-b7e3-850982af43b1"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini44 on F.Cu",
+                    "pos": {
+                        "x": 253.515,
+                        "y": 46.885
+                    },
+                    "uuid": "90a74996-f96a-4457-b61d-796ca1b5c041"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2141 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 250.835,
+                        "y": 47.625
+                    },
+                    "uuid": "9d53e7c5-f869-40cf-b7e3-850982af43b1"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini44-DOUT)] of SK68XX_Mini44 on F.Cu",
+                    "pos": {
+                        "x": 253.515,
+                        "y": 48.385
+                    },
+                    "uuid": "4cf2f4f8-53f4-422b-ba93-f068bbd552d3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 249.165,
+                        "y": 47.625
+                    },
+                    "uuid": "1503d2bd-4211-4dcd-8243-c00b2c78eeda"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini44 on F.Cu",
+                    "pos": {
+                        "x": 248.115,
+                        "y": 48.375
+                    },
+                    "uuid": "c5c445f5-79e5-4cef-ad55-8501aca82151"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini44",
+                    "pos": {
+                        "x": 249.165,
+                        "y": 47.625
+                    },
+                    "uuid": "1503d2bd-4211-4dcd-8243-c00b2c78eeda"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini43-DOUT)] of SK68XX_Mini44 on F.Cu",
+                    "pos": {
+                        "x": 248.115,
+                        "y": 46.875
+                    },
+                    "uuid": "609edaaf-c8e5-4e9a-b1bf-bade3423503a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 84.28
+                    },
+                    "uuid": "355cb309-fe9e-4ee2-8ca8-a0d79ef2dee9"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini4 on F.Cu",
+                    "pos": {
+                        "x": 97.93,
+                        "y": 84.99
+                    },
+                    "uuid": "635c688a-3fc8-4cb8-804c-29d2b1ed9626"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 87.18
+                    },
+                    "uuid": "00c9d654-4263-4c36-9287-e52c14010237"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini4-DOUT)] of SK68XX_Mini4 on F.Cu",
+                    "pos": {
+                        "x": 97.93,
+                        "y": 86.49
+                    },
+                    "uuid": "4e197da5-ea09-4594-bcf6-7d8f19e2baaf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 87.18
+                    },
+                    "uuid": "00c9d654-4263-4c36-9287-e52c14010237"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini4 on F.Cu",
+                    "pos": {
+                        "x": 92.53,
+                        "y": 86.48
+                    },
+                    "uuid": "dbfca977-647d-4a0d-8277-e1b1c63d2c6e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3045 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini4",
+                    "pos": {
+                        "x": 95.23,
+                        "y": 84.28
+                    },
+                    "uuid": "355cb309-fe9e-4ee2-8ca8-a0d79ef2dee9"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini3-DOUT)] of SK68XX_Mini4 on F.Cu",
+                    "pos": {
+                        "x": 92.53,
+                        "y": 84.98
+                    },
+                    "uuid": "1094e190-b8d9-4b9c-9138-3aa31a422866"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2103 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini5",
+                    "pos": {
+                        "x": 47.625,
+                        "y": 103.25
+                    },
+                    "uuid": "df7278ea-c4b7-408e-9bbe-78cef8418030"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini5 on F.Cu",
+                    "pos": {
+                        "x": 50.305,
+                        "y": 102.51
+                    },
+                    "uuid": "6c5c1323-b53d-4a09-9b32-07a3c50344f2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini5",
+                    "pos": {
+                        "x": 47.605,
+                        "y": 104.7
+                    },
+                    "uuid": "129eba44-a6c7-4b36-9eb7-52371ee131ae"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini5-DOUT)] of SK68XX_Mini5 on F.Cu",
+                    "pos": {
+                        "x": 50.305,
+                        "y": 104.01
+                    },
+                    "uuid": "b4460339-8f00-49bc-967f-93c552a69f1a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini5",
+                    "pos": {
+                        "x": 45.955,
+                        "y": 103.25
+                    },
+                    "uuid": "76c7e350-fc64-457a-ae86-48b7d69cf6af"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini5 on F.Cu",
+                    "pos": {
+                        "x": 44.905,
+                        "y": 104.0
+                    },
+                    "uuid": "9b1160e9-20c1-4c5b-b6a5-c54124839200"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini5",
+                    "pos": {
+                        "x": 45.955,
+                        "y": 103.25
+                    },
+                    "uuid": "76c7e350-fc64-457a-ae86-48b7d69cf6af"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini4-DOUT)] of SK68XX_Mini5 on F.Cu",
+                    "pos": {
+                        "x": 44.905,
+                        "y": 102.5
+                    },
+                    "uuid": "611c9b6a-3c63-4c95-8a48-100d918ecc71"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2103 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 298.5122,
+                        "y": 65.14
+                    },
+                    "uuid": "e757428e-b352-4434-a153-b3ba324840c2"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini43 on F.Cu",
+                    "pos": {
+                        "x": 301.1922,
+                        "y": 64.4
+                    },
+                    "uuid": "9d3d5bb9-7003-412c-980b-377f7af921b8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2141 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 298.5122,
+                        "y": 65.14
+                    },
+                    "uuid": "e757428e-b352-4434-a153-b3ba324840c2"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini43-DOUT)] of SK68XX_Mini43 on F.Cu",
+                    "pos": {
+                        "x": 301.1922,
+                        "y": 65.9
+                    },
+                    "uuid": "d39376a7-b4ba-4502-8c67-b1b703432a26"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2921 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 298.5122,
+                        "y": 65.14
+                    },
+                    "uuid": "e757428e-b352-4434-a153-b3ba324840c2"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini43 on F.Cu",
+                    "pos": {
+                        "x": 295.7922,
+                        "y": 65.89
+                    },
+                    "uuid": "734877da-3f8e-4a71-8e73-0899eb226885"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2515 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini43",
+                    "pos": {
+                        "x": 298.5122,
+                        "y": 65.14
+                    },
+                    "uuid": "e757428e-b352-4434-a153-b3ba324840c2"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini42-DOUT)] of SK68XX_Mini43 on F.Cu",
+                    "pos": {
+                        "x": 295.7922,
+                        "y": 64.39
+                    },
+                    "uuid": "a81b9874-1834-4e0a-a84f-3993f4cf1dff"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 95.185,
+                        "y": 122.385
+                    },
+                    "uuid": "2ac10b22-60c0-4b75-8f8a-de1a762e53ad"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 97.885,
+                        "y": 123.095
+                    },
+                    "uuid": "bcb4a7fc-504e-4382-b8ae-12c1c96df3f0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 95.185,
+                        "y": 125.285
+                    },
+                    "uuid": "d4f359bc-582e-4ce0-94d1-f864f958b529"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini2-DOUT)] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 97.885,
+                        "y": 124.595
+                    },
+                    "uuid": "6910a279-37f2-4f2d-89d1-8a0a279f5de3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 95.185,
+                        "y": 125.285
+                    },
+                    "uuid": "d4f359bc-582e-4ce0-94d1-f864f958b529"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 92.485,
+                        "y": 124.585
+                    },
+                    "uuid": "744c134c-2205-42d7-a8e1-e84076b4aa2f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini2",
+                    "pos": {
+                        "x": 93.535,
+                        "y": 123.835
+                    },
+                    "uuid": "5e868693-a006-49be-9d3b-a575a2795398"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini1-DOUT)] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 92.485,
+                        "y": 123.085
+                    },
+                    "uuid": "24c68749-dec1-4542-be9f-b30d8daf9df1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 134.785,
+                        "y": 55.585
+                    },
+                    "uuid": "026cdf78-ec6e-4e68-97d1-2dabf9399fb7"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini8 on F.Cu",
+                    "pos": {
+                        "x": 136.185,
+                        "y": 54.845
+                    },
+                    "uuid": "c6ae3f46-7358-4686-b357-e23e15ee48d3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 133.485,
+                        "y": 57.035
+                    },
+                    "uuid": "15ab2012-5582-4e3c-946e-b3224b598f39"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini8-DOUT)] of SK68XX_Mini8 on F.Cu",
+                    "pos": {
+                        "x": 136.185,
+                        "y": 56.345
+                    },
+                    "uuid": "4f1aa946-5200-4d60-b179-2185d8464e9a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 131.835,
+                        "y": 55.585
+                    },
+                    "uuid": "4a4f693a-cfca-41bb-9d43-d0c489593a72"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini8 on F.Cu",
+                    "pos": {
+                        "x": 130.785,
+                        "y": 56.335
+                    },
+                    "uuid": "847c1ef6-5bd1-42a9-a6ab-538abee4c2aa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini8",
+                    "pos": {
+                        "x": 131.835,
+                        "y": 55.585
+                    },
+                    "uuid": "4a4f693a-cfca-41bb-9d43-d0c489593a72"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini7-DOUT)] of SK68XX_Mini8 on F.Cu",
+                    "pos": {
+                        "x": 130.785,
+                        "y": 54.835
+                    },
+                    "uuid": "dbd6f6be-3069-4911-a1ac-8bfa00784f24"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini14",
+                    "pos": {
+                        "x": 38.117764,
+                        "y": 49.078624
+                    },
+                    "uuid": "63aa3e68-b9af-4e85-9526-42026da5aa35"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini14 on B.Cu",
+                    "pos": {
+                        "x": 35.417764,
+                        "y": 49.788624
+                    },
+                    "uuid": "478228ab-4b58-4b08-b471-50f0a1c6b777"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini14",
+                    "pos": {
+                        "x": 38.117764,
+                        "y": 51.978624
+                    },
+                    "uuid": "41379e94-1b07-4ce1-b8dc-7ba5a1ff8698"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini14-DOUT)] of SK68XX_Mini14 on B.Cu",
+                    "pos": {
+                        "x": 35.417764,
+                        "y": 51.288624
+                    },
+                    "uuid": "fe227e13-e4c3-4121-8ab8-b9e2ec34a966"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini14",
+                    "pos": {
+                        "x": 39.767764,
+                        "y": 50.528624
+                    },
+                    "uuid": "a91fcc06-4e69-44ad-8f4a-083e304ce504"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini14 on B.Cu",
+                    "pos": {
+                        "x": 40.817764,
+                        "y": 51.278624
+                    },
+                    "uuid": "670248ac-c144-4ff0-b613-1879ddaa160f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini14",
+                    "pos": {
+                        "x": 39.767764,
+                        "y": 50.528624
+                    },
+                    "uuid": "a91fcc06-4e69-44ad-8f4a-083e304ce504"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini13-DOUT)] of SK68XX_Mini14 on B.Cu",
+                    "pos": {
+                        "x": 40.817764,
+                        "y": 49.778624
+                    },
+                    "uuid": "b9af96ed-2a65-4d31-8bdc-27fe21395929"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 76.217764,
+                        "y": 56.128624
+                    },
+                    "uuid": "8ac07dc3-f475-493c-aa28-5ceaeef9d8b4"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini17 on B.Cu",
+                    "pos": {
+                        "x": 73.517764,
+                        "y": 56.838624
+                    },
+                    "uuid": "445e63f7-e0ee-48b6-b6cf-c4ca4ff69456"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 76.217764,
+                        "y": 59.028624
+                    },
+                    "uuid": "7337c827-5056-4413-b959-af17dd66eed4"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini17-DOUT)] of SK68XX_Mini17 on B.Cu",
+                    "pos": {
+                        "x": 73.517764,
+                        "y": 58.338624
+                    },
+                    "uuid": "858edef1-c672-4bb5-85bd-42ee6e226a13"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 57.578624
+                    },
+                    "uuid": "816efc02-914b-43cf-9ff0-5eec6d59f55a"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini17 on B.Cu",
+                    "pos": {
+                        "x": 78.917764,
+                        "y": 58.328624
+                    },
+                    "uuid": "6048d8b6-ab77-4348-a31f-f4e3fd1b86b6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini17",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 57.578624
+                    },
+                    "uuid": "816efc02-914b-43cf-9ff0-5eec6d59f55a"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini16-DOUT)] of SK68XX_Mini17 on B.Cu",
+                    "pos": {
+                        "x": 78.917764,
+                        "y": 56.828624
+                    },
+                    "uuid": "835a486e-2cda-49ea-b271-d688c9a0f6f7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 49.078624
+                    },
+                    "uuid": "6b087429-b2b2-40f7-9b9b-7ed561505206"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini50 on B.Cu",
+                    "pos": {
+                        "x": 286.310564,
+                        "y": 49.788624
+                    },
+                    "uuid": "104f7a50-8145-4921-90bc-8cf12006138c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 51.978624
+                    },
+                    "uuid": "e73fd1f7-7db4-4004-bd7e-a629595d1780"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini50-DOUT)] of SK68XX_Mini50 on B.Cu",
+                    "pos": {
+                        "x": 286.310564,
+                        "y": 51.288624
+                    },
+                    "uuid": "dfbdf5be-5560-4d46-9f43-9539d556a71e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 51.978624
+                    },
+                    "uuid": "e73fd1f7-7db4-4004-bd7e-a629595d1780"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini50 on B.Cu",
+                    "pos": {
+                        "x": 291.710564,
+                        "y": 51.278624
+                    },
+                    "uuid": "6eb61462-d114-42be-9f2d-f05fcc6cc64b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3045 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini50",
+                    "pos": {
+                        "x": 289.010564,
+                        "y": 49.078624
+                    },
+                    "uuid": "6b087429-b2b2-40f7-9b9b-7ed561505206"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini49-DOUT)] of SK68XX_Mini50 on B.Cu",
+                    "pos": {
+                        "x": 291.710564,
+                        "y": 49.778624
+                    },
+                    "uuid": "c67672a9-1fa8-4010-8d6a-a63a9d4b0f02"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini12",
+                    "pos": {
+                        "x": 74.917764,
+                        "y": 38.528624
+                    },
+                    "uuid": "759b0949-db3b-4082-9ef9-4d1c513cbf39"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini12 on B.Cu",
+                    "pos": {
+                        "x": 73.517764,
+                        "y": 37.788624
+                    },
+                    "uuid": "ee960aef-6b69-4cf7-ac6e-ee4a58f860d7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini12",
+                    "pos": {
+                        "x": 76.217764,
+                        "y": 39.978624
+                    },
+                    "uuid": "43fb1691-4f00-48fc-b10b-77d33e6bb066"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini12-DOUT)] of SK68XX_Mini12 on B.Cu",
+                    "pos": {
+                        "x": 73.517764,
+                        "y": 39.288624
+                    },
+                    "uuid": "42ff72dd-0dab-4ace-b073-dddeb2f42171"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini12",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 38.528624
+                    },
+                    "uuid": "8d8b3374-6ba2-4fc9-afe5-278a339e89a9"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini12 on B.Cu",
+                    "pos": {
+                        "x": 78.917764,
+                        "y": 39.278624
+                    },
+                    "uuid": "22e3428f-1346-44dc-9c83-48262131dbd7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini12",
+                    "pos": {
+                        "x": 77.867764,
+                        "y": 38.528624
+                    },
+                    "uuid": "8d8b3374-6ba2-4fc9-afe5-278a339e89a9"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini11-DOUT)] of SK68XX_Mini12 on B.Cu",
+                    "pos": {
+                        "x": 78.917764,
+                        "y": 37.778624
+                    },
+                    "uuid": "17bfd11f-be58-4d06-a576-13b47cac9f4e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 133.367764,
+                        "y": 96.728624
+                    },
+                    "uuid": "7755f850-c5d1-43f7-ac22-9366b3b40c5a"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini32 on B.Cu",
+                    "pos": {
+                        "x": 130.667764,
+                        "y": 97.438624
+                    },
+                    "uuid": "2a5c5a9c-6712-4988-8360-c00e4305e0d9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 133.367764,
+                        "y": 99.628624
+                    },
+                    "uuid": "f095c25e-98de-42e3-aee6-15086de3f79d"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini32-DOUT)] of SK68XX_Mini32 on B.Cu",
+                    "pos": {
+                        "x": 130.667764,
+                        "y": 98.938624
+                    },
+                    "uuid": "c7e8833b-06e1-4a57-a242-33cee7ae4ca1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 135.017764,
+                        "y": 98.178624
+                    },
+                    "uuid": "14ac152b-fb29-4120-90a0-e92540240f8f"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini32 on B.Cu",
+                    "pos": {
+                        "x": 136.067764,
+                        "y": 98.928624
+                    },
+                    "uuid": "5cbe384b-c1ac-4eb2-bbb7-b5857ecd8ea5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini32",
+                    "pos": {
+                        "x": 135.017764,
+                        "y": 98.178624
+                    },
+                    "uuid": "14ac152b-fb29-4120-90a0-e92540240f8f"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini31-DOUT)] of SK68XX_Mini32 on B.Cu",
+                    "pos": {
+                        "x": 136.067764,
+                        "y": 97.428624
+                    },
+                    "uuid": "6c3ee6f1-fa62-48c4-a212-2c26ea2b280f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini67",
+                    "pos": {
+                        "x": 250.910564,
+                        "y": 88.728624
+                    },
+                    "uuid": "53f41ef8-0a07-4558-952b-3f93ad19bdda"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini67 on B.Cu",
+                    "pos": {
+                        "x": 248.210564,
+                        "y": 89.438624
+                    },
+                    "uuid": "580711d4-89dc-443c-a21d-6bce1e6c8023"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini67",
+                    "pos": {
+                        "x": 250.910564,
+                        "y": 91.628624
+                    },
+                    "uuid": "88b6d6e1-391e-4545-b4bf-02626da662da"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini67-DOUT)] of SK68XX_Mini67 on B.Cu",
+                    "pos": {
+                        "x": 248.210564,
+                        "y": 90.938624
+                    },
+                    "uuid": "c34b896c-af18-41dd-a734-417ac923c07e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini67",
+                    "pos": {
+                        "x": 252.560564,
+                        "y": 90.178624
+                    },
+                    "uuid": "7386348b-7f5e-4fba-a1d6-9aa611c93d5c"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini67 on B.Cu",
+                    "pos": {
+                        "x": 253.610564,
+                        "y": 90.928624
+                    },
+                    "uuid": "9131ed02-a1f0-4108-b034-116b999e305e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini67",
+                    "pos": {
+                        "x": 252.560564,
+                        "y": 90.178624
+                    },
+                    "uuid": "7386348b-7f5e-4fba-a1d6-9aa611c93d5c"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini66-DOUT)] of SK68XX_Mini67 on B.Cu",
+                    "pos": {
+                        "x": 253.610564,
+                        "y": 89.428624
+                    },
+                    "uuid": "6b749d2c-9ea8-4f0b-adcb-781b2339c290"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini10",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 37.078624
+                    },
+                    "uuid": "e6907bef-5582-4f17-a8fd-0d69d9c7967a"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini10 on B.Cu",
+                    "pos": {
+                        "x": 111.617764,
+                        "y": 37.788624
+                    },
+                    "uuid": "dbb56a1d-1836-46de-bf77-39356445c78a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini10",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 39.978624
+                    },
+                    "uuid": "2f8bd8db-b790-4685-9d2d-372c2deae1b2"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini10-DOUT)] of SK68XX_Mini10 on B.Cu",
+                    "pos": {
+                        "x": 111.617764,
+                        "y": 39.288624
+                    },
+                    "uuid": "bbfadea1-6b74-4890-97be-76957c68d014"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini10",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 39.978624
+                    },
+                    "uuid": "2f8bd8db-b790-4685-9d2d-372c2deae1b2"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini10 on B.Cu",
+                    "pos": {
+                        "x": 117.017764,
+                        "y": 39.278624
+                    },
+                    "uuid": "1bdcaf3e-5784-48bd-b766-3fb155a6300f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3045 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini10",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 37.078624
+                    },
+                    "uuid": "e6907bef-5582-4f17-a8fd-0d69d9c7967a"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini10-DIN)] of SK68XX_Mini10 on B.Cu",
+                    "pos": {
+                        "x": 117.017764,
+                        "y": 37.778624
+                    },
+                    "uuid": "3c08e2e4-809d-44e6-88ef-44b639317039"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini47",
+                    "pos": {
+                        "x": 231.860564,
+                        "y": 37.078624
+                    },
+                    "uuid": "bc404def-818e-4511-981a-5bcffd70ae50"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini47 on B.Cu",
+                    "pos": {
+                        "x": 229.160564,
+                        "y": 37.788624
+                    },
+                    "uuid": "c59c42fc-d07a-4fc5-b88c-01dfb06e0745"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini47",
+                    "pos": {
+                        "x": 231.860564,
+                        "y": 39.978624
+                    },
+                    "uuid": "1f50880b-8e73-4942-94d3-294a18b8b022"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini47-DOUT)] of SK68XX_Mini47 on B.Cu",
+                    "pos": {
+                        "x": 229.160564,
+                        "y": 39.288624
+                    },
+                    "uuid": "25919cf1-ab4a-41dd-b644-484e10bc5065"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini47",
+                    "pos": {
+                        "x": 231.860564,
+                        "y": 39.978624
+                    },
+                    "uuid": "1f50880b-8e73-4942-94d3-294a18b8b022"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini47 on B.Cu",
+                    "pos": {
+                        "x": 234.560564,
+                        "y": 39.278624
+                    },
+                    "uuid": "b8d4421b-a612-46a2-88b4-9dd68bcb93e8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini47",
+                    "pos": {
+                        "x": 233.510564,
+                        "y": 38.528624
+                    },
+                    "uuid": "cd028e66-87c7-4ee9-8b31-ae0675743332"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini46-DOUT)] of SK68XX_Mini47 on B.Cu",
+                    "pos": {
+                        "x": 234.560564,
+                        "y": 37.778624
+                    },
+                    "uuid": "a86a6c91-ff5a-4794-a26d-9b2a897de9f6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini74",
+                    "pos": {
+                        "x": 269.960564,
+                        "y": 113.278624
+                    },
+                    "uuid": "017c95a4-f33b-4c4e-ac34-802fef62f96b"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini74 on B.Cu",
+                    "pos": {
+                        "x": 267.260564,
+                        "y": 113.988624
+                    },
+                    "uuid": "f299946f-5a36-4176-835d-e84e34d21e27"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini74",
+                    "pos": {
+                        "x": 269.960564,
+                        "y": 116.178624
+                    },
+                    "uuid": "91ba8396-f586-469e-8a46-4a9bbb2364ed"
+                },
+                {
+                    "description": "Pad 2 [unconnected-(SK68XX_Mini74-DOUT-Pad2)] of SK68XX_Mini74 on B.Cu",
+                    "pos": {
+                        "x": 267.260564,
+                        "y": 115.488624
+                    },
+                    "uuid": "a86d8a88-3560-45bd-aaa4-029fae61fb96"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini74",
+                    "pos": {
+                        "x": 269.960564,
+                        "y": 116.178624
+                    },
+                    "uuid": "91ba8396-f586-469e-8a46-4a9bbb2364ed"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini74 on B.Cu",
+                    "pos": {
+                        "x": 272.660564,
+                        "y": 115.478624
+                    },
+                    "uuid": "6f828989-076c-468a-8492-048b0cbed2bf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini74",
+                    "pos": {
+                        "x": 271.260564,
+                        "y": 114.728624
+                    },
+                    "uuid": "47a44ef7-c991-4c47-9776-4dc41eb4a7c6"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini73-DOUT)] of SK68XX_Mini74 on B.Cu",
+                    "pos": {
+                        "x": 272.660564,
+                        "y": 113.978624
+                    },
+                    "uuid": "90aba0be-e1d2-4eab-b818-87e363d94b71"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini16",
+                    "pos": {
+                        "x": 55.867764,
+                        "y": 69.578624
+                    },
+                    "uuid": "3291d569-3f8a-4b07-9caf-23f90270c874"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini16 on B.Cu",
+                    "pos": {
+                        "x": 54.467764,
+                        "y": 68.838624
+                    },
+                    "uuid": "d345c419-2e48-4b6f-8a15-5d05f896ecbf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini16",
+                    "pos": {
+                        "x": 57.167764,
+                        "y": 71.028624
+                    },
+                    "uuid": "87c3979f-ef17-422b-9280-83161243a216"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini16-DOUT)] of SK68XX_Mini16 on B.Cu",
+                    "pos": {
+                        "x": 54.467764,
+                        "y": 70.338624
+                    },
+                    "uuid": "ce7faa6d-8081-4d21-a0e9-51a3d17d8fc3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini16",
+                    "pos": {
+                        "x": 58.817764,
+                        "y": 69.578624
+                    },
+                    "uuid": "9b4c4a2d-f1eb-4d12-a1df-6f763f935d2c"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini16 on B.Cu",
+                    "pos": {
+                        "x": 59.867764,
+                        "y": 70.328624
+                    },
+                    "uuid": "20705f9d-8c8f-4265-b0ff-9167319bc7a8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini16",
+                    "pos": {
+                        "x": 58.817764,
+                        "y": 69.578624
+                    },
+                    "uuid": "9b4c4a2d-f1eb-4d12-a1df-6f763f935d2c"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini15-DOUT)] of SK68XX_Mini16 on B.Cu",
+                    "pos": {
+                        "x": 59.867764,
+                        "y": 68.828624
+                    },
+                    "uuid": "f03f825e-17cd-4785-bf6f-0e90e09f8a90"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini46",
+                    "pos": {
+                        "x": 212.810564,
+                        "y": 39.578624
+                    },
+                    "uuid": "5d98ac46-5652-4ee6-8e95-23e5bca59f55"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 210.110564,
+                        "y": 40.288624
+                    },
+                    "uuid": "27ee6e35-439a-4777-9fdb-e638fd09cead"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini46",
+                    "pos": {
+                        "x": 212.810564,
+                        "y": 42.478624
+                    },
+                    "uuid": "646c4c44-2f03-4e10-888b-7794c1f23a2e"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini46-DOUT)] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 210.110564,
+                        "y": 41.788624
+                    },
+                    "uuid": "20196077-e241-4955-a69b-94c3c322a1dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini46",
+                    "pos": {
+                        "x": 214.460564,
+                        "y": 41.028624
+                    },
+                    "uuid": "e45694f2-b00b-45dc-934f-dbfb6ede5396"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 215.510564,
+                        "y": 41.778624
+                    },
+                    "uuid": "5e15f363-ca3e-4653-9e49-05eaca9dea1b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini46",
+                    "pos": {
+                        "x": 214.460564,
+                        "y": 41.028624
+                    },
+                    "uuid": "e45694f2-b00b-45dc-934f-dbfb6ede5396"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini45-DOUT)] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 215.510564,
+                        "y": 40.278624
+                    },
+                    "uuid": "40bbe6da-30f3-49bb-8470-3464bef55325"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini26",
+                    "pos": {
+                        "x": 38.117764,
+                        "y": 87.178624
+                    },
+                    "uuid": "42908ee5-240f-42ce-a8ff-acb10df41d06"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini26 on B.Cu",
+                    "pos": {
+                        "x": 35.417764,
+                        "y": 87.888624
+                    },
+                    "uuid": "032dc9f8-60fc-4470-9be2-c261a9890bac"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini26",
+                    "pos": {
+                        "x": 38.117764,
+                        "y": 90.078624
+                    },
+                    "uuid": "6d466d5e-1554-41b0-8fae-895d475c02a0"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini26-DOUT)] of SK68XX_Mini26 on B.Cu",
+                    "pos": {
+                        "x": 35.417764,
+                        "y": 89.388624
+                    },
+                    "uuid": "c3da6fb2-27db-4499-a0e1-efe503587c92"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3887 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini26",
+                    "pos": {
+                        "x": 38.117764,
+                        "y": 90.078624
+                    },
+                    "uuid": "6d466d5e-1554-41b0-8fae-895d475c02a0"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini26 on B.Cu",
+                    "pos": {
+                        "x": 40.817764,
+                        "y": 89.378624
+                    },
+                    "uuid": "9496467e-cfda-4309-bd5f-fb365c348b91"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini26",
+                    "pos": {
+                        "x": 39.417764,
+                        "y": 88.628624
+                    },
+                    "uuid": "a7820ca9-4f5a-4863-8e97-093e0bff183c"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini25-DOUT)] of SK68XX_Mini26 on B.Cu",
+                    "pos": {
+                        "x": 40.817764,
+                        "y": 87.878624
+                    },
+                    "uuid": "9543b8d8-6c7a-4016-a4e8-84a6a590e6cc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini22",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 75.178624
+                    },
+                    "uuid": "9ac4d3a9-26bf-49d6-a1f3-349b5ca7ebf0"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini22 on B.Cu",
+                    "pos": {
+                        "x": 111.617764,
+                        "y": 75.888624
+                    },
+                    "uuid": "a37dd1e6-beb6-46bb-9cc5-fce6b27899db"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2982 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini22",
+                    "pos": {
+                        "x": 114.317764,
+                        "y": 78.078624
+                    },
+                    "uuid": "b1bafed7-71c0-4c3b-bf59-6b8e24857805"
+                },
+                {
+                    "description": "Pad 2 [Net-(SK68XX_Mini22-DOUT)] of SK68XX_Mini22 on B.Cu",
+                    "pos": {
+                        "x": 111.617764,
+                        "y": 77.388624
+                    },
+                    "uuid": "54ff4093-ab59-4a20-9912-7d9faab2b863"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini22",
+                    "pos": {
+                        "x": 115.967764,
+                        "y": 76.628624
+                    },
+                    "uuid": "b84f628c-4319-4016-8de6-db9b94ae611e"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini22 on B.Cu",
+                    "pos": {
+                        "x": 117.017764,
+                        "y": 77.378624
+                    },
+                    "uuid": "08626736-d9fc-4ce7-8869-366395388d81"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini22",
+                    "pos": {
+                        "x": 115.967764,
+                        "y": 76.628624
+                    },
+                    "uuid": "b84f628c-4319-4016-8de6-db9b94ae611e"
+                },
+                {
+                    "description": "Pad 4 [Net-(SK68XX_Mini21-DOUT)] of SK68XX_Mini22 on B.Cu",
+                    "pos": {
+                        "x": 117.017764,
+                        "y": 75.878624
+                    },
+                    "uuid": "9fac2a29-2eb2-4413-a103-7156c70c616b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3110 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SK68XX_Mini56",
+                    "pos": {
+                        "x": 231.860564,
+                        "y": 56.128624
+                    },
+                    "uuid": "0d52ed7c-46e0-49db-8da4-87a2f6d102a3"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini56 on B.Cu",
+                    "pos": {
+                        "x": 229.160564,
+                        "y": 56.838624
+                    },
+                    "uuid": "557c432d-9d13-4d84-a6cd-66b283480189"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

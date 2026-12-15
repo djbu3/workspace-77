@@ -1,0 +1,212 @@
+{
+ "audit": {
+  "boards": 194,
+  "families": 102,
+  "repos": 141,
+  "size": {
+   "L": 60,
+   "M": 93,
+   "S": 29,
+   "XL": 12
+  }
+ },
+ "audit_error_boards": 130,
+ "audit_errors": 7954,
+ "audit_issues": 21,
+ "control_results": {
+  "all": {
+   "boards": 194,
+   "changed": 21,
+   "clean": 64,
+   "clean_flips": 0,
+   "counterfactual": 8248,
+   "normal": 7954,
+   "opens": 0
+  },
+  "default": {
+   "boards": 194,
+   "changed": 156,
+   "clean": 22,
+   "clean_flips": 46,
+   "counterfactual": 35595,
+   "normal": 7954,
+   "opens": 0
+  },
+  "nodru": {
+   "boards": 20,
+   "changed": 12,
+   "clean": 2,
+   "clean_flips": 7,
+   "counterfactual": 2829,
+   "normal": 1293,
+   "opens": 0
+  }
+ },
+ "corpus": {
+  "boards": 235,
+  "families": 122,
+  "repos": 170,
+  "size": {
+   "L": 66,
+   "M": 112,
+   "S": 37,
+   "XL": 20
+  }
+ },
+ "cross_pairs": 7954,
+ "dru": 22,
+ "edges": 259,
+ "excluded_reports": {
+  "error": 98,
+  "warning": 116
+ },
+ "exclusions": {
+  "exact_pairs": 31,
+  "exclusions": 365,
+  "pairs": 62
+ },
+ "final": {
+  "boards": 41,
+  "families": 20,
+  "repos": 29,
+  "size": {
+   "L": 6,
+   "M": 19,
+   "S": 8,
+   "XL": 8
+  }
+ },
+ "format": {
+  "20171130": 4,
+  "20190905": 1,
+  "20200724": 1,
+  "20210126": 1,
+  "20210228": 1,
+  "20210424": 5,
+  "20210623": 1,
+  "20210722": 1,
+  "20210925": 1,
+  "20211014": 54,
+  "20220308": 1,
+  "20220331": 1,
+  "20221018": 67,
+  "20230620": 1,
+  "20231007": 1,
+  "20240108": 39,
+  "20240225": 2,
+  "20241007": 1,
+  "20241229": 52
+ },
+ "history": {
+  "changed": 5,
+  "filesets": 28,
+  "old_rules": {
+   "fall": 2,
+   "rise": 2,
+   "unchanged": 7
+  },
+  "own": {
+   "fall": 2,
+   "rise": 2,
+   "unchanged": 7
+  },
+  "pairs": 11,
+  "searched": 27,
+  "sources": 7
+ },
+ "layers": {
+  "2": 178,
+  "4": 57
+ },
+ "licences": {
+  "Apache-2.0": 19,
+  "BSD-3-Clause": 3,
+  "CC-BY-4.0": 4,
+  "CC-BY-SA-4.0": 10,
+  "CC0-1.0": 2,
+  "CERN-OHL-P-2.0": 25,
+  "CERN-OHL-S-2.0": 25,
+  "CERN-OHL-W-2.0": 5,
+  "GPL-3.0": 67,
+  "MIT": 75
+ },
+ "max_cross_dice": {
+  "geometry": 0.27451,
+  "package": 0.6303,
+  "pins": 0.23529,
+  "uuid": 0.0,
+  "value": 0.28571
+ },
+ "refill": {
+  "cases": 11,
+  "clean": 3,
+  "new": 3,
+  "vanished": 6
+ },
+ "reported_clean": 77,
+ "reports": {
+  "boards": 235,
+  "clean": 76,
+  "errors": 11284,
+  "matches": 230,
+  "opens": 0,
+  "reported": 11291
+ },
+ "taxonomy": {
+  "boards": 90,
+  "cases": 100,
+  "category": {
+   "Ambiguous": 52,
+   "Configuration or version": 16,
+   "Electrical design issue": 3,
+   "Geometric candidate": 11,
+   "Intentional exception evidence": 14,
+   "Verified geometric repair": 4
+  },
+  "exact": 4,
+  "families": 69,
+  "height": [
+   11.1,
+   345.9
+  ],
+  "markers_per_band": {
+   "L": 36,
+   "M": 49,
+   "S": 6,
+   "XL": 9
+  },
+  "n_types": 21,
+  "repos": 79,
+  "size": {
+   "L": 32,
+   "M": 44,
+   "S": 6,
+   "XL": 8
+  },
+  "width": [
+   15.1,
+   416.4
+  ]
+ },
+ "trial": {
+  "boards": 14,
+  "courtyard_boards": 36,
+  "courtyards": 351,
+  "distinct_targets": 166,
+  "eligible_pairs": 190,
+  "families": 12,
+  "repos": 12,
+  "size": {
+   "L": 6,
+   "M": 6,
+   "XL": 2
+  },
+  "unique_moves": 16,
+  "unwaived_boards": 12
+ },
+ "waiver_boards": 25,
+ "warnings": {
+  "lock_cleanup": 11,
+  "substitutions": 29
+ }
+}

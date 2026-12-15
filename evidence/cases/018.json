@@ -1,0 +1,255 @@
+{
+ "fallback": {},
+ "id": "c0de111__tinta__inki",
+ "index": 22,
+ "marker": {
+  "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)",
+  "items": [
+   {
+    "description": "Segment on Edge.Cuts",
+    "pos": {
+     "x": 15.4,
+     "y": 70.15
+    },
+    "uuid": "e8cfdf93-b0f9-4764-a909-da5a952f8d61"
+   },
+   {
+    "description": "Pad 1 [Vbat] of R15 on B.Cu",
+    "pos": {
+     "x": 40.9,
+     "y": 69.0
+    },
+    "uuid": "85b077b0-9ead-4c95-8ffa-614fc6125392"
+   }
+  ],
+  "severity": "error",
+  "type": "copper_edge_clearance"
+ },
+ "objects": {
+  "85b077b0-9ead-4c95-8ffa-614fc6125392": {
+   "box": [
+    40.3,
+    68.3,
+    41.5,
+    69.7
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "Vbat",
+   "parent": "f7977b20-6de5-4785-80a6-ebf13d5965ab",
+   "polygon": [
+    [
+     [
+      [
+       41.5,
+       69.474624
+      ],
+      [
+       41.485495,
+       69.547545
+      ],
+      [
+       41.43024,
+       69.63024
+      ],
+      [
+       41.347545,
+       69.685495
+      ],
+      [
+       41.274624,
+       69.7
+      ],
+      [
+       40.525376,
+       69.7
+      ],
+      [
+       40.452455,
+       69.685495
+      ],
+      [
+       40.36976,
+       69.63024
+      ],
+      [
+       40.314505,
+       69.547545
+      ],
+      [
+       40.3,
+       69.474624
+      ],
+      [
+       40.3,
+       68.525376
+      ],
+      [
+       40.314505,
+       68.452455
+      ],
+      [
+       40.36976,
+       68.36976
+      ],
+      [
+       40.452455,
+       68.314505
+      ],
+      [
+       40.525376,
+       68.3
+      ],
+      [
+       41.274624,
+       68.3
+      ],
+      [
+       41.347545,
+       68.314505
+      ],
+      [
+       41.43024,
+       68.36976
+      ],
+      [
+       41.485495,
+       68.452455
+      ],
+      [
+       41.5,
+       68.525376
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    40.9,
+    69.0
+   ],
+   "ref": "R15",
+   "smd": true
+  },
+  "e8cfdf93-b0f9-4764-a909-da5a952f8d61": {
+   "box": [
+    15.375,
+    70.125,
+    62.625,
+    70.175
+   ],
+   "kind": "drawing",
+   "layer": "Edge.Cuts",
+   "polygon": [
+    [
+     [
+      [
+       62.610355,
+       70.125
+      ],
+      [
+       62.625,
+       70.139645
+      ],
+      [
+       62.625,
+       70.160355
+      ],
+      [
+       62.610355,
+       70.175
+      ],
+      [
+       15.389645,
+       70.175
+      ],
+      [
+       15.375,
+       70.160355
+      ],
+      [
+       15.375,
+       70.139645
+      ],
+      [
+       15.389645,
+       70.125
+      ]
+     ]
+    ]
+   ]
+  },
+  "f7977b20-6de5-4785-80a6-ebf13d5965ab": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        41.745,
+        68.055
+       ],
+       [
+        41.745,
+        69.945
+       ],
+       [
+        38.055,
+        69.945
+       ],
+       [
+        38.055,
+        68.055
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+   "locked": false,
+   "pads": [
+    "85b077b0-9ead-4c95-8ffa-614fc6125392",
+    "f44f6582-ee49-4436-b0bb-a0f948dc251e"
+   ],
+   "pos": [
+    39.9,
+    69.0
+   ],
+   "ref": "R15",
+   "value": "2M2"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/c0de111/tinta/blob/a895cb86963ff5e5aecf5bec25fb96a01a5e0546/hardware/circuit/legacy/inki.kicad_pcb"
+}

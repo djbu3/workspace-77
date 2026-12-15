@@ -1,0 +1,679 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:36:54+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 39.1668,
+                        "y": 49.3014
+                    },
+                    "uuid": "26223b69-dd62-491e-be44-001aea85c249"
+                },
+                {
+                    "description": "Circle of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 39.142161,
+                        "y": 49.235111
+                    },
+                    "uuid": "e47c2f36-5ba8-415b-882e-e48a817c788c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-65E7A091 on F.Silkscreen",
+                    "pos": {
+                        "x": 73.16729,
+                        "y": 58.542403
+                    },
+                    "uuid": "873fa35a-1a6b-4d9c-a1bf-1b7e5fef6ca5"
+                },
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.35,
+                        "y": 56.54
+                    },
+                    "uuid": "88bc1424-1a66-4002-aefc-124dfa01a100"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.6815,
+                        "y": 44.4975
+                    },
+                    "uuid": "42f3225d-bdbe-447a-8486-207b547f9179"
+                },
+                {
+                    "description": "Polygon of kibuzzard-65E7A09E on F.Silkscreen",
+                    "pos": {
+                        "x": 73.57729,
+                        "y": 46.333834
+                    },
+                    "uuid": "5270f24c-4beb-4c24-b7a9-1ef4e413daaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by solder mask",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Circle of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.954925,
+                        "y": 48.150061
+                    },
+                    "uuid": "b8bd3a8f-99cf-4212-8b24-3043b14d1a27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '12V' on F.Silkscreen",
+                    "pos": {
+                        "x": 54.2798,
+                        "y": 68.072
+                    },
+                    "uuid": "0082d3da-67cb-4e20-8a98-9718164aac6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '1V1' on F.Silkscreen",
+                    "pos": {
+                        "x": 53.181252,
+                        "y": 47.9552
+                    },
+                    "uuid": "188cfb62-3b79-480b-adc2-7a90c3b2d0ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '3V3' on F.Silkscreen",
+                    "pos": {
+                        "x": 39.859,
+                        "y": 51.298
+                    },
+                    "uuid": "41779bc2-e873-494e-b473-3c198e43b46c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'QSPI flash\nmemory chip' on F.Silkscreen",
+                    "pos": {
+                        "x": 46.9392,
+                        "y": 42.5704
+                    },
+                    "uuid": "5ba15f39-0556-4153-b4ea-b9a75ffd1e40"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'M-LVDS\ntransceiv.' on F.Silkscreen",
+                    "pos": {
+                        "x": 73.152,
+                        "y": 48.7426
+                    },
+                    "uuid": "673509a1-3b1b-478e-bb5d-acfb0cd15f2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'M-LVDS\ntransceiv.' on F.Silkscreen",
+                    "pos": {
+                        "x": 72.898,
+                        "y": 60.706
+                    },
+                    "uuid": "7ae0a18f-9ed5-40ea-a100-2b0add23f868"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0750 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 93.7768,
+                        "y": 58.3184
+                    },
+                    "uuid": "85f8b45b-15da-42aa-86dd-ca7e58ec6e86"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 93.7768,
+                        "y": 58.3184
+                    },
+                    "uuid": "85f8b45b-15da-42aa-86dd-ca7e58ec6e86"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0750 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 21.3106,
+                        "y": 41.5036
+                    },
+                    "uuid": "8963aebd-8605-4171-83f5-d6181d419029"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 21.3106,
+                        "y": 41.5036
+                    },
+                    "uuid": "8963aebd-8605-4171-83f5-d6181d419029"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '5V to 3V3\nlow-dropout\nregulator' on F.Silkscreen",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 32.15
+                    },
+                    "uuid": "9fbec24a-2488-460d-9823-71feb7ee36b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 54.483,
+                        "y": 71.5518
+                    },
+                    "uuid": "c21b5a76-cc6a-46a0-b25f-78bd61726dd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0750 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 93.7768,
+                        "y": 60.9854
+                    },
+                    "uuid": "cdf26534-dddb-4b57-a38b-796c505cda8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 93.7768,
+                        "y": 60.9854
+                    },
+                    "uuid": "cdf26534-dddb-4b57-a38b-796c505cda8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.0800 mm; actual 0.0750 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 97.3836,
+                        "y": 28.575
+                    },
+                    "uuid": "d3b31a85-aa02-4458-b8fc-d6c03fb43330"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 97.3836,
+                        "y": 28.575
+                    },
+                    "uuid": "d3b31a85-aa02-4458-b8fc-d6c03fb43330"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of R24",
+                    "pos": {
+                        "x": 36.2875,
+                        "y": 69.4944
+                    },
+                    "uuid": "b62b6575-8ec4-4a85-b465-574917c15d4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of R25",
+                    "pos": {
+                        "x": 32.8585,
+                        "y": 69.4944
+                    },
+                    "uuid": "9b2ccb39-1b71-4ecf-a969-a295b417b759"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.710188,
+                        "y": 14.609759
+                    },
+                    "uuid": "208681bc-3cac-4354-9f83-a55deeb8d576"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.710188,
+                        "y": 14.609759
+                    },
+                    "uuid": "08906638-f566-4694-84d1-011ba4f5cde3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.710188,
+                        "y": 14.609759
+                    },
+                    "uuid": "ebb40d23-8500-455a-a32e-bdee2fd9d22f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.598276,
+                        "y": 14.609759
+                    },
+                    "uuid": "ed4c7231-5739-4e27-8e0f-734e85b2a591"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.710188,
+                        "y": 31.109809
+                    },
+                    "uuid": "ca5d5c3c-81e4-46db-b6f2-9005b96107b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.710188,
+                        "y": 31.109809
+                    },
+                    "uuid": "1af83a7e-52df-4633-ba61-1a73bcf355f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 12.7,
+                        "y": 13.7
+                    },
+                    "uuid": "c793a42f-3715-4202-9639-4c8a2964e5b1"
+                },
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.598708,
+                        "y": 31.109809
+                    },
+                    "uuid": "75371627-1818-44ae-a045-81eb414aec6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.74,
+                        "y": 34.704214
+                    },
+                    "uuid": "e9643f4b-8116-4aeb-8c02-e7cbf9eaf588"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 112.65998,
+                        "y": 47.98999
+                    },
+                    "uuid": "441db4a2-770d-4b88-b232-f996e8dfeb3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.74,
+                        "y": 34.704214
+                    },
+                    "uuid": "e9643f4b-8116-4aeb-8c02-e7cbf9eaf588"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 112.371029,
+                        "y": 39.35001
+                    },
+                    "uuid": "a43a36b0-7e97-430d-98a3-87bdd038e761"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.74,
+                        "y": 34.704214
+                    },
+                    "uuid": "e9643f4b-8116-4aeb-8c02-e7cbf9eaf588"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 112.65998,
+                        "y": 39.35001
+                    },
+                    "uuid": "85e9dfe3-d919-46de-b6d5-50f927831964"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Via is not connected or connected on only one layer",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.83,
+                        "y": 21.76
+                    },
+                    "uuid": "a91172b6-8f6a-4bd0-9ba9-2a67878eba0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

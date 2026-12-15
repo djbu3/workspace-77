@@ -1,0 +1,96 @@
+{
+ "fallback": {},
+ "id": "Jana-Marie__mini-motor-controller__mini-motor-controller",
+ "index": 2,
+ "marker": {
+  "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2000 mm)",
+  "items": [
+   {
+    "description": "Via [VBUS] on F.Cu - B.Cu",
+    "pos": {
+     "x": 91.2,
+     "y": 82.75
+    },
+    "uuid": "2ee2d91b-181b-4857-8ff4-129a69a71d27"
+   },
+   {
+    "description": "Via [VBUS] on F.Cu - B.Cu",
+    "pos": {
+     "x": 90.8,
+     "y": 82.75
+    },
+    "uuid": "43eb8bd6-8921-4520-9a88-09084b20560a"
+   }
+  ],
+  "severity": "error",
+  "type": "hole_to_hole"
+ },
+ "objects": {
+  "2ee2d91b-181b-4857-8ff4-129a69a71d27": {
+   "drill": 0.2,
+   "end": [
+    91.2,
+    82.75
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "VBUS",
+   "start": [
+    91.2,
+    82.75
+   ],
+   "width": 0.45
+  },
+  "43eb8bd6-8921-4520-9a88-09084b20560a": {
+   "drill": 0.2,
+   "end": [
+    90.8,
+    82.75
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "VBUS",
+   "start": [
+    90.8,
+    82.75
+   ],
+   "width": 0.45
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  [
+   "hole_near_hole|91200000|82750000|2ee2d91b-181b-4857-8ff4-129a69a71d27|43eb8bd6-8921-4520-9a88-09084b20560a",
+   ""
+  ]
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.2,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.4,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Jana-Marie/mini-motor-controller/blob/d8c1c296229caca3bbeba733bde94d9f0f1e931e/mini-motor-controller.kicad_pcb"
+}

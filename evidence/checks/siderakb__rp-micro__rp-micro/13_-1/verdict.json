@@ -1,0 +1,52 @@
+{
+ "accepted": false,
+ "before": [
+  13,
+  45,
+  0
+ ],
+ "changed_contacts": [
+  "87951e3b-c823-418f-a3ba-7ef50803ed51"
+ ],
+ "counts": [
+  14,
+  45,
+  0
+ ],
+ "frozen": "d48bb091dfaaae2b80c3bad99904eaa25e23aac08571974d6058b62be876bf98",
+ "graph_sha": "2ddad1d3a7c73c26b07ba9f164387dc728978cb85598354ed3e7d01e8284263c",
+ "id": "siderakb__rp-micro__rp-micro",
+ "inventory_equal": true,
+ "new": [
+  [
+   [
+    "error",
+    "solder_mask_bridge",
+    [
+     "14d38315-a2d6-42db-bcbe-7f25523d6964",
+     "87951e3b-c823-418f-a3ba-7ef50803ed51"
+    ],
+    "Front solder mask aperture bridges items with different nets"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "shorting_items",
+    [
+     "14d38315-a2d6-42db-bcbe-7f25523d6964",
+     "87951e3b-c823-418f-a3ba-7ef50803ed51"
+    ],
+    "Items shorting two nets (nets RAW and +5V)"
+   ],
+   1
+  ]
+ ],
+ "raw_sha": "fb946a54cccc9fc480c70804d7be808ffc4d7aadcfe23960111a2bf5a0fb385a",
+ "reason": "pad contacts, new markers, no net reduction",
+ "refill_sha": "240eb8e066cb1992b054bd94b49acf989b986798a9413e01b85f947be43030b5",
+ "target": 0,
+ "x": 13,
+ "y": -1
+}

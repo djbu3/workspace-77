@@ -1,0 +1,218 @@
+{
+ "fallback": {},
+ "id": "Chrismettal__ESP-Hiro__USB-CP2102-only",
+ "index": 5,
+ "marker": {
+  "description": "Items shorting two nets (nets Net-(JP1-Pad2) and Net-(Q6-Pad1))",
+  "items": [
+   {
+    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+    "pos": {
+     "x": 172.354999,
+     "y": 117.947001
+    },
+    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+   },
+   {
+    "description": "Pad 1 [Net-(Q6-Pad1)] of Q6 on F.Cu",
+    "pos": {
+     "x": 173.1925,
+     "y": 119.05
+    },
+    "uuid": "ffae1097-9e87-41fc-8ea7-8ec9480860c0"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00006018b486": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        176.045,
+        118.305
+       ],
+       [
+        176.045,
+        121.695
+       ],
+       [
+        172.215,
+        121.695
+       ],
+       [
+        172.215,
+        118.305
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SOT-23",
+   "locked": false,
+   "pads": [
+    "ffae1097-9e87-41fc-8ea7-8ec9480860c0",
+    "0bc7d13f-602a-4036-82a2-36d2849e06f4",
+    "781c73d0-b86a-4e73-b33f-c576351c020b"
+   ],
+   "pos": [
+    174.13,
+    120.0
+   ],
+   "ref": "Q6",
+   "value": "S8050_correctpins"
+  },
+  "e4215a18-7428-43c3-863e-4423812f248f": {
+   "end": [
+    172.354999,
+    125.254999
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "F.Cu",
+   "locked": false,
+   "net": "Net-(JP1-Pad2)",
+   "start": [
+    172.354999,
+    117.947001
+   ],
+   "width": 0.25
+  },
+  "ffae1097-9e87-41fc-8ea7-8ec9480860c0": {
+   "box": [
+    172.455,
+    118.75,
+    173.93,
+    119.35
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "Net-(Q6-Pad1)",
+   "parent": "00000000-0000-0000-0000-00006018b486",
+   "polygon": [
+    [
+     [
+      [
+       172.455,
+       118.885225
+      ],
+      [
+       172.463703,
+       118.841473
+      ],
+      [
+       172.496856,
+       118.791856
+      ],
+      [
+       172.546473,
+       118.758703
+      ],
+      [
+       172.590226,
+       118.750001
+      ],
+      [
+       173.794775,
+       118.75
+      ],
+      [
+       173.838527,
+       118.758703
+      ],
+      [
+       173.888144,
+       118.791856
+      ],
+      [
+       173.921297,
+       118.841473
+      ],
+      [
+       173.929999,
+       118.885226
+      ],
+      [
+       173.93,
+       119.214775
+      ],
+      [
+       173.921297,
+       119.258527
+      ],
+      [
+       173.888144,
+       119.308144
+      ],
+      [
+       173.838527,
+       119.341297
+      ],
+      [
+       173.794774,
+       119.349999
+      ],
+      [
+       172.590225,
+       119.35
+      ],
+      [
+       172.546473,
+       119.341297
+      ],
+      [
+       172.496856,
+       119.308144
+      ],
+      [
+       172.463703,
+       119.258527
+      ],
+      [
+       172.455001,
+       119.214774
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    173.1925,
+    119.05
+   ],
+   "ref": "Q6",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.024999999999999998,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997
+ },
+ "setting": "error",
+ "source": "https://github.com/Chrismettal/ESP-Hiro/blob/7b2f021dce858ab22e94b242295dada4acbbb70b/PCB/OtherDesigns-DebugPrototypes/USB-CP2102-only/USB-CP2102-only.kicad_pcb"
+}

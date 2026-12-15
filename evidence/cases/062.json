@@ -1,0 +1,90 @@
+{
+ "fallback": {},
+ "id": "atonizzo__seatalk_wifi__seatalk_wifi",
+ "index": 1,
+ "marker": {
+  "description": "The current configuration does not include the footprint library 'resistor_SMD'.",
+  "items": [
+   {
+    "description": "Footprint R4",
+    "pos": {
+     "x": 151.8,
+     "y": 95.25
+    },
+    "uuid": "08c02e4e-9e87-4f03-9cf1-25c75cbd6a8e"
+   }
+  ],
+  "severity": "error",
+  "type": "lib_footprint_issues"
+ },
+ "objects": {
+  "08c02e4e-9e87-4f03-9cf1-25c75cbd6a8e": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        153.275,
+        94.525
+       ],
+       [
+        153.275,
+        95.975
+       ],
+       [
+        150.325,
+        95.975
+       ],
+       [
+        150.325,
+        94.525
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "4f3b9d70-ad74-4dd0-a04e-17f1da41f219",
+    "673b2554-2dc5-42dd-b61d-b9863ea7794c"
+   ],
+   "pos": [
+    151.8,
+    95.25
+   ],
+   "ref": "R4",
+   "value": "24K"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.024999999999999998,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.12,
+  "min_through_hole_diameter": 0.19999999999999998,
+  "min_track_width": 0.15,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.3,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/atonizzo/seatalk_wifi/blob/9c18c1f3d418caf6bba024d145b0292354519ec6/hw/seatalk_wifi.kicad_pcb"
+}

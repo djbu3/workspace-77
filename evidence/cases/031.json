@@ -1,0 +1,146 @@
+{
+ "fallback": {},
+ "id": "byrantech__laptop__keyboard",
+ "index": 38,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint D41",
+    "pos": {
+     "x": 198.2,
+     "y": 83.2
+    },
+    "uuid": "46364a43-d8c7-4379-9dc5-d95753ecc82d"
+   },
+   {
+    "description": "Footprint K38",
+    "pos": {
+     "x": 197.8,
+     "y": 86.2
+    },
+    "uuid": "585b53fe-6cd6-4918-88a4-0190758952a7"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "46364a43-d8c7-4379-9dc5-d95753ecc82d": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        198.895,
+        81.955
+       ],
+       [
+        198.895,
+        84.445
+       ],
+       [
+        197.505,
+        84.445
+       ],
+       [
+        197.505,
+        81.955
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "D_SOD-523",
+   "locked": false,
+   "pads": [
+    "878f8f38-33b5-44c8-b7d3-7d12390f3a67",
+    "b3a743e1-eeb6-4c48-8516-5496c33b4d43"
+   ],
+   "pos": [
+    198.2,
+    83.2
+   ],
+   "ref": "D41",
+   "value": "D"
+  },
+  "585b53fe-6cd6-4918-88a4-0190758952a7": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        204.595,
+        80.105
+       ],
+       [
+        204.595,
+        92.295
+       ],
+       [
+        191.005,
+        92.295
+       ],
+       [
+        191.005,
+        80.105
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Cherry_ULP_SMD",
+   "locked": false,
+   "pads": [
+    "3fd518e2-b6ac-4226-a4db-fd8f55148e40",
+    "293d3320-6c10-4624-bd68-ea6267192ae8",
+    "f8a5a614-92d0-41f2-b25b-78c904ca0ca0",
+    "0b1bf94c-e7ad-4ce7-9147-35b694f0eae0",
+    "ff8e578d-bb14-411c-ab64-0e8a32875db3",
+    "47156ffb-f901-4926-bfd6-896cebe65cdf",
+    "271f7736-4c34-4ba6-a682-ad04ce068a4d",
+    "c7ff47a8-44d7-45a6-8cdf-c0e2a2757972",
+    "08a00ae5-5422-402c-8d0d-0e402195954d",
+    "cf4f9cb3-ccd9-4ec5-aa53-e00069ea2bd7"
+   ],
+   "pos": [
+    197.8,
+    86.2
+   ],
+   "ref": "K38",
+   "value": "O"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.2,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/byrantech/laptop/blob/007e853d2f83b203596a4d7961429e91b77840d3/keyboard/keyboard.kicad_pcb"
+}

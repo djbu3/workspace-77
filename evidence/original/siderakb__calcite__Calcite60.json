@@ -1,0 +1,554 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:31:38+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY31",
+                    "pos": {
+                        "x": 131.64,
+                        "y": 133.912
+                    },
+                    "uuid": "b3773133-b87b-43bf-90b2-596558dd4ef2"
+                },
+                {
+                    "description": "NPTH pad of KEY26",
+                    "pos": {
+                        "x": 130.14,
+                        "y": 133.912
+                    },
+                    "uuid": "fdc5f75a-43a7-45a0-afe7-686d5b96a90e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY26",
+                    "pos": {
+                        "x": 141.14,
+                        "y": 133.912
+                    },
+                    "uuid": "170be165-bdf5-4e26-ae47-4cc908341b57"
+                },
+                {
+                    "description": "NPTH pad of KEY37",
+                    "pos": {
+                        "x": 139.64,
+                        "y": 133.912
+                    },
+                    "uuid": "dc09482f-d8b1-4149-a4f0-06d4c34bbddc"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY21",
+                    "pos": {
+                        "x": 122.14,
+                        "y": 133.912
+                    },
+                    "uuid": "a78bb111-e7af-4a9e-8b5b-4b70554dc54c"
+                },
+                {
+                    "description": "NPTH pad of KEY31",
+                    "pos": {
+                        "x": 120.64,
+                        "y": 133.912
+                    },
+                    "uuid": "e8130119-a88f-4263-92f4-bc68c3ea00c0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY66",
+                    "pos": {
+                        "x": 169.64,
+                        "y": 114.912
+                    },
+                    "uuid": "baafc0bc-1862-4490-8c57-014fa09d5a95"
+                },
+                {
+                    "description": "NPTH pad of KEY42",
+                    "pos": {
+                        "x": 168.14,
+                        "y": 114.912
+                    },
+                    "uuid": "ff93d99c-2957-4f01-9953-1a237e25707c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY64",
+                    "pos": {
+                        "x": 131.64,
+                        "y": 114.912
+                    },
+                    "uuid": "d0ec139f-e082-4e20-9c26-2b6181ab3c7e"
+                },
+                {
+                    "description": "NPTH pad of KEY30",
+                    "pos": {
+                        "x": 130.14,
+                        "y": 114.912
+                    },
+                    "uuid": "d8275487-03dc-42b7-97a8-7dbf9e1a0dc5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY25",
+                    "pos": {
+                        "x": 122.14,
+                        "y": 114.912
+                    },
+                    "uuid": "9d52bd80-3330-4e35-a525-e2e04bf69503"
+                },
+                {
+                    "description": "NPTH pad of KEY64",
+                    "pos": {
+                        "x": 120.64,
+                        "y": 114.912
+                    },
+                    "uuid": "c140ba22-03e9-42bc-900b-e91b6363c334"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY37",
+                    "pos": {
+                        "x": 150.64,
+                        "y": 133.912
+                    },
+                    "uuid": "3db78f07-a3e1-4347-ba29-39a614029854"
+                },
+                {
+                    "description": "NPTH pad of KEY32",
+                    "pos": {
+                        "x": 149.14,
+                        "y": 133.912
+                    },
+                    "uuid": "69461042-3626-4252-ad2e-4a2769b59b05"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY32",
+                    "pos": {
+                        "x": 160.14,
+                        "y": 133.912
+                    },
+                    "uuid": "05b30501-3b04-4d12-aa07-28ce88487ad1"
+                },
+                {
+                    "description": "NPTH pad of KEY43",
+                    "pos": {
+                        "x": 158.64,
+                        "y": 133.912
+                    },
+                    "uuid": "7b4f6334-645d-4277-a985-1c5b5c01551a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY43",
+                    "pos": {
+                        "x": 169.64,
+                        "y": 133.912
+                    },
+                    "uuid": "0fe1c551-8a27-4a5a-afdc-523a641a0478"
+                },
+                {
+                    "description": "NPTH pad of KEY38",
+                    "pos": {
+                        "x": 168.14,
+                        "y": 133.912
+                    },
+                    "uuid": "ae136e33-5e9e-4759-8ba4-9d4f1aacc515"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY36",
+                    "pos": {
+                        "x": 160.14,
+                        "y": 114.912
+                    },
+                    "uuid": "499aac31-1950-4946-9a6c-f26ce49965b2"
+                },
+                {
+                    "description": "NPTH pad of KEY66",
+                    "pos": {
+                        "x": 158.64,
+                        "y": 114.912
+                    },
+                    "uuid": "94f2fcba-7ac1-4dff-9336-9c0c59537903"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY65",
+                    "pos": {
+                        "x": 139.64,
+                        "y": 114.912
+                    },
+                    "uuid": "28791ff3-4d29-4e49-a9da-42c9b2b078e0"
+                },
+                {
+                    "description": "NPTH pad of KEY30",
+                    "pos": {
+                        "x": 141.14,
+                        "y": 114.912
+                    },
+                    "uuid": "cd52575a-f553-4ca9-9369-8837471f24b2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of KEY65",
+                    "pos": {
+                        "x": 150.64,
+                        "y": 114.912
+                    },
+                    "uuid": "bc5f2342-72e2-46a2-b410-0cb35c3ece99"
+                },
+                {
+                    "description": "NPTH pad of KEY36",
+                    "pos": {
+                        "x": 149.14,
+                        "y": 114.912
+                    },
+                    "uuid": "c77f74ce-96ee-4c2f-a527-df13caeaabed"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H12",
+                    "pos": {
+                        "x": 202.14,
+                        "y": 105.412
+                    },
+                    "uuid": "412b01a0-894f-4fb5-bec0-50f7cb87c1aa"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 50.14,
+                        "y": 124.412
+                    },
+                    "uuid": "4680fbb7-db4c-4481-b4c4-1bd14d5f420a"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 69.14,
+                        "y": 50.512
+                    },
+                    "uuid": "4d60115d-c7cd-4535-a539-d3473a086674"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 240.14,
+                        "y": 67.412
+                    },
+                    "uuid": "908681f1-d2e4-4574-9edb-bce8fb3b43a5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 145.14,
+                        "y": 86.412
+                    },
+                    "uuid": "9a816847-9cbe-4886-9652-13314ed1b212"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H10",
+                    "pos": {
+                        "x": 88.14,
+                        "y": 105.412
+                    },
+                    "uuid": "c9450557-13bf-4338-8128-b9fd1de0dcb6"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 240.14,
+                        "y": 124.412
+                    },
+                    "uuid": "db4c1a00-6ea8-4a38-a194-077ab0c33a71"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 50.14,
+                        "y": 67.412
+                    },
+                    "uuid": "f26952fa-b79f-45c1-95fb-a48bebff91f4"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 125.89,
+                        "y": 51.912
+                    },
+                    "uuid": "fa2c708f-f70b-48ec-98b8-4c1d835bf7e2"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 125.89,
+                        "y": 51.912
+                    },
+                    "uuid": "fa2c708f-f70b-48ec-98b8-4c1d835bf7e2"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 125.89,
+                        "y": 51.912
+                    },
+                    "uuid": "fa2c708f-f70b-48ec-98b8-4c1d835bf7e2"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 125.89,
+                        "y": 51.912
+                    },
+                    "uuid": "fa2c708f-f70b-48ec-98b8-4c1d835bf7e2"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 125.89,
+                        "y": 51.912
+                    },
+                    "uuid": "fa2c708f-f70b-48ec-98b8-4c1d835bf7e2"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [~{RESET}] on B.Cu, length 2.0733 mm",
+                    "pos": {
+                        "x": 71.74,
+                        "y": 78.988686
+                    },
+                    "uuid": "2af58691-87ca-4ed1-a37a-952b9d2fdc40"
+                },
+                {
+                    "description": "Pad 35 [unconnected-(U4-P0.24-Pad35)] of U4 on B.Cu",
+                    "pos": {
+                        "x": 72.34,
+                        "y": 80.293
+                    },
+                    "uuid": "a44fd094-ed83-4975-b74f-00cf6b9a838e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.2500 mm; actual 0.2147 mm)",
+            "items": [
+                {
+                    "description": "Pad 27 [+5V] of U4 on B.Cu",
+                    "pos": {
+                        "x": 67.26,
+                        "y": 80.293
+                    },
+                    "uuid": "ba1364a7-0d72-47b9-a37c-432960309abc"
+                },
+                {
+                    "description": "Track [~{RESET}] on B.Cu, length 1.6048 mm",
+                    "pos": {
+                        "x": 67.12473,
+                        "y": 81.42773
+                    },
+                    "uuid": "e3e2ebca-434c-4c66-b2e0-1508916aafc7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Power' clearance 0.2500 mm; actual 0.2080 mm)",
+            "items": [
+                {
+                    "description": "Pad 19 [VDD] of U4 on B.Cu",
+                    "pos": {
+                        "x": 63.771,
+                        "y": 85.802
+                    },
+                    "uuid": "5bb83b75-0f5c-48d5-af7c-3dce81b47071"
+                },
+                {
+                    "description": "Track [/MCU/Battery_sense] on B.Cu, length 3.5400 mm",
+                    "pos": {
+                        "x": 65.482,
+                        "y": 86.435
+                    },
+                    "uuid": "9ef9b0ea-3a56-480b-8825-f4962db0f666"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

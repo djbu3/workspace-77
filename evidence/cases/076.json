@@ -1,0 +1,80 @@
+{
+ "fallback": {},
+ "id": "mlab-modules__GPS02__GPS02B",
+ "index": 188,
+ "marker": {
+  "description": "Silkscreen clipped by solder mask",
+  "items": [
+   {
+    "description": "Segment of C3 on B.Silkscreen",
+    "pos": {
+     "x": 29.718,
+     "y": -11.1125
+    },
+    "uuid": "c3ad0f45-4de0-4d26-b0a6-e0697b4a4a75"
+   }
+  ],
+  "severity": "error",
+  "type": "silk_over_copper"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00005ec3c397": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "SMD-0805",
+   "locked": false,
+   "pads": [
+    "4cb0f148-333a-4d57-8cc2-a4fa0240c9bc",
+    "61501476-f5d5-4628-b94b-3bfc701fb64d"
+   ],
+   "pos": [
+    28.956,
+    -12.6365
+   ],
+   "ref": "C3",
+   "value": "1uF"
+  },
+  "c3ad0f45-4de0-4d26-b0a6-e0697b4a4a75": {
+   "box": [
+    29.643,
+    -12.2035,
+    29.793,
+    -11.0375
+   ],
+   "kind": "graphic",
+   "layer": "B.Silkscreen",
+   "parent": "00000000-0000-0000-0000-00005ec3c397"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.39999999999999997,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/mlab-modules/GPS02/blob/c722e733dae1ba0ff0504ca5000ce0c85c051ef0/hw/sch_pcb/GPS02B.kicad_pcb"
+}

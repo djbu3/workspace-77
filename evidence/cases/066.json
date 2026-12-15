@@ -1,0 +1,293 @@
+{
+ "fallback": {},
+ "id": "buildwithtrace__trace__One-Air-Max",
+ "index": 211,
+ "marker": {
+  "description": "Padstack is not valid (custom pad shape must resolve to a single polygon)",
+  "items": [
+   {
+    "description": "Pad 4 [PGND] of U6 on B.Cu",
+    "pos": {
+     "x": 186.26,
+     "y": 81.12
+    },
+    "uuid": "34766fe2-e9e6-4e99-a5e8-b4cee2bf8516"
+   }
+  ],
+  "severity": "error",
+  "type": "padstack_invalid"
+ },
+ "objects": {
+  "22894a8e-cbb9-440c-93d0-ea8cba44647d": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "VQFNHR-9_L2.2-W2.0_TPS62993QRYTRQ1",
+   "locked": false,
+   "pads": [
+    "0fea06ed-9d9e-4c8c-8162-917b67aa2f00",
+    "cd2eb0e1-ca60-4166-beba-140aa5fb614c",
+    "132c674a-52d0-4efc-a700-10471e0a1117",
+    "34766fe2-e9e6-4e99-a5e8-b4cee2bf8516",
+    "8713420e-d7ac-4aae-841d-4acf841b08cc",
+    "7b8cda16-c2a5-4ba9-b786-0e7390813104",
+    "7a7e6970-293f-4b36-9004-22bb4843ca5a",
+    "fc21614c-63a1-4e14-99f8-7cbfd8a155c2",
+    "45f08385-c50e-4bed-85bd-76f56a62b284"
+   ],
+   "pos": [
+    187.05,
+    80.17
+   ],
+   "ref": "U6",
+   "value": "TPS62903QRYTRQ1_C20345985"
+  },
+  "34766fe2-e9e6-4e99-a5e8-b4cee2bf8516": {
+   "box": [
+    185.8,
+    80.75,
+    186.73,
+    81.5
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "4",
+   "net": "PGND",
+   "parent": "22894a8e-cbb9-440c-93d0-ea8cba44647d",
+   "polygon": [
+    [
+     [
+      [
+       186.681913,
+       80.740381
+      ],
+      [
+       186.720804,
+       80.75649
+      ],
+      [
+       186.72351,
+       80.759196
+      ],
+      [
+       186.739619,
+       80.798087
+      ],
+      [
+       186.74,
+       80.8
+      ],
+      [
+       186.74,
+       81.45
+      ],
+      [
+       186.739619,
+       81.451913
+      ],
+      [
+       186.72351,
+       81.490804
+      ],
+      [
+       186.720804,
+       81.49351
+      ],
+      [
+       186.681913,
+       81.509619
+      ],
+      [
+       186.68,
+       81.51
+      ],
+      [
+       186.43,
+       81.51
+      ],
+      [
+       186.428087,
+       81.509619
+      ],
+      [
+       186.389196,
+       81.49351
+      ],
+      [
+       186.38649,
+       81.490804
+      ],
+      [
+       186.370381,
+       81.451913
+      ],
+      [
+       186.37,
+       81.45
+      ],
+      [
+       186.37,
+       81.11
+      ],
+      [
+       186.262071,
+       81.11
+      ],
+      [
+       186.265607,
+       81.111464
+      ],
+      [
+       186.268536,
+       81.114393
+      ],
+      [
+       186.27,
+       81.117929
+      ],
+      [
+       186.27,
+       81.122071
+      ],
+      [
+       186.268536,
+       81.125607
+      ],
+      [
+       186.265607,
+       81.128536
+      ],
+      [
+       186.262071,
+       81.13
+      ],
+      [
+       186.257929,
+       81.13
+      ],
+      [
+       186.254393,
+       81.128536
+      ],
+      [
+       186.251464,
+       81.125607
+      ],
+      [
+       186.25,
+       81.122071
+      ],
+      [
+       186.25,
+       81.117929
+      ],
+      [
+       186.251464,
+       81.114393
+      ],
+      [
+       186.254393,
+       81.111464
+      ],
+      [
+       186.257929,
+       81.11
+      ],
+      [
+       185.85,
+       81.11
+      ],
+      [
+       185.848087,
+       81.109619
+      ],
+      [
+       185.809196,
+       81.09351
+      ],
+      [
+       185.80649,
+       81.090804
+      ],
+      [
+       185.790381,
+       81.051913
+      ],
+      [
+       185.79,
+       81.05
+      ],
+      [
+       185.79,
+       80.8
+      ],
+      [
+       185.790381,
+       80.798087
+      ],
+      [
+       185.80649,
+       80.759196
+      ],
+      [
+       185.809196,
+       80.75649
+      ],
+      [
+       185.848087,
+       80.740381
+      ],
+      [
+       185.85,
+       80.74
+      ],
+      [
+       186.68,
+       80.74
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    186.26,
+    81.12
+   ],
+   "ref": "U6",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.127,
+  "min_hole_to_hole": 0.0,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.1,
+  "min_text_thickness": 0.01,
+  "min_through_hole_diameter": 0.508,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.0,
+  "min_via_diameter": 0.3,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/buildwithtrace/trace/blob/e48d9a7f52d65e900a801369903e3484ecf3e114/demos/openair-max/One-Air-Max.kicad_pcb"
+}

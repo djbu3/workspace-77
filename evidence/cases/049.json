@@ -1,0 +1,202 @@
+{
+ "fallback": {},
+ "id": "maxlab-io__tokay-lite-pcb__ai-camera-rev2",
+ "index": 5,
+ "marker": {
+  "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2254 mm)",
+  "items": [
+   {
+    "description": "Pad 16 [/CAM.HREF] of J6 on F.Cu",
+    "pos": {
+     "x": 128.25,
+     "y": 88.6
+    },
+    "uuid": "76783c15-0c7a-4ece-a052-a867e9b85e0b"
+   },
+   {
+    "description": "Via [+1V2] on F.Cu - B.Cu",
+    "pos": {
+     "x": 128.68,
+     "y": 89.5
+    },
+    "uuid": "4a44bc9f-5dc9-4d3e-b97d-29ee5f38ab7f"
+   }
+  ],
+  "severity": "error",
+  "type": "hole_clearance"
+ },
+ "objects": {
+  "4a44bc9f-5dc9-4d3e-b97d-29ee5f38ab7f": {
+   "drill": 0.3,
+   "end": [
+    128.68,
+    89.5
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "+1V2",
+   "start": [
+    128.68,
+    89.5
+   ],
+   "width": 0.6
+  },
+  "63b1848e-7a47-40b4-93c1-d26581a4ed6f": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        139.295,
+        82.855
+       ],
+       [
+        139.295,
+        88.245
+       ],
+       [
+        136.395,
+        88.245
+       ],
+       [
+        136.395,
+        89.745
+       ],
+       [
+        123.605,
+        89.745
+       ],
+       [
+        123.605,
+        88.245
+       ],
+       [
+        120.705,
+        88.245
+       ],
+       [
+        120.705,
+        82.855
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Jushuo_AFC01-S24FCC-00_1x24-1MP_P0.50_Horizontal",
+   "locked": false,
+   "pads": [
+    "aa779bc1-3b42-4658-9748-3ac67c4d78db",
+    "4cd8b0b9-1cb6-408c-80c6-cafd2b75df6e",
+    "d4920ae2-0f98-4757-a735-10d3a7fc4b0a",
+    "69a20f23-fce7-4ca2-9023-70f14496fa6b",
+    "e2a2a916-023b-400b-9383-2ca23866ab68",
+    "88002780-dcc9-4686-b83a-9beec4c4dace",
+    "60f735a3-3d30-4d2d-98f6-0ea259c96de7",
+    "ca41a46b-1bec-4573-ba0e-de3499165934",
+    "c37fcdef-6a1f-4815-ab19-0f3cceaf8095",
+    "c8ec28e4-5f99-4a8d-a8bf-44679266605f",
+    "04048359-bd5f-46c3-b682-67a4318f0b6a",
+    "4f60ef59-72b8-4c7a-a8a0-61a1a93173d4",
+    "a6182e1d-4fbf-4672-98dd-5d4f8157dfef",
+    "3ead5a69-0cf8-4b97-9c9d-30c3f2bd6e9c",
+    "d330acbf-0341-4b10-98a7-62056d555dd2",
+    "76783c15-0c7a-4ece-a052-a867e9b85e0b",
+    "d1339f83-1814-4992-9e46-2169ad5fb514",
+    "b8879909-3b5f-4cf3-9957-e9f6165df9fd",
+    "97885151-9726-4480-9956-52769f8c982a",
+    "3808e662-99bd-4f82-bcd8-93eae8f648db",
+    "14f23652-4790-450c-aa9f-ee179b954d97",
+    "753477e7-3532-4571-bafe-7ee71155b1a9",
+    "8053bf52-e664-499b-98b3-19e217978f8e",
+    "220c10ce-3783-4509-b60c-8063c754e4e5",
+    "7e61da47-fcdd-49bb-9055-0913b6db4792",
+    "c90acf1d-b7de-46bf-8275-436192f933d0"
+   ],
+   "pos": [
+    130.0,
+    87.0
+   ],
+   "ref": "J6",
+   "value": "Conn_01x24_FFC_0.5mm_AFC01-S24FCC-00"
+  },
+  "76783c15-0c7a-4ece-a052-a867e9b85e0b": {
+   "box": [
+    128.1,
+    87.95,
+    128.4,
+    89.25
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "16",
+   "net": "/CAM.HREF",
+   "parent": "63b1848e-7a47-40b4-93c1-d26581a4ed6f",
+   "polygon": [
+    [
+     [
+      [
+       128.4,
+       89.25
+      ],
+      [
+       128.1,
+       89.25
+      ],
+      [
+       128.1,
+       87.95
+      ],
+      [
+       128.4,
+       87.95
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    128.25,
+    88.6
+   ],
+   "ref": "J6",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 1,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/maxlab-io/tokay-lite-pcb/blob/fd04d94a332d745ad4c09e4e2da0fbb61fde3218/ai-camera-rev2/ai-camera-rev2.kicad_pcb"
+}

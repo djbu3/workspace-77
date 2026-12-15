@@ -1,0 +1,198 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:58+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 147.0,
+                        "y": 50.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95e2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.5,
+                        "y": 51.0
+                    },
+                    "uuid": "2af1d271-3c6a-476d-8eba-6b2aab466da3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4160 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 97.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95f5"
+                },
+                {
+                    "description": "Track [/PIN30] on F.Cu, length 2.0025 mm",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 91.364
+                    },
+                    "uuid": "6534eede-e911-43e5-9d13-cc1e11081c34"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2160 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 97.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95f5"
+                },
+                {
+                    "description": "Via [/PIN30] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 91.364
+                    },
+                    "uuid": "016ee59b-ba34-4a41-8404-68a597d6df9c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4160 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 97.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95f5"
+                },
+                {
+                    "description": "Track [/PIN30] on B.Cu, length 2.0025 mm",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 91.364
+                    },
+                    "uuid": "98af4c1a-d33f-40e4-9f1f-a25093c7f6cd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4160 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 97.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95f5"
+                },
+                {
+                    "description": "Track [/PIN28] on F.Cu, length 0.2058 mm",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 90.385503
+                    },
+                    "uuid": "bac6f189-4be1-4a89-92c3-210170bb3437"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3441 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 90.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bcf155"
+                },
+                {
+                    "description": "Via [/PIN28] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 90.385503
+                    },
+                    "uuid": "3d2b8abc-5d4b-42d1-8c72-6f2437032752"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4160 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 97.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bc95f5"
+                },
+                {
+                    "description": "Track [/PIN28] on B.Cu, length 0.2058 mm",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 90.385503
+                    },
+                    "uuid": "7aa47914-387d-423f-90cf-15b9948a7422"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3616 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 90.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060bcf155"
+                },
+                {
+                    "description": "Via [/PIN26] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.016,
+                        "y": 89.586
+                    },
+                    "uuid": "7da78911-dd6f-4bbd-9a74-8a3476ec1fb5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

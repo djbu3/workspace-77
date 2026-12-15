@@ -1,0 +1,144 @@
+{
+ "fallback": {},
+ "id": "jasonsbeer__Amiga-2000-EATX__TICK",
+ "index": 3,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint CN1",
+    "pos": {
+     "x": 119.405,
+     "y": 87.655
+    },
+    "uuid": "00000000-0000-0000-0000-000061b418de"
+   },
+   {
+    "description": "Footprint Y2",
+    "pos": {
+     "x": 129.54,
+     "y": 101.6
+    },
+    "uuid": "90f81af1-b6de-44aa-a46b-6504a157ce6c"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-000061b418de": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        121.15,
+        85.86
+       ],
+       [
+        121.15,
+        102.1
+       ],
+       [
+        117.61,
+        102.1
+       ],
+       [
+        117.61,
+        85.86
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "PinSocket_1x06_P2.54mm_Vertical",
+   "locked": false,
+   "pads": [
+    "b7867831-ef82-4f33-a926-59e5c1c09b91",
+    "e54e5e19-1deb-49a9-8629-617db8e434c0",
+    "609b9e1b-4e3b-42b7-ac76-a62ec4d0e7c7",
+    "7afa54c4-2181-41d3-81f7-39efc497ecae",
+    "70fb572d-d5ec-41e7-9482-63d4578b4f47",
+    "eae0ab9f-65b2-44d3-aba7-873c3227fba7"
+   ],
+   "pos": [
+    119.405,
+    87.655
+   ],
+   "ref": "CN1",
+   "value": "To_Amiga"
+  },
+  "90f81af1-b6de-44aa-a46b-6504a157ce6c": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        133.035,
+        98.805
+       ],
+       [
+        133.035,
+        104.395
+       ],
+       [
+        121.145,
+        104.395
+       ],
+       [
+        121.145,
+        98.805
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Crystal_HC49-U_Vertical",
+   "locked": false,
+   "pads": [
+    "1b023dd4-5185-4576-b544-68a05b9c360b",
+    "a64aeb89-c24a-493b-9aab-87a6be930bde"
+   ],
+   "pos": [
+    129.54,
+    101.6
+   ],
+   "ref": "Y2",
+   "value": "3.2768 MHz"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.01,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/jasonsbeer/Amiga-2000-EATX/blob/dfde4574396919e9cc51f5079ef054e4de3b9a07/TICK/TICK-Dual-0805/TICK.kicad_pcb"
+}

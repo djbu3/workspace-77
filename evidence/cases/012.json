@@ -1,0 +1,276 @@
+{
+ "fallback": {},
+ "id": "Spaceflight-Rocketry-Giessen-e-V__Telemetry__TelemetryGroundstationMB",
+ "index": 31,
+ "marker": {
+  "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+  "items": [
+   {
+    "description": "Pad 8 [Net-(U2-VBUS)] of U2 on F.Cu",
+    "pos": {
+     "x": 199.500063,
+     "y": 130.015689
+    },
+    "uuid": "e868c2b0-ba11-4327-8296-1c8210553941"
+   },
+   {
+    "description": "Pad 21 [GND] of U2 on F.Cu",
+    "pos": {
+     "x": 199.25,
+     "y": 131.412689
+    },
+    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+   }
+  ],
+  "severity": "error",
+  "type": "clearance"
+ },
+ "objects": {
+  "465c26ae-12e1-4177-aab1-ac7a8bd4a623": {
+   "box": [
+    198.3991,
+    130.561789,
+    200.1009,
+    132.263589
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "21",
+   "net": "GND",
+   "parent": "a92edcdb-e31b-42ff-a7ba-a299aaa832a5",
+   "polygon": [
+    [
+     [
+      [
+       200.1009,
+       132.263589
+      ],
+      [
+       198.3991,
+       132.263589
+      ],
+      [
+       198.3991,
+       130.561789
+      ],
+      [
+       200.1009,
+       130.561789
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    199.25,
+    131.412689
+   ],
+   "ref": "U2",
+   "smd": true
+  },
+  "a92edcdb-e31b-42ff-a7ba-a299aaa832a5": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        200.503189,
+        129.360289
+       ],
+       [
+        200.503189,
+        129.665089
+       ],
+       [
+        200.9976,
+        129.665089
+       ],
+       [
+        200.9976,
+        130.1595
+       ],
+       [
+        201.3024,
+        130.1595
+       ],
+       [
+        201.3024,
+        132.665878
+       ],
+       [
+        200.9976,
+        132.665878
+       ],
+       [
+        200.9976,
+        133.160289
+       ],
+       [
+        200.503189,
+        133.160289
+       ],
+       [
+        200.503189,
+        133.465089
+       ],
+       [
+        197.996811,
+        133.465089
+       ],
+       [
+        197.996811,
+        133.160289
+       ],
+       [
+        197.5024,
+        133.160289
+       ],
+       [
+        197.5024,
+        132.665878
+       ],
+       [
+        197.1976,
+        132.665878
+       ],
+       [
+        197.1976,
+        130.1595
+       ],
+       [
+        197.5024,
+        130.1595
+       ],
+       [
+        197.5024,
+        129.665089
+       ],
+       [
+        197.996811,
+        129.665089
+       ],
+       [
+        197.996811,
+        129.360289
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "QFN20_CP2102N_SIL",
+   "locked": false,
+   "pads": [
+    "d1ad9663-c9d8-40e7-8b3e-8192b95eac27",
+    "c6e5e893-c35d-4ba1-92f6-764cf0c0aecc",
+    "9d7379b0-1822-48f3-9a36-eb2f3fa5c691",
+    "d45120f3-03c9-4f67-afd6-ca91b96d21b6",
+    "301c55cd-e70d-4360-8f1b-0e5ab5da2102",
+    "b978da8a-b7e2-4b42-9933-ed464eff8c0a",
+    "b016dd31-e3b6-4bb7-b1f9-8e7d7ebd1caf",
+    "e868c2b0-ba11-4327-8296-1c8210553941",
+    "1c13606f-1648-4bea-8f64-fb65fc0eeebd",
+    "8107e0e1-f6b4-43ee-9c31-72f8efe982d6",
+    "17ed6c9b-ea57-44ab-9941-e19e47f87cf5",
+    "9a3ea081-695e-4c29-a602-9f8fa82810db",
+    "b4b0c0dd-de96-4721-95e7-ba0fbeea2d72",
+    "66f0ea4b-389b-4d27-a726-4253181463de",
+    "3b6dc7b1-8996-4473-9699-84adb4dee0c7",
+    "38bf8e70-edf4-4e3e-9db6-6b511304b535",
+    "02c86c1a-fac8-475b-b9c7-ea2d052479a4",
+    "35fdabfe-ac32-4e6a-b5ec-4c3cbcee18a6",
+    "3b2baabe-705c-46f9-93ab-e6eb31ab1994",
+    "18194dab-bf81-447b-aa31-95e2bdde1f79",
+    "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+   ],
+   "pos": [
+    199.25,
+    131.412689
+   ],
+   "ref": "U2",
+   "value": "CP2102N"
+  },
+  "e868c2b0-ba11-4327-8296-1c8210553941": {
+   "box": [
+    199.373063,
+    129.609289,
+    199.627063,
+    130.422089
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "8",
+   "net": "Net-(U2-VBUS)",
+   "parent": "a92edcdb-e31b-42ff-a7ba-a299aaa832a5",
+   "polygon": [
+    [
+     [
+      [
+       199.627063,
+       130.422089
+      ],
+      [
+       199.373063,
+       130.422089
+      ],
+      [
+       199.373063,
+       129.609289
+      ],
+      [
+       199.627063,
+       129.609289
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    199.500063,
+    130.015689
+   ],
+   "ref": "U2",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Spaceflight-Rocketry-Giessen-e-V/Telemetry/blob/ee4886d161d5449adb68fcab5ca6824ca0b450bf/groundstation/pcb/Motherboard/TelemetryGroundstationMB.kicad_pcb"
+}

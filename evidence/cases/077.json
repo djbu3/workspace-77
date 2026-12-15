@@ -1,0 +1,83 @@
+{
+ "fallback": {},
+ "id": "mlab-modules__ISM01__ISM01",
+ "index": 45,
+ "marker": {
+  "description": "Silkscreen clipped by solder mask",
+  "items": [
+   {
+    "description": "Segment of J2 on F.Silkscreen",
+    "pos": {
+     "x": 176.432047,
+     "y": 103.257689
+    },
+    "uuid": "07fcc9f4-7d53-4787-9f77-155b96cfeaab"
+   }
+  ],
+  "severity": "error",
+  "type": "silk_over_copper"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00005c1e6b30": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SMA6251A13G50",
+   "locked": false,
+   "pads": [
+    "6ebaffc9-54df-4f71-bdfb-837e6b20dc92",
+    "3d275237-44b5-415d-a0c9-f2b200403e8e",
+    "6c4de7fa-bbb1-425a-9580-16ef63a3ed36",
+    "d924a26f-3946-4d76-9f53-b9e38a438e48",
+    "5668bdeb-a7f6-4e46-a44a-35c63243e723"
+   ],
+   "pos": [
+    178.462047,
+    106.757689
+   ],
+   "ref": "J2",
+   "value": "SMA"
+  },
+  "07fcc9f4-7d53-4787-9f77-155b96cfeaab": {
+   "box": [
+    176.357047,
+    103.182689,
+    176.507047,
+    104.802689
+   ],
+   "kind": "graphic",
+   "layer": "F.Silkscreen",
+   "parent": "00000000-0000-0000-0000-00005c1e6b30"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.01,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.4,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/mlab-modules/ISM01/blob/422199e3359900cc62c1d4ae34621d46d3e8885d/hw/sch_pcb/ISM01.kicad_pcb"
+}

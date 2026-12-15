@@ -1,0 +1,2981 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:32:30+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(J102-Pad1)] of J102 on F.Cu",
+                    "pos": {
+                        "x": 274.481,
+                        "y": 234.228
+                    },
+                    "uuid": "e6f6d25a-0c2d-4f04-89c8-9a19002bee7a"
+                },
+                {
+                    "description": "Pad 2 [GND] of J102 on F.Cu",
+                    "pos": {
+                        "x": 273.181,
+                        "y": 234.228
+                    },
+                    "uuid": "4657799d-d286-4c93-822a-f1d8e5a5aad9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [RAWLEFT] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 84.9584
+                    },
+                    "uuid": "c3156b75-c53a-43c8-bd34-86318c82fa26"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(C242-Pad1)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 86.2284
+                    },
+                    "uuid": "4615a94f-1e66-49d5-ab2b-664c015fc786"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [RAWLEFT] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 84.9584
+                    },
+                    "uuid": "c3156b75-c53a-43c8-bd34-86318c82fa26"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(C242-Pad1)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 86.2284
+                    },
+                    "uuid": "4615a94f-1e66-49d5-ab2b-664c015fc786"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C242-Pad1)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 86.2284
+                    },
+                    "uuid": "4615a94f-1e66-49d5-ab2b-664c015fc786"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q200-Pad3)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 87.4984
+                    },
+                    "uuid": "8a5fafa6-46af-4761-8bef-471ce5fe2b03"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C242-Pad1)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 86.2284
+                    },
+                    "uuid": "4615a94f-1e66-49d5-ab2b-664c015fc786"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q200-Pad3)] of Q200",
+                    "pos": {
+                        "x": 309.893,
+                        "y": 87.4984
+                    },
+                    "uuid": "8a5fafa6-46af-4761-8bef-471ce5fe2b03"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [RAWRIGHT] of Q201",
+                    "pos": {
+                        "x": 266.043,
+                        "y": 91.8284
+                    },
+                    "uuid": "c6486112-65fd-4918-a71c-5fc59ab9d392"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(C232-Pad1)] of Q201",
+                    "pos": {
+                        "x": 264.773,
+                        "y": 91.8284
+                    },
+                    "uuid": "4e0a17b0-d63a-48c1-9898-acc4679b88f1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [RAWRIGHT] of Q201",
+                    "pos": {
+                        "x": 266.043,
+                        "y": 91.8284
+                    },
+                    "uuid": "c6486112-65fd-4918-a71c-5fc59ab9d392"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(C232-Pad1)] of Q201",
+                    "pos": {
+                        "x": 264.773,
+                        "y": 91.8284
+                    },
+                    "uuid": "4e0a17b0-d63a-48c1-9898-acc4679b88f1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C232-Pad1)] of Q201",
+                    "pos": {
+                        "x": 264.773,
+                        "y": 91.8284
+                    },
+                    "uuid": "4e0a17b0-d63a-48c1-9898-acc4679b88f1"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q201-Pad3)] of Q201",
+                    "pos": {
+                        "x": 263.503,
+                        "y": 91.8284
+                    },
+                    "uuid": "be4fb350-dfee-4d3e-afe9-122cd1d32679"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C232-Pad1)] of Q201",
+                    "pos": {
+                        "x": 264.773,
+                        "y": 91.8284
+                    },
+                    "uuid": "4e0a17b0-d63a-48c1-9898-acc4679b88f1"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q201-Pad3)] of Q201",
+                    "pos": {
+                        "x": 263.503,
+                        "y": 91.8284
+                    },
+                    "uuid": "be4fb350-dfee-4d3e-afe9-122cd1d32679"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+AV] of Q202",
+                    "pos": {
+                        "x": 271.173,
+                        "y": 72.1384
+                    },
+                    "uuid": "daa5148c-8e4e-42fc-a124-1e08f12aef04"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q202-Pad2)] of Q202",
+                    "pos": {
+                        "x": 272.443,
+                        "y": 72.1384
+                    },
+                    "uuid": "9689fd82-0fd4-4d76-880f-e32a465cdbe8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+AV] of Q202",
+                    "pos": {
+                        "x": 271.173,
+                        "y": 72.1384
+                    },
+                    "uuid": "daa5148c-8e4e-42fc-a124-1e08f12aef04"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q202-Pad2)] of Q202",
+                    "pos": {
+                        "x": 272.443,
+                        "y": 72.1384
+                    },
+                    "uuid": "9689fd82-0fd4-4d76-880f-e32a465cdbe8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q202-Pad2)] of Q202",
+                    "pos": {
+                        "x": 272.443,
+                        "y": 72.1384
+                    },
+                    "uuid": "9689fd82-0fd4-4d76-880f-e32a465cdbe8"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C204-Pad1)] of Q202",
+                    "pos": {
+                        "x": 273.713,
+                        "y": 72.1384
+                    },
+                    "uuid": "7bc1ce60-eb58-49c2-9388-affef03d5670"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q202-Pad2)] of Q202",
+                    "pos": {
+                        "x": 272.443,
+                        "y": 72.1384
+                    },
+                    "uuid": "9689fd82-0fd4-4d76-880f-e32a465cdbe8"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C204-Pad1)] of Q202",
+                    "pos": {
+                        "x": 273.713,
+                        "y": 72.1384
+                    },
+                    "uuid": "7bc1ce60-eb58-49c2-9388-affef03d5670"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 72.1484
+                    },
+                    "uuid": "67cdd2c6-ce53-4283-a374-e45a66818c68"
+                },
+                {
+                    "description": "PTH pad 2 [PSEL] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 73.4184
+                    },
+                    "uuid": "c85d3f14-9f4d-4ff1-bfc2-7472ed2fd436"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 72.1484
+                    },
+                    "uuid": "67cdd2c6-ce53-4283-a374-e45a66818c68"
+                },
+                {
+                    "description": "PTH pad 2 [PSEL] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 73.4184
+                    },
+                    "uuid": "c85d3f14-9f4d-4ff1-bfc2-7472ed2fd436"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [PSEL] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 73.4184
+                    },
+                    "uuid": "c85d3f14-9f4d-4ff1-bfc2-7472ed2fd436"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(D300-Pad1)] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 74.6884
+                    },
+                    "uuid": "7355ee72-addd-416a-bc9f-1aab7e810eb7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [PSEL] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 73.4184
+                    },
+                    "uuid": "c85d3f14-9f4d-4ff1-bfc2-7472ed2fd436"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(D300-Pad1)] of Q300",
+                    "pos": {
+                        "x": 300.293,
+                        "y": 74.6884
+                    },
+                    "uuid": "7355ee72-addd-416a-bc9f-1aab7e810eb7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 159.548
+                    },
+                    "uuid": "67b63979-e0ad-44a0-82c7-f8264cce87a0"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q301-Pad2)] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 160.818
+                    },
+                    "uuid": "e91f1b64-ee58-469b-ab75-754a6c1df723"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 159.548
+                    },
+                    "uuid": "67b63979-e0ad-44a0-82c7-f8264cce87a0"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q301-Pad2)] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 160.818
+                    },
+                    "uuid": "e91f1b64-ee58-469b-ab75-754a6c1df723"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q301-Pad2)] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 160.818
+                    },
+                    "uuid": "e91f1b64-ee58-469b-ab75-754a6c1df723"
+                },
+                {
+                    "description": "PTH pad 3 [/parallel/_MTROD] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 162.088
+                    },
+                    "uuid": "69d27101-1d0f-45cc-961e-98554aa5fd39"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q301-Pad2)] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 160.818
+                    },
+                    "uuid": "e91f1b64-ee58-469b-ab75-754a6c1df723"
+                },
+                {
+                    "description": "PTH pad 3 [/parallel/_MTROD] of Q301",
+                    "pos": {
+                        "x": 265.323,
+                        "y": 162.088
+                    },
+                    "uuid": "69d27101-1d0f-45cc-961e-98554aa5fd39"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+5V] of U1",
+                    "pos": {
+                        "x": 202.553,
+                        "y": 98.8684
+                    },
+                    "uuid": "44b696d0-be99-4b81-8f0b-73dd3ac715db"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 203.823,
+                        "y": 98.8684
+                    },
+                    "uuid": "d980fbbe-cd11-4f4e-9f95-eed44238509d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+5V] of U1",
+                    "pos": {
+                        "x": 202.553,
+                        "y": 98.8684
+                    },
+                    "uuid": "44b696d0-be99-4b81-8f0b-73dd3ac715db"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 203.823,
+                        "y": 98.8684
+                    },
+                    "uuid": "d980fbbe-cd11-4f4e-9f95-eed44238509d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 203.823,
+                        "y": 98.8684
+                    },
+                    "uuid": "d980fbbe-cd11-4f4e-9f95-eed44238509d"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C814-Pad1)] of U1",
+                    "pos": {
+                        "x": 205.093,
+                        "y": 98.8684
+                    },
+                    "uuid": "193bbfcd-5d26-45cc-9d2b-42259bbd0122"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 203.823,
+                        "y": 98.8684
+                    },
+                    "uuid": "d980fbbe-cd11-4f4e-9f95-eed44238509d"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C814-Pad1)] of U1",
+                    "pos": {
+                        "x": 205.093,
+                        "y": 98.8684
+                    },
+                    "uuid": "193bbfcd-5d26-45cc-9d2b-42259bbd0122"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+5V] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 362.128
+                    },
+                    "uuid": "f77f5b8b-8339-4408-b778-55fa0fb23f9f"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q302-Pad2)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 360.858
+                    },
+                    "uuid": "f560afa0-8bef-43c4-845b-c064ca9fe921"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+5V] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 362.128
+                    },
+                    "uuid": "f77f5b8b-8339-4408-b778-55fa0fb23f9f"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(Q302-Pad2)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 360.858
+                    },
+                    "uuid": "f560afa0-8bef-43c4-845b-c064ca9fe921"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q302-Pad2)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 360.858
+                    },
+                    "uuid": "f560afa0-8bef-43c4-845b-c064ca9fe921"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q302-Pad3)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 359.588
+                    },
+                    "uuid": "e9d831ac-47b1-487a-896b-387ca7cb0ff0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q302-Pad2)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 360.858
+                    },
+                    "uuid": "f560afa0-8bef-43c4-845b-c064ca9fe921"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(Q302-Pad3)] of Q302",
+                    "pos": {
+                        "x": 141.873,
+                        "y": 359.588
+                    },
+                    "uuid": "e9d831ac-47b1-487a-896b-387ca7cb0ff0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 9 [GND] of CN203",
+                    "pos": {
+                        "x": 439.568,
+                        "y": 75.8784
+                    },
+                    "uuid": "24eee0d3-5f90-4b38-864d-b53c120d4543"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 9 [GND] of CN203",
+                    "pos": {
+                        "x": 439.568,
+                        "y": 75.8784
+                    },
+                    "uuid": "24eee0d3-5f90-4b38-864d-b53c120d4543"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 32 [GND] of CN203",
+                    "pos": {
+                        "x": 444.648,
+                        "y": 103.8184
+                    },
+                    "uuid": "196a5bfc-7d82-435c-8aed-2f0d723f4f55"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN600",
+                    "pos": {
+                        "x": 219.643,
+                        "y": 225.168
+                    },
+                    "uuid": "f9ee7912-08f9-47ad-8236-ebd5389715ae"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN601",
+                    "pos": {
+                        "x": 83.7178,
+                        "y": 212.768
+                    },
+                    "uuid": "b5c52fbb-92cc-423c-a334-f62afd8b2940"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 85 [GND] of CN601",
+                    "pos": {
+                        "x": 83.7178,
+                        "y": 319.448
+                    },
+                    "uuid": "77b96b99-4cc5-453d-ad8a-700cfbf8b95e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of CN602",
+                    "pos": {
+                        "x": 109.298,
+                        "y": 212.768
+                    },
+                    "uuid": "173c6bfa-582e-471d-b36a-ed28a5196d81"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN603",
+                    "pos": {
+                        "x": 124.393,
+                        "y": 212.768
+                    },
+                    "uuid": "9859272c-aa48-4d58-8130-f9f67e9e2b13"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 73 [GND] of CN600",
+                    "pos": {
+                        "x": 219.643,
+                        "y": 316.608
+                    },
+                    "uuid": "36e841f8-4804-4095-be50-3278f60ac342"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of CN603",
+                    "pos": {
+                        "x": 124.393,
+                        "y": 228.008
+                    },
+                    "uuid": "a362b068-9fb8-416a-a0e9-ef0d5fe7054c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN602",
+                    "pos": {
+                        "x": 104.218,
+                        "y": 212.768
+                    },
+                    "uuid": "2ce4059b-21ea-4f65-a2a3-55f0d094cf02"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 61 [GND] of CN605",
+                    "pos": {
+                        "x": 165.168,
+                        "y": 288.968
+                    },
+                    "uuid": "c234d7f8-d652-4226-870a-c122c66898b0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 99 [GND] of CN605",
+                    "pos": {
+                        "x": 165.168,
+                        "y": 337.228
+                    },
+                    "uuid": "1dc23f2e-2e24-46ce-9767-89aed0fed2f1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of CN603",
+                    "pos": {
+                        "x": 129.473,
+                        "y": 215.308
+                    },
+                    "uuid": "1ec48de8-2139-4c42-a773-391acada8f4b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN700",
+                    "pos": {
+                        "x": 43.0978,
+                        "y": 70.768
+                    },
+                    "uuid": "2d979e33-fefd-4a05-a9e8-5569052ebc55"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN702",
+                    "pos": {
+                        "x": 83.7178,
+                        "y": 70.768
+                    },
+                    "uuid": "3e135429-633b-40fe-89cf-1c4f6233b22a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of D300",
+                    "pos": {
+                        "x": 283.893,
+                        "y": 74.6284
+                    },
+                    "uuid": "6624ffd3-7a40-49d4-8576-948cece412ee"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN604",
+                    "pos": {
+                        "x": 144.818,
+                        "y": 212.768
+                    },
+                    "uuid": "8d8f8aa3-9f5a-4a9d-8585-d92c913f29f4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of CN604",
+                    "pos": {
+                        "x": 149.898,
+                        "y": 212.768
+                    },
+                    "uuid": "92a56f20-23c7-452f-a693-641298865918"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of CN604",
+                    "pos": {
+                        "x": 144.818,
+                        "y": 215.308
+                    },
+                    "uuid": "f949f0a0-dca0-44d3-b3ec-b240495e1c69"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of CN605",
+                    "pos": {
+                        "x": 165.168,
+                        "y": 215.308
+                    },
+                    "uuid": "8b3fd2a9-c27d-42a4-8e1b-3127ca0e2dae"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN701",
+                    "pos": {
+                        "x": 63.4028,
+                        "y": 70.768
+                    },
+                    "uuid": "1ad347a7-f3a4-415e-ab4e-fbd5aa4e375d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 61 [GND] of CN702",
+                    "pos": {
+                        "x": 83.7178,
+                        "y": 146.968
+                    },
+                    "uuid": "b3318b08-4319-45b7-88a9-42a562711abf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 22 [GND] of HY200",
+                    "pos": {
+                        "x": 424.961,
+                        "y": 116.0334
+                    },
+                    "uuid": "e2ffc38d-928d-4546-a266-d0f6e622bac9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U103",
+                    "pos": {
+                        "x": 357.413,
+                        "y": 238.438
+                    },
+                    "uuid": "ac2ab9b1-b4b4-47b6-adfe-5abf37cb1b7a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of U108",
+                    "pos": {
+                        "x": 251.423,
+                        "y": 181.888
+                    },
+                    "uuid": "78a78ab0-f092-4e17-a70b-4adad0f1344e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of U108",
+                    "pos": {
+                        "x": 251.423,
+                        "y": 192.048
+                    },
+                    "uuid": "0b0572f5-4236-482a-a3fc-34cb070d6eb1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U200",
+                    "pos": {
+                        "x": 385.643,
+                        "y": 162.358
+                    },
+                    "uuid": "b8fb4a97-deb8-4aea-9708-4b759230931b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U205",
+                    "pos": {
+                        "x": 412.243,
+                        "y": 73.4384
+                    },
+                    "uuid": "0162cd91-fd01-4358-b5a9-0fe247a997d7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of U300",
+                    "pos": {
+                        "x": 359.693,
+                        "y": 70.8984
+                    },
+                    "uuid": "bb7bb698-2545-4070-8463-d6b51007038e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U502",
+                    "pos": {
+                        "x": 427.413,
+                        "y": 261.768
+                    },
+                    "uuid": "af895c91-d46d-4c7b-aed8-a682e0919796"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U506",
+                    "pos": {
+                        "x": 427.453,
+                        "y": 294.078
+                    },
+                    "uuid": "cbb00a4e-3fd4-46e2-bd81-6ed0a8fbc9a4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U541",
+                    "pos": {
+                        "x": 337.103,
+                        "y": 292.298
+                    },
+                    "uuid": "1f02d477-53fa-479c-8311-1200e4acab27"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 15 [GND] of U541",
+                    "pos": {
+                        "x": 344.723,
+                        "y": 282.138
+                    },
+                    "uuid": "f5640081-652b-46fc-9c51-8e0f902ea2f3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U541",
+                    "pos": {
+                        "x": 344.723,
+                        "y": 271.978
+                    },
+                    "uuid": "be8d4f41-4291-4563-accb-1a814349e7be"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U602",
+                    "pos": {
+                        "x": 183.173,
+                        "y": 297.078
+                    },
+                    "uuid": "992586ae-dd89-42ef-9f06-5de6aa267a5a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U604",
+                    "pos": {
+                        "x": 202.798,
+                        "y": 333.978
+                    },
+                    "uuid": "adf2c379-fcf9-474c-928c-7cca7ea8e54a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of X1",
+                    "pos": {
+                        "x": 268.463,
+                        "y": 224.078
+                    },
+                    "uuid": "086d1401-bb46-4f8c-9ebf-a1aed82a6082"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C205",
+                    "pos": {
+                        "x": 402.263,
+                        "y": 65.2384
+                    },
+                    "uuid": "8434e021-e335-416a-862f-a6a5ece186bf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C302",
+                    "pos": {
+                        "x": 247.033,
+                        "y": 204.138
+                    },
+                    "uuid": "17704121-a5be-4053-89c2-dbdeaf9acf86"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C603",
+                    "pos": {
+                        "x": 181.123,
+                        "y": 304.068
+                    },
+                    "uuid": "f6eb522d-001a-4ec7-8d31-7abda3168dd1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C604",
+                    "pos": {
+                        "x": 200.898,
+                        "y": 304.068
+                    },
+                    "uuid": "d0e3806f-130b-4b50-996b-32c13012c73a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C804",
+                    "pos": {
+                        "x": 165.948,
+                        "y": 153.018
+                    },
+                    "uuid": "0469e2f8-cfb5-4640-a6af-1f36a433bf98"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C217",
+                    "pos": {
+                        "x": 443.423,
+                        "y": 55.8684
+                    },
+                    "uuid": "65899f4c-67aa-462c-9c19-803172f4e208"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C410",
+                    "pos": {
+                        "x": 221.928,
+                        "y": 178.178
+                    },
+                    "uuid": "b1501690-9c2e-4858-ad60-ec9ac416dbdb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of RPF604",
+                    "pos": {
+                        "x": 197.823,
+                        "y": 334.068
+                    },
+                    "uuid": "dcbf6843-e1d5-4c1c-9e4a-e6ac3197a3bf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of U1",
+                    "pos": {
+                        "x": 203.823,
+                        "y": 98.8684
+                    },
+                    "uuid": "d980fbbe-cd11-4f4e-9f95-eed44238509d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C814",
+                    "pos": {
+                        "x": 191.413,
+                        "y": 100.708
+                    },
+                    "uuid": "225d7d3a-473e-4281-ab11-bc85276760c5"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C917",
+                    "pos": {
+                        "x": 69.3428,
+                        "y": 227.088
+                    },
+                    "uuid": "0e872b51-9e27-4e70-b7e1-ef03611eb73f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C902",
+                    "pos": {
+                        "x": 69.3428,
+                        "y": 224.588
+                    },
+                    "uuid": "4f57fdb3-fc23-4030-b6dc-19886a87b141"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U200",
+                    "pos": {
+                        "x": 385.643,
+                        "y": 162.358
+                    },
+                    "uuid": "b8fb4a97-deb8-4aea-9708-4b759230931b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 37 [GND] of U201",
+                    "pos": {
+                        "x": 395.803,
+                        "y": 175.748
+                    },
+                    "uuid": "5f2b6069-f94d-4705-befc-7f0befebf76c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN303",
+                    "pos": {
+                        "x": 235.233,
+                        "y": 73.4084
+                    },
+                    "uuid": "1787449b-6888-46ac-91f1-7cd600c0e3b6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 15 [GND] of CN303",
+                    "pos": {
+                        "x": 235.233,
+                        "y": 91.1884
+                    },
+                    "uuid": "3c31865e-b36c-4de3-b21a-55b79b3ec204"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U205",
+                    "pos": {
+                        "x": 404.623,
+                        "y": 93.7584
+                    },
+                    "uuid": "1fa5e3d0-597d-4f20-a133-eb02fc4afd10"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 29 [GND] of CN303",
+                    "pos": {
+                        "x": 235.233,
+                        "y": 108.9684
+                    },
+                    "uuid": "a32a78d1-388f-413b-b135-9f1ccb6c36d7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of CN304",
+                    "pos": {
+                        "x": 218.033,
+                        "y": 57.9434
+                    },
+                    "uuid": "352f4275-43f9-45b8-81fc-a16eb8309be0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN306",
+                    "pos": {
+                        "x": 54.5728,
+                        "y": 350.718
+                    },
+                    "uuid": "2206f8ce-b821-4f81-bf44-33b2f0bfe0ca"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of U804",
+                    "pos": {
+                        "x": 154.083,
+                        "y": 153.198
+                    },
+                    "uuid": "853bed75-5681-4cab-b01f-35f670b5a51a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI229",
+                    "pos": {
+                        "x": 405.258,
+                        "y": 195.293
+                    },
+                    "uuid": "8a1b0f30-82ae-4686-a4f2-3183329310c8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 30 [GND] of U500",
+                    "pos": {
+                        "x": 315.588,
+                        "y": 288.943
+                    },
+                    "uuid": "832c1a63-62a2-4871-b994-9642818bdea5"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U501",
+                    "pos": {
+                        "x": 412.233,
+                        "y": 261.768
+                    },
+                    "uuid": "143bd7c5-6cc7-482e-871d-a3d052a54910"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U504",
+                    "pos": {
+                        "x": 397.003,
+                        "y": 261.768
+                    },
+                    "uuid": "d6ffccf5-c227-4fa9-a2ce-bedf0da963be"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 20 [GND] of U504",
+                    "pos": {
+                        "x": 397.003,
+                        "y": 251.608
+                    },
+                    "uuid": "18153aca-2be7-4c2d-aab2-a57cd8c21d88"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U505",
+                    "pos": {
+                        "x": 412.193,
+                        "y": 294.078
+                    },
+                    "uuid": "85294010-7384-4d89-9be3-9f1eeb4dee13"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U506",
+                    "pos": {
+                        "x": 427.453,
+                        "y": 294.078
+                    },
+                    "uuid": "cbb00a4e-3fd4-46e2-bd81-6ed0a8fbc9a4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U507",
+                    "pos": {
+                        "x": 381.613,
+                        "y": 294.078
+                    },
+                    "uuid": "7a9dc4ea-84c5-47bb-9294-d5b64e337467"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U540",
+                    "pos": {
+                        "x": 344.723,
+                        "y": 299.798
+                    },
+                    "uuid": "8b81b434-7bac-499f-9138-ea9ac94cb450"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 15 [GND] of U541",
+                    "pos": {
+                        "x": 344.723,
+                        "y": 282.138
+                    },
+                    "uuid": "f5640081-652b-46fc-9c51-8e0f902ea2f3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U541",
+                    "pos": {
+                        "x": 344.723,
+                        "y": 271.978
+                    },
+                    "uuid": "be8d4f41-4291-4563-accb-1a814349e7be"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U600",
+                    "pos": {
+                        "x": 210.418,
+                        "y": 239.508
+                    },
+                    "uuid": "b28fb203-5e7e-46d6-b1d8-641ca51ddbfb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U602",
+                    "pos": {
+                        "x": 190.793,
+                        "y": 276.758
+                    },
+                    "uuid": "a881637b-9dac-4b3e-b32d-bc494a14a149"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U603",
+                    "pos": {
+                        "x": 183.023,
+                        "y": 333.978
+                    },
+                    "uuid": "6ed41dce-d2e6-43e7-a9be-f640d284dfa1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U605",
+                    "pos": {
+                        "x": 202.798,
+                        "y": 297.078
+                    },
+                    "uuid": "bd3e0370-07f6-4946-949c-48df207e18d2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 19 [GND] of U605",
+                    "pos": {
+                        "x": 210.418,
+                        "y": 276.758
+                    },
+                    "uuid": "b025ba36-5fee-42ab-ab3b-5311621d52e9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of U606",
+                    "pos": {
+                        "x": 171.763,
+                        "y": 187.718
+                    },
+                    "uuid": "58eb9c13-ae0f-497c-bd55-6090ac995477"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of C409",
+                    "pos": {
+                        "x": 212.263,
+                        "y": 172.608
+                    },
+                    "uuid": "5ca72010-80ec-4ed9-9781-afa36e36f9a3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of C541",
+                    "pos": {
+                        "x": 348.423,
+                        "y": 307.268
+                    },
+                    "uuid": "1871ee8d-92c2-47f9-9d99-971d0cf82d40"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of C802",
+                    "pos": {
+                        "x": 183.233,
+                        "y": 153.018
+                    },
+                    "uuid": "ed0d2495-c32e-4060-a935-bf3a885e39db"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C201",
+                    "pos": {
+                        "x": 389.798,
+                        "y": 195.328
+                    },
+                    "uuid": "671f9858-be76-48aa-b1d1-36f9ed57b59e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of C314",
+                    "pos": {
+                        "x": 210.663,
+                        "y": 73.3384
+                    },
+                    "uuid": "a4544ec4-e33f-47b7-bf97-f50cb4329135"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C417",
+                    "pos": {
+                        "x": 136.573,
+                        "y": 212.728
+                    },
+                    "uuid": "6bdb2fe1-a671-4746-851a-15e3efd5a4e5"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 82 [GND] of U101",
+                    "pos": {
+                        "x": 314.758,
+                        "y": 227.598
+                    },
+                    "uuid": "abc619d0-62f5-4a68-8b81-49ac7c3fdd24"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN303",
+                    "pos": {
+                        "x": 235.233,
+                        "y": 73.4084
+                    },
+                    "uuid": "1787449b-6888-46ac-91f1-7cd600c0e3b6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of CN303",
+                    "pos": {
+                        "x": 235.233,
+                        "y": 78.4884
+                    },
+                    "uuid": "fd6273c7-f236-4fe6-a876-295ee3b89010"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of CN304",
+                    "pos": {
+                        "x": 233.273,
+                        "y": 57.9434
+                    },
+                    "uuid": "a9f8a18a-fb4f-4bd4-b077-c114bd7cee29"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of CN304",
+                    "pos": {
+                        "x": 218.033,
+                        "y": 57.9434
+                    },
+                    "uuid": "352f4275-43f9-45b8-81fc-a16eb8309be0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J500",
+                    "pos": {
+                        "x": 314.763,
+                        "y": 128.548
+                    },
+                    "uuid": "cfcf7d2d-f510-488a-ae1d-016327858325"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of U804",
+                    "pos": {
+                        "x": 154.083,
+                        "y": 153.198
+                    },
+                    "uuid": "853bed75-5681-4cab-b01f-35f670b5a51a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI210",
+                    "pos": {
+                        "x": 404.173,
+                        "y": 47.1984
+                    },
+                    "uuid": "679e866f-a405-4db1-8054-29a209b2f4e4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI211",
+                    "pos": {
+                        "x": 407.353,
+                        "y": 47.1884
+                    },
+                    "uuid": "358bee2f-26b0-4267-81f6-0d86129f0441"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI301",
+                    "pos": {
+                        "x": 353.853,
+                        "y": 47.0084
+                    },
+                    "uuid": "db30c329-acfb-4a11-a32b-4a110c527fe1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI302",
+                    "pos": {
+                        "x": 356.973,
+                        "y": 47.0084
+                    },
+                    "uuid": "dab3b625-a4e8-4450-b3af-3a64a1e163f9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI303",
+                    "pos": {
+                        "x": 360.193,
+                        "y": 47.0084
+                    },
+                    "uuid": "f27468cd-9bb6-4f60-82b9-9348c3269919"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI304",
+                    "pos": {
+                        "x": 363.383,
+                        "y": 47.0084
+                    },
+                    "uuid": "2a07aeb0-63e1-4c82-87a4-1ab95d8924c9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI313",
+                    "pos": {
+                        "x": 303.023,
+                        "y": 47.1984
+                    },
+                    "uuid": "4cb4dd09-102b-43e9-92f5-1aec211bf5c9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI316",
+                    "pos": {
+                        "x": 290.193,
+                        "y": 47.1984
+                    },
+                    "uuid": "6ed9a6e0-672f-49fc-bbd9-9a1800fa5bdc"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI317",
+                    "pos": {
+                        "x": 286.983,
+                        "y": 47.1984
+                    },
+                    "uuid": "8f529071-991d-4c12-8a93-08bb73e592cd"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI323",
+                    "pos": {
+                        "x": 306.163,
+                        "y": 47.1984
+                    },
+                    "uuid": "51b5fcec-6877-4f9d-8665-0cc44a66bd92"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 456.3228,
+                        "y": 29.1684
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005d0ba5d2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of EMI334",
+                    "pos": {
+                        "x": 203.473,
+                        "y": 47.2384
+                    },
+                    "uuid": "f5108aef-457c-4f70-8ddc-49a173fc230f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

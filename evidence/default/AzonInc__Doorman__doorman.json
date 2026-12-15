@@ -1,0 +1,244 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:38:25+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.7,
+                        "y": 76.68
+                    },
+                    "uuid": "5ea2b8d8-0c3a-48b7-b462-1fae78001ff9"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 155.4,
+                        "y": 80.5
+                    },
+                    "uuid": "a105afa8-5058-4061-93c1-99a56a2e5a46"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3697 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 126.83033,
+                        "y": 108.68
+                    },
+                    "uuid": "34dfc044-3ee7-4690-a086-822a420b6730"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 83.05
+                    },
+                    "uuid": "47595e7e-6205-4061-b203-9c4fb2c76d89"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.7,
+                        "y": 76.68
+                    },
+                    "uuid": "5ea2b8d8-0c3a-48b7-b462-1fae78001ff9"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.4,
+                        "y": 80.5
+                    },
+                    "uuid": "6facb171-35a0-4f42-aafc-ca47ae439aa9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.7,
+                        "y": 76.68
+                    },
+                    "uuid": "5ea2b8d8-0c3a-48b7-b462-1fae78001ff9"
+                },
+                {
+                    "description": "Track [+3.3V] on In1.Cu, length 22.2150 mm",
+                    "pos": {
+                        "x": 137.375,
+                        "y": 83.4
+                    },
+                    "uuid": "c9ab5328-0368-4c4e-aaec-1ac467456732"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.7,
+                        "y": 82.68
+                    },
+                    "uuid": "6462de5a-007c-4635-b002-c32d0292e837"
+                },
+                {
+                    "description": "Track [+3.3V] on In1.Cu, length 4.4548 mm",
+                    "pos": {
+                        "x": 134.225,
+                        "y": 86.55
+                    },
+                    "uuid": "fbdf1b8f-fbc4-486d-adf2-8ae74d91675e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.599681,
+                        "y": 103.919681
+                    },
+                    "uuid": "3e1ca5b7-f6d8-4cfb-b6d2-b25b4eca5537"
+                },
+                {
+                    "description": "Track [+24V Bus] on In1.Cu, length 2.4324 mm",
+                    "pos": {
+                        "x": 138.83,
+                        "y": 104.36
+                    },
+                    "uuid": "e104efeb-168b-491a-bd9b-db7d54473059"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Track [+24V Bus] on In1.Cu, length 22.8800 mm",
+                    "pos": {
+                        "x": 155.72,
+                        "y": 102.42
+                    },
+                    "uuid": "585f6be8-4a1d-47d3-aa70-560b071b13c0"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 154.32,
+                        "y": 103.36
+                    },
+                    "uuid": "eab1bf37-01c2-49b3-aee5-d703bbfb72d5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1910 mm)",
+            "items": [
+                {
+                    "description": "Pad A6 [USB_D+] of J1 on F.Cu",
+                    "pos": {
+                        "x": 145.65,
+                        "y": 107.115
+                    },
+                    "uuid": "6153ce74-dc7a-4ef1-a526-2f06e60eb719"
+                },
+                {
+                    "description": "Track [USB_D-] on F.Cu, length 0.0090 mm",
+                    "pos": {
+                        "x": 146.141,
+                        "y": 107.115
+                    },
+                    "uuid": "8b9053dd-1ee8-42ef-b012-169aec8afe9c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Via [/FLASH] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.08,
+                        "y": 84.19
+                    },
+                    "uuid": "bc4c5d95-6585-41d8-b458-cfe6fe5d9161"
+                },
+                {
+                    "description": "Track [+3.3V] on In1.Cu, length 22.2150 mm",
+                    "pos": {
+                        "x": 137.375,
+                        "y": 83.4
+                    },
+                    "uuid": "c9ab5328-0368-4c4e-aaec-1ac467456732"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1932 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [unconnected-(U1-IO6-Pad6)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 136.68033,
+                        "y": 90.67
+                    },
+                    "uuid": "87a53019-88f8-4f04-9032-ec312b54773e"
+                },
+                {
+                    "description": "Track [ADC_IN] on F.Cu, length 0.7920 mm",
+                    "pos": {
+                        "x": 138.08,
+                        "y": 91.38
+                    },
+                    "uuid": "a37f73b8-8c59-4ed2-a443-b7cdd4bec5e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

@@ -1,0 +1,313 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:33+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Pad 2 [GND] of U6 on B.Cu",
+                    "pos": {
+                        "x": 105.664,
+                        "y": 94.005
+                    },
+                    "uuid": "3a1fdc15-aa31-473d-8c85-9ff5a918d1ae"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Pad 94 [GND] of U4 on F.Cu",
+                    "pos": {
+                        "x": 102.5116,
+                        "y": 86.9146
+                    },
+                    "uuid": "963db272-1eb3-406a-953c-d0c4c2675945"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Pad 2 [GND] of R14 on F.Cu",
+                    "pos": {
+                        "x": 104.759,
+                        "y": 105.156
+                    },
+                    "uuid": "40c995e9-b940-4cf3-8fed-928afd3fb893"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Pad 2 [GND] of C17 on F.Cu",
+                    "pos": {
+                        "x": 98.4035,
+                        "y": 105.156
+                    },
+                    "uuid": "33cd3589-f094-4e23-ace2-072b338e9a72"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Pad 6 [GND] of J7 on F.Cu",
+                    "pos": {
+                        "x": 102.227,
+                        "y": 70.9835
+                    },
+                    "uuid": "97300118-7c38-42aa-933f-d591ae96e954"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/BATT_CURR] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 111.928
+                    },
+                    "uuid": "68f673dc-ccfc-45fb-8003-8ad45ac0d23b"
+                },
+                {
+                    "description": "Pad 2 [Net-(U8-IN-1)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 112.578
+                    },
+                    "uuid": "f4e04fe7-676e-4e65-8246-c8fa612a333a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(U8-IN-1)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 112.578
+                    },
+                    "uuid": "f4e04fe7-676e-4e65-8246-c8fa612a333a"
+                },
+                {
+                    "description": "Pad 3 [Net-(U8-IN+1)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 113.228
+                    },
+                    "uuid": "97abf199-4694-473f-bfcf-01c49ecc4db7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [Net-(U8-IN+1)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 113.228
+                    },
+                    "uuid": "97abf199-4694-473f-bfcf-01c49ecc4db7"
+                },
+                {
+                    "description": "Pad 4 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 101.2655,
+                        "y": 113.878
+                    },
+                    "uuid": "d641eb3c-2219-4a3e-8cba-baabf0a13c2a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(U8-IN+2)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 113.878
+                    },
+                    "uuid": "5b3474ee-5972-4c5c-ab23-4a94b09b2d97"
+                },
+                {
+                    "description": "Pad 6 [Net-(U8-IN-2)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 113.228
+                    },
+                    "uuid": "67ba2a8c-11fd-472f-8e5c-c372381dd0ce"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(U8-IN-2)] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 113.228
+                    },
+                    "uuid": "67ba2a8c-11fd-472f-8e5c-c372381dd0ce"
+                },
+                {
+                    "description": "Pad 7 [/CHG_CURR] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 112.578
+                    },
+                    "uuid": "ccf45b17-f89b-405b-9c1a-3bb51501a97b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [/CHG_CURR] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 112.578
+                    },
+                    "uuid": "ccf45b17-f89b-405b-9c1a-3bb51501a97b"
+                },
+                {
+                    "description": "Pad 8 [+3V3] of U8 on F.Cu",
+                    "pos": {
+                        "x": 105.4905,
+                        "y": 111.928
+                    },
+                    "uuid": "ece90f30-aa39-4330-805e-9d151ca1a008"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, GND and PWR, priority 0",
+                    "pos": {
+                        "x": 97.536,
+                        "y": 118.11
+                    },
+                    "uuid": "208f8629-c246-4831-8fc3-d9d19c30f587"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+                    "pos": {
+                        "x": 129.413,
+                        "y": 136.017
+                    },
+                    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, GND and PWR, priority 0",
+                    "pos": {
+                        "x": 97.536,
+                        "y": 118.11
+                    },
+                    "uuid": "208f8629-c246-4831-8fc3-d9d19c30f587"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

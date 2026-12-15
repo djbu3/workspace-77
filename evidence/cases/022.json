@@ -1,0 +1,309 @@
+{
+ "fallback": {},
+ "id": "techy-robot__Mighty-Micro-Motors__esp32-s3_single_motor_battery_controller",
+ "index": 0,
+ "marker": {
+  "description": "Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)",
+  "items": [
+   {
+    "description": "Arc on Edge.Cuts",
+    "pos": {
+     "x": 110.1,
+     "y": 119.45
+    },
+    "uuid": "cf684030-9a07-4446-a985-51a99d391c9d"
+   },
+   {
+    "description": "Pad 1 [/PSU/IN] of H3 on F.Cu",
+    "pos": {
+     "x": 110.172548,
+     "y": 119.4728
+    },
+    "uuid": "98723c52-b086-4d88-a812-174ede7e4e90"
+   }
+  ],
+  "severity": "error",
+  "type": "copper_edge_clearance"
+ },
+ "objects": {
+  "7f89026b-463d-4a28-9973-ec3a676a4b88": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        112.167548,
+        117.4778
+       ],
+       [
+        112.167548,
+        121.4678
+       ],
+       [
+        108.177548,
+        121.4678
+       ],
+       [
+        108.177548,
+        117.4778
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "TestPoint_Pad_3.0x3.0mm",
+   "locked": false,
+   "pads": [
+    "98723c52-b086-4d88-a812-174ede7e4e90"
+   ],
+   "pos": [
+    110.172548,
+    119.4728
+   ],
+   "ref": "H3",
+   "value": "Pad"
+  },
+  "98723c52-b086-4d88-a812-174ede7e4e90": {
+   "box": [
+    108.672548,
+    117.9728,
+    111.672548,
+    120.9728
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "/PSU/IN",
+   "parent": "7f89026b-463d-4a28-9973-ec3a676a4b88",
+   "polygon": [
+    [
+     [
+      [
+       108.672548,
+       117.9728
+      ],
+      [
+       111.672548,
+       117.9728
+      ],
+      [
+       111.672548,
+       120.9728
+      ],
+      [
+       108.672548,
+       120.9728
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    110.172548,
+    119.4728
+   ],
+   "ref": "H3",
+   "smd": true
+  },
+  "cf684030-9a07-4446-a985-51a99d391c9d": {
+   "box": [
+    108.075,
+    117.425,
+    110.125,
+    119.475
+   ],
+   "kind": "drawing",
+   "layer": "Edge.Cuts",
+   "polygon": [
+    [
+     [
+      [
+       108.125,
+       119.45
+      ],
+      [
+       108.125,
+       119.458123
+      ],
+      [
+       108.115451,
+       119.471267
+      ],
+      [
+       108.1,
+       119.476287
+      ],
+      [
+       108.084549,
+       119.471267
+      ],
+      [
+       108.075,
+       119.458123
+      ],
+      [
+       108.075,
+       119.45
+      ],
+      [
+       108.075,
+       119.317274
+      ],
+      [
+       108.109648,
+       119.054094
+      ],
+      [
+       108.178352,
+       118.797688
+      ],
+      [
+       108.279935,
+       118.552443
+      ],
+      [
+       108.412661,
+       118.322556
+      ],
+      [
+       108.574257,
+       118.111959
+      ],
+      [
+       108.761959,
+       117.924257
+      ],
+      [
+       108.972556,
+       117.762661
+      ],
+      [
+       109.202443,
+       117.629935
+      ],
+      [
+       109.447688,
+       117.528352
+      ],
+      [
+       109.704094,
+       117.459648
+      ],
+      [
+       109.967274,
+       117.425
+      ],
+      [
+       110.1,
+       117.425
+      ],
+      [
+       110.108123,
+       117.425
+      ],
+      [
+       110.121267,
+       117.434549
+      ],
+      [
+       110.126287,
+       117.45
+      ],
+      [
+       110.121267,
+       117.465451
+      ],
+      [
+       110.108123,
+       117.475
+      ],
+      [
+       110.1,
+       117.475
+      ],
+      [
+       109.842211,
+       117.491896
+      ],
+      [
+       109.588832,
+       117.542296
+      ],
+      [
+       109.3442,
+       117.625338
+      ],
+      [
+       109.1125,
+       117.739599
+      ],
+      [
+       108.897696,
+       117.883127
+      ],
+      [
+       108.703464,
+       118.053464
+      ],
+      [
+       108.533127,
+       118.247696
+      ],
+      [
+       108.389599,
+       118.4625
+      ],
+      [
+       108.275338,
+       118.6942
+      ],
+      [
+       108.192296,
+       118.938832
+      ],
+      [
+       108.141896,
+       119.192211
+      ],
+      [
+       108.125,
+       119.45
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.17,
+  "min_connection": 0.2,
+  "min_copper_edge_clearance": 0.2,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.5,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 1,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.6,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/techy-robot/Mighty-Micro-Motors/blob/8bfaabd3ca5a2f096687f65f07bc4e7a446bae65/Kicad/esp32-s3 single motor & battery controller/esp32-s3 single motor & battery controller.kicad_pcb"
+}

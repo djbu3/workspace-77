@@ -1,0 +1,2038 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:28:38+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VCC] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 120.935,
+                        "y": 15.27
+                    },
+                    "uuid": "187f38fa-f9d2-45ba-ba57-9e8769998efc"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini3 on F.Cu",
+                    "pos": {
+                        "x": 136.03,
+                        "y": 92.99
+                    },
+                    "uuid": "f39d381a-7d7a-453d-a2d9-2e9bd4cde4cb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VDD] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 225.165,
+                        "y": 15.310466
+                    },
+                    "uuid": "710d2c8d-6fdc-48d3-80df-16c05e17942c"
+                },
+                {
+                    "description": "Pad 1 [VDD] of SK68XX_Mini41 on F.Cu",
+                    "pos": {
+                        "x": 253.5672,
+                        "y": 84.925
+                    },
+                    "uuid": "6245eee5-c8a5-4616-be4e-9f223f72c07e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of U4 on B.Cu",
+                    "pos": {
+                        "x": 196.083227,
+                        "y": 144.219415
+                    },
+                    "uuid": "91fe5c64-0131-4beb-880c-6a56ddc8f378"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [VCC] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 120.935,
+                        "y": 15.27
+                    },
+                    "uuid": "187f38fa-f9d2-45ba-ba57-9e8769998efc"
+                },
+                {
+                    "description": "Pad 1 [VCC] of SK68XX_Mini2 on F.Cu",
+                    "pos": {
+                        "x": 97.885,
+                        "y": 123.095
+                    },
+                    "uuid": "bcb4a7fc-504e-4382-b8ae-12c1c96df3f0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad 24 [GNDA] of U3",
+                    "pos": {
+                        "x": 180.1558,
+                        "y": 79.755
+                    },
+                    "uuid": "599b1777-8316-4fbe-af0a-03d17c453600"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 24 [GNDA] of U3 on B.Cu",
+                    "pos": {
+                        "x": 180.1558,
+                        "y": 79.755
+                    },
+                    "uuid": "255a7bfe-cf4a-47eb-b151-3f468cb82ee3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini46 on B.Cu",
+                    "pos": {
+                        "x": 215.510564,
+                        "y": 41.778624
+                    },
+                    "uuid": "5e15f363-ca3e-4653-9e49-05eaca9dea1b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini53 on B.Cu",
+                    "pos": {
+                        "x": 291.710564,
+                        "y": 70.328624
+                    },
+                    "uuid": "fe0f51b1-d500-4fe9-aac5-72663fd04628"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad C [GNDA] of SW49",
+                    "pos": {
+                        "x": 308.0372,
+                        "y": 120.85
+                    },
+                    "uuid": "cdf06d0b-ebd5-4778-8599-76aa204b38f7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "Pad 3 [GNDA] of SK68XX_Mini71 on B.Cu",
+                    "pos": {
+                        "x": 216.914672,
+                        "y": 130.68587
+                    },
+                    "uuid": "521b32e4-7f45-4c79-a1cb-7995de666626"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GNDA] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 225.015,
+                        "y": 14.972715
+                    },
+                    "uuid": "4d9e6f02-be17-4a61-b459-504bf52a35b7"
+                },
+                {
+                    "description": "PTH pad C [GNDA] of SW60",
+                    "pos": {
+                        "x": 187.2786,
+                        "y": 110.75
+                    },
+                    "uuid": "ba7b027e-6f9e-4f50-8029-e095f15d4e40"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 23 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 82.295
+                    },
+                    "uuid": "18156b1c-0b9f-43b1-86eb-2ec5a38b6516"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U1",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 69.595
+                    },
+                    "uuid": "0345285a-d70e-4299-b2c1-907aa9c19748"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 28 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 148.4686,
+                        "y": 69.595
+                    },
+                    "uuid": "80430181-026b-4a8a-a33a-dc41a540df67"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "PTH pad C [GND] of SW30",
+                    "pos": {
+                        "x": 158.8586,
+                        "y": 110.75
+                    },
+                    "uuid": "6dc1a29f-a7d8-431a-ad1f-7b733499ef63"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 121.055,
+                        "y": 14.971333
+                    },
+                    "uuid": "b6b91c9e-abc5-4feb-a026-0a3a3f31db43"
+                },
+                {
+                    "description": "Pad 3 [GND] of SK68XX_Mini9 on B.Cu",
+                    "pos": {
+                        "x": 136.067764,
+                        "y": 41.778624
+                    },
+                    "uuid": "8f9075f7-49ba-411a-ba50-841faaadb71c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 78.452885
+                    },
+                    "uuid": "35ad05cb-ff9e-4ac8-a19e-78bb84477120"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.202885
+                    },
+                    "uuid": "fe2405ee-3239-449a-acb5-5056dbd645b5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 78.452885
+                    },
+                    "uuid": "35ad05cb-ff9e-4ac8-a19e-78bb84477120"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 78.452885
+                    },
+                    "uuid": "51b30221-a374-448a-9d44-6ab62112b6d9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.952885
+                    },
+                    "uuid": "b3641ed6-3d2f-44d9-94ce-27ca1859a326"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.202885
+                    },
+                    "uuid": "fe2405ee-3239-449a-acb5-5056dbd645b5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.202885
+                    },
+                    "uuid": "228317da-16a0-4555-8529-679759bc7bf1"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.202885
+                    },
+                    "uuid": "fe2405ee-3239-449a-acb5-5056dbd645b5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 80.702885
+                    },
+                    "uuid": "6e85d5dc-287b-4e7f-bd3e-95436413fa91"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.952885
+                    },
+                    "uuid": "b3641ed6-3d2f-44d9-94ce-27ca1859a326"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 79.952885
+                    },
+                    "uuid": "b3641ed6-3d2f-44d9-94ce-27ca1859a326"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.952885
+                    },
+                    "uuid": "daac964e-d477-42f5-a26e-330de57eeac8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 80.702885
+                    },
+                    "uuid": "69392b4e-0897-4662-a18d-cf04abebdbc1"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 172.6936,
+                        "y": 80.702885
+                    },
+                    "uuid": "6e85d5dc-287b-4e7f-bd3e-95436413fa91"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.202885
+                    },
+                    "uuid": "228317da-16a0-4555-8529-679759bc7bf1"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 78.452885
+                    },
+                    "uuid": "51b30221-a374-448a-9d44-6ab62112b6d9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.202885
+                    },
+                    "uuid": "228317da-16a0-4555-8529-679759bc7bf1"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.952885
+                    },
+                    "uuid": "daac964e-d477-42f5-a26e-330de57eeac8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 80.702885
+                    },
+                    "uuid": "69392b4e-0897-4662-a18d-cf04abebdbc1"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 173.4436,
+                        "y": 79.952885
+                    },
+                    "uuid": "daac964e-d477-42f5-a26e-330de57eeac8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW29",
+                    "pos": {
+                        "x": 156.100765,
+                        "y": 127.11193
+                    },
+                    "uuid": "433146be-a1c4-4e04-bc54-a7a0facaba4a"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of SW29",
+                    "pos": {
+                        "x": 157.980062,
+                        "y": 129.240954
+                    },
+                    "uuid": "a955e666-3ca5-4781-948a-437013df6285"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW24",
+                    "pos": {
+                        "x": 138.427764,
+                        "y": 103.258624
+                    },
+                    "uuid": "883784dc-d07a-4d48-8619-1bb69a1baa2e"
+                },
+                {
+                    "description": "PTH pad 1 [SW30A] of SW24",
+                    "pos": {
+                        "x": 137.157764,
+                        "y": 105.798624
+                    },
+                    "uuid": "aebf73e0-2602-4099-9dd3-31d1b735d2f5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1_r] of SW50",
+                    "pos": {
+                        "x": 292.800564,
+                        "y": 115.298624
+                    },
+                    "uuid": "580e484e-9f1a-45d2-95c0-a185597c33ca"
+                },
+                {
+                    "description": "NPTH pad of SW50",
+                    "pos": {
+                        "x": 294.070564,
+                        "y": 112.758624
+                    },
+                    "uuid": "bfe372cf-d654-4dae-96e3-acd6b50f518a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW20",
+                    "pos": {
+                        "x": 62.227764,
+                        "y": 112.758624
+                    },
+                    "uuid": "e6981e11-d5dc-4c42-9b7d-3330055ba151"
+                },
+                {
+                    "description": "PTH pad 1 [col1] of SW20",
+                    "pos": {
+                        "x": 60.957764,
+                        "y": 115.298624
+                    },
+                    "uuid": "fd89aa19-62f2-466f-abef-75042b61b88b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1_r] of SW32",
+                    "pos": {
+                        "x": 292.800564,
+                        "y": 58.148624
+                    },
+                    "uuid": "2eb3d367-3e34-4a08-ad9f-8b621046a3b1"
+                },
+                {
+                    "description": "NPTH pad of SW32",
+                    "pos": {
+                        "x": 294.070564,
+                        "y": 55.608624
+                    },
+                    "uuid": "7d07a5c9-ac73-44c7-a06f-cac5c1338fad"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of SW3",
+                    "pos": {
+                        "x": 80.007764,
+                        "y": 46.148624
+                    },
+                    "uuid": "6504f3d4-0530-4811-8baa-3d67cc1e3d34"
+                },
+                {
+                    "description": "NPTH pad of SW3",
+                    "pos": {
+                        "x": 81.277764,
+                        "y": 43.608624
+                    },
+                    "uuid": "a30743e5-903e-4ec0-acdd-9e36b4d7c09f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW51",
+                    "pos": {
+                        "x": 275.020564,
+                        "y": 100.758624
+                    },
+                    "uuid": "130b83d4-e26f-47e1-b3df-3e2d23b2b71f"
+                },
+                {
+                    "description": "PTH pad 1 [col2_r] of SW51",
+                    "pos": {
+                        "x": 273.750564,
+                        "y": 103.298624
+                    },
+                    "uuid": "a4df4501-5383-4201-adb4-21a54dbd7b52"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW37",
+                    "pos": {
+                        "x": 313.120564,
+                        "y": 74.658624
+                    },
+                    "uuid": "00300037-4a45-4382-a0e7-cd1eac4bff25"
+                },
+                {
+                    "description": "PTH pad 1 [SW49A] of SW37",
+                    "pos": {
+                        "x": 311.850564,
+                        "y": 77.198624
+                    },
+                    "uuid": "3156767b-f922-4eb9-bf45-5adb8b9c67a8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW17",
+                    "pos": {
+                        "x": 119.377764,
+                        "y": 81.708624
+                    },
+                    "uuid": "c8315b24-09c6-41ee-9528-f14dc9aa9c4b"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of SW17",
+                    "pos": {
+                        "x": 118.107764,
+                        "y": 84.248624
+                    },
+                    "uuid": "f510a306-e0da-48f4-a593-dccef08286cb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1_r] of SW38",
+                    "pos": {
+                        "x": 292.800564,
+                        "y": 77.198624
+                    },
+                    "uuid": "9a1eeb87-6e1f-4490-b659-43b78aa7f113"
+                },
+                {
+                    "description": "NPTH pad of SW38",
+                    "pos": {
+                        "x": 294.070564,
+                        "y": 74.658624
+                    },
+                    "uuid": "e535934a-2190-48b1-881d-9f316204562f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of SW28",
+                    "pos": {
+                        "x": 138.130062,
+                        "y": 127.117254
+                    },
+                    "uuid": "1d725003-4885-4c3e-a9ce-ff71398ee0f5"
+                },
+                {
+                    "description": "NPTH pad of SW28",
+                    "pos": {
+                        "x": 136.250765,
+                        "y": 124.98823
+                    },
+                    "uuid": "806a285f-2e45-4a49-8e08-1aba3f9f0e7f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 313.120564,
+                        "y": 55.608624
+                    },
+                    "uuid": "363d5449-a3d9-4cc8-9a65-5382dcce95ff"
+                },
+                {
+                    "description": "PTH pad 1 [SW49A] of SW31",
+                    "pos": {
+                        "x": 311.850564,
+                        "y": 58.148624
+                    },
+                    "uuid": "71782f78-6433-4bc4-aa5e-5151382df9e9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3_r] of SW52",
+                    "pos": {
+                        "x": 254.700564,
+                        "y": 97.798624
+                    },
+                    "uuid": "282921e9-d1a9-4969-8ad5-acf2ab73bdee"
+                },
+                {
+                    "description": "NPTH pad of SW52",
+                    "pos": {
+                        "x": 255.970564,
+                        "y": 95.258624
+                    },
+                    "uuid": "e72a4f1b-8573-4074-be28-ecc5b8eac958"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4_r] of SW59",
+                    "pos": {
+                        "x": 210.95324,
+                        "y": 134.270047
+                    },
+                    "uuid": "2b7af8c8-16b5-40f6-8d50-acebd95e1316"
+                },
+                {
+                    "description": "NPTH pad of SW59",
+                    "pos": {
+                        "x": 213.784037,
+                        "y": 134.49607
+                    },
+                    "uuid": "d006cf0a-1657-4924-90f4-bbd82f3259f2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW56",
+                    "pos": {
+                        "x": 255.970564,
+                        "y": 114.308624
+                    },
+                    "uuid": "7dab6d35-edd1-4dbc-bc03-9e883bfd1989"
+                },
+                {
+                    "description": "PTH pad 1 [col1_r] of SW56",
+                    "pos": {
+                        "x": 254.700564,
+                        "y": 116.848624
+                    },
+                    "uuid": "fd8bba67-3615-401b-82e0-c6064a3140f0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW27",
+                    "pos": {
+                        "x": 119.377764,
+                        "y": 119.808624
+                    },
+                    "uuid": "005231f0-a502-49a1-82e7-c9b8b9e59b23"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of SW27",
+                    "pos": {
+                        "x": 118.107764,
+                        "y": 122.348624
+                    },
+                    "uuid": "0c9e24ca-665d-4db3-a8fb-bbfccd052d46"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3_r] of SW40",
+                    "pos": {
+                        "x": 254.700564,
+                        "y": 59.698624
+                    },
+                    "uuid": "5188a9d7-1d2c-4091-a527-519e484e015c"
+                },
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 255.970564,
+                        "y": 57.158624
+                    },
+                    "uuid": "de3534db-76ec-4f89-9b22-2c4ede44e983"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW6",
+                    "pos": {
+                        "x": 138.427764,
+                        "y": 46.108624
+                    },
+                    "uuid": "40a95d72-73a7-42d4-9b22-ffb009b708b7"
+                },
+                {
+                    "description": "PTH pad 1 [SW30A] of SW6",
+                    "pos": {
+                        "x": 137.157764,
+                        "y": 48.648624
+                    },
+                    "uuid": "ce167604-e86d-4167-ac21-464da849acc5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3_r] of SW46",
+                    "pos": {
+                        "x": 254.700564,
+                        "y": 78.748624
+                    },
+                    "uuid": "c37beac1-0f42-4305-ac10-10e03037789a"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 255.970564,
+                        "y": 76.208624
+                    },
+                    "uuid": "cabe3f79-50b8-4175-8428-66408a21f251"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW25",
+                    "pos": {
+                        "x": 81.277764,
+                        "y": 119.808624
+                    },
+                    "uuid": "2b2598e7-4ac7-442e-be47-3210df2478b2"
+                },
+                {
+                    "description": "PTH pad 1 [SW19A] of SW25",
+                    "pos": {
+                        "x": 80.007764,
+                        "y": 122.348624
+                    },
+                    "uuid": "f2eab763-3d28-4052-9040-9f3b4598bc1b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 41.91,
+                        "y": 115.29
+                    },
+                    "uuid": "40ee164f-5d1a-4fa9-bf5d-6d3bd95191d9"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 43.18,
+                        "y": 112.75
+                    },
+                    "uuid": "6774d2d0-7fa6-4708-bd49-56db236ab524"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW49A] of SW43",
+                    "pos": {
+                        "x": 311.850564,
+                        "y": 96.248624
+                    },
+                    "uuid": "4e38cf7a-8eee-43de-bb17-1da227df9eb0"
+                },
+                {
+                    "description": "NPTH pad of SW43",
+                    "pos": {
+                        "x": 313.120564,
+                        "y": 93.708624
+                    },
+                    "uuid": "7d61c5b9-3875-4d56-b2a6-e305035d0155"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW14",
+                    "pos": {
+                        "x": 62.227764,
+                        "y": 93.708624
+                    },
+                    "uuid": "0a1944ac-4d75-49dc-96ba-37d853ab0e9e"
+                },
+                {
+                    "description": "PTH pad 1 [col1] of SW14",
+                    "pos": {
+                        "x": 60.957764,
+                        "y": 96.248624
+                    },
+                    "uuid": "a92ef911-4af0-4afc-a223-846b26178569"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW19A] of SW13",
+                    "pos": {
+                        "x": 41.907764,
+                        "y": 96.248624
+                    },
+                    "uuid": "53e8d8ab-7bac-4176-9e6c-3d9c73576e1f"
+                },
+                {
+                    "description": "NPTH pad of SW13",
+                    "pos": {
+                        "x": 43.177764,
+                        "y": 93.708624
+                    },
+                    "uuid": "a086eb46-4ee3-4648-9107-d7f8813d01e7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW4",
+                    "pos": {
+                        "x": 100.327764,
+                        "y": 38.108624
+                    },
+                    "uuid": "08085836-6ff9-4874-89c6-341bf3a84403"
+                },
+                {
+                    "description": "PTH pad 1 [col3] of SW4",
+                    "pos": {
+                        "x": 99.057764,
+                        "y": 40.648624
+                    },
+                    "uuid": "cdd861ce-86c6-495b-8956-a96308f3705d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of SW16",
+                    "pos": {
+                        "x": 99.057764,
+                        "y": 78.748624
+                    },
+                    "uuid": "20bd9c0c-b320-4116-8bbb-9aedb0c31d32"
+                },
+                {
+                    "description": "NPTH pad of SW16",
+                    "pos": {
+                        "x": 100.327764,
+                        "y": 76.208624
+                    },
+                    "uuid": "718fff6b-66ad-4c0a-83b5-302265e295cb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col4] of SW5",
+                    "pos": {
+                        "x": 118.107764,
+                        "y": 46.148624
+                    },
+                    "uuid": "1db354e5-0525-48a1-aac1-f9257ddb2609"
+                },
+                {
+                    "description": "NPTH pad of SW5",
+                    "pos": {
+                        "x": 119.377764,
+                        "y": 43.608624
+                    },
+                    "uuid": "821941a3-d000-4630-baf4-ac34900dedab"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 217.870564,
+                        "y": 46.108624
+                    },
+                    "uuid": "2fc30d33-0beb-4a03-8aad-d32bcd8b4801"
+                },
+                {
+                    "description": "PTH pad 1 [SW60A] of SW36",
+                    "pos": {
+                        "x": 216.600564,
+                        "y": 48.648624
+                    },
+                    "uuid": "a61db2f1-d910-4d41-8f98-81c2d9f92c55"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW21",
+                    "pos": {
+                        "x": 81.277764,
+                        "y": 100.758624
+                    },
+                    "uuid": "ae833142-667b-414c-93b7-7e7ceda50371"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of SW21",
+                    "pos": {
+                        "x": 80.007764,
+                        "y": 103.298624
+                    },
+                    "uuid": "fb873c67-085e-4afb-a9bb-2b7f8f5d0819"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW49A] of SW55",
+                    "pos": {
+                        "x": 273.750564,
+                        "y": 122.348624
+                    },
+                    "uuid": "0472be4f-cbbb-472d-ad74-bc41e5ca9ecf"
+                },
+                {
+                    "description": "NPTH pad of SW55",
+                    "pos": {
+                        "x": 275.020564,
+                        "y": 119.808624
+                    },
+                    "uuid": "6d646e5f-cbff-47c4-8207-bcf7bf9e16f8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW48",
+                    "pos": {
+                        "x": 217.870564,
+                        "y": 84.208624
+                    },
+                    "uuid": "58fdf73f-4306-48bc-98ff-9f3a8b93016e"
+                },
+                {
+                    "description": "PTH pad 1 [SW60A] of SW48",
+                    "pos": {
+                        "x": 216.600564,
+                        "y": 86.748624
+                    },
+                    "uuid": "b98a28a2-ae08-4cf7-8869-0394f7da6e04"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW30A] of SW18",
+                    "pos": {
+                        "x": 137.157764,
+                        "y": 86.748624
+                    },
+                    "uuid": "4d4919d0-6d79-4d4b-b940-19cec84de73a"
+                },
+                {
+                    "description": "NPTH pad of SW18",
+                    "pos": {
+                        "x": 138.427764,
+                        "y": 84.208624
+                    },
+                    "uuid": "fdba8fc8-c76c-48b0-b6d4-976bc2e7d31a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2_r] of SW45",
+                    "pos": {
+                        "x": 273.750564,
+                        "y": 84.248624
+                    },
+                    "uuid": "869b0b99-6150-448e-ad07-ba8ac611b3be"
+                },
+                {
+                    "description": "NPTH pad of SW45",
+                    "pos": {
+                        "x": 275.020564,
+                        "y": 81.708624
+                    },
+                    "uuid": "a64a0fb6-5914-47dc-a4ff-6902d303dba0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW60A] of SW54",
+                    "pos": {
+                        "x": 216.600564,
+                        "y": 105.798624
+                    },
+                    "uuid": "4cee9732-105c-4ea6-8924-741de9a4fdea"
+                },
+                {
+                    "description": "NPTH pad of SW54",
+                    "pos": {
+                        "x": 217.870564,
+                        "y": 103.258624
+                    },
+                    "uuid": "e8941e38-a56d-4c0d-b9a8-604392381bfd"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW39",
+                    "pos": {
+                        "x": 275.020564,
+                        "y": 62.658624
+                    },
+                    "uuid": "2d9af48b-40cb-433c-9197-4cf973e31653"
+                },
+                {
+                    "description": "PTH pad 1 [col2_r] of SW39",
+                    "pos": {
+                        "x": 273.750564,
+                        "y": 65.198624
+                    },
+                    "uuid": "c4d2cd50-c6a3-4c75-b187-39894a58c1bf"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3_r] of SW58",
+                    "pos": {
+                        "x": 191.10324,
+                        "y": 136.406347
+                    },
+                    "uuid": "ac624290-0110-4f04-9354-262ea8035f67"
+                },
+                {
+                    "description": "NPTH pad of SW58",
+                    "pos": {
+                        "x": 193.934037,
+                        "y": 136.63237
+                    },
+                    "uuid": "b016cde2-08ab-48dd-b479-c491466437a7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 236.920564,
+                        "y": 81.708624
+                    },
+                    "uuid": "171c71bf-ca02-4e15-972b-cb03b3203945"
+                },
+                {
+                    "description": "PTH pad 1 [col4_r] of SW47",
+                    "pos": {
+                        "x": 235.650564,
+                        "y": 84.248624
+                    },
+                    "uuid": "76cdd967-81d7-4b79-b66f-902148f64207"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW30A] of SW12",
+                    "pos": {
+                        "x": 137.157764,
+                        "y": 67.698624
+                    },
+                    "uuid": "d848c47f-ab7e-4b3b-b9e4-e1e84af122f1"
+                },
+                {
+                    "description": "NPTH pad of SW12",
+                    "pos": {
+                        "x": 138.427764,
+                        "y": 65.158624
+                    },
+                    "uuid": "eed17670-560c-4723-ab0b-2dd340053dbf"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of SW26",
+                    "pos": {
+                        "x": 99.057764,
+                        "y": 116.848624
+                    },
+                    "uuid": "02f33716-8bc3-446a-9f71-d5f3f86ec576"
+                },
+                {
+                    "description": "NPTH pad of SW26",
+                    "pos": {
+                        "x": 100.327764,
+                        "y": 114.308624
+                    },
+                    "uuid": "38508607-61fe-405b-bbba-ed89777a790f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3_r] of SW34",
+                    "pos": {
+                        "x": 254.700564,
+                        "y": 40.648624
+                    },
+                    "uuid": "4f7b349d-e015-42d1-9681-01a45c2883f6"
+                },
+                {
+                    "description": "NPTH pad of SW34",
+                    "pos": {
+                        "x": 255.970564,
+                        "y": 38.108624
+                    },
+                    "uuid": "80f7cfa9-9c02-4450-bc94-16f478eb205b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW49",
+                    "pos": {
+                        "x": 311.8472,
+                        "y": 115.29
+                    },
+                    "uuid": "4779b8b6-b2b6-428a-88b5-009cd750c4cd"
+                },
+                {
+                    "description": "NPTH pad of SW49",
+                    "pos": {
+                        "x": 313.1172,
+                        "y": 112.75
+                    },
+                    "uuid": "cc43a69f-2a97-4559-bbb3-15c2d1d9262f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW23",
+                    "pos": {
+                        "x": 119.377764,
+                        "y": 100.758624
+                    },
+                    "uuid": "1b9480e1-fee2-4e50-82df-bcff51312eb6"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of SW23",
+                    "pos": {
+                        "x": 118.107764,
+                        "y": 103.298624
+                    },
+                    "uuid": "d63f68f1-0034-45ce-b370-5e7d1bb571e8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW10",
+                    "pos": {
+                        "x": 100.327764,
+                        "y": 57.158624
+                    },
+                    "uuid": "b7e37de7-179a-4783-be51-c57928329e36"
+                },
+                {
+                    "description": "PTH pad 1 [col3] of SW10",
+                    "pos": {
+                        "x": 99.057764,
+                        "y": 59.698624
+                    },
+                    "uuid": "f99432df-5a99-4a9b-9140-721f25bda446"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2] of SW15",
+                    "pos": {
+                        "x": 80.007764,
+                        "y": 84.248624
+                    },
+                    "uuid": "7dccd98d-edb4-40d6-b71c-5e663b3a9f9b"
+                },
+                {
+                    "description": "NPTH pad of SW15",
+                    "pos": {
+                        "x": 81.277764,
+                        "y": 81.708624
+                    },
+                    "uuid": "bfac5196-f2ea-4f2d-a077-d32b4a0aef86"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 236.920564,
+                        "y": 43.608624
+                    },
+                    "uuid": "32c34d5e-f124-4468-b7b2-245becaaf4d7"
+                },
+                {
+                    "description": "PTH pad 1 [col4_r] of SW35",
+                    "pos": {
+                        "x": 235.650564,
+                        "y": 46.148624
+                    },
+                    "uuid": "b6145f97-896f-4a22-913a-3954f1687526"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW57",
+                    "pos": {
+                        "x": 236.920564,
+                        "y": 119.808624
+                    },
+                    "uuid": "0361170b-c518-4876-a5df-f48263820be8"
+                },
+                {
+                    "description": "PTH pad 1 [col2_r] of SW57",
+                    "pos": {
+                        "x": 235.650564,
+                        "y": 122.348624
+                    },
+                    "uuid": "fc0cc2a9-bd7e-4ee0-8dfe-17ac7bd3b454"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of SW8",
+                    "pos": {
+                        "x": 60.957764,
+                        "y": 77.198624
+                    },
+                    "uuid": "163837c0-bb3a-443a-ad41-d018fd3f8266"
+                },
+                {
+                    "description": "NPTH pad of SW8",
+                    "pos": {
+                        "x": 62.227764,
+                        "y": 74.658624
+                    },
+                    "uuid": "77a03a11-9724-4cb5-a33f-695134215e4a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col3] of SW22",
+                    "pos": {
+                        "x": 99.057764,
+                        "y": 97.798624
+                    },
+                    "uuid": "4eb0351f-1761-44f4-b884-cf87d0a4ec7f"
+                },
+                {
+                    "description": "NPTH pad of SW22",
+                    "pos": {
+                        "x": 100.327764,
+                        "y": 95.258624
+                    },
+                    "uuid": "d834298b-62fc-420f-a26c-27ef4b5b4b5b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1_r] of SW44",
+                    "pos": {
+                        "x": 292.800564,
+                        "y": 96.248624
+                    },
+                    "uuid": "01792be3-70a4-45d2-8cfb-19bc1ace0608"
+                },
+                {
+                    "description": "NPTH pad of SW44",
+                    "pos": {
+                        "x": 294.070564,
+                        "y": 93.708624
+                    },
+                    "uuid": "03a4b097-28d4-4c74-b1df-4036d1a0148d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW42",
+                    "pos": {
+                        "x": 217.870564,
+                        "y": 65.158624
+                    },
+                    "uuid": "512f1658-9cd2-47c0-97f1-6e239bb0ce38"
+                },
+                {
+                    "description": "PTH pad 1 [SW60A] of SW42",
+                    "pos": {
+                        "x": 216.600564,
+                        "y": 67.698624
+                    },
+                    "uuid": "7f6e15c5-e2d4-41bd-8cc6-ea7d7e386d5c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW9",
+                    "pos": {
+                        "x": 81.277764,
+                        "y": 62.658624
+                    },
+                    "uuid": "289351bd-0025-46eb-91fb-fa522fd01616"
+                },
+                {
+                    "description": "PTH pad 1 [col2] of SW9",
+                    "pos": {
+                        "x": 80.007764,
+                        "y": 65.198624
+                    },
+                    "uuid": "a1e0ed8b-d289-4cb3-8a1f-1d68246b421e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 236.920564,
+                        "y": 62.658624
+                    },
+                    "uuid": "1222824a-fd8b-4895-9c15-b9f6f5498576"
+                },
+                {
+                    "description": "PTH pad 1 [col4_r] of SW41",
+                    "pos": {
+                        "x": 235.650564,
+                        "y": 65.198624
+                    },
+                    "uuid": "ea9ac72d-a200-4ed9-8068-994438afa957"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW53",
+                    "pos": {
+                        "x": 236.920564,
+                        "y": 100.758624
+                    },
+                    "uuid": "35c42925-51d9-49d4-98cd-228a12020481"
+                },
+                {
+                    "description": "PTH pad 1 [col4_r] of SW53",
+                    "pos": {
+                        "x": 235.650564,
+                        "y": 103.298624
+                    },
+                    "uuid": "8ca031f3-49a1-42c3-977b-8d79082dbffd"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col2_r] of SW33",
+                    "pos": {
+                        "x": 273.750564,
+                        "y": 46.148624
+                    },
+                    "uuid": "1dfbe5cc-227d-4483-8bbb-dfdf29d045e0"
+                },
+                {
+                    "description": "NPTH pad of SW33",
+                    "pos": {
+                        "x": 275.020564,
+                        "y": 43.608624
+                    },
+                    "uuid": "b7854b1a-02f2-42ed-ac77-d439ae9a3610"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW11",
+                    "pos": {
+                        "x": 119.377764,
+                        "y": 62.658624
+                    },
+                    "uuid": "58debd2a-96a7-4d97-8362-a9249833f35d"
+                },
+                {
+                    "description": "PTH pad 1 [col4] of SW11",
+                    "pos": {
+                        "x": 118.107764,
+                        "y": 65.198624
+                    },
+                    "uuid": "8993bcb2-73c9-47e9-9059-acd70a1d1967"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [SW19A] of SW1",
+                    "pos": {
+                        "x": 41.907764,
+                        "y": 58.148624
+                    },
+                    "uuid": "3d66ef18-ece7-4f73-92df-0a020c4d628e"
+                },
+                {
+                    "description": "NPTH pad of SW1",
+                    "pos": {
+                        "x": 43.177764,
+                        "y": 55.608624
+                    },
+                    "uuid": "c0ffc695-cb1f-43a6-95c1-0b5706c71bf1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW7",
+                    "pos": {
+                        "x": 43.177764,
+                        "y": 74.658624
+                    },
+                    "uuid": "0062431a-889e-42ee-8832-81eec5a4c33a"
+                },
+                {
+                    "description": "PTH pad 1 [SW19A] of SW7",
+                    "pos": {
+                        "x": 41.907764,
+                        "y": 77.198624
+                    },
+                    "uuid": "ff0a66a4-1a3c-46eb-9b65-20f4971fedea"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4648 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [col1] of SW2",
+                    "pos": {
+                        "x": 60.957764,
+                        "y": 58.148624
+                    },
+                    "uuid": "6bf606ff-e672-408a-affd-1b780ba29610"
+                },
+                {
+                    "description": "NPTH pad of SW2",
+                    "pos": {
+                        "x": 62.227764,
+                        "y": 55.608624
+                    },
+                    "uuid": "87b88c43-f12a-4215-a7e7-ffba80372b69"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.3300 mm; actual 0.2920 mm)",
+            "items": [
+                {
+                    "description": "PTH pad D [SW19A] of SW19",
+                    "pos": {
+                        "x": 35.6,
+                        "y": 106.35
+                    },
+                    "uuid": "51749020-fc68-43bd-b5e1-13675a992567"
+                },
+                {
+                    "description": "NPTH pad of SK68XX_Mini27",
+                    "pos": {
+                        "x": 38.12,
+                        "y": 107.5
+                    },
+                    "uuid": "e2aa028a-4e0e-46b8-b77d-7570aa5d4d93"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.3300 mm; actual 0.2920 mm)",
+            "items": [
+                {
+                    "description": "PTH pad D [SW19A] of SW19",
+                    "pos": {
+                        "x": 35.6,
+                        "y": 106.35
+                    },
+                    "uuid": "51749020-fc68-43bd-b5e1-13675a992567"
+                },
+                {
+                    "description": "NPTH pad of SK68XX_Mini27",
+                    "pos": {
+                        "x": 36.47,
+                        "y": 108.95
+                    },
+                    "uuid": "a4fec674-d3ab-47b1-9e6e-7f651922d0b4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.3300 mm; actual 0.2682 mm)",
+            "items": [
+                {
+                    "description": "PTH pad E [SW19B] of SW19",
+                    "pos": {
+                        "x": 40.6,
+                        "y": 106.35
+                    },
+                    "uuid": "6148016a-ff74-4514-b66a-2e9ff051e073"
+                },
+                {
+                    "description": "NPTH pad of SK68XX_Mini27",
+                    "pos": {
+                        "x": 39.77,
+                        "y": 108.95
+                    },
+                    "uuid": "f28fde32-008b-42ca-9387-a2cfbc7ef697"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.3300 mm; actual 0.2682 mm)",
+            "items": [
+                {
+                    "description": "PTH pad E [SW19B] of SW19",
+                    "pos": {
+                        "x": 40.6,
+                        "y": 106.35
+                    },
+                    "uuid": "6148016a-ff74-4514-b66a-2e9ff051e073"
+                },
+                {
+                    "description": "NPTH pad of SK68XX_Mini27",
+                    "pos": {
+                        "x": 38.12,
+                        "y": 107.5
+                    },
+                    "uuid": "e2aa028a-4e0e-46b8-b77d-7570aa5d4d93"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

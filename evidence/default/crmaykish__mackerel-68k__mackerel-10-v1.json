@@ -1,0 +1,365 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:34+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer In2.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [+5V] on In2.Cu, priority 1",
+                    "pos": {
+                        "x": 7.9,
+                        "y": 14.7
+                    },
+                    "uuid": "dc4f6a8a-36ae-43f3-b707-19e828234472"
+                },
+                {
+                    "description": "PTH pad 14 [+5V] of U1",
+                    "pos": {
+                        "x": 178.12,
+                        "y": 142.3
+                    },
+                    "uuid": "981d83ae-e432-493f-a18d-7c64683eb35f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer In2.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [+5V] on In2.Cu, priority 1",
+                    "pos": {
+                        "x": 7.9,
+                        "y": 14.7
+                    },
+                    "uuid": "dc4f6a8a-36ae-43f3-b707-19e828234472"
+                },
+                {
+                    "description": "PTH pad 49 [+5V] of U1",
+                    "pos": {
+                        "x": 183.2,
+                        "y": 119.44
+                    },
+                    "uuid": "84b80c3c-2734-40b8-8c7b-5966aa9345e7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer In1.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 15.1,
+                        "y": 16.5
+                    },
+                    "uuid": "6a63cfdf-25fb-4121-b917-9e71abaf3a67"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U1",
+                    "pos": {
+                        "x": 183.2,
+                        "y": 142.3
+                    },
+                    "uuid": "22b8b6b8-3ef7-4d05-9dc0-fe618708ed01"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint HS1",
+                    "pos": {
+                        "x": 201.125,
+                        "y": 21.18
+                    },
+                    "uuid": "443d5d64-5b76-43cc-aa3c-3a1849aac5c0"
+                },
+                {
+                    "description": "Footprint U15",
+                    "pos": {
+                        "x": 197.7,
+                        "y": 24.475
+                    },
+                    "uuid": "7f8409b1-1f6b-4d64-9b31-01e52f4ef521"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1651 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 48 [/IPL2] of U2",
+                    "pos": {
+                        "x": 47.992,
+                        "y": 137.588
+                    },
+                    "uuid": "235e9b77-23ae-4bc6-933e-5b425e6f6122"
+                },
+                {
+                    "description": "Track [TMS] on F.Cu, length 17.8714 mm",
+                    "pos": {
+                        "x": 49.276,
+                        "y": 137.524961
+                    },
+                    "uuid": "7d45fda1-f3d3-4bb9-a037-172570da4906"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1651 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [A1] of U14",
+                    "pos": {
+                        "x": 155.02,
+                        "y": 34.96
+                    },
+                    "uuid": "dc974a9d-4688-4efd-907e-de16827cd2d8"
+                },
+                {
+                    "description": "Track [/RTSA] on F.Cu, length 3.1013 mm",
+                    "pos": {
+                        "x": 154.007039,
+                        "y": 32.6
+                    },
+                    "uuid": "e75ffb60-1a6c-402b-8398-6e5e917eff1b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1651 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [Net-(U14-X1/CLK)] of X3",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 45.68
+                    },
+                    "uuid": "0040a59c-b993-4a46-b1cc-7016684561cb"
+                },
+                {
+                    "description": "Track [OP4] on B.Cu, length 10.3908 mm",
+                    "pos": {
+                        "x": 178.252621,
+                        "y": 48.9
+                    },
+                    "uuid": "b43e07c6-55e7-4d70-9ff1-6d8f98895826"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1651 mm)",
+            "items": [
+                {
+                    "description": "Via [D5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 150.5715
+                    },
+                    "uuid": "76f580b3-aff5-49d0-94ed-eacdb56e326e"
+                },
+                {
+                    "description": "Track [D0] on B.Cu, length 39.3600 mm",
+                    "pos": {
+                        "x": 147.56,
+                        "y": 150.0
+                    },
+                    "uuid": "f08258a1-141a-46b2-a7bf-7e589884f0ff"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1936 mm)",
+            "items": [
+                {
+                    "description": "Via [D5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.95,
+                        "y": 150.6
+                    },
+                    "uuid": "c1409f97-0c64-468a-9362-9d0df0db758e"
+                },
+                {
+                    "description": "Track [D0] on B.Cu, length 39.3600 mm",
+                    "pos": {
+                        "x": 147.56,
+                        "y": 150.0
+                    },
+                    "uuid": "f08258a1-141a-46b2-a7bf-7e589884f0ff"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1936 mm)",
+            "items": [
+                {
+                    "description": "Via [D0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.2,
+                        "y": 150.0
+                    },
+                    "uuid": "925c3b68-8edf-405e-a74a-aef1bfd5b532"
+                },
+                {
+                    "description": "Track [D5] on B.Cu, length 24.7250 mm",
+                    "pos": {
+                        "x": 110.95,
+                        "y": 150.6
+                    },
+                    "uuid": "daee461b-9663-47e5-805a-c708abfa9b47"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1651 mm)",
+            "items": [
+                {
+                    "description": "Track [OP5] on F.Cu, length 3.0000 mm",
+                    "pos": {
+                        "x": 148.3525,
+                        "y": 49.2475
+                    },
+                    "uuid": "82da6299-db81-4d71-a3d4-ba0b6fe8d3d8"
+                },
+                {
+                    "description": "PTH pad 17 [OP7] of U14",
+                    "pos": {
+                        "x": 147.4,
+                        "y": 50.2
+                    },
+                    "uuid": "c5cd4b55-5e4b-4863-b8a8-e4cd948c1198"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1771 mm)",
+            "items": [
+                {
+                    "description": "Via [CLK_CPU] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.6,
+                        "y": 156.8965
+                    },
+                    "uuid": "859653ac-473e-438b-beb6-947f907799b1"
+                },
+                {
+                    "description": "Track [/VPA] on B.Cu, length 80.8150 mm",
+                    "pos": {
+                        "x": 153.52,
+                        "y": 157.48
+                    },
+                    "uuid": "de990c3b-d143-43f2-aced-79b2b7f98899"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+12V] of U15",
+                    "pos": {
+                        "x": 197.7,
+                        "y": 24.475
+                    },
+                    "uuid": "75096f09-fa73-4f20-8351-076e13ff40a1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-K)] of U15",
+                    "pos": {
+                        "x": 199.4,
+                        "y": 24.475
+                    },
+                    "uuid": "232681ef-5345-438d-8a6f-975fd58cd272"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of U15",
+                    "pos": {
+                        "x": 201.1,
+                        "y": 24.475
+                    },
+                    "uuid": "63edfcfe-20d7-457b-aa0d-3a4a71d4d624"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [+5V] of U15",
+                    "pos": {
+                        "x": 202.8,
+                        "y": 24.475
+                    },
+                    "uuid": "133c5934-58c3-4eca-b7e2-3472eeb42528"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of U15",
+                    "pos": {
+                        "x": 204.5,
+                        "y": 24.475
+                    },
+                    "uuid": "933b3a35-1a37-4f73-ab4c-db04057196e8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

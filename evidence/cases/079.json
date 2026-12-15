@@ -1,0 +1,137 @@
+{
+ "fallback": {},
+ "id": "protolux-electronics__soleil_hardware__soleil",
+ "index": 2,
+ "marker": {
+  "description": "Silkscreen overlap",
+  "items": [
+   {
+    "description": "Segment of JP1 on B.Silkscreen",
+    "pos": {
+     "x": 120.3,
+     "y": 96.4875
+    },
+    "uuid": "507c2f2d-9b60-4eca-9cd2-3980214e0ff1"
+   },
+   {
+    "description": "Polygon of kibuzzard-6762B733 on B.Silkscreen",
+    "pos": {
+     "x": 127.686535,
+     "y": 93.635198
+    },
+    "uuid": "99fc1fe6-fb86-4b28-86ff-02520348b88e"
+   }
+  ],
+  "severity": "error",
+  "type": "silk_overlap"
+ },
+ "objects": {
+  "507c2f2d-9b60-4eca-9cd2-3980214e0ff1": {
+   "box": [
+    120.24,
+    93.6275,
+    120.36,
+    96.5475
+   ],
+   "kind": "graphic",
+   "layer": "B.Silkscreen",
+   "parent": "7fbde354-253a-466d-ae7a-8230bbfff899"
+  },
+  "7fbde354-253a-466d-ae7a-8230bbfff899": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        120.545,
+        93.4425
+       ],
+       [
+        120.545,
+        96.7325
+       ],
+       [
+        118.055,
+        96.7325
+       ],
+       [
+        118.055,
+        93.4425
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm",
+   "locked": false,
+   "pads": [
+    "80088ef1-b02a-4846-b67e-e937819c2a83",
+    "684365ed-cba1-4a29-99ec-25192445596a"
+   ],
+   "pos": [
+    119.3,
+    95.0875
+   ],
+   "ref": "JP1",
+   "value": "SolderJumper_2_Open"
+  },
+  "99fc1fe6-fb86-4b28-86ff-02520348b88e": {
+   "box": [
+    120.237382,
+    93.635198,
+    129.362618,
+    96.544802
+   ],
+   "kind": "graphic",
+   "layer": "B.Silkscreen",
+   "parent": "f478532a-9149-4f8c-a62f-9aea88ec92b4"
+  },
+  "f478532a-9149-4f8c-a62f-9aea88ec92b4": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "kibuzzard-6762B733",
+   "locked": false,
+   "pads": [],
+   "pos": [
+    124.8,
+    95.09
+   ],
+   "ref": "kibuzzard-6762B733",
+   "value": "G***"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.15,
+  "min_connection": 0.15,
+  "min_copper_edge_clearance": 0.3,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.3,
+  "min_microvia_diameter": 0.0,
+  "min_microvia_drill": 0.0,
+  "min_resolved_spokes": 1,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.15,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.15,
+  "min_via_annular_width": 0.125,
+  "min_via_diameter": 0.3,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/protolux-electronics/soleil_hardware/blob/8c7c922c1e5248b8808cf1ac2964644eca952a06/soleil.kicad_pcb"
+}

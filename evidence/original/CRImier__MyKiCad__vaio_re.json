@@ -1,0 +1,299 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:24:04+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.8406 mm",
+                    "pos": {
+                        "x": 123.44635,
+                        "y": 97.059706
+                    },
+                    "uuid": "8baeb58f-1b2f-4d12-995d-472f9fd88aae"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.6060 mm",
+                    "pos": {
+                        "x": 122.144862,
+                        "y": 98.361194
+                    },
+                    "uuid": "aa0a7b3d-dbda-470c-9b96-719222b87f23"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.2432 mm",
+                    "pos": {
+                        "x": 121.126994,
+                        "y": 98.684999
+                    },
+                    "uuid": "2f0d543e-2a1c-4738-97cc-40735fe5727f"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.2432 mm",
+                    "pos": {
+                        "x": 121.925,
+                        "y": 98.513005
+                    },
+                    "uuid": "30829b24-a8b3-4600-8131-68a031780f53"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.0212 mm",
+                    "pos": {
+                        "x": 121.94,
+                        "y": 98.226644
+                    },
+                    "uuid": "32db0cab-a42a-4287-8342-38414bb18e60"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.7980 mm",
+                    "pos": {
+                        "x": 120.955,
+                        "y": 98.513005
+                    },
+                    "uuid": "36ec49a8-70bf-4420-9926-1d6f34be1a3c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.6260 mm",
+                    "pos": {
+                        "x": 121.753006,
+                        "y": 98.684999
+                    },
+                    "uuid": "8e98cc1a-2bf1-4289-8127-96a1dc9451e6"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.2714 mm",
+                    "pos": {
+                        "x": 121.925,
+                        "y": 98.241644
+                    },
+                    "uuid": "a5b1b422-3494-4876-bb16-51e9dd8d06a5"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.0866 mm",
+                    "pos": {
+                        "x": 121.94,
+                        "y": 98.14
+                    },
+                    "uuid": "b8a797a5-ff28-46e5-bff1-deb2d76f9f6e"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [QSPI_E_SS] on F.Cu, length 0.6859 mm",
+                    "pos": {
+                        "x": 120.955,
+                        "y": 97.715
+                    },
+                    "uuid": "d71b4ecf-f8a2-426d-8457-f27575710eb1"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/EC_BOOT] on F.Cu, length 0.6859 mm",
+                    "pos": {
+                        "x": 121.44,
+                        "y": 98.249999
+                    },
+                    "uuid": "5e413b7e-f5d4-4884-8005-e1828080b9b4"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/EC_BOOT] on F.Cu, length 0.0286 mm",
+                    "pos": {
+                        "x": 122.381414,
+                        "y": 95.415
+                    },
+                    "uuid": "66066bc4-c494-4e20-9b32-d62a362f7577"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/EC_BOOT] on F.Cu, length 1.8936 mm",
+                    "pos": {
+                        "x": 121.925,
+                        "y": 97.764999
+                    },
+                    "uuid": "92c4a5ec-4f56-4010-b660-3e17e0d0902a"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/EC_BOOT] on F.Cu, length 0.6455 mm",
+                    "pos": {
+                        "x": 121.925,
+                        "y": 95.871414
+                    },
+                    "uuid": "c3989963-82eb-4c2e-b802-7989cb56dfeb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/eUSB_OE] on F.Cu, length 1.1384 mm",
+                    "pos": {
+                        "x": 120.745,
+                        "y": 98.655
+                    },
+                    "uuid": "27f78407-d7bd-4fea-90ea-7e904fcc0c5d"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/eUSB_OE] on F.Cu, length 0.2333 mm",
+                    "pos": {
+                        "x": 120.91,
+                        "y": 97.463015
+                    },
+                    "uuid": "929bc8f7-707a-4429-a961-b5f071fd1ed9"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/eUSB_OE] on F.Cu, length 2.2072 mm",
+                    "pos": {
+                        "x": 120.91,
+                        "y": 95.255791
+                    },
+                    "uuid": "d4f2ed21-169e-4eac-8e24-63e2b998ea07"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/eUSB_OE] on F.Cu, length 0.5515 mm",
+                    "pos": {
+                        "x": 121.3,
+                        "y": 94.865791
+                    },
+                    "uuid": "d8a29025-751a-4c0f-81ed-b70c90280925"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/eUSB_OE] on F.Cu, length 1.0270 mm",
+                    "pos": {
+                        "x": 120.745,
+                        "y": 97.628015
+                    },
+                    "uuid": "f65e7f7d-96ca-42de-9a8b-a67005c298fd"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        }
+    ]
+}

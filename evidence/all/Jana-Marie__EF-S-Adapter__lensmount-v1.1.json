@@ -1,0 +1,635 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:47:19+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                },
+                {
+                    "description": "Pad A1 [GND] of J9 on B.Cu",
+                    "pos": {
+                        "x": 75.6,
+                        "y": 102.8
+                    },
+                    "uuid": "d69a5fdf-de15-4ec9-94f6-f9ee2f4b69fa"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                },
+                {
+                    "description": "Pad A12 [GND] of J9 on B.Cu",
+                    "pos": {
+                        "x": 75.6,
+                        "y": 102.8
+                    },
+                    "uuid": "e32ee344-1030-4498-9cac-bfbf7540faf4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                },
+                {
+                    "description": "Pad B1 [GND] of J9 on B.Cu",
+                    "pos": {
+                        "x": 75.6,
+                        "y": 96.4
+                    },
+                    "uuid": "aa79024d-ca7e-4c24-b127-7df08bbd0c75"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                },
+                {
+                    "description": "Pad B12 [GND] of J9 on B.Cu",
+                    "pos": {
+                        "x": 75.6,
+                        "y": 96.4
+                    },
+                    "uuid": "86dc7a78-7d51-4111-9eea-8a8f7977eb16"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 74.646447,
+                        "y": 110.570711
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f006b"
+                },
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 76.7,
+                        "y": 107.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f1c37"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 126.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f0dd3"
+                },
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 98.05,
+                        "y": 124.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f8b458c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [SWCLK] on F.Cu, length 0.7623 mm",
+                    "pos": {
+                        "x": 80.60202,
+                        "y": 113.814915
+                    },
+                    "uuid": "5f38bdb2-3657-474e-8e86-d6bb0b298110"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [SWCLK] on F.Cu, length 0.6752 mm",
+                    "pos": {
+                        "x": 81.014915,
+                        "y": 114.990082
+                    },
+                    "uuid": "d72c89a6-7578-4468-964e-2a845431195f"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2369 mm)",
+            "items": [
+                {
+                    "description": "Track [SWCLK] on F.Cu, length 0.5839 mm",
+                    "pos": {
+                        "x": 80.60202,
+                        "y": 114.577187
+                    },
+                    "uuid": "ea2ea877-1ce1-4cd6-ad19-1da87f51601d"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2369 mm)",
+            "items": [
+                {
+                    "description": "Track [SWCLK] on F.Cu, length 0.5628 mm",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 113.416935
+                    },
+                    "uuid": "eaa0d51a-ee4e-4d3a-a801-bddb7027e94c"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2173 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 110.75
+                    },
+                    "uuid": "c9b9e62d-dede-4d1a-9a05-275614f8bdb2"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 78.522369,
+                        "y": 109.885528
+                    },
+                    "uuid": "e3fc1e69-a11c-4c84-8952-fefb9372474e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2173 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 110.75
+                    },
+                    "uuid": "c9b9e62d-dede-4d1a-9a05-275614f8bdb2"
+                },
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 78.522369,
+                        "y": 109.885528
+                    },
+                    "uuid": "e3fc1e69-a11c-4c84-8952-fefb9372474e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 96.71
+                    },
+                    "uuid": "c49d23ab-146d-4089-864f-2d22b5b414b9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 96.71
+                    },
+                    "uuid": "c49d23ab-146d-4089-864f-2d22b5b414b9"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 96.71
+                    },
+                    "uuid": "c49d23ab-146d-4089-864f-2d22b5b414b9"
+                },
+                {
+                    "description": "Zone [VBUS] on B.Cu, priority 2",
+                    "pos": {
+                        "x": 76.6,
+                        "y": 102.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f3862"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 102.49
+                    },
+                    "uuid": "c7af8405-da2e-4a34-b9b8-518f342f8995"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 102.49
+                    },
+                    "uuid": "c7af8405-da2e-4a34-b9b8-518f342f8995"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J9",
+                    "pos": {
+                        "x": 74.155,
+                        "y": 102.49
+                    },
+                    "uuid": "c7af8405-da2e-4a34-b9b8-518f342f8995"
+                },
+                {
+                    "description": "Zone [VBUS] on B.Cu, priority 2",
+                    "pos": {
+                        "x": 76.6,
+                        "y": 102.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f3862"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 81.396051,
+                        "y": 114.196051
+                    },
+                    "uuid": "597a11f2-5d2c-4a65-ac95-38ad106e1367"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 77.085528,
+                        "y": 111.322369
+                    },
+                    "uuid": "a29f8df0-3fae-4edf-8d9c-bd5a875b13e3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 77.085528,
+                        "y": 111.322369
+                    },
+                    "uuid": "a29f8df0-3fae-4edf-8d9c-bd5a875b13e3"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 78.522369,
+                        "y": 109.885528
+                    },
+                    "uuid": "e3fc1e69-a11c-4c84-8952-fefb9372474e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 157.4,
+                        "y": 101.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of P1",
+                    "pos": {
+                        "x": 78.522369,
+                        "y": 109.885528
+                    },
+                    "uuid": "e3fc1e69-a11c-4c84-8952-fefb9372474e"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1990 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [VBUS] of J10 on B.Cu",
+                    "pos": {
+                        "x": 79.470032,
+                        "y": 90.866266
+                    },
+                    "uuid": "f4f99e3d-7269-4f6a-a759-16ad2a258779"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1990 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [UART_RX] of J10 on B.Cu",
+                    "pos": {
+                        "x": 80.095032,
+                        "y": 89.783734
+                    },
+                    "uuid": "55e740a3-0735-4744-896e-2bf5437093b9"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1990 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [UART_TX] of J10 on B.Cu",
+                    "pos": {
+                        "x": 80.720032,
+                        "y": 88.701202
+                    },
+                    "uuid": "10109f84-4940-47f8-8640-91f185ac9bc1"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.3,
+                        "y": 98.7
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005f3f385f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

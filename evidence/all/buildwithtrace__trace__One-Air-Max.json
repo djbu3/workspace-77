@@ -1,0 +1,3657 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:48:55+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [unconnected-(I2C3-Pad6)] of I2C3 on B.Cu",
+                    "pos": {
+                        "x": 165.36,
+                        "y": 109.12
+                    },
+                    "uuid": "df217352-b136-47b5-a055-9b218f6767b2"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 2",
+                    "pos": {
+                        "x": 178.76,
+                        "y": 119.57
+                    },
+                    "uuid": "63658319-36ac-44e9-9bb6-2507bf3d1122"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 89.62
+                    },
+                    "uuid": "621bb6d4-a2fa-4947-b78f-6ce4870be943"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 90.89
+                    },
+                    "uuid": "b201f1b4-cc7d-4038-8ccb-7c008a6a7542"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 92.15
+                    },
+                    "uuid": "c445b0da-fd8a-450d-a475-722fe48fa3d4"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 93.43
+                    },
+                    "uuid": "7c3c36f6-4b9f-433e-825a-307d250d5d14"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 93.4
+                    },
+                    "uuid": "e546e12b-917f-456b-bba7-b129a790566a"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 92.13
+                    },
+                    "uuid": "2d8abe53-ae0e-4078-a6f4-0effd52e5729"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 90.87
+                    },
+                    "uuid": "372414ec-48f5-449c-a5c6-84228f0f913a"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 89.59
+                    },
+                    "uuid": "c172d3df-2649-49e3-81f3-09d78575d3ca"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of F2 on B.Cu",
+                    "pos": {
+                        "x": 168.535,
+                        "y": 71.425
+                    },
+                    "uuid": "fdca4e8a-82df-4d5d-ba4e-19180cc76257"
+                },
+                {
+                    "description": "Pad 2 [Net-(F2-Pad2)] of F2 on B.Cu",
+                    "pos": {
+                        "x": 167.79,
+                        "y": 71.425
+                    },
+                    "uuid": "41c2a9c5-71ad-4adb-a051-d4e1b340c782"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of F2 on B.Cu",
+                    "pos": {
+                        "x": 168.535,
+                        "y": 71.425
+                    },
+                    "uuid": "fdca4e8a-82df-4d5d-ba4e-19180cc76257"
+                },
+                {
+                    "description": "Pad 1 [/Solar_module/VBAT] of F2 on B.Cu",
+                    "pos": {
+                        "x": 170.97,
+                        "y": 71.425
+                    },
+                    "uuid": "f1034552-2f2d-4a93-a4b4-9d97dd8a96c8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 167.96,
+                        "y": 76.67
+                    },
+                    "uuid": "00004ffa-a421-47ef-b3b1-abcede35d8e8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 160.16,
+                        "y": 109.42
+                    },
+                    "uuid": "01d60f5f-3734-4720-b6a9-6ddf895c4e6b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.56,
+                        "y": 58.02
+                    },
+                    "uuid": "04077625-1790-4435-bcc9-c248a689915a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 111.845
+                    },
+                    "uuid": "070244ac-6559-4639-b6c8-d874e99169ca"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.76,
+                        "y": 58.02
+                    },
+                    "uuid": "0893b1fc-4007-4da7-b300-519a35fb9ed3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.91,
+                        "y": 80.32
+                    },
+                    "uuid": "09585ff9-593e-4632-a16d-5e38b545ed94"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.135,
+                        "y": 106.17
+                    },
+                    "uuid": "09635843-0482-4ad8-a920-263d044b45a1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.36,
+                        "y": 107.82
+                    },
+                    "uuid": "0b733c64-99d5-436a-ab36-63aca980b133"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.66,
+                        "y": 121.92
+                    },
+                    "uuid": "0dc1777d-52cf-4217-825d-a5a9e7539917"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 178.26,
+                        "y": 85.07
+                    },
+                    "uuid": "0e87d978-2655-476e-b913-1b9d4719a356"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.56,
+                        "y": 51.72
+                    },
+                    "uuid": "12e65431-0ade-48a8-a9af-e8dcbc3599bd"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 130.435,
+                        "y": 92.02
+                    },
+                    "uuid": "13fdf076-569c-4edf-9f2c-5032323332ae"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 124.26,
+                        "y": 69.42
+                    },
+                    "uuid": "17674fc2-31c1-4b8b-8ea6-e8773f528d0a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.06,
+                        "y": 89.42
+                    },
+                    "uuid": "1e2f9139-8ead-41d9-8c27-07f0e8c978ff"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.56,
+                        "y": 77.22
+                    },
+                    "uuid": "1e83843a-e7a4-49b1-83aa-bb1f0c5331cb"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.56,
+                        "y": 85.22
+                    },
+                    "uuid": "1f45f1cf-06a0-4bb6-bfb7-1a1874a310a4"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 81.795
+                    },
+                    "uuid": "1f7f1d5b-edca-4ffa-ab53-601f25807b4a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 62.745
+                    },
+                    "uuid": "20049a5d-e40c-41b8-9697-26a708781fd7"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.36,
+                        "y": 111.62
+                    },
+                    "uuid": "22183eda-5355-4dc8-a2ef-1e6b72d81a13"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.76,
+                        "y": 72.82
+                    },
+                    "uuid": "22ce9c30-f5b5-45c4-a5e8-073833e2317a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.41,
+                        "y": 121.92
+                    },
+                    "uuid": "2479db8a-9769-45a3-8162-435b12b63d81"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.41,
+                        "y": 121.92
+                    },
+                    "uuid": "255c4f2e-cc47-4fa2-a915-72e307fb141d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.56,
+                        "y": 102.22
+                    },
+                    "uuid": "25e2abed-d4e2-44ba-be84-caf0e0fa8aca"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.66,
+                        "y": 62.52
+                    },
+                    "uuid": "27847863-4a4d-488e-8efc-297db255788c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.56,
+                        "y": 76.82
+                    },
+                    "uuid": "2d394b2e-a434-4905-be93-ba717f6417b0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.36,
+                        "y": 60.62
+                    },
+                    "uuid": "307e1d75-8ba2-49ed-8328-6bb25429c377"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 130.18,
+                        "y": 112.78
+                    },
+                    "uuid": "30dc993f-e4b0-465d-9d0e-a5baa6b91761"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 160.41,
+                        "y": 121.92
+                    },
+                    "uuid": "36af69d5-b27b-44cd-9c4d-85a9f20ab126"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.96,
+                        "y": 56.62
+                    },
+                    "uuid": "38269fc0-084b-42fe-b337-ea92d196985a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.96,
+                        "y": 54.92
+                    },
+                    "uuid": "3c2f7c2b-3e28-4ead-85ec-10610c6c1fc0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.16,
+                        "y": 121.92
+                    },
+                    "uuid": "3d0c2b71-4b2c-40d6-8cbb-a490a2e07b8b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 104.07
+                    },
+                    "uuid": "3d506fa5-d3de-46b8-aade-98840946e973"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 151.06,
+                        "y": 71.32
+                    },
+                    "uuid": "42c414b2-4daf-4cf1-a5d3-b9781c464372"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 95.72
+                    },
+                    "uuid": "42fcb586-bb94-4607-98ce-03895b24731c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.11,
+                        "y": 80.445
+                    },
+                    "uuid": "43ee8ff3-3d23-441f-9f28-1fc449115c92"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.76,
+                        "y": 109.42
+                    },
+                    "uuid": "4813187c-3fb2-497c-aaec-a439ab1431ef"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.96,
+                        "y": 64.42
+                    },
+                    "uuid": "48a876c0-5425-46d8-9363-42ed90d772f0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.96,
+                        "y": 51.72
+                    },
+                    "uuid": "491ee03d-7602-4e8f-9455-1b89dc8ca692"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.96,
+                        "y": 87.82
+                    },
+                    "uuid": "4a064236-4548-4c06-817f-bd19b0df8047"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.46,
+                        "y": 63.82
+                    },
+                    "uuid": "4d41c01a-2aab-4075-a645-048a470f8398"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 73.795
+                    },
+                    "uuid": "4d8bb3f3-1168-4eb4-9de9-9cf9a4a5b068"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.86,
+                        "y": 51.72
+                    },
+                    "uuid": "4fabc1e0-2a5b-4925-9600-c7893ecbcabe"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.96,
+                        "y": 111.97
+                    },
+                    "uuid": "50bc568f-492e-4af7-9c2b-e3883e909548"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.56,
+                        "y": 90.62
+                    },
+                    "uuid": "5208cc0c-55fe-4f96-9d43-68809096a1ac"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 157.36,
+                        "y": 105.82
+                    },
+                    "uuid": "540001d7-d37a-416b-931d-12af569fd746"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 58.745
+                    },
+                    "uuid": "5492f0b6-82a7-4590-8406-c8b157166db8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 149.16,
+                        "y": 51.72
+                    },
+                    "uuid": "5bc76149-9f69-49b6-bcfa-d118408bdc18"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.385,
+                        "y": 108.095
+                    },
+                    "uuid": "5d1c8110-4c8b-46cf-9a2c-b6366b36693a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.16,
+                        "y": 58.02
+                    },
+                    "uuid": "5e27bebe-ab79-408e-9963-59df1d1bf0b1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 178.06,
+                        "y": 80.92
+                    },
+                    "uuid": "620ae365-c859-49b1-9fc2-ee06121befd3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 153.96,
+                        "y": 115.62
+                    },
+                    "uuid": "62817c9a-d47f-4f02-928a-8bf95de26a22"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.66,
+                        "y": 74.52
+                    },
+                    "uuid": "62d17141-f7c2-4e6b-8f2f-5c1fa16afd5f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.930061,
+                        "y": 111.949939
+                    },
+                    "uuid": "660614da-1c1f-41b6-b5ca-fe014c219a78"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.76,
+                        "y": 69.42
+                    },
+                    "uuid": "66e2713c-d327-4ff8-abe1-21ff9945cb8b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.56,
+                        "y": 104.22
+                    },
+                    "uuid": "6a37a6b3-93f2-4e72-8efb-e5c0834b2003"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.16,
+                        "y": 103.82
+                    },
+                    "uuid": "6ac852b7-7759-4eab-b446-8d8eb7f0cb03"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.91,
+                        "y": 77.195
+                    },
+                    "uuid": "6e5ee5f7-c19c-4c6a-9748-21b2a833d8f3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.16,
+                        "y": 104.22
+                    },
+                    "uuid": "715c39e0-48a5-4fb2-b566-3261f3a38282"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 77.795
+                    },
+                    "uuid": "729d383f-f5c5-4702-8880-8ab86ff00eed"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.16,
+                        "y": 93.12
+                    },
+                    "uuid": "72cc9396-10dc-4f83-ad07-dda63e9ebc3e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.06,
+                        "y": 79.12
+                    },
+                    "uuid": "78bdeb8b-9ddb-4524-b0b1-8164745bfa36"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 177.11,
+                        "y": 80.92
+                    },
+                    "uuid": "791a6b4b-a4f3-4261-ac15-db0e9c35c9cf"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.66,
+                        "y": 79.27
+                    },
+                    "uuid": "79320851-0136-4cc3-84d1-dc7926d8741f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.96,
+                        "y": 114.22
+                    },
+                    "uuid": "7949b455-09fd-4b5f-b209-921a048b5d56"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.76,
+                        "y": 101.92
+                    },
+                    "uuid": "7a66dd6a-7ae9-4699-a868-3827349416d5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 166.81,
+                        "y": 111.97
+                    },
+                    "uuid": "7b278a29-47bf-422e-984f-88bbef845084"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.285,
+                        "y": 84.77
+                    },
+                    "uuid": "7b28c99d-987b-4139-9125-9fe8330c6b3a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.885,
+                        "y": 107.82
+                    },
+                    "uuid": "7c217050-c2d3-431b-ae6c-9fffddf7276c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 149.16,
+                        "y": 66.22
+                    },
+                    "uuid": "7da56c5e-d9ae-4b09-9bd2-285a530718db"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.41,
+                        "y": 121.92
+                    },
+                    "uuid": "7eff6240-bdcc-48a5-9652-7c2a6d5f51d0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.96,
+                        "y": 58.02
+                    },
+                    "uuid": "7ffca48c-5ac1-416b-90a4-516e589fea1e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.46,
+                        "y": 121.92
+                    },
+                    "uuid": "81f46cce-1f56-43d1-947e-7a9e4724e7f5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.96,
+                        "y": 113.02
+                    },
+                    "uuid": "8280a00f-3946-4e02-af97-28bbc89162a0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.96,
+                        "y": 107.67
+                    },
+                    "uuid": "885db948-e5eb-4a77-a9f9-7f0823a74d17"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.76,
+                        "y": 58.02
+                    },
+                    "uuid": "88a281b2-7489-4f0a-aaec-07d8f2a49ec8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.16,
+                        "y": 68.82
+                    },
+                    "uuid": "88dd5c29-8ffc-48d2-adb8-88c65092d379"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.06,
+                        "y": 80.92
+                    },
+                    "uuid": "8bb5aabd-6e8a-4f48-a3a6-eea861304944"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.985,
+                        "y": 76.295
+                    },
+                    "uuid": "8cf1511f-45ce-43d6-9329-b5634c3b8e76"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.76,
+                        "y": 97.52
+                    },
+                    "uuid": "8d48a3c7-50c0-46dd-a7cf-5ae3c49c87f5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.56,
+                        "y": 80.02
+                    },
+                    "uuid": "8e0764d6-20cd-4b7f-b976-2f9ba77df635"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 157.36,
+                        "y": 101.82
+                    },
+                    "uuid": "8e8d770c-3f3e-4394-b6a6-9effe8db2fdd"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.56,
+                        "y": 97.82
+                    },
+                    "uuid": "9061c361-8723-4ef6-afdd-d65a20d53c6a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 158.21,
+                        "y": 81.17
+                    },
+                    "uuid": "90eb1fea-f118-4aff-aaa2-042f3853b417"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 153.66,
+                        "y": 89.62
+                    },
+                    "uuid": "94306374-0a49-421b-9976-c97030cf8dfb"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.96,
+                        "y": 65.62
+                    },
+                    "uuid": "94f13b12-12a8-479a-838f-9dbd8c546ac9"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 132.96,
+                        "y": 58.02
+                    },
+                    "uuid": "98ca0f81-8094-4f9c-85b0-ab99652b1d87"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.96,
+                        "y": 85.22
+                    },
+                    "uuid": "99ebf2eb-7c63-4c87-9d3f-a6e58ff34efc"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 124.26,
+                        "y": 72.82
+                    },
+                    "uuid": "99fcba0c-97d4-4d2e-92fd-7379ce239060"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 172.41,
+                        "y": 121.92
+                    },
+                    "uuid": "9a258747-2c4e-48e3-aea5-c81cda4903d9"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.559998,
+                        "y": 83.12
+                    },
+                    "uuid": "9a585453-bf62-47ce-80ea-7825486b175d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.56,
+                        "y": 115.62
+                    },
+                    "uuid": "9b0633be-5ed5-4c2b-96b8-be1ad0d9a6c1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 115.845
+                    },
+                    "uuid": "9eb75e76-db4b-40a7-84ea-b25b335c8ae9"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.685,
+                        "y": 115.795
+                    },
+                    "uuid": "a067a0d1-95aa-4149-9a42-ab95cd15a110"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.36,
+                        "y": 58.02
+                    },
+                    "uuid": "a21c029d-78b3-44d9-8982-acd75e2d102b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 69.795
+                    },
+                    "uuid": "a3bec3a8-70a9-41f2-a0b7-cc0d4a89a552"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.56,
+                        "y": 58.02
+                    },
+                    "uuid": "a6077b2d-fbf6-4384-88e0-62503fa22308"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.76,
+                        "y": 69.42
+                    },
+                    "uuid": "a8b5c3d0-674a-4727-92fd-d6bb704cc40a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.46,
+                        "y": 90.22
+                    },
+                    "uuid": "aaef43df-a6f3-4634-8a5e-875772225b6a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 159.46,
+                        "y": 116.32
+                    },
+                    "uuid": "add22ca6-44fa-43f3-a01b-99cf653139eb"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.76,
+                        "y": 60.62
+                    },
+                    "uuid": "af7968af-7b9c-49f0-9e6c-bfa2d0ad366e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.26,
+                        "y": 94.12
+                    },
+                    "uuid": "b28bddb7-bf34-473d-8dd6-2ad7ae83f84c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 137.885,
+                        "y": 97.282347
+                    },
+                    "uuid": "b338c2f1-8bea-4713-8bda-5872c8475cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.66,
+                        "y": 89.62
+                    },
+                    "uuid": "b353f75b-357c-4ef2-804e-98ab71e6c847"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.41,
+                        "y": 92.77
+                    },
+                    "uuid": "b38de8c1-beb7-417d-9c5a-55665c8db93f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.26,
+                        "y": 62.42
+                    },
+                    "uuid": "b46a23a3-11f1-4d22-9801-5b5316e41c77"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.66,
+                        "y": 51.72
+                    },
+                    "uuid": "b48ddca4-9577-4ea5-8924-ae34246fd763"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.36,
+                        "y": 81.57
+                    },
+                    "uuid": "b4b47154-4317-48dd-a48c-61b72b8adedc"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.31,
+                        "y": 97.27
+                    },
+                    "uuid": "b5fec565-ecba-4ddc-93c0-67e32cc36b17"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.96,
+                        "y": 53.22
+                    },
+                    "uuid": "b6e988c9-578e-4938-93da-68d7de62082b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.76,
+                        "y": 106.02
+                    },
+                    "uuid": "b76c7d07-0c11-475d-be7f-0975e5fe8190"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.06,
+                        "y": 77.12
+                    },
+                    "uuid": "b78816bb-6738-40e5-9268-061cbe2ed920"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 163.12,
+                        "y": 95.81
+                    },
+                    "uuid": "b97c7b7e-24fb-4078-8e5b-9dd0c2096b5c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.56,
+                        "y": 58.02
+                    },
+                    "uuid": "bc93e82e-55ae-4064-8c4a-8ccf52f9d663"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.06,
+                        "y": 101.72
+                    },
+                    "uuid": "c1fcb040-5bf7-42a3-9499-62ef7ab6ada1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.96,
+                        "y": 82.42
+                    },
+                    "uuid": "c447692b-b226-44df-bf8c-c4002aa4b933"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.36,
+                        "y": 96.82
+                    },
+                    "uuid": "c5f7da92-b15e-4c95-b57d-a06b5c0555f3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 124.76,
+                        "y": 65.52
+                    },
+                    "uuid": "c7fb802c-1273-4391-a75e-f4575f45079c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.96,
+                        "y": 70.22
+                    },
+                    "uuid": "c8a246d1-faa3-44ba-a2fc-f4d40cf7760a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.635,
+                        "y": 78.42
+                    },
+                    "uuid": "cb1f56c3-4f5e-4443-8e94-4339fb46f485"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.56,
+                        "y": 100.07
+                    },
+                    "uuid": "cb93d9a5-a3d0-4abc-97e7-0d1bb4afbe9f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.31,
+                        "y": 89.47
+                    },
+                    "uuid": "ce40a8db-be21-4bd1-b509-2a5b308bd697"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.16,
+                        "y": 58.02
+                    },
+                    "uuid": "d24e5071-d934-42fd-8204-a5f3e6e6fbe1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 124.79,
+                        "y": 64.49
+                    },
+                    "uuid": "d3fe55a3-6f95-4afb-a5c3-8df10bc1b73f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 66.745
+                    },
+                    "uuid": "d64bf362-e0fa-4d38-91ad-7537403d32f3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 131.36,
+                        "y": 64.22
+                    },
+                    "uuid": "d9588d0d-15d2-468a-9ec1-60e0f511451a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.41,
+                        "y": 121.92
+                    },
+                    "uuid": "dbaddf8c-b829-4f42-b3e8-b57c7052ef6e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.66,
+                        "y": 68.92
+                    },
+                    "uuid": "de66cdf2-0095-4e52-aef1-0cd4b3c9d102"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.16,
+                        "y": 78.02
+                    },
+                    "uuid": "df98a6a1-2cf5-4802-ad6c-f18c851c3d7a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.96,
+                        "y": 58.02
+                    },
+                    "uuid": "e056b95f-fd22-4a69-8d04-fc35bf6a3ec7"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.76,
+                        "y": 88.22
+                    },
+                    "uuid": "e49b4b06-15fd-4df4-8530-9f162df226d1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 167.51,
+                        "y": 93.07
+                    },
+                    "uuid": "e50a7e63-856f-41b1-933a-e2616fe5654e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.585,
+                        "y": 89.47
+                    },
+                    "uuid": "e5735808-3870-46c8-9981-bc6d6eca44ae"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.378677,
+                        "y": 80.821362
+                    },
+                    "uuid": "e7c4fcb3-d973-40d3-be43-59f206826daa"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 152.36,
+                        "y": 101.82
+                    },
+                    "uuid": "e95c3310-72ae-4cb5-9e0a-aa4bf1b90813"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 120.96,
+                        "y": 101.52
+                    },
+                    "uuid": "ea3b3da2-9217-4d71-8a8c-35a10063dda3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.56,
+                        "y": 89.22
+                    },
+                    "uuid": "ebca265d-1144-42e0-a7f8-38d9ff209dd3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 165.16,
+                        "y": 97.92
+                    },
+                    "uuid": "ef8bd703-c3fa-4c30-825c-93364a364802"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.01,
+                        "y": 85.62
+                    },
+                    "uuid": "f1f3368c-1934-4618-ad5c-5c2950bf5425"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.56,
+                        "y": 103.72
+                    },
+                    "uuid": "f3957291-8618-49ef-9a8d-340e48125782"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.36,
+                        "y": 62.82
+                    },
+                    "uuid": "f4877445-cff1-42bd-b9b2-9b9df437507e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.66,
+                        "y": 96.72
+                    },
+                    "uuid": "f4c691f8-3825-4cf1-aac0-02374022147b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.16,
+                        "y": 116.02
+                    },
+                    "uuid": "f59db49a-456f-4965-baa7-ee138c3fcc93"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 168.41,
+                        "y": 121.92
+                    },
+                    "uuid": "f5d6ab03-f478-4e5d-96cf-e5962dfbcfc1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 170.76,
+                        "y": 76.995
+                    },
+                    "uuid": "f672bd6f-1fe7-4536-8d3f-0c091b067fd6"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.16,
+                        "y": 58.02
+                    },
+                    "uuid": "f7edb19c-252e-4de4-bbe3-f1ab0dfe801d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.485,
+                        "y": 107.845
+                    },
+                    "uuid": "fa5d0e22-bd95-4dfd-b528-b1e519b3e43f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.96,
+                        "y": 58.02
+                    },
+                    "uuid": "fac781da-938d-4292-93d2-1564e511b811"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.31,
+                        "y": 88.22
+                    },
+                    "uuid": "fae716fe-169e-48bf-968a-0362f3595a91"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.96,
+                        "y": 121.92
+                    },
+                    "uuid": "fb2b6d9b-d0ff-4fb2-87c7-29c747df3b2e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 132.76,
+                        "y": 103.22
+                    },
+                    "uuid": "fb504a51-0532-4bde-9db0-dcf838f82f0a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 107.36,
+                        "y": 58.02
+                    },
+                    "uuid": "fd619a51-a727-4e73-a9f1-e1041007ab4e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.56,
+                        "y": 58.02
+                    },
+                    "uuid": "fe12447e-9917-4f74-aa62-fc676256b9d7"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.56,
+                        "y": 63.82
+                    },
+                    "uuid": "feed9236-73f1-4e01-98ac-bf2eefcab3c3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 162.46,
+                        "y": 62.52
+                    },
+                    "uuid": "22ff107f-f9fe-410c-8e31-33ce3388e7a6"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.76,
+                        "y": 95.72
+                    },
+                    "uuid": "2c65bfc8-f9e3-4303-97f6-ee92bdbc4914"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.26,
+                        "y": 109.62
+                    },
+                    "uuid": "4aeb2a93-adfd-42cb-a9cd-22f6f3f4f301"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.76,
+                        "y": 102.52
+                    },
+                    "uuid": "4c5f9511-c18f-4c8a-ae8a-44db37054ffc"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.06,
+                        "y": 99.22
+                    },
+                    "uuid": "5f02409c-c4d2-4b54-8cb2-7991ae75d911"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.935,
+                        "y": 95.67
+                    },
+                    "uuid": "67b4baea-4971-4ad7-8d10-6e6e0e1b263f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.86,
+                        "y": 91.245
+                    },
+                    "uuid": "7ba616f4-bd99-42d6-a216-0c7d5cb4062a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.185,
+                        "y": 102.282347
+                    },
+                    "uuid": "9bc6a42f-2fc1-4583-971d-fc21f0b4f7bb"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.11,
+                        "y": 109.57
+                    },
+                    "uuid": "d5a664d2-1146-452f-9aca-796eeaa7302d"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.96,
+                        "y": 59.42
+                    },
+                    "uuid": "0558ed36-be25-4763-a4f4-4b5010fe82f7"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.16,
+                        "y": 87.67
+                    },
+                    "uuid": "0aae9300-d884-486a-9e06-029ee73d40bf"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 146.76,
+                        "y": 93.42
+                    },
+                    "uuid": "0adc6e45-8183-4608-a97c-97c67c44f1da"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 159.93,
+                        "y": 62.42
+                    },
+                    "uuid": "10b84311-14fe-499a-9a42-266e59d69124"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.56,
+                        "y": 93.42
+                    },
+                    "uuid": "2766730c-b452-4320-a52e-4d4ac5fcebc3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.56,
+                        "y": 94.47
+                    },
+                    "uuid": "29149531-c1d8-4096-b697-a3b1feaec953"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.46,
+                        "y": 93.42
+                    },
+                    "uuid": "29854154-6070-4c52-bea9-3414d6b5739a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.36,
+                        "y": 80.32
+                    },
+                    "uuid": "2b3aba81-218b-446d-8889-a9e9b36b68c4"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.06,
+                        "y": 109.62
+                    },
+                    "uuid": "2b537c88-3efa-4b14-9ac5-80b000379d4c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.81,
+                        "y": 94.47
+                    },
+                    "uuid": "2b6e437c-5883-4412-94da-5eb68c2db2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 115.47
+                    },
+                    "uuid": "2e5bf381-3fb5-4bb4-b1fe-5690d8ac4ec2"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.81,
+                        "y": 96.62
+                    },
+                    "uuid": "2f50991b-f5e4-460d-a493-2480500648fe"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.55,
+                        "y": 100.435
+                    },
+                    "uuid": "2f6bb538-d514-4dee-b159-51ebb35092c3"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.46,
+                        "y": 96.62
+                    },
+                    "uuid": "2fb00b2b-67f3-4de1-9576-b341e106dda8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.56,
+                        "y": 94.47
+                    },
+                    "uuid": "308eff95-2f56-49e8-aba9-c5cc7169d1ad"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.36,
+                        "y": 82.62
+                    },
+                    "uuid": "3bb8dd19-4499-48b5-a45f-e6d6141c19fa"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 131.61,
+                        "y": 71.57
+                    },
+                    "uuid": "403f467a-ab8a-4cc9-85b7-4af30a551df7"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.46,
+                        "y": 94.47
+                    },
+                    "uuid": "4ca3f00e-f4d7-4c2b-93d0-5dd76a7b4d41"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.46,
+                        "y": 95.57
+                    },
+                    "uuid": "5068e8f4-d3d9-4fad-a76f-5d2100724c8f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.56,
+                        "y": 93.42
+                    },
+                    "uuid": "51416bd0-09bc-406b-a76c-1021b94692e0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.81,
+                        "y": 93.42
+                    },
+                    "uuid": "52791af0-f3df-403c-b3bb-e629ebc4d707"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.81,
+                        "y": 95.57
+                    },
+                    "uuid": "5795710d-67e7-4cb5-a91e-5796ff29a379"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.76,
+                        "y": 84.37
+                    },
+                    "uuid": "5e49572a-6159-437c-ba7b-7a94a1123010"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.46,
+                        "y": 95.57
+                    },
+                    "uuid": "6744da08-ec38-47e1-a8b5-bc2cd6f4faa8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 146.76,
+                        "y": 94.47
+                    },
+                    "uuid": "715728dd-ceb3-4742-a714-f7b1dda444fa"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.61,
+                        "y": 93.47
+                    },
+                    "uuid": "719f62df-c909-4908-9542-e9c1fea7f87b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.56,
+                        "y": 93.42
+                    },
+                    "uuid": "79a3d07a-d8d3-448a-b526-d015db88fd63"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.56,
+                        "y": 94.47
+                    },
+                    "uuid": "851579c8-4f1e-488a-b6d2-8841b3e4b76f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.61,
+                        "y": 94.47
+                    },
+                    "uuid": "8693580c-84fe-45ea-bd99-4e456f3d6b34"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.46,
+                        "y": 93.42
+                    },
+                    "uuid": "8a7cb555-d557-43cb-b623-eed72d51a4c0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 137.16,
+                        "y": 91.62
+                    },
+                    "uuid": "8ce1078c-f4f2-4c26-b9f4-fa9c9d24f317"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.56,
+                        "y": 77.22
+                    },
+                    "uuid": "9fd860c5-cc72-4922-8c3e-a7b16e9ac3df"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.46,
+                        "y": 94.52
+                    },
+                    "uuid": "bb7bf082-4892-445f-92a7-3da4d09a0b2e"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.11,
+                        "y": 79.285
+                    },
+                    "uuid": "bff34e62-5c59-41a1-8755-df19145d6297"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.36,
+                        "y": 101.42
+                    },
+                    "uuid": "d2f72381-9a33-4de1-9605-18740b853531"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/BOOT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 116.56,
+                        "y": 83.62
+                    },
+                    "uuid": "9f2dcf94-7c08-4cee-a935-eee1bfa4bef8"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Via [/SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.01,
+                        "y": 106.245
+                    },
+                    "uuid": "2c843f8a-b07e-410d-be91-36126b69c3cc"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Padstack is not valid (custom pad shape must resolve to a single polygon)",
+            "items": [
+                {
+                    "description": "Pad 3 [+5VBAT] of U6 on B.Cu",
+                    "pos": {
+                        "x": 187.84,
+                        "y": 81.12
+                    },
+                    "uuid": "132c674a-52d0-4efc-a700-10471e0a1117"
+                }
+            ],
+            "severity": "error",
+            "type": "padstack_invalid"
+        },
+        {
+            "description": "Padstack is not valid (custom pad shape must resolve to a single polygon)",
+            "items": [
+                {
+                    "description": "Pad 4 [PGND] of U6 on B.Cu",
+                    "pos": {
+                        "x": 186.26,
+                        "y": 81.12
+                    },
+                    "uuid": "34766fe2-e9e6-4e99-a5e8-b4cee2bf8516"
+                }
+            ],
+            "severity": "error",
+            "type": "padstack_invalid"
+        },
+        {
+            "description": "Padstack is not valid (custom pad shape must resolve to a single polygon)",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(U6-MODE/S-CONF)] of U6 on B.Cu",
+                    "pos": {
+                        "x": 186.26,
+                        "y": 79.22
+                    },
+                    "uuid": "7a7e6970-293f-4b36-9004-22bb4843ca5a"
+                }
+            ],
+            "severity": "error",
+            "type": "padstack_invalid"
+        },
+        {
+            "description": "Padstack is not valid (custom pad shape must resolve to a single polygon)",
+            "items": [
+                {
+                    "description": "Pad 9 [/Solar_module/FB/VSET] of U6 on B.Cu",
+                    "pos": {
+                        "x": 187.84,
+                        "y": 79.22
+                    },
+                    "uuid": "45f08385-c50e-4bed-85bd-76f56a62b284"
+                }
+            ],
+            "severity": "error",
+            "type": "padstack_invalid"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0910 mm)",
+            "items": [
+                {
+                    "description": "Track [/Solar_module/SYS] on PWR, length 2.8057 mm",
+                    "pos": {
+                        "x": 171.82395,
+                        "y": 65.631
+                    },
+                    "uuid": "a37a44c0-5a93-440a-9b8b-f03210af700d"
+                },
+                {
+                    "description": "Track [/Solar_module/VBAT] on PWR, length 1.5429 mm",
+                    "pos": {
+                        "x": 169.181,
+                        "y": 66.781
+                    },
+                    "uuid": "e4549abe-05e4-4b85-8901-c8179044d3ad"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0910 mm)",
+            "items": [
+                {
+                    "description": "Track [/Solar_module/VBAT] on PWR, length 4.9243 mm",
+                    "pos": {
+                        "x": 169.181,
+                        "y": 65.238064
+                    },
+                    "uuid": "538ede8d-0dfb-4440-aa06-c72e2bbd0aaa"
+                },
+                {
+                    "description": "Track [/Solar_module/SYS] on PWR, length 2.8057 mm",
+                    "pos": {
+                        "x": 171.82395,
+                        "y": 65.631
+                    },
+                    "uuid": "a37a44c0-5a93-440a-9b8b-f03210af700d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0910 mm)",
+            "items": [
+                {
+                    "description": "Track [/Solar_module/VBAT] on PWR, length 4.9243 mm",
+                    "pos": {
+                        "x": 169.181,
+                        "y": 65.238064
+                    },
+                    "uuid": "538ede8d-0dfb-4440-aa06-c72e2bbd0aaa"
+                },
+                {
+                    "description": "Track [/Solar_module/SYS] on PWR, length 8.0070 mm",
+                    "pos": {
+                        "x": 169.84,
+                        "y": 63.64705
+                    },
+                    "uuid": "af7727dd-18ba-4228-bcbe-e199475576f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [unconnected-(I2C3-Pad6)] of I2C3 on B.Cu",
+                    "pos": {
+                        "x": 165.36,
+                        "y": 109.12
+                    },
+                    "uuid": "df217352-b136-47b5-a055-9b218f6767b2"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 2",
+                    "pos": {
+                        "x": 178.76,
+                        "y": 119.57
+                    },
+                    "uuid": "63658319-36ac-44e9-9bb6-2507bf3d1122"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 89.62
+                    },
+                    "uuid": "621bb6d4-a2fa-4947-b78f-6ce4870be943"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 90.89
+                    },
+                    "uuid": "b201f1b4-cc7d-4038-8ccb-7c008a6a7542"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 92.15
+                    },
+                    "uuid": "c445b0da-fd8a-450d-a475-722fe48fa3d4"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(Q1-D)] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 178.995,
+                        "y": 93.43
+                    },
+                    "uuid": "7c3c36f6-4b9f-433e-825a-307d250d5d14"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q1 on B.Cu",
+                    "pos": {
+                        "x": 176.815,
+                        "y": 91.52
+                    },
+                    "uuid": "3bb1ac73-1987-4a66-a577-9a27a910f050"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 93.4
+                    },
+                    "uuid": "e546e12b-917f-456b-bba7-b129a790566a"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 92.13
+                    },
+                    "uuid": "2d8abe53-ae0e-4078-a6f4-0effd52e5729"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 90.87
+                    },
+                    "uuid": "372414ec-48f5-449c-a5c6-84228f0f913a"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(Q1-D)] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 181.615,
+                        "y": 89.59
+                    },
+                    "uuid": "c172d3df-2649-49e3-81f3-09d78575d3ca"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of Q2 on B.Cu",
+                    "pos": {
+                        "x": 183.795,
+                        "y": 91.5
+                    },
+                    "uuid": "816c9a34-190e-4e96-af50-a6c8f5dff536"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets /Solar_module/VBAT and )",
+            "items": [
+                {
+                    "description": "Pad 1 [/Solar_module/VBAT] of F2 on B.Cu",
+                    "pos": {
+                        "x": 170.97,
+                        "y": 71.425
+                    },
+                    "uuid": "f1034552-2f2d-4a93-a4b4-9d97dd8a96c8"
+                },
+                {
+                    "description": "Segment [<no net>] of F2 on B.Cu",
+                    "pos": {
+                        "x": 168.535,
+                        "y": 71.425
+                    },
+                    "uuid": "fdca4e8a-82df-4d5d-ba4e-19180cc76257"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(F2-Pad2) and )",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(F2-Pad2)] of F2 on B.Cu",
+                    "pos": {
+                        "x": 167.79,
+                        "y": 71.425
+                    },
+                    "uuid": "41c2a9c5-71ad-4adb-a051-d4e1b340c782"
+                },
+                {
+                    "description": "Segment [<no net>] of F2 on B.Cu",
+                    "pos": {
+                        "x": 168.535,
+                        "y": 71.425
+                    },
+                    "uuid": "fdca4e8a-82df-4d5d-ba4e-19180cc76257"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [BAT-] on F.Cu, priority 5",
+                    "pos": {
+                        "x": 104.66,
+                        "y": 72.87
+                    },
+                    "uuid": "4624ccfe-bc53-4b49-9345-890212b3deb0"
+                },
+                {
+                    "description": "Zone [BAT-] on F.Cu, priority 5",
+                    "pos": {
+                        "x": 107.16,
+                        "y": 63.62
+                    },
+                    "uuid": "6b123b14-77ba-4c7d-be20-130dd09b5326"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

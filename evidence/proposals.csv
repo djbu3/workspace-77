@@ -1,0 +1,113 @@
+id,method,seed,x,y,mm,states,box_contacts,predicted_lost,anchors,target_box_area_mm2,note
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,identity,,0,0,0.0,1,1,0,5,0.02912,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,minimum_L2,,0,2,0.05,1681,0,0,5,0.0,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,greedy,,0,2,0.05,15,0,0,5,0.0,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,annealing,17,0,2,0.05,170,0,0,5,0.0,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,annealing,42,0,2,0.05,152,0,0,5,0.0,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,annealing,91,0,2,0.05,214,0,0,5,0.0,
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,MILP_L1,,0,2,0.05,,0,0,5,0.0,optimum of box model
+AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi,Tetris_rows,,0,2,0.05,1681,0,0,5,0.0,
+AzonInc__Doorman__doorman_slot,identity,,0,0,0.0,1,2,0,1,1.5159,
+AzonInc__Doorman__doorman_slot,minimum_L2,,0,0,0.0,1681,2,0,1,1.5159,no separating site
+AzonInc__Doorman__doorman_slot,greedy,,-11,0,0.275,42,2,0,1,1.26015,
+AzonInc__Doorman__doorman_slot,annealing,17,-11,0,0.275,210,2,0,1,1.26015,
+AzonInc__Doorman__doorman_slot,annealing,42,-11,0,0.275,167,2,0,1,1.26015,
+AzonInc__Doorman__doorman_slot,annealing,91,-11,0,0.275,152,2,0,1,1.26015,
+AzonInc__Doorman__doorman_slot,MILP_L1,,0,0,0.0,,2,0,1,1.5159,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+AzonInc__Doorman__doorman_slot,Tetris_rows,,0,0,0.0,1681,2,0,1,1.5159,no free site
+CRImier__MyKiCad__protoesp,identity,,0,0,0.0,1,1,0,2,0.2065,
+CRImier__MyKiCad__protoesp,minimum_L2,,0,-3,0.075,1681,0,0,2,0.0,
+CRImier__MyKiCad__protoesp,greedy,,0,-3,0.075,18,0,0,2,0.0,
+CRImier__MyKiCad__protoesp,annealing,17,0,-3,0.075,231,0,0,2,0.0,
+CRImier__MyKiCad__protoesp,annealing,42,0,-3,0.075,235,0,0,2,0.0,
+CRImier__MyKiCad__protoesp,annealing,91,0,-3,0.075,220,0,0,2,0.0,
+CRImier__MyKiCad__protoesp,MILP_L1,,0,-3,0.075,,0,0,2,0.0,optimum of box model
+CRImier__MyKiCad__protoesp,Tetris_rows,,0,-3,0.075,1681,0,0,2,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,identity,,0,0,0.0,1,1,0,1,0.0057088,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,minimum_L2,,-1,0,0.025,1681,0,0,1,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,greedy,,-1,0,0.025,12,0,0,1,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,annealing,17,-1,0,0.025,224,0,0,1,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,annealing,42,-1,0,0.025,173,0,0,1,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,annealing,91,-1,0,0.025,242,0,0,1,0.0,
+Envious-Data__EnvOpenPico__EnvOpenPico2350,MILP_L1,,-1,0,0.025,,0,0,1,0.0,optimum of box model
+Envious-Data__EnvOpenPico__EnvOpenPico2350,Tetris_rows,,-1,0,0.025,1681,0,0,1,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,identity,,0,0,0.0,1,1,0,9,0.41285,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,minimum_L2,,0,-5,0.125,1681,0,0,9,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,greedy,,0,-5,0.125,24,0,0,9,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,annealing,17,0,-5,0.125,251,0,0,9,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,annealing,42,0,-5,0.125,273,0,0,9,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,annealing,91,0,-5,0.125,210,0,0,9,0.0,
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,MILP_L1,,0,-5,0.125,,0,0,9,0.0,optimum of box model
+Ottercast__OtterCastAudioV2__OtterCastAudioV2,Tetris_rows,,0,-5,0.125,1681,0,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,identity,,0,0,0.0,1,2,0,9,0.1314193,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,minimum_L2,,4,0,0.1,1681,1,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,greedy,,4,3,0.125,27,0,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,annealing,17,4,3,0.125,163,0,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,annealing,42,4,3,0.125,125,0,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,annealing,91,4,3,0.125,136,0,0,9,0.0,
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,MILP_L1,,4,3,0.125,,0,0,9,0.0,optimum of box model
+YC-Lam__IP5328P-powerbank_design__usbpd_powerbank,Tetris_rows,,4,3,0.125,1681,0,0,9,0.0,
+byrantech__laptop__keyboard,identity,,0,0,0.0,1,1,0,2,3.4611,
+byrantech__laptop__keyboard,minimum_L2,,0,0,0.0,1681,1,0,2,3.4611,no separating site
+byrantech__laptop__keyboard,greedy,,0,0,0.0,9,1,0,2,3.4611,
+byrantech__laptop__keyboard,annealing,17,0,0,0.0,249,1,0,2,3.4611,
+byrantech__laptop__keyboard,annealing,42,0,0,0.0,214,1,0,2,3.4611,
+byrantech__laptop__keyboard,annealing,91,0,0,0.0,254,1,0,2,3.4611,
+byrantech__laptop__keyboard,MILP_L1,,0,0,0.0,,1,0,2,3.4611,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+byrantech__laptop__keyboard,Tetris_rows,,0,0,0.0,1681,1,0,2,3.4611,no free site
+byrantech__laptop__power,identity,,0,0,0.0,1,1,0,4,0.1475,
+byrantech__laptop__power,minimum_L2,,-2,0,0.05,1681,0,0,4,0.0,
+byrantech__laptop__power,greedy,,-2,0,0.05,15,0,0,4,0.0,
+byrantech__laptop__power,annealing,17,-2,0,0.05,237,0,0,4,0.0,
+byrantech__laptop__power,annealing,42,-2,0,0.05,197,0,0,4,0.0,
+byrantech__laptop__power,annealing,91,-2,0,0.05,194,0,0,4,0.0,
+byrantech__laptop__power,MILP_L1,,-2,0,0.05,,0,0,4,0.0,optimum of box model
+byrantech__laptop__power,Tetris_rows,,-2,0,0.05,1681,0,0,4,0.0,
+diminDDL__PiUPS__PiUPS,identity,,0,0,0.0,1,1,0,4,6.9741,
+diminDDL__PiUPS__PiUPS,minimum_L2,,0,0,0.0,1681,1,0,4,6.9741,no separating site
+diminDDL__PiUPS__PiUPS,greedy,,0,0,0.0,9,1,0,4,6.9741,
+diminDDL__PiUPS__PiUPS,annealing,17,0,0,0.0,222,1,0,4,6.9741,
+diminDDL__PiUPS__PiUPS,annealing,42,0,0,0.0,231,1,0,4,6.9741,
+diminDDL__PiUPS__PiUPS,annealing,91,0,0,0.0,249,1,0,4,6.9741,
+diminDDL__PiUPS__PiUPS,MILP_L1,,0,0,0.0,,1,0,4,6.9741,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+diminDDL__PiUPS__PiUPS,Tetris_rows,,0,0,0.0,1681,1,0,4,6.9741,no free site
+murexrobotics__electrical__carrier,identity,,0,0,0.0,1,1,0,1,0.4095,
+murexrobotics__electrical__carrier,minimum_L2,,0,18,0.45,1681,1,1,1,0.0,
+murexrobotics__electrical__carrier,greedy,,0,10,0.25,39,1,0,1,0.182,
+murexrobotics__electrical__carrier,annealing,17,12,10,0.390512,175,1,0,1,0.176,
+murexrobotics__electrical__carrier,annealing,42,12,10,0.390512,164,1,0,1,0.176,
+murexrobotics__electrical__carrier,annealing,91,12,10,0.390512,149,1,0,1,0.176,
+murexrobotics__electrical__carrier,MILP_L1,,0,0,0.0,,1,0,1,0.4095,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+murexrobotics__electrical__carrier,Tetris_rows,,16,18,0.60208,1681,0,1,1,0.0,
+siderakb__rp-micro__rp-micro,identity,,0,0,0.0,1,3,0,3,0.00546,
+siderakb__rp-micro__rp-micro,minimum_L2,,0,-1,0.025,1681,2,0,3,0.0,
+siderakb__rp-micro__rp-micro,greedy,,13,-1,0.32596,50,2,0,3,0.0,
+siderakb__rp-micro__rp-micro,annealing,17,13,-1,0.32596,168,2,0,3,0.0,
+siderakb__rp-micro__rp-micro,annealing,42,13,-1,0.32596,152,2,0,3,0.0,
+siderakb__rp-micro__rp-micro,annealing,91,13,-1,0.32596,126,2,0,3,0.0,
+siderakb__rp-micro__rp-micro,MILP_L1,,0,0,0.0,,3,0,3,0.00546,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+siderakb__rp-micro__rp-micro,Tetris_rows,,0,0,0.0,1681,3,0,3,0.00546,no free site
+sssata__fluxpad__Fluxpad,identity,,0,0,0.0,1,1,0,4,0.1448,
+sssata__fluxpad__Fluxpad,minimum_L2,,-4,0,0.1,1681,0,0,4,0.0,
+sssata__fluxpad__Fluxpad,greedy,,-4,0,0.1,21,0,0,4,0.0,
+sssata__fluxpad__Fluxpad,annealing,17,-4,0,0.1,170,0,0,4,0.0,
+sssata__fluxpad__Fluxpad,annealing,42,-4,0,0.1,145,0,0,4,0.0,
+sssata__fluxpad__Fluxpad,annealing,91,-4,0,0.1,182,0,0,4,0.0,
+sssata__fluxpad__Fluxpad,MILP_L1,,-4,0,0.1,,0,0,4,0.0,optimum of box model
+sssata__fluxpad__Fluxpad,Tetris_rows,,-4,0,0.1,1681,0,0,4,0.0,
+ziteh__moco__moco-rd501,identity,,0,0,0.0,1,2,0,0,1.9701,
+ziteh__moco__moco-rd501,minimum_L2,,0,0,0.0,1681,2,0,0,1.9701,no separating site
+ziteh__moco__moco-rd501,greedy,,0,0,0.0,9,2,0,0,1.9701,
+ziteh__moco__moco-rd501,annealing,17,0,0,0.0,288,2,0,0,1.9701,
+ziteh__moco__moco-rd501,annealing,42,0,0,0.0,250,2,0,0,1.9701,
+ziteh__moco__moco-rd501,annealing,91,0,0,0.0,256,2,0,0,1.9701,
+ziteh__moco__moco-rd501,MILP_L1,,0,0,0.0,,2,0,0,1.9701,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+ziteh__moco__moco-rd501,Tetris_rows,,0,0,0.0,1681,2,0,0,1.9701,no free site
+ziteh__moco__moco-sc1,identity,,0,0,0.0,1,1,0,1,1.4824889,
+ziteh__moco__moco-sc1,minimum_L2,,0,-18,0.45,1681,0,0,1,0.0,
+ziteh__moco__moco-sc1,greedy,,0,-18,0.45,63,0,0,1,0.0,
+ziteh__moco__moco-sc1,annealing,17,0,-18,0.45,180,0,0,1,0.0,
+ziteh__moco__moco-sc1,annealing,42,0,-18,0.45,168,0,0,1,0.0,
+ziteh__moco__moco-sc1,annealing,91,0,-18,0.45,147,0,0,1,0.0,
+ziteh__moco__moco-sc1,MILP_L1,,0,-18,0.45,,0,0,1,0.0,optimum of box model
+ziteh__moco__moco-sc1,Tetris_rows,,0,-18,0.45,1681,0,0,1,0.0,

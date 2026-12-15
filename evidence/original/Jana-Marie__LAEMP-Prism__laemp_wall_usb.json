@@ -1,0 +1,105 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:24:55+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 203.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cd1cf8"
+                },
+                {
+                    "description": "Pad 2 [GND] of C14 on B.Cu",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 65.93
+                    },
+                    "uuid": "765684c2-53b3-4ef7-bd1b-7a4a73d87b76"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 203.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cd1cf8"
+                },
+                {
+                    "description": "Pad 2 [GND] of C41 on B.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 122.73
+                    },
+                    "uuid": "2891767f-251c-48c4-91c0-deb1b368f45c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 127.25,
+                        "y": 27.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cd0494"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 185.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cd1749"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 185.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cd176d"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

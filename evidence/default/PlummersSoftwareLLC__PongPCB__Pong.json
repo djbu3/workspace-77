@@ -1,0 +1,52 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:10+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 50.8
+                    },
+                    "uuid": "ddab37f1-4a42-45a0-9195-5e5efecee28a"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U1",
+                    "pos": {
+                        "x": 81.275,
+                        "y": 77.455
+                    },
+                    "uuid": "8101b626-3ad4-4941-89ce-ab9bca37f2cd"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board has malformed outline (circle has null or very small radius: 1 nm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 51.4425,
+                        "y": 137.8025
+                    },
+                    "uuid": "c8d9580e-b3ad-49db-ac7b-ba3c053dfc8e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        }
+    ]
+}

@@ -1,0 +1,543 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:49:44+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Via [Net-(R5-Pad2)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.1836,
+                        "y": 108.33735
+                    },
+                    "uuid": "e21aa84b-970e-47cf-b64f-3b55ee0e1b51"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on B.Cu",
+                    "pos": {
+                        "x": 146.9136,
+                        "y": 108.4936
+                    },
+                    "uuid": "1b1d92c2-b8db-4c22-9a6d-dd88eaa155d7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(X1-PadP$15)] on B.Cu, length 12.2450 mm",
+                    "pos": {
+                        "x": 151.4261,
+                        "y": 103.6636
+                    },
+                    "uuid": "a544eb0a-75db-4baf-bf54-9ca21744343b"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on B.Cu",
+                    "pos": {
+                        "x": 152.46985,
+                        "y": 99.2911
+                    },
+                    "uuid": "308c4f8c-8387-47d9-a09e-86c59271f7c8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(X1-PadP$15)] on B.Cu, length 12.2450 mm",
+                    "pos": {
+                        "x": 151.4261,
+                        "y": 103.6636
+                    },
+                    "uuid": "a544eb0a-75db-4baf-bf54-9ca21744343b"
+                },
+                {
+                    "description": "Pad 1 [Net-(C4-Pad1)] of C4 on B.Cu",
+                    "pos": {
+                        "x": 152.46985,
+                        "y": 101.1911
+                    },
+                    "uuid": "a60e08fa-c806-40e3-918c-9dbc141a51f6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D2",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 104.8236
+                    },
+                    "uuid": "70e4263f-d95a-4431-b3f3-cfc800c82056"
+                },
+                {
+                    "description": "Pad A [Net-(D2-PadA)] of D2 on B.Cu",
+                    "pos": {
+                        "x": 139.7061,
+                        "y": 104.8236
+                    },
+                    "uuid": "38a501e2-0ee8-439d-bd02-e9e90e7503e9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D2",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 104.8236
+                    },
+                    "uuid": "70e4263f-d95a-4431-b3f3-cfc800c82056"
+                },
+                {
+                    "description": "Pad K [Net-(D2-PadK)] of D2 on B.Cu",
+                    "pos": {
+                        "x": 135.7061,
+                        "y": 104.8236
+                    },
+                    "uuid": "c0c2eb8e-f6d1-4506-8e6b-4f995ad74c1f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D1",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 114.8236
+                    },
+                    "uuid": "f78e02cd-9600-4173-be8d-67e530b5d19f"
+                },
+                {
+                    "description": "Pad K [GND] of D1 on B.Cu",
+                    "pos": {
+                        "x": 135.7061,
+                        "y": 114.8236
+                    },
+                    "uuid": "f66398f1-1ae7-4d4d-939f-958c174c6bce"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D1",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 114.8236
+                    },
+                    "uuid": "f78e02cd-9600-4173-be8d-67e530b5d19f"
+                },
+                {
+                    "description": "Pad A [Net-(D1-PadA)] of D1 on B.Cu",
+                    "pos": {
+                        "x": 139.7061,
+                        "y": 114.8236
+                    },
+                    "uuid": "6f80f798-dc24-438f-a1eb-4ee2936267c8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of C1 on B.Cu",
+                    "pos": {
+                        "x": 153.5836,
+                        "y": 111.9886
+                    },
+                    "uuid": "8dfa77aa-1f81-4317-a8ad-f4d6e6fcae7c"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 6",
+                    "pos": {
+                        "x": 164.52793,
+                        "y": 126.111
+                    },
+                    "uuid": "712d6a7d-2b62-464f-b745-fd2a6b0187f6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D3",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 109.8236
+                    },
+                    "uuid": "411d4270-c66c-4318-b7fb-1470d34862b8"
+                },
+                {
+                    "description": "Pad A [Net-(D3-PadA)] of D3 on B.Cu",
+                    "pos": {
+                        "x": 139.7061,
+                        "y": 109.8236
+                    },
+                    "uuid": "0520f61d-4522-4301-a3fa-8ed0bf060f69"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D3",
+                    "pos": {
+                        "x": 137.7061,
+                        "y": 109.8236
+                    },
+                    "uuid": "411d4270-c66c-4318-b7fb-1470d34862b8"
+                },
+                {
+                    "description": "Pad K [Net-(X1-PadP$22)] of D3 on B.Cu",
+                    "pos": {
+                        "x": 135.7061,
+                        "y": 109.8236
+                    },
+                    "uuid": "c8b92953-cd23-44e6-85ce-083fb8c3f20f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+3.3V] of C3 on B.Cu",
+                    "pos": {
+                        "x": 146.9136,
+                        "y": 106.5936
+                    },
+                    "uuid": "f737c5fc-2c96-41d5-9938-642d38107b47"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 6",
+                    "pos": {
+                        "x": 164.52793,
+                        "y": 126.111
+                    },
+                    "uuid": "712d6a7d-2b62-464f-b745-fd2a6b0187f6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of D4 on B.Cu",
+                    "pos": {
+                        "x": 152.33485,
+                        "y": 110.1236
+                    },
+                    "uuid": "3f43d730-2a73-49fe-9672-32428e7f5b49"
+                },
+                {
+                    "description": "Pad 2 [GND] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.83485,
+                        "y": 110.1236
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.83485,
+                        "y": 110.1236
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                },
+                {
+                    "description": "Pad 3 [unconnected-(D4-Pad3)] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.33485,
+                        "y": 110.1236
+                    },
+                    "uuid": "98b00c9d-9188-4bce-aa70-92d12dd9cf82"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C4-Pad1)] of C4 on B.Cu",
+                    "pos": {
+                        "x": 152.46985,
+                        "y": 101.1911
+                    },
+                    "uuid": "a60e08fa-c806-40e3-918c-9dbc141a51f6"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 6",
+                    "pos": {
+                        "x": 164.52793,
+                        "y": 126.111
+                    },
+                    "uuid": "712d6a7d-2b62-464f-b745-fd2a6b0187f6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+3.3V] of C2 on B.Cu",
+                    "pos": {
+                        "x": 144.84985,
+                        "y": 106.5936
+                    },
+                    "uuid": "42401028-0456-4e29-8554-355b9e737c71"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 6",
+                    "pos": {
+                        "x": 164.52793,
+                        "y": 126.111
+                    },
+                    "uuid": "712d6a7d-2b62-464f-b745-fd2a6b0187f6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 6",
+                    "pos": {
+                        "x": 164.52793,
+                        "y": 126.111
+                    },
+                    "uuid": "712d6a7d-2b62-464f-b745-fd2a6b0187f6"
+                },
+                {
+                    "description": "Pad 2 [GND] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.83485,
+                        "y": 110.1236
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1486 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.6735 mm",
+                    "pos": {
+                        "x": 152.6286,
+                        "y": 108.1786
+                    },
+                    "uuid": "b635b16e-60bb-4b3e-9fc3-47d34eef8381"
+                },
+                {
+                    "description": "Pad P$1 [Net-(X1-PadP$1)] of X1 on B.Cu",
+                    "pos": {
+                        "x": 152.9261,
+                        "y": 107.6136
+                    },
+                    "uuid": "f959907b-1cef-4760-b043-4260a660a2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1486 mm)",
+            "items": [
+                {
+                    "description": "Pad P$1 [Net-(X1-PadP$1)] of X1 on B.Cu",
+                    "pos": {
+                        "x": 152.9261,
+                        "y": 107.6136
+                    },
+                    "uuid": "f959907b-1cef-4760-b043-4260a660a2ae"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 0.1588 mm",
+                    "pos": {
+                        "x": 152.46985,
+                        "y": 108.1786
+                    },
+                    "uuid": "f976e2cc-36f9-4479-a816-2c74d1d5da6f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.0918 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C3 on B.Cu",
+                    "pos": {
+                        "x": 146.9136,
+                        "y": 108.4936
+                    },
+                    "uuid": "1b1d92c2-b8db-4c22-9a6d-dd88eaa155d7"
+                },
+                {
+                    "description": "Via [Net-(R5-Pad2)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.1836,
+                        "y": 108.33735
+                    },
+                    "uuid": "e21aa84b-970e-47cf-b64f-3b55ee0e1b51"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1514 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D4-Pad5)] on B.Cu, length 2.3813 mm",
+                    "pos": {
+                        "x": 149.1361,
+                        "y": 109.4486
+                    },
+                    "uuid": "6b25f522-8e2d-4cd8-9d5d-a2b80f60133b"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(P1-Pad1)] of X2",
+                    "pos": {
+                        "x": 149.7511,
+                        "y": 110.4636
+                    },
+                    "uuid": "e5217a0c-7f55-4c30-adda-7f8d95709d1b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1357 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D4-Pad4)] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.33485,
+                        "y": 108.7736
+                    },
+                    "uuid": "c8fd9dd3-06ad-4146-9239-0065013959ef"
+                },
+                {
+                    "description": "Track [Net-(D4-Pad5)] on B.Cu, length 0.5781 mm",
+                    "pos": {
+                        "x": 151.51735,
+                        "y": 109.4486
+                    },
+                    "uuid": "dabe541b-b164-4180-97a4-5ca761b86800"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of D4 on B.Cu",
+                    "pos": {
+                        "x": 152.33485,
+                        "y": 110.1236
+                    },
+                    "uuid": "3f43d730-2a73-49fe-9672-32428e7f5b49"
+                },
+                {
+                    "description": "Pad 2 [GND] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.83485,
+                        "y": 110.1236
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.83485,
+                        "y": 110.1236
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                },
+                {
+                    "description": "Pad 3 [unconnected-(D4-Pad3)] of D4 on B.Cu",
+                    "pos": {
+                        "x": 151.33485,
+                        "y": 110.1236
+                    },
+                    "uuid": "98b00c9d-9188-4bce-aa70-92d12dd9cf82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

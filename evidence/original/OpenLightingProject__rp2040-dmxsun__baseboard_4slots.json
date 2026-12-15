@@ -1,0 +1,83 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:26:07+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 33.8
+                    },
+                    "uuid": "159ef769-2f47-4d04-a8f0-535c522f2055"
+                },
+                {
+                    "description": "Pad 1 [/IRQ_WIZ] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 34.6
+                    },
+                    "uuid": "1fdd6ad5-7638-4b7e-9456-72d74ef667af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 31.4
+                    },
+                    "uuid": "7a588272-a082-4586-8829-7a35d075cfad"
+                },
+                {
+                    "description": "Pad 3 [/IRQ_NRF] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 30.6
+                    },
+                    "uuid": "886b408b-3750-4aaf-a780-147abeab4503"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 172.574,
+                        "y": 41.764
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060554eda"
+                },
+                {
+                    "description": "Footprint J15",
+                    "pos": {
+                        "x": 149.8,
+                        "y": 35.3
+                    },
+                    "uuid": "30c7e0e5-d2ad-404c-a4aa-22e75535eede"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

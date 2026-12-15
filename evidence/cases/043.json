@@ -1,0 +1,63 @@
+{
+ "fallback": {},
+ "id": "buildwithtrace__trace__One-Air-Max",
+ "index": 14,
+ "marker": {
+  "description": "Hole size out of range (board setup constraints min hole 0.5080 mm; actual 0.4000 mm)",
+  "items": [
+   {
+    "description": "Via [GND] on F.Cu - B.Cu",
+    "pos": {
+     "x": 98.485,
+     "y": 111.845
+    },
+    "uuid": "070244ac-6559-4639-b6c8-d874e99169ca"
+   }
+  ],
+  "severity": "error",
+  "type": "drill_out_of_range"
+ },
+ "objects": {
+  "070244ac-6559-4639-b6c8-d874e99169ca": {
+   "drill": 0.4,
+   "end": [
+    98.485,
+    111.845
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "GND",
+   "start": [
+    98.485,
+    111.845
+   ],
+   "width": 0.8
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.127,
+  "min_hole_to_hole": 0.0,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.1,
+  "min_text_thickness": 0.01,
+  "min_through_hole_diameter": 0.508,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.0,
+  "min_via_diameter": 0.3,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/buildwithtrace/trace/blob/e48d9a7f52d65e900a801369903e3484ecf3e114/demos/openair-max/One-Air-Max.kicad_pcb"
+}

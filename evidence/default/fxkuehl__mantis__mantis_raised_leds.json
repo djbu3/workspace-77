@@ -1,0 +1,2291 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:09+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [<no net>] on F.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "7a257b03-d345-480f-99d5-8bf13dfdc20a"
+                },
+                {
+                    "description": "PTH pad 3 [<no net>] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 85.73
+                    },
+                    "uuid": "3abac4e2-b3ce-4193-858d-ba0c4b81f84b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [<no net>] on F.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "7a257b03-d345-480f-99d5-8bf13dfdc20a"
+                },
+                {
+                    "description": "PTH pad 2 [<no net>] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "b777f5ff-edd2-4554-b34a-e941a882d0fd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 222.85,
+                        "y": 145.2591
+                    },
+                    "uuid": "e8a30a4a-b90d-43dc-9cd2-b512b8cb2467"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 245.278091,
+                        "y": 144.044934
+                    },
+                    "uuid": "89fa7fcb-3c2b-4c1b-b3ed-e2a1cf745f7d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 246.362547,
+                        "y": 108.719166
+                    },
+                    "uuid": "03feac72-98b7-4654-a672-d344349eb6a0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 75.57
+                    },
+                    "uuid": "45da367c-fc2c-42ee-903c-c1df37d60691"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of PAD3",
+                    "pos": {
+                        "x": 240.229226,
+                        "y": 76.961726
+                    },
+                    "uuid": "572def52-9267-40af-9e6d-1bcf66b96a05"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 260.121909,
+                        "y": 107.844166
+                    },
+                    "uuid": "36709ce8-feaf-4ca8-a999-4108fb101352"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 279.6,
+                        "y": 132.575
+                    },
+                    "uuid": "a4eb21c6-285b-40a9-9401-daa21a94bf6e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3558 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 237.05596,
+                        "y": 87.64923
+                    },
+                    "uuid": "9e2492fd-e074-42db-8129-fe39460dc1e0"
+                },
+                {
+                    "description": "Track [C4] on F.Cu, length 13.9805 mm",
+                    "pos": {
+                        "x": 244.485467,
+                        "y": 85.09
+                    },
+                    "uuid": "b9cf3766-8c3c-4a23-9a56-aa82a04aade1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1183 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 232.2,
+                        "y": 132.9
+                    },
+                    "uuid": "ea77ba09-319a-49bd-ad5b-49f4c76f232c"
+                },
+                {
+                    "description": "Track [R1] on B.Cu, length 7.7924 mm",
+                    "pos": {
+                        "x": 234.68069,
+                        "y": 133.543332
+                    },
+                    "uuid": "ffcc3dbb-fd3f-45c0-8de0-b959e2cb2c18"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4595 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 245.3811,
+                        "y": 148.3733
+                    },
+                    "uuid": "765684c2-53b3-4ef7-bd1b-7a4a73d87b76"
+                },
+                {
+                    "description": "Track [VCC] on F.Cu, length 1.7961 mm",
+                    "pos": {
+                        "x": 244.475,
+                        "y": 148.404889
+                    },
+                    "uuid": "00583661-e254-4d74-85c4-37161b17a065"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4714 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 244.1811,
+                        "y": 146.2949
+                    },
+                    "uuid": "2681e64d-bedc-4e1f-87d2-754aaa485bbd"
+                },
+                {
+                    "description": "Track [VCC] on F.Cu, length 11.9239 mm",
+                    "pos": {
+                        "x": 243.205,
+                        "y": 147.134889
+                    },
+                    "uuid": "045b8c4b-f410-4e27-a4fa-eae22acc11a3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 261.39404,
+                        "y": 104.19077
+                    },
+                    "uuid": "15ea3484-2685-47cb-9e01-ec01c6d477b8"
+                },
+                {
+                    "description": "Track [VCC] on F.Cu, length 31.1150 mm",
+                    "pos": {
+                        "x": 259.715,
+                        "y": 118.745
+                    },
+                    "uuid": "2c5003cc-4441-4aa9-9cb7-c958d77366d0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4595 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 245.3811,
+                        "y": 148.3733
+                    },
+                    "uuid": "765684c2-53b3-4ef7-bd1b-7a4a73d87b76"
+                },
+                {
+                    "description": "Track [VCC] on F.Cu, length 2.0901 mm",
+                    "pos": {
+                        "x": 244.475,
+                        "y": 150.495
+                    },
+                    "uuid": "459b5157-49a4-4473-896e-664392209fbd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4964 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 274.5689,
+                        "y": 86.9708
+                    },
+                    "uuid": "044dde97-ee2e-473a-9264-ed4dff1893a5"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 0.7966 mm",
+                    "pos": {
+                        "x": 275.59,
+                        "y": 86.995
+                    },
+                    "uuid": "0595a04f-7477-4b42-9542-5d6e7a468e5a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4169 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 311.334679,
+                        "y": 146.49487
+                    },
+                    "uuid": "3198b8ca-7d11-4e0c-89a4-c173f9fcf724"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 1.8091 mm",
+                    "pos": {
+                        "x": 311.339021,
+                        "y": 148.144021
+                    },
+                    "uuid": "1da254ed-29b1-422b-95d9-60841f7f8478"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3132 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 262.965321,
+                        "y": 107.869231
+                    },
+                    "uuid": "406d491e-5b01-46dc-a768-fd0992cdb346"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 2.4903 mm",
+                    "pos": {
+                        "x": 264.603479,
+                        "y": 104.58186
+                    },
+                    "uuid": "380a9cf5-5386-4050-8ca0-7102c612bd31"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4964 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 274.5689,
+                        "y": 86.9708
+                    },
+                    "uuid": "044dde97-ee2e-473a-9264-ed4dff1893a5"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 5.1309 mm",
+                    "pos": {
+                        "x": 273.05,
+                        "y": 91.453109
+                    },
+                    "uuid": "4d5da3ef-47ce-4f45-a247-040df1410311"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3187 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 262.965321,
+                        "y": 148.57333
+                    },
+                    "uuid": "49d97c73-e37a-4154-9d0a-88037e40cc11"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 2.0285 mm",
+                    "pos": {
+                        "x": 264.60904,
+                        "y": 147.32
+                    },
+                    "uuid": "82a917bc-4a62-4dc8-bd76-d52cdfbf7133"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4281 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 286.55,
+                        "y": 143.1841
+                    },
+                    "uuid": "9a595c4c-9ac1-4ae3-8ff3-1b7f2281a894"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 19.7329 mm",
+                    "pos": {
+                        "x": 286.4191,
+                        "y": 142.24
+                    },
+                    "uuid": "900147d5-2fd5-44de-a569-13801c881b8f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1201 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 223.534679,
+                        "y": 108.890769
+                    },
+                    "uuid": "fd29cce5-2d5d-4676-956a-df49a3c13d23"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 6.5377 mm",
+                    "pos": {
+                        "x": 224.79,
+                        "y": 106.045
+                    },
+                    "uuid": "a33ae006-8c92-4c8a-8134-42b6731b6c81"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3373 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 311.334679,
+                        "y": 146.49487
+                    },
+                    "uuid": "3198b8ca-7d11-4e0c-89a4-c173f9fcf724"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 7.3355 mm",
+                    "pos": {
+                        "x": 306.152048,
+                        "y": 142.24
+                    },
+                    "uuid": "a6251d75-ead4-4ada-b9be-db6bf2c7fe29"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3812 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 262.965321,
+                        "y": 148.57333
+                    },
+                    "uuid": "49d97c73-e37a-4154-9d0a-88037e40cc11"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 2.0361 mm",
+                    "pos": {
+                        "x": 263.815058,
+                        "y": 150.150058
+                    },
+                    "uuid": "afca63ce-2df6-439e-ad2c-e0e0f062d40c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3812 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 262.965321,
+                        "y": 148.57333
+                    },
+                    "uuid": "49d97c73-e37a-4154-9d0a-88037e40cc11"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 1.1229 mm",
+                    "pos": {
+                        "x": 263.815058,
+                        "y": 148.113982
+                    },
+                    "uuid": "b0818f20-13f4-41e2-bcda-c47d623cfb6e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3728 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 283.44045,
+                        "y": 112.715641
+                    },
+                    "uuid": "0e0f9829-27a5-43b2-a0ae-121d3ce72ef4"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 4.8154 mm",
+                    "pos": {
+                        "x": 280.035,
+                        "y": 110.014194
+                    },
+                    "uuid": "c26b5e1b-cc90-4133-9352-3657147f8158"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4281 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 219.05,
+                        "y": 143.1841
+                    },
+                    "uuid": "42b61d5b-39d6-462b-b2cc-57656078085f"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 4.7108 mm",
+                    "pos": {
+                        "x": 223.629922,
+                        "y": 142.24
+                    },
+                    "uuid": "c47c19bd-60c6-4349-86dc-e1dabdc90444"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3373 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 311.334679,
+                        "y": 146.49487
+                    },
+                    "uuid": "3198b8ca-7d11-4e0c-89a4-c173f9fcf724"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 0.7170 mm",
+                    "pos": {
+                        "x": 311.339021,
+                        "y": 147.426973
+                    },
+                    "uuid": "c980b7ff-8a8c-4a71-94b5-28a9decd5230"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3523 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 208.3,
+                        "y": 133.3
+                    },
+                    "uuid": "1cb64bfe-d819-47e3-be11-515b04f2c451"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 1.9940 mm",
+                    "pos": {
+                        "x": 210.69,
+                        "y": 133.985
+                    },
+                    "uuid": "df13a53f-e1ad-4218-84d0-8cc2cb5c3ed5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4281 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 219.05,
+                        "y": 143.1841
+                    },
+                    "uuid": "42b61d5b-39d6-462b-b2cc-57656078085f"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 1.7948 mm",
+                    "pos": {
+                        "x": 218.9191,
+                        "y": 142.24
+                    },
+                    "uuid": "e39c67fa-8b90-4aba-bdd0-c029da7b9297"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4616 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 262.6189,
+                        "y": 107.6692
+                    },
+                    "uuid": "18d3014d-7089-41b5-ab03-53cc0a265580"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 2.4869 mm",
+                    "pos": {
+                        "x": 264.603479,
+                        "y": 107.072198
+                    },
+                    "uuid": "eb9837cb-bf6f-43da-bde8-757d59e9f57f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3523 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 286.15,
+                        "y": 143.1841
+                    },
+                    "uuid": "3c121a93-b189-409b-a104-2bdd37ff0b51"
+                },
+                {
+                    "description": "Track [VCC] on B.Cu, length 1.7948 mm",
+                    "pos": {
+                        "x": 285.15,
+                        "y": 143.5091
+                    },
+                    "uuid": "fc8e4073-d1c9-4294-b9b9-725298f47036"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4752 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 192.84045,
+                        "y": 147.519741
+                    },
+                    "uuid": "4fb2577d-2e1c-480c-9060-124510b35053"
+                },
+                {
+                    "description": "Track [di_c4_rt] on B.Cu, length 3.8725 mm",
+                    "pos": {
+                        "x": 197.8025,
+                        "y": 146.685
+                    },
+                    "uuid": "a9532ec5-8b7f-4d41-b5b4-a26e55f0d6b1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2861 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 275.8,
+                        "y": 132.9
+                    },
+                    "uuid": "01024d27-e392-4482-9e67-565b0c294fe8"
+                },
+                {
+                    "description": "Track [di_mirror_c4_r1] on B.Cu, length 1.9940 mm",
+                    "pos": {
+                        "x": 275.81,
+                        "y": 133.985
+                    },
+                    "uuid": "71a44b72-e3ca-46a1-ada7-c65b7ef6e8a7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4442 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 296.9,
+                        "y": 130.5
+                    },
+                    "uuid": "2026567f-be64-41dd-8011-b0897ba0ff2e"
+                },
+                {
+                    "description": "Track [di_mirror_c4_rt] on B.Cu, length 12.5865 mm",
+                    "pos": {
+                        "x": 295.9,
+                        "y": 132.705
+                    },
+                    "uuid": "26d47ddb-ec40-4e94-829c-56f80a947f8d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 286.15,
+                        "y": 143.1841
+                    },
+                    "uuid": "3c121a93-b189-409b-a104-2bdd37ff0b51"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 285.15,
+                        "y": 143.5091
+                    },
+                    "uuid": "1b097a20-994c-479c-9cb5-f236aa61c8fa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 286.15,
+                        "y": 143.1841
+                    },
+                    "uuid": "3c121a93-b189-409b-a104-2bdd37ff0b51"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c5_r1] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 285.15,
+                        "y": 145.2591
+                    },
+                    "uuid": "9273aad3-d4fd-4f46-88b0-3a63b54fdc41"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 289.35,
+                        "y": 145.5841
+                    },
+                    "uuid": "6b8ac91e-9d2b-49db-8a80-1da009ad1c5e"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 290.35,
+                        "y": 145.2591
+                    },
+                    "uuid": "cf646d51-a95b-4acb-92eb-03438484ca3f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 289.35,
+                        "y": 145.5841
+                    },
+                    "uuid": "6b8ac91e-9d2b-49db-8a80-1da009ad1c5e"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c5_rt] of LED16 on B.Cu",
+                    "pos": {
+                        "x": 290.35,
+                        "y": 143.5091
+                    },
+                    "uuid": "f6fee84b-bfc5-4648-8e13-9d6d04247a23"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 264.018911,
+                        "y": 145.948459
+                    },
+                    "uuid": "961b4579-9ee8-407a-89a7-81f36f1ad865"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 264.237453,
+                        "y": 144.919934
+                    },
+                    "uuid": "f1084b0d-b992-4d4c-9074-1c148a908ad5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 264.018911,
+                        "y": 145.948459
+                    },
+                    "uuid": "961b4579-9ee8-407a-89a7-81f36f1ad865"
+                },
+                {
+                    "description": "Pad 2 [di_c5_r1] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 262.721909,
+                        "y": 144.044934
+                    },
+                    "uuid": "bd5bb503-514b-468b-8abd-7e31ffd332b7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 260.5405,
+                        "y": 147.1733
+                    },
+                    "uuid": "8aeda7bd-b078-427a-a185-d5bc595c6436"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 260.121909,
+                        "y": 148.548266
+                    },
+                    "uuid": "e6e4ba06-5100-4065-b809-01784b64c06b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 262.6189,
+                        "y": 148.3733
+                    },
+                    "uuid": "251669f2-aed1-46fe-b2e4-9582ff1e4084"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c5_r1] of LED14 on B.Cu",
+                    "pos": {
+                        "x": 261.637453,
+                        "y": 149.423266
+                    },
+                    "uuid": "d2524e3e-228a-471d-b6ab-7febc5f574b2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 219.05,
+                        "y": 143.1841
+                    },
+                    "uuid": "42b61d5b-39d6-462b-b2cc-57656078085f"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 217.65,
+                        "y": 143.5091
+                    },
+                    "uuid": "da656b2e-e4c4-44c7-b28a-53f21ed84da8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 218.65,
+                        "y": 143.1841
+                    },
+                    "uuid": "bf8d857b-70bf-41ee-a068-5771461e04e9"
+                },
+                {
+                    "description": "Pad 2 [di_c4_rt] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 217.65,
+                        "y": 145.2591
+                    },
+                    "uuid": "673ed119-91db-4148-9876-56639d2d2321"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 221.45,
+                        "y": 145.5841
+                    },
+                    "uuid": "232ccf4f-3322-4e62-990b-290e6ff36fcd"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 222.85,
+                        "y": 145.2591
+                    },
+                    "uuid": "e8a30a4a-b90d-43dc-9cd2-b512b8cb2467"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 221.85,
+                        "y": 145.5841
+                    },
+                    "uuid": "2ba25c40-ea42-478e-9150-1d94fa1c8ae9"
+                },
+                {
+                    "description": "Pad 4 [di_c5_rt] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 222.85,
+                        "y": 143.5091
+                    },
+                    "uuid": "93d4d131-a9f1-4257-bd4f-e06ad27b3631"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 274.5689,
+                        "y": 86.9708
+                    },
+                    "uuid": "044dde97-ee2e-473a-9264-ed4dff1893a5"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 274.987453,
+                        "y": 85.595834
+                    },
+                    "uuid": "22f1a18b-d140-451a-a871-4c11294da049"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 272.4905,
+                        "y": 85.7708
+                    },
+                    "uuid": "4160bbf7-ffff-4c5c-a647-5ee58ddecf06"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c4_r2] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 273.471909,
+                        "y": 84.720834
+                    },
+                    "uuid": "7f251369-eace-44ab-848c-cd3c5957381c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 271.09045,
+                        "y": 88.195641
+                    },
+                    "uuid": "8ae05d37-86b4-45ea-800f-f1f9fb167857"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 270.871909,
+                        "y": 89.224166
+                    },
+                    "uuid": "ec5e2d7d-3bc6-4fcb-8261-5aceb45c3c19"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 273.3689,
+                        "y": 89.0492
+                    },
+                    "uuid": "722636b6-8ff0-452f-9357-23deb317d921"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c4_r3] of LED9 on B.Cu",
+                    "pos": {
+                        "x": 272.387453,
+                        "y": 90.099166
+                    },
+                    "uuid": "a3a4ba60-3271-4e9a-ba37-9a84bcaf9db5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 245.3811,
+                        "y": 148.3733
+                    },
+                    "uuid": "765684c2-53b3-4ef7-bd1b-7a4a73d87b76"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 246.362547,
+                        "y": 149.423266
+                    },
+                    "uuid": "97931d4a-7c02-4a9b-a790-a3569eede93c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1298 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 247.4595,
+                        "y": 147.1733
+                    },
+                    "uuid": "5a390647-51ba-4684-b747-9001f749ff71"
+                },
+                {
+                    "description": "Pad 2 [di_c5_rt] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 247.878091,
+                        "y": 148.548266
+                    },
+                    "uuid": "76ff16ff-0d33-4704-b0f8-f9c9f4b3e595"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1298 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 246.2595,
+                        "y": 145.0949
+                    },
+                    "uuid": "c811ed5f-f509-4605-b7d3-da6f79935a1e"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 245.278091,
+                        "y": 144.044934
+                    },
+                    "uuid": "89fa7fcb-3c2b-4c1b-b3ed-e2a1cf745f7d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1298 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 244.1811,
+                        "y": 146.2949
+                    },
+                    "uuid": "2681e64d-bedc-4e1f-87d2-754aaa485bbd"
+                },
+                {
+                    "description": "Pad 4 [di_c5_r1] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 243.762547,
+                        "y": 144.919934
+                    },
+                    "uuid": "0c3dbbcf-98e0-48d2-853d-b67234b32313"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 246.05955,
+                        "y": 104.044359
+                    },
+                    "uuid": "83e349fb-6338-43f9-ad3f-2e7f4b8bb4a9"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 245.278091,
+                        "y": 103.340834
+                    },
+                    "uuid": "cdb51342-07be-44c9-aae9-c15b7e1e8215"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 246.05955,
+                        "y": 104.044359
+                    },
+                    "uuid": "83e349fb-6338-43f9-ad3f-2e7f4b8bb4a9"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c5_r3] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 243.762547,
+                        "y": 104.215834
+                    },
+                    "uuid": "8bd335e3-f9cc-4141-b62c-89e6f2cea9b6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.581089,
+                        "y": 108.015641
+                    },
+                    "uuid": "0b110cbc-e477-4bdc-9c81-26a3d588d354"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 246.362547,
+                        "y": 108.719166
+                    },
+                    "uuid": "03feac72-98b7-4654-a672-d344349eb6a0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 245.581089,
+                        "y": 108.015641
+                    },
+                    "uuid": "0b110cbc-e477-4bdc-9c81-26a3d588d354"
+                },
+                {
+                    "description": "Pad 4 [di_c5_r3] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 247.878091,
+                        "y": 107.844166
+                    },
+                    "uuid": "2cdac68d-7c68-4dee-83f4-c82da698979f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 312.8811,
+                        "y": 148.3733
+                    },
+                    "uuid": "fc4f0835-889b-4d2e-876e-ca524c79ae62"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 313.862547,
+                        "y": 149.423266
+                    },
+                    "uuid": "b656459b-45a8-4466-bf55-064e0e9bbeb4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 313.081089,
+                        "y": 148.719741
+                    },
+                    "uuid": "311665d9-0fab-4325-8b46-f3638bf521df"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c5_rt] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 315.378091,
+                        "y": 148.548266
+                    },
+                    "uuid": "05ce1968-bece-4bfd-ade8-db196bc5f219"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 313.55955,
+                        "y": 144.748459
+                    },
+                    "uuid": "5eedf685-0df3-4da8-aded-0e6ed1cb2507"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 312.778091,
+                        "y": 144.044934
+                    },
+                    "uuid": "32d1147a-7743-4223-ab67-db4aaf57b1b9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 313.55955,
+                        "y": 144.748459
+                    },
+                    "uuid": "5eedf685-0df3-4da8-aded-0e6ed1cb2507"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c4_rt] of LED15 on B.Cu",
+                    "pos": {
+                        "x": 311.262547,
+                        "y": 144.919934
+                    },
+                    "uuid": "f0172b04-3281-4d5a-a911-69e210ac9ebd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 296.9,
+                        "y": 130.5
+                    },
+                    "uuid": "2026567f-be64-41dd-8011-b0897ba0ff2e"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 295.9,
+                        "y": 130.825
+                    },
+                    "uuid": "e93952e0-b012-4dcc-a5ce-167d55bdd575"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 296.9,
+                        "y": 130.5
+                    },
+                    "uuid": "2026567f-be64-41dd-8011-b0897ba0ff2e"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c4_rt] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 295.9,
+                        "y": 132.575
+                    },
+                    "uuid": "fa2a3668-9582-4466-b44e-6720f86e983f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 299.7,
+                        "y": 132.9
+                    },
+                    "uuid": "ea4f0afc-785b-40cf-8ef1-cbe20404c18b"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 301.1,
+                        "y": 132.575
+                    },
+                    "uuid": "d8abe8ec-485d-44a5-b5c3-6d01cfd7fd8c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 299.7,
+                        "y": 130.5
+                    },
+                    "uuid": "9505be36-b21c-4db8-9484-dd0861395d26"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c4_r1] of LED13 on B.Cu",
+                    "pos": {
+                        "x": 301.1,
+                        "y": 130.825
+                    },
+                    "uuid": "9c26b72f-cc8f-4568-a8a9-f55225c27554"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 196.518911,
+                        "y": 145.948459
+                    },
+                    "uuid": "6b6d35dc-fa1d-46c5-87c0-b0652011059d"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 196.737453,
+                        "y": 144.919934
+                    },
+                    "uuid": "d976a998-0355-4b51-98dc-421418498533"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 196.518911,
+                        "y": 145.948459
+                    },
+                    "uuid": "6b6d35dc-fa1d-46c5-87c0-b0652011059d"
+                },
+                {
+                    "description": "Pad 2 [di_c4_r1] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 195.221909,
+                        "y": 144.044934
+                    },
+                    "uuid": "436b9e93-01ad-4cd2-a39e-eee50a26ba10"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 192.84045,
+                        "y": 147.519741
+                    },
+                    "uuid": "4fb2577d-2e1c-480c-9060-124510b35053"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 192.621909,
+                        "y": 148.548266
+                    },
+                    "uuid": "7b859b76-0528-49b2-a54e-fd6560111b42"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 192.84045,
+                        "y": 147.519741
+                    },
+                    "uuid": "4fb2577d-2e1c-480c-9060-124510b35053"
+                },
+                {
+                    "description": "Pad 4 [di_c4_rt] of LED7 on B.Cu",
+                    "pos": {
+                        "x": 194.137453,
+                        "y": 149.423266
+                    },
+                    "uuid": "b6f6bd1a-2333-4a7e-8ef6-f8a63bf31635"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 264.018911,
+                        "y": 105.244359
+                    },
+                    "uuid": "c6462399-f2e4-4f1a-b34a-b49a04c8bdb9"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 264.237453,
+                        "y": 104.215834
+                    },
+                    "uuid": "f69224be-c98a-48ad-a04c-1caaa0418333"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 261.7405,
+                        "y": 104.3908
+                    },
+                    "uuid": "720ec55a-7c69-4064-b792-ef3dbba4eab9"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c4_r3] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 262.721909,
+                        "y": 103.340834
+                    },
+                    "uuid": "25f1074a-6ae7-40ed-8106-5e5622cabe99"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 260.34045,
+                        "y": 106.815641
+                    },
+                    "uuid": "d4ef5db0-5fba-4fcd-ab64-2ef2646c5c6d"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 260.121909,
+                        "y": 107.844166
+                    },
+                    "uuid": "36709ce8-feaf-4ca8-a999-4108fb101352"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 262.6189,
+                        "y": 107.6692
+                    },
+                    "uuid": "18d3014d-7089-41b5-ab03-53cc0a265580"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c5_r3] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 261.637453,
+                        "y": 108.719166
+                    },
+                    "uuid": "078044b2-8672-471f-8af0-713545e8135d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 275.8,
+                        "y": 130.5
+                    },
+                    "uuid": "54093c93-5e7e-4c8d-8d94-40c077747c12"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 274.4,
+                        "y": 130.825
+                    },
+                    "uuid": "55159f70-13f1-47a3-bb2b-c74826aa604c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 275.8,
+                        "y": 132.9
+                    },
+                    "uuid": "01024d27-e392-4482-9e67-565b0c294fe8"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c4_r1] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 274.4,
+                        "y": 132.575
+                    },
+                    "uuid": "cdbac3ad-7252-4da8-b1a5-17f3fd6da071"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 278.2,
+                        "y": 132.9
+                    },
+                    "uuid": "acf5d924-0760-425a-996c-c1d965700be8"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 279.6,
+                        "y": 132.575
+                    },
+                    "uuid": "a4eb21c6-285b-40a9-9401-daa21a94bf6e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 278.2,
+                        "y": 130.5
+                    },
+                    "uuid": "88a17e56-466a-45e7-9047-7346a507f505"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c5_r2] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 279.6,
+                        "y": 130.825
+                    },
+                    "uuid": "0ab7eac0-2505-46ca-a15f-2fbf3a0464df"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 211.1,
+                        "y": 132.9
+                    },
+                    "uuid": "9f4abbc0-6ac3-48f0-b823-2c1c19349540"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 212.1,
+                        "y": 132.575
+                    },
+                    "uuid": "169fbf9e-c683-4879-aed2-ef27f2a35b47"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 210.7,
+                        "y": 130.5
+                    },
+                    "uuid": "42ecdba3-f348-4384-8d4b-cd21e56f3613"
+                },
+                {
+                    "description": "Pad 2 [di_c5_r2] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 212.1,
+                        "y": 130.825
+                    },
+                    "uuid": "5962fb65-4840-4342-83d8-ebe11a13a0c5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 130.5
+                    },
+                    "uuid": "ae158d42-76cc-4911-a621-4cc28931c98b"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 206.9,
+                        "y": 130.825
+                    },
+                    "uuid": "ebd0fc89-8e13-43bb-945a-2e8b75c613c1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 130.5
+                    },
+                    "uuid": "ae158d42-76cc-4911-a621-4cc28931c98b"
+                },
+                {
+                    "description": "Pad 4 [di_c4_r1] of LED5 on B.Cu",
+                    "pos": {
+                        "x": 206.9,
+                        "y": 132.575
+                    },
+                    "uuid": "7b914471-3d1b-40f6-8fee-092f137ff2e0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1298 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 235.5095,
+                        "y": 85.7708
+                    },
+                    "uuid": "d9cf2d61-3126-40fe-a66d-ae5145f94be8"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 234.528091,
+                        "y": 84.720834
+                    },
+                    "uuid": "fa730bff-7ae7-4cfc-aa0b-6b723ed31b48"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1298 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 233.4311,
+                        "y": 86.9708
+                    },
+                    "uuid": "a9d76dfc-52ba-46de-beb4-dab7b94ee663"
+                },
+                {
+                    "description": "Pad 2 [di_c4_r2] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 233.012547,
+                        "y": 85.595834
+                    },
+                    "uuid": "dce81c27-16c7-4397-b7d9-dfe2225cc620"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 234.831089,
+                        "y": 89.395641
+                    },
+                    "uuid": "a48f5fff-52e4-4ae8-8faa-7084c7ae8a28"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 235.612547,
+                        "y": 90.099166
+                    },
+                    "uuid": "678b0808-6a49-4948-bc77-b41d6e5561d1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 234.831089,
+                        "y": 89.395641
+                    },
+                    "uuid": "a48f5fff-52e4-4ae8-8faa-7084c7ae8a28"
+                },
+                {
+                    "description": "Pad 4 [di_c4_r3] of LED1 on B.Cu",
+                    "pos": {
+                        "x": 237.128091,
+                        "y": 89.224166
+                    },
+                    "uuid": "2a093840-0bdf-41ea-a70e-7ac20376c639"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 222.481089,
+                        "y": 111.515641
+                    },
+                    "uuid": "9640e044-e4b2-4c33-9e1c-1d9894a69337"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 222.262547,
+                        "y": 112.544166
+                    },
+                    "uuid": "52d8e7e5-a13c-454e-a4ac-2f9fbb38f9bc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 224.7595,
+                        "y": 112.3692
+                    },
+                    "uuid": "22c28634-55a5-4f76-9217-6b70ddd108b8"
+                },
+                {
+                    "description": "Pad 2 [di_c5_r3] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 223.778091,
+                        "y": 113.419166
+                    },
+                    "uuid": "49b7236a-821c-4deb-be5e-c6a591113940"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1297 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 225.9595,
+                        "y": 110.2908
+                    },
+                    "uuid": "cfdef906-c924-4492-999d-4de066c0bce1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 226.378091,
+                        "y": 108.915834
+                    },
+                    "uuid": "42ba407d-a036-422b-9b59-0018a6ff74da"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 226.15955,
+                        "y": 109.944359
+                    },
+                    "uuid": "f220d6a7-3170-4e04-8de6-2df0c3962fe0"
+                },
+                {
+                    "description": "Pad 4 [di_c4_r2] of LED3 on B.Cu",
+                    "pos": {
+                        "x": 224.862547,
+                        "y": 108.040834
+                    },
+                    "uuid": "e09a27a3-bdcb-4a52-8356-44f3d9cdc103"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 283.44045,
+                        "y": 112.715641
+                    },
+                    "uuid": "0e0f9829-27a5-43b2-a0ae-121d3ce72ef4"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 284.221909,
+                        "y": 113.419166
+                    },
+                    "uuid": "f9960147-0877-4502-ad52-336fc5c83a18"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 283.44045,
+                        "y": 112.715641
+                    },
+                    "uuid": "0e0f9829-27a5-43b2-a0ae-121d3ce72ef4"
+                },
+                {
+                    "description": "Pad 2 [di_mirror_c5_r2] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 285.737453,
+                        "y": 112.544166
+                    },
+                    "uuid": "11f8ac59-56bf-4d1a-8ad3-b4e0fd1dc52f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 283.918911,
+                        "y": 108.744359
+                    },
+                    "uuid": "3f96e159-1f3b-4ee7-a46e-e60d78f2137a"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 283.137453,
+                        "y": 108.040834
+                    },
+                    "uuid": "5c579301-bff6-451b-b47f-4ab2a3b968be"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 283.918911,
+                        "y": 108.744359
+                    },
+                    "uuid": "3f96e159-1f3b-4ee7-a46e-e60d78f2137a"
+                },
+                {
+                    "description": "Pad 4 [di_mirror_c4_r2] of LED11 on B.Cu",
+                    "pos": {
+                        "x": 281.621909,
+                        "y": 108.915834
+                    },
+                    "uuid": "cb4d8b56-fff0-4e32-bb68-134e4476c746"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 232.6,
+                        "y": 132.9
+                    },
+                    "uuid": "bb5d2eae-a96e-45dd-89aa-125fe22cc2fa"
+                },
+                {
+                    "description": "Pad 1 [VCC] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 233.6,
+                        "y": 132.575
+                    },
+                    "uuid": "f940397b-29a5-4617-bd9c-f177a971b5e8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 232.2,
+                        "y": 130.5
+                    },
+                    "uuid": "0a1d0cbe-85ab-4f0f-b3b1-fcef21dfb600"
+                },
+                {
+                    "description": "Pad 2 [do_c5_r2] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 233.6,
+                        "y": 130.825
+                    },
+                    "uuid": "a7b396e8-387b-4006-982d-ca6acb770010"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 229.8,
+                        "y": 130.5
+                    },
+                    "uuid": "facb0614-068b-4c9c-a466-d374df96a94c"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 228.4,
+                        "y": 130.825
+                    },
+                    "uuid": "dfa04c8b-bd8e-46e0-b63e-f2b2ac1e224a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 229.8,
+                        "y": 132.9
+                    },
+                    "uuid": "c37d3f0c-41ec-4928-8869-febc821c6326"
+                },
+                {
+                    "description": "Pad 4 [di_c5_r2] of LED4 on B.Cu",
+                    "pos": {
+                        "x": 228.4,
+                        "y": 132.575
+                    },
+                    "uuid": "32a33c14-ad35-4ab3-9d14-69821847ef1b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

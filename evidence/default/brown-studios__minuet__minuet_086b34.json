@@ -1,0 +1,520 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:05+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+3.3V] of U6 on F.Cu",
+                    "pos": {
+                        "x": 97.725,
+                        "y": 77.4
+                    },
+                    "uuid": "605d5a93-c5d0-40cf-9ed6-cc2a0b762c99"
+                },
+                {
+                    "description": "Pad 2 [XIO11] of U6 on F.Cu",
+                    "pos": {
+                        "x": 98.375,
+                        "y": 77.4
+                    },
+                    "uuid": "1bd05aa4-889d-4dc6-9ab0-28b625adba7d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [XIO11] of U6 on F.Cu",
+                    "pos": {
+                        "x": 98.375,
+                        "y": 77.4
+                    },
+                    "uuid": "1bd05aa4-889d-4dc6-9ab0-28b625adba7d"
+                },
+                {
+                    "description": "Pad 3 [XIO10] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 77.4
+                    },
+                    "uuid": "e937c8e2-4d78-4d7a-826a-07fb26f158bb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 3 [XIO10] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 77.4
+                    },
+                    "uuid": "e937c8e2-4d78-4d7a-826a-07fb26f158bb"
+                },
+                {
+                    "description": "Pad 4 [XIO9] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.675,
+                        "y": 77.4
+                    },
+                    "uuid": "51911b87-43c1-43dc-99ef-0db0039ddbad"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [XIO9] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.675,
+                        "y": 77.4
+                    },
+                    "uuid": "51911b87-43c1-43dc-99ef-0db0039ddbad"
+                },
+                {
+                    "description": "Pad 5 [+3.3V] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.325,
+                        "y": 77.4
+                    },
+                    "uuid": "334f51f3-5085-40b5-b21d-e641b662c21d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [+3.3V] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.325,
+                        "y": 77.4
+                    },
+                    "uuid": "334f51f3-5085-40b5-b21d-e641b662c21d"
+                },
+                {
+                    "description": "Pad 6 [/lid/IPROPI] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.975,
+                        "y": 77.4
+                    },
+                    "uuid": "f95cd8fd-9f30-4952-81c5-3014d5a667e4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [/lid/IPROPI] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.975,
+                        "y": 77.4
+                    },
+                    "uuid": "f95cd8fd-9f30-4952-81c5-3014d5a667e4"
+                },
+                {
+                    "description": "Pad 7 [/lid/IMODE] of U6 on F.Cu",
+                    "pos": {
+                        "x": 101.625,
+                        "y": 77.4
+                    },
+                    "uuid": "5aca205b-da7d-452a-8ad6-5e41c9674697"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [/lid/IMODE] of U6 on F.Cu",
+                    "pos": {
+                        "x": 101.625,
+                        "y": 77.4
+                    },
+                    "uuid": "5aca205b-da7d-452a-8ad6-5e41c9674697"
+                },
+                {
+                    "description": "Pad 8 [/lid/OUT1] of U6 on F.Cu",
+                    "pos": {
+                        "x": 102.275,
+                        "y": 77.4
+                    },
+                    "uuid": "08501555-4971-4ae4-9b21-8b3c782f3812"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 9 [GND] of U6 on F.Cu",
+                    "pos": {
+                        "x": 102.275,
+                        "y": 71.6
+                    },
+                    "uuid": "e8a68841-6512-47ff-b68a-d0e1e02b64ee"
+                },
+                {
+                    "description": "Pad 10 [/lid/OUT2] of U6 on F.Cu",
+                    "pos": {
+                        "x": 101.625,
+                        "y": 71.6
+                    },
+                    "uuid": "54973c88-4eff-43da-a1a6-e3140a60817f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 10 [/lid/OUT2] of U6 on F.Cu",
+                    "pos": {
+                        "x": 101.625,
+                        "y": 71.6
+                    },
+                    "uuid": "54973c88-4eff-43da-a1a6-e3140a60817f"
+                },
+                {
+                    "description": "Pad 11 [/lid/VM] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.975,
+                        "y": 71.6
+                    },
+                    "uuid": "5b142a12-c958-43c0-bb58-4e4018989d25"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 11 [/lid/VM] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.975,
+                        "y": 71.6
+                    },
+                    "uuid": "5b142a12-c958-43c0-bb58-4e4018989d25"
+                },
+                {
+                    "description": "Pad 12 [/lid/VCP] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.325,
+                        "y": 71.6
+                    },
+                    "uuid": "0eff4320-ec3f-43e9-989c-817f917654cb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 12 [/lid/VCP] of U6 on F.Cu",
+                    "pos": {
+                        "x": 100.325,
+                        "y": 71.6
+                    },
+                    "uuid": "0eff4320-ec3f-43e9-989c-817f917654cb"
+                },
+                {
+                    "description": "Pad 13 [/lid/CPH] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.675,
+                        "y": 71.6
+                    },
+                    "uuid": "8f769a3d-4d1c-4199-b1f8-4b711f93f74a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 13 [/lid/CPH] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.675,
+                        "y": 71.6
+                    },
+                    "uuid": "8f769a3d-4d1c-4199-b1f8-4b711f93f74a"
+                },
+                {
+                    "description": "Pad 14 [/lid/CPL] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 71.6
+                    },
+                    "uuid": "81ab4f46-63f9-42c3-874e-7f7452782635"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 14 [/lid/CPL] of U6 on F.Cu",
+                    "pos": {
+                        "x": 99.025,
+                        "y": 71.6
+                    },
+                    "uuid": "81ab4f46-63f9-42c3-874e-7f7452782635"
+                },
+                {
+                    "description": "Pad 15 [GND] of U6 on F.Cu",
+                    "pos": {
+                        "x": 98.375,
+                        "y": 71.6
+                    },
+                    "uuid": "4cbc9c1c-e3c4-4298-a8a2-32ad99cb8a02"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad A4 [unconnected-(J6-VBUS-PadA4)_3] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "fff0b843-68eb-409c-a2cd-d5957618b7e3"
+                },
+                {
+                    "description": "Pad B9 [unconnected-(J6-VBUS-PadA4)] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "5c161d11-97f2-4bb0-bd2d-3f5e6933fc97"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad A9 [unconnected-(J6-VBUS-PadA4)_2] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "c5ebc38b-6cc2-4599-826b-fe658fe8715c"
+                },
+                {
+                    "description": "Pad B4 [unconnected-(J6-VBUS-PadA4)_1] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "6a1a5b4b-822a-475d-8be6-fd64ef527554"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 110.0
+                    },
+                    "uuid": "43d4547a-ae3d-4c45-9d77-b3fd520d1736"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 1.3308 mm",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 62.058958
+                    },
+                    "uuid": "3c9f5860-091d-4d95-8bad-d1c5075dcdef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 110.0
+                    },
+                    "uuid": "43d4547a-ae3d-4c45-9d77-b3fd520d1736"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 2.9694 mm",
+                    "pos": {
+                        "x": 108.400305,
+                        "y": 48.525305
+                    },
+                    "uuid": "7fa79092-77e1-4b71-980a-875305471f8c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4253 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 45.0
+                    },
+                    "uuid": "d2c5897d-2605-4714-9599-816bc29e0db9"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 13.7500 mm",
+                    "pos": {
+                        "x": 94.275305,
+                        "y": 48.525305
+                    },
+                    "uuid": "8f812eee-076e-404d-9d54-d6765123eeac"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 110.0
+                    },
+                    "uuid": "43d4547a-ae3d-4c45-9d77-b3fd520d1736"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 11.4340 mm",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 50.625
+                    },
+                    "uuid": "eebc8d0e-31a3-408b-8fdf-f7ee1f255d92"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4546 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 110.0
+                    },
+                    "uuid": "6831a229-512a-48b7-b0d1-6eb1995164d9"
+                },
+                {
+                    "description": "Pad 2 [GND] of SW2 on F.Cu",
+                    "pos": {
+                        "x": 34.95,
+                        "y": 110.92
+                    },
+                    "uuid": "4987323c-3394-4b25-8bdb-f81bd897d75f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(J6-VBUS-PadA4)_3 and unconnected-(J6-VBUS-PadA4))",
+            "items": [
+                {
+                    "description": "Pad A4 [unconnected-(J6-VBUS-PadA4)_3] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "fff0b843-68eb-409c-a2cd-d5957618b7e3"
+                },
+                {
+                    "description": "Pad B9 [unconnected-(J6-VBUS-PadA4)] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "5c161d11-97f2-4bb0-bd2d-3f5e6933fc97"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(J6-VBUS-PadA4)_2 and unconnected-(J6-VBUS-PadA4)_1)",
+            "items": [
+                {
+                    "description": "Pad A9 [unconnected-(J6-VBUS-PadA4)_2] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "c5ebc38b-6cc2-4599-826b-fe658fe8715c"
+                },
+                {
+                    "description": "Pad B4 [unconnected-(J6-VBUS-PadA4)_1] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "6a1a5b4b-822a-475d-8be6-fd64ef527554"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

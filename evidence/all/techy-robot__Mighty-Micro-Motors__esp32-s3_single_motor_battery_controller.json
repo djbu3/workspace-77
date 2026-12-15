@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:51:22+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 110.1,
+                        "y": 119.45
+                    },
+                    "uuid": "cf684030-9a07-4446-a985-51a99d391c9d"
+                },
+                {
+                    "description": "Pad 1 [/PSU/IN] of H3 on F.Cu",
+                    "pos": {
+                        "x": 110.172548,
+                        "y": 119.4728
+                    },
+                    "uuid": "98723c52-b086-4d88-a812-174ede7e4e90"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 110.1,
+                        "y": 119.45
+                    },
+                    "uuid": "cf684030-9a07-4446-a985-51a99d391c9d"
+                },
+                {
+                    "description": "Pad 1 [GNDPWR] of H4 on B.Cu",
+                    "pos": {
+                        "x": 110.15,
+                        "y": 119.5
+                    },
+                    "uuid": "5080c563-f7f6-44f9-a78b-949c8cdb2e08"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

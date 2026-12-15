@@ -1,0 +1,106 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:27:26+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of K1",
+                    "pos": {
+                        "x": 141.158048,
+                        "y": 111.458348
+                    },
+                    "uuid": "56bc05e9-8b73-4681-b82c-0725ee0fe597"
+                },
+                {
+                    "description": "Pad NC [unconnected-(K1-PadNC)_2] of K1 on Bottom Layer",
+                    "pos": {
+                        "x": 138.348728,
+                        "y": 109.088834
+                    },
+                    "uuid": "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of K1",
+                    "pos": {
+                        "x": 138.541752,
+                        "y": 108.842052
+                    },
+                    "uuid": "fce1c7da-73df-4642-94fb-ea2695b88ba6"
+                },
+                {
+                    "description": "Pad NC [unconnected-(K1-PadNC)_2] of K1 on Bottom Layer",
+                    "pos": {
+                        "x": 138.348728,
+                        "y": 109.088834
+                    },
+                    "uuid": "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of K1",
+                    "pos": {
+                        "x": 141.158048,
+                        "y": 111.458348
+                    },
+                    "uuid": "56bc05e9-8b73-4681-b82c-0725ee0fe597"
+                },
+                {
+                    "description": "Pad NC [unconnected-(K1-PadNC)_2] of K1 on Bottom Layer",
+                    "pos": {
+                        "x": 138.348728,
+                        "y": 109.088834
+                    },
+                    "uuid": "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of K1",
+                    "pos": {
+                        "x": 138.541752,
+                        "y": 108.842052
+                    },
+                    "uuid": "fce1c7da-73df-4642-94fb-ea2695b88ba6"
+                },
+                {
+                    "description": "Pad NC [unconnected-(K1-PadNC)_2] of K1 on Bottom Layer",
+                    "pos": {
+                        "x": 138.348728,
+                        "y": 109.088834
+                    },
+                    "uuid": "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

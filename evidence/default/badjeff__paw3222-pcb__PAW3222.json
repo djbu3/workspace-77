@@ -1,0 +1,1266 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:46+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 78.65
+                    },
+                    "uuid": "037f121d-7832-4721-ac9a-9f26a99b1768"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 78.7
+                    },
+                    "uuid": "8410f1e0-8161-4039-a8fe-7cfc41c9cc66"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 79.61
+                    },
+                    "uuid": "62fdf292-d8cb-4e9d-b17c-5413a389a9f3"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.13
+                    },
+                    "uuid": "d8e0e986-157d-4e44-9cc0-3270f495a395"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.32,
+                        "y": 83.98
+                    },
+                    "uuid": "b1120d12-1fbe-4a43-9f5f-393b9888f87b"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.36,
+                        "y": 85.32
+                    },
+                    "uuid": "ba85d5bf-8244-407b-80be-da2bfd6ccdad"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "0d8cd8c3-07d0-4f24-8693-daed79a176ce"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 83.96
+                    },
+                    "uuid": "98cc8657-2442-48ba-89ef-4e9dc407a64a"
+                }
+            ],
+            "severity": "error",
+            "type": "via_diameter"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4350 mm)",
+            "items": [
+                {
+                    "description": "Circle of U1 on Edge.Cuts",
+                    "pos": {
+                        "x": 140.265,
+                        "y": 81.225
+                    },
+                    "uuid": "22a2c13c-0131-46d9-b188-ef4f763f04a0"
+                },
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 3.9250 mm",
+                    "pos": {
+                        "x": 141.48,
+                        "y": 80.275
+                    },
+                    "uuid": "6d746297-3703-43c5-9555-d75a7a5f1dda"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3850 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "Track [SDIO] on F.Cu, length 0.3100 mm",
+                    "pos": {
+                        "x": 146.14,
+                        "y": 77.335
+                    },
+                    "uuid": "f2b3e335-66b1-470e-86f5-6f8178a91a6d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3850 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "Track [NCS] on F.Cu, length 0.2758 mm",
+                    "pos": {
+                        "x": 144.65,
+                        "y": 77.53
+                    },
+                    "uuid": "2084c83d-b0d3-4899-ad9f-81ae53caffa0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3850 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "Track [NCS] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 144.845,
+                        "y": 77.335
+                    },
+                    "uuid": "8afc4893-e79f-4e63-8600-b7e796e5189f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3850 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "Track [SCLK] on F.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 77.435
+                    },
+                    "uuid": "a0754598-86e7-48f0-a214-c91c01f61229"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 1 [VCC 3.3V] of J1",
+                    "pos": {
+                        "x": 139.79,
+                        "y": 77.575
+                    },
+                    "uuid": "ac372879-c651-45c9-bea4-4a3fa73ac42d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J1",
+                    "pos": {
+                        "x": 141.06,
+                        "y": 77.575
+                    },
+                    "uuid": "6b9c9e99-2b23-462a-9f0b-8e5ab10960e6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 3 [SCLK] of J1",
+                    "pos": {
+                        "x": 142.33,
+                        "y": 77.575
+                    },
+                    "uuid": "b108e8fe-dfc6-4666-a47c-204cdc628ba8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 4 [MOTION] of J1",
+                    "pos": {
+                        "x": 143.6,
+                        "y": 77.575
+                    },
+                    "uuid": "e55bc710-3220-4376-a275-97a79fe2a02c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 5 [NCS] of J1",
+                    "pos": {
+                        "x": 144.87,
+                        "y": 77.575
+                    },
+                    "uuid": "23f634d8-ac43-4426-bf0c-5a625f8c4c1f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2050 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.84,
+                        "y": 76.87
+                    },
+                    "uuid": "3156a592-e8b7-4637-87fa-6277bf6d8d64"
+                },
+                {
+                    "description": "PTH pad 6 [SDIO] of J1",
+                    "pos": {
+                        "x": 146.14,
+                        "y": 77.575
+                    },
+                    "uuid": "75f2946e-9426-422c-9a85-cfca25c515e1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4313 mm",
+                    "pos": {
+                        "x": 142.22,
+                        "y": 82.495
+                    },
+                    "uuid": "1d8bb792-1e46-4498-8d49-9b7acf766450"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 4.4281 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 79.73
+                    },
+                    "uuid": "632e2c81-8f96-4790-95eb-734940fa93af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "0d8cd8c3-07d0-4f24-8693-daed79a176ce"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.6050 mm",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 79.7
+                    },
+                    "uuid": "2ff5ef05-a288-4181-b2e1-26e813138ab6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U1-VDDA)] on F.Cu, length 0.0150 mm",
+                    "pos": {
+                        "x": 142.525,
+                        "y": 82.185
+                    },
+                    "uuid": "999feafa-d625-4bc2-a10b-96a8b571083d"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5050 mm",
+                    "pos": {
+                        "x": 142.22,
+                        "y": 81.99
+                    },
+                    "uuid": "adef7730-e1b2-4c4c-9bb6-f8a8c996b8d2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1936 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U1-VDDA)] on F.Cu, length 0.0150 mm",
+                    "pos": {
+                        "x": 142.525,
+                        "y": 82.185
+                    },
+                    "uuid": "999feafa-d625-4bc2-a10b-96a8b571083d"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9687 mm",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 81.305
+                    },
+                    "uuid": "e7cc2d5b-5425-433c-8041-b0009db8d16f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 78.65
+                    },
+                    "uuid": "037f121d-7832-4721-ac9a-9f26a99b1768"
+                },
+                {
+                    "description": "Track [SDIO] on F.Cu, length 0.7500 mm",
+                    "pos": {
+                        "x": 144.655,
+                        "y": 79.145
+                    },
+                    "uuid": "c0415330-430d-49b2-bda4-4ade867828b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Track [SCLK] on F.Cu, length 3.6900 mm",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "6dbeda3f-1cd6-4f33-8d6f-40f75c308943"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 78.7
+                    },
+                    "uuid": "8410f1e0-8161-4039-a8fe-7cfc41c9cc66"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1653 mm)",
+            "items": [
+                {
+                    "description": "Track [MOTION] on F.Cu, length 1.3789 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 81.23
+                    },
+                    "uuid": "2ffc565b-317c-4fa0-bce1-1a22678d3828"
+                },
+                {
+                    "description": "Track [Net-(U1-VDDA)] on F.Cu, length 0.1800 mm",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.13
+                    },
+                    "uuid": "c0c503e8-8d60-40d8-a0ff-614957a116bb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5050 mm",
+                    "pos": {
+                        "x": 142.22,
+                        "y": 81.99
+                    },
+                    "uuid": "adef7730-e1b2-4c4c-9bb6-f8a8c996b8d2"
+                },
+                {
+                    "description": "Track [Net-(U1-VDDA)] on F.Cu, length 1.2374 mm",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.31
+                    },
+                    "uuid": "c33284f4-507b-4865-ac2c-82afafcf4841"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 79.61
+                    },
+                    "uuid": "62fdf292-d8cb-4e9d-b17c-5413a389a9f3"
+                },
+                {
+                    "description": "Track [SDIO] on F.Cu, length 0.7500 mm",
+                    "pos": {
+                        "x": 144.655,
+                        "y": 79.145
+                    },
+                    "uuid": "c0415330-430d-49b2-bda4-4ade867828b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.6050 mm",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 79.7
+                    },
+                    "uuid": "2ff5ef05-a288-4181-b2e1-26e813138ab6"
+                },
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.13
+                    },
+                    "uuid": "d8e0e986-157d-4e44-9cc0-3270f495a395"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1639 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D1-K)] on F.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 142.32,
+                        "y": 83.98
+                    },
+                    "uuid": "d20c9d5e-5b58-479d-9a1c-d21e248c8842"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.3562 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 84.158112
+                    },
+                    "uuid": "d8fee556-0616-4038-b644-57b30bd5b148"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1639 mm)",
+            "items": [
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.3562 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 84.158112
+                    },
+                    "uuid": "d8fee556-0616-4038-b644-57b30bd5b148"
+                },
+                {
+                    "description": "Track [Net-(D1-K)] on F.Cu, length 0.1131 mm",
+                    "pos": {
+                        "x": 142.17,
+                        "y": 83.98
+                    },
+                    "uuid": "f47d8017-a072-4507-9a16-1c73649167f6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.32,
+                        "y": 83.98
+                    },
+                    "uuid": "b1120d12-1fbe-4a43-9f5f-393b9888f87b"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.3562 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 84.158112
+                    },
+                    "uuid": "d8fee556-0616-4038-b644-57b30bd5b148"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1595 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 0.7637 mm",
+                    "pos": {
+                        "x": 141.48,
+                        "y": 84.2
+                    },
+                    "uuid": "393899be-2855-4c36-91f8-4cde75fb47da"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.3562 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 84.158112
+                    },
+                    "uuid": "d8fee556-0616-4038-b644-57b30bd5b148"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 1.1950 mm",
+                    "pos": {
+                        "x": 142.02,
+                        "y": 84.74
+                    },
+                    "uuid": "5c0a861a-1e54-4e2e-95af-94e65c4443f0"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.3562 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 84.158112
+                    },
+                    "uuid": "d8fee556-0616-4038-b644-57b30bd5b148"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 1.3281 mm",
+                    "pos": {
+                        "x": 142.141888,
+                        "y": 84.41
+                    },
+                    "uuid": "afe1135f-700e-497b-afc0-d6d9ec42eebd"
+                },
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 1.4991 mm",
+                    "pos": {
+                        "x": 143.215,
+                        "y": 84.74
+                    },
+                    "uuid": "e3cdb674-90f9-4911-af33-a11f693be865"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1150 mm)",
+            "items": [
+                {
+                    "description": "Track [SDIO] on F.Cu, length 2.3800 mm",
+                    "pos": {
+                        "x": 144.475,
+                        "y": 81.73
+                    },
+                    "uuid": "2b282f09-22e4-4560-9cad-bc6d4a785ee9"
+                },
+                {
+                    "description": "Track [NCS] on F.Cu, length 1.1031 mm",
+                    "pos": {
+                        "x": 143.42,
+                        "y": 82.2
+                    },
+                    "uuid": "2e365382-9edd-4c04-99b6-c019942b98cc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1476 mm)",
+            "items": [
+                {
+                    "description": "Track [NCS] on F.Cu, length 0.0150 mm",
+                    "pos": {
+                        "x": 143.405,
+                        "y": 82.2
+                    },
+                    "uuid": "0b5e373f-b7fe-45d9-a58c-c11743d807f0"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 1.3789 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 81.23
+                    },
+                    "uuid": "2ffc565b-317c-4fa0-bce1-1a22678d3828"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1319 mm)",
+            "items": [
+                {
+                    "description": "Track [SDIO] on F.Cu, length 1.0394 mm",
+                    "pos": {
+                        "x": 145.405,
+                        "y": 79.145
+                    },
+                    "uuid": "3fc195e9-3820-4c34-9be6-d5d56a571783"
+                },
+                {
+                    "description": "Pad 1 [Net-(U1-VDDA)] of C3 on F.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 79.61
+                    },
+                    "uuid": "687f0838-d37e-4a0a-9693-1641ff0326b4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1582 mm)",
+            "items": [
+                {
+                    "description": "Track [NCS] on F.Cu, length 1.1031 mm",
+                    "pos": {
+                        "x": 143.42,
+                        "y": 82.2
+                    },
+                    "uuid": "2e365382-9edd-4c04-99b6-c019942b98cc"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 1.3789 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 81.23
+                    },
+                    "uuid": "2ffc565b-317c-4fa0-bce1-1a22678d3828"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1150 mm)",
+            "items": [
+                {
+                    "description": "Track [NCS] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 144.2,
+                        "y": 81.42
+                    },
+                    "uuid": "afe1d3b5-a266-492a-93b6-be6a2bedd854"
+                },
+                {
+                    "description": "Track [SDIO] on F.Cu, length 0.2546 mm",
+                    "pos": {
+                        "x": 144.475,
+                        "y": 79.325
+                    },
+                    "uuid": "b5c02f67-3529-485c-b1f3-48232906019a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Track [MOTION] on F.Cu, length 1.3789 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 81.23
+                    },
+                    "uuid": "2ffc565b-317c-4fa0-bce1-1a22678d3828"
+                },
+                {
+                    "description": "Track [NCS] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 144.2,
+                        "y": 81.42
+                    },
+                    "uuid": "afe1d3b5-a266-492a-93b6-be6a2bedd854"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1050 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U1-VDDA)] of C3 on F.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 79.61
+                    },
+                    "uuid": "687f0838-d37e-4a0a-9693-1641ff0326b4"
+                },
+                {
+                    "description": "Track [SDIO] on F.Cu, length 0.7500 mm",
+                    "pos": {
+                        "x": 144.655,
+                        "y": 79.145
+                    },
+                    "uuid": "c0415330-430d-49b2-bda4-4ade867828b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1026 mm)",
+            "items": [
+                {
+                    "description": "Pad A3 [NCS] of U1 on F.Cu",
+                    "pos": {
+                        "x": 143.405,
+                        "y": 82.2
+                    },
+                    "uuid": "205b6220-4ddb-49cb-815a-a4fc40a9f2cc"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 1.3789 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 81.23
+                    },
+                    "uuid": "2ffc565b-317c-4fa0-bce1-1a22678d3828"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1653 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U1-VDDA)] on F.Cu, length 1.2374 mm",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.31
+                    },
+                    "uuid": "c33284f4-507b-4865-ac2c-82afafcf4841"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 0.2950 mm",
+                    "pos": {
+                        "x": 142.965,
+                        "y": 82.205
+                    },
+                    "uuid": "c56dbf5a-121b-4775-a666-85c91c807374"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)",
+            "items": [
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 4.4281 mm",
+                    "pos": {
+                        "x": 141.89,
+                        "y": 79.73
+                    },
+                    "uuid": "632e2c81-8f96-4790-95eb-734940fa93af"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5050 mm",
+                    "pos": {
+                        "x": 142.22,
+                        "y": 81.99
+                    },
+                    "uuid": "adef7730-e1b2-4c4c-9bb6-f8a8c996b8d2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1582 mm)",
+            "items": [
+                {
+                    "description": "Track [NCS] on F.Cu, length 1.1031 mm",
+                    "pos": {
+                        "x": 143.42,
+                        "y": 82.2
+                    },
+                    "uuid": "2e365382-9edd-4c04-99b6-c019942b98cc"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 2.4700 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 78.76
+                    },
+                    "uuid": "d19a89c5-4158-487f-acd1-8302ac627f31"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 1.3281 mm",
+                    "pos": {
+                        "x": 142.141888,
+                        "y": 84.41
+                    },
+                    "uuid": "afe1135f-700e-497b-afc0-d6d9ec42eebd"
+                },
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.32,
+                        "y": 83.98
+                    },
+                    "uuid": "b1120d12-1fbe-4a43-9f5f-393b9888f87b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Track [NCS] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 144.2,
+                        "y": 81.42
+                    },
+                    "uuid": "afe1d3b5-a266-492a-93b6-be6a2bedd854"
+                },
+                {
+                    "description": "Track [MOTION] on F.Cu, length 0.4808 mm",
+                    "pos": {
+                        "x": 143.94,
+                        "y": 78.735
+                    },
+                    "uuid": "e43a7215-34d2-42d2-8812-82d841723c14"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 83.96
+                    },
+                    "uuid": "98cc8657-2442-48ba-89ef-4e9dc407a64a"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 0.5050 mm",
+                    "pos": {
+                        "x": 143.69,
+                        "y": 84.19
+                    },
+                    "uuid": "b6b0d080-d318-4b24-bd65-9d61825749d4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1250 mm)",
+            "items": [
+                {
+                    "description": "Track [SCLK] on F.Cu, length 3.6900 mm",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "6dbeda3f-1cd6-4f33-8d6f-40f75c308943"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 78.7
+                    },
+                    "uuid": "c7168345-fe5b-4dc0-b978-32dea4764529"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1475 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "0d8cd8c3-07d0-4f24-8693-daed79a176ce"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9687 mm",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 81.305
+                    },
+                    "uuid": "e7cc2d5b-5425-433c-8041-b0009db8d16f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 83.96
+                    },
+                    "uuid": "98cc8657-2442-48ba-89ef-4e9dc407a64a"
+                },
+                {
+                    "description": "Track [VCC 3.3V] on F.Cu, length 1.3281 mm",
+                    "pos": {
+                        "x": 142.141888,
+                        "y": 84.41
+                    },
+                    "uuid": "afe1135f-700e-497b-afc0-d6d9ec42eebd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 78.65
+                    },
+                    "uuid": "037f121d-7832-4721-ac9a-9f26a99b1768"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.905,
+                        "y": 78.7
+                    },
+                    "uuid": "8410f1e0-8161-4039-a8fe-7cfc41c9cc66"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 145.1,
+                        "y": 79.61
+                    },
+                    "uuid": "62fdf292-d8cb-4e9d-b17c-5413a389a9f3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U1-VDDA)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.4,
+                        "y": 81.13
+                    },
+                    "uuid": "d8e0e986-157d-4e44-9cc0-3270f495a395"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.32,
+                        "y": 83.98
+                    },
+                    "uuid": "b1120d12-1fbe-4a43-9f5f-393b9888f87b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D1-K)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.36,
+                        "y": 85.32
+                    },
+                    "uuid": "ba85d5bf-8244-407b-80be-da2bfd6ccdad"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.42,
+                        "y": 81.15
+                    },
+                    "uuid": "0d8cd8c3-07d0-4f24-8693-daed79a176ce"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0750 mm)",
+            "items": [
+                {
+                    "description": "Via [SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 83.96
+                    },
+                    "uuid": "98cc8657-2442-48ba-89ef-4e9dc407a64a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:24:02+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D36-A)] of SW36 on F.Cu",
+                    "pos": {
+                        "x": 169.485,
+                        "y": 92.71
+                    },
+                    "uuid": "21811238-4e02-4f88-8966-1581a74640a0"
+                },
+                {
+                    "description": "NPTH pad of SW42",
+                    "pos": {
+                        "x": 171.45,
+                        "y": 95.25
+                    },
+                    "uuid": "00fa000c-461f-4efd-b8c3-dbaeabbb7987"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D34-A)] of SW34 on F.Cu",
+                    "pos": {
+                        "x": 102.81,
+                        "y": 92.71
+                    },
+                    "uuid": "214401a6-3b46-4873-bbba-0d6ab42492a8"
+                },
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 104.775,
+                        "y": 95.25
+                    },
+                    "uuid": "2c2f6108-e81e-462a-9725-088f9617ef63"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

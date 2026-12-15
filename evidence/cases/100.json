@@ -1,0 +1,124 @@
+{
+ "fallback": {},
+ "id": "waterloo-rocketry__canhw__altimeter",
+ "index": 12,
+ "marker": {
+  "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+  "items": [
+   {
+    "description": "Zone [GND] on F.Cu, B.Cu and GND, priority 0",
+    "pos": {
+     "x": 129.413,
+     "y": 136.017
+    },
+    "uuid": "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022"
+   },
+   {
+    "description": "Zone [GND] on B.Cu, GND and PWR, priority 0",
+    "pos": {
+     "x": 97.536,
+     "y": 118.11
+    },
+    "uuid": "208f8629-c246-4831-8fc3-d9d19c30f587"
+   }
+  ],
+  "severity": "error",
+  "type": "zones_intersect"
+ },
+ "objects": {
+  "208f8629-c246-4831-8fc3-d9d19c30f587": {
+   "box": [
+    97.536,
+    118.11,
+    114.935,
+    135.763
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       97.536,
+       118.11
+      ],
+      [
+       114.935,
+       118.11
+      ],
+      [
+       114.935,
+       135.763
+      ],
+      [
+       97.536,
+       135.763
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "a68c4f5a-b7c7-47b8-a2c3-2ed48bc7c022": {
+   "box": [
+    58.547,
+    65.151,
+    129.413,
+    136.017
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       129.413,
+       136.017
+      ],
+      [
+       58.547,
+       136.017
+      ],
+      [
+       58.547,
+       65.151
+      ],
+      [
+       129.413,
+       65.151
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.1524,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/waterloo-rocketry/canhw/blob/d86161ee54818805a1baceadb0cbb42674010210/altimeter/altimeter.kicad_pcb"
+}

@@ -1,0 +1,629 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:29:10+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint B1",
+                    "pos": {
+                        "x": 114.666667,
+                        "y": 36.48
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005bf2cc94"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S39",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 133.8041
+                    },
+                    "uuid": "04c1e606-7509-4a6b-a3ab-c23c6d39cab3"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S21",
+                    "pos": {
+                        "x": 228.75,
+                        "y": 74.48
+                    },
+                    "uuid": "1264107e-2d4b-4e98-b7c7-eb6ef798b0dd"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S31",
+                    "pos": {
+                        "x": 164.25,
+                        "y": 74.1
+                    },
+                    "uuid": "15231d1a-4f4c-4d4c-8f35-26dfb618d04b"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S25",
+                    "pos": {
+                        "x": 196.5,
+                        "y": 55.48
+                    },
+                    "uuid": "21445f35-cdf9-45ed-b042-42162bce0eb5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S33",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 93.1
+                    },
+                    "uuid": "21cc6309-19d3-4729-a9a9-b5621c52b7c2"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S4",
+                    "pos": {
+                        "x": 53.75,
+                        "y": 74.48
+                    },
+                    "uuid": "22ba7011-af16-481a-be60-4832e2fa49b7"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S30",
+                    "pos": {
+                        "x": 175.0,
+                        "y": 93.1
+                    },
+                    "uuid": "30c38d61-c40c-4343-b062-4ca436ed88b8"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S18",
+                    "pos": {
+                        "x": 96.75,
+                        "y": 115.1841
+                    },
+                    "uuid": "31bf73f8-5ead-4618-bd11-6325766f2985"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S22",
+                    "pos": {
+                        "x": 218.0,
+                        "y": 55.48
+                    },
+                    "uuid": "39317b40-527a-44fa-939d-21685b49f897"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S23",
+                    "pos": {
+                        "x": 228.75,
+                        "y": 36.48
+                    },
+                    "uuid": "3b914da7-fc6a-4a2c-ad66-6baadb933ad2"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S36",
+                    "pos": {
+                        "x": 196.5,
+                        "y": 93.1
+                    },
+                    "uuid": "3dd68dde-fa6a-4678-8da5-bedcb21224da"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S37",
+                    "pos": {
+                        "x": 185.75,
+                        "y": 115.1841
+                    },
+                    "uuid": "3f680384-dde5-43fe-ae66-7e84ca7b2960"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S40",
+                    "pos": {
+                        "x": 142.75,
+                        "y": 115.1841
+                    },
+                    "uuid": "4837dbb1-4aa5-47bc-ad85-830f60f9154f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S32",
+                    "pos": {
+                        "x": 164.25,
+                        "y": 36.48
+                    },
+                    "uuid": "5039f9ed-3687-480a-b451-438b92d2c07f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S26",
+                    "pos": {
+                        "x": 207.25,
+                        "y": 36.48
+                    },
+                    "uuid": "5280a91a-1586-4439-b982-455f53d1bce1"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S29",
+                    "pos": {
+                        "x": 185.75,
+                        "y": 36.48
+                    },
+                    "uuid": "5b0e5992-43d0-4051-b54f-4291a56f93c2"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S14",
+                    "pos": {
+                        "x": 118.25,
+                        "y": 74.1
+                    },
+                    "uuid": "5e777f30-d70b-4ace-a0d7-2b0a061ed0c7"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S27",
+                    "pos": {
+                        "x": 185.75,
+                        "y": 74.48
+                    },
+                    "uuid": "6e33aeeb-1b7e-46d7-8f44-ec30e8201196"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S24",
+                    "pos": {
+                        "x": 207.25,
+                        "y": 74.48
+                    },
+                    "uuid": "7c406297-a971-4bf4-9b67-d46489ccd020"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S35",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 55.1
+                    },
+                    "uuid": "7d762afa-16da-4370-a601-da79b712e852"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S13",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 93.1
+                    },
+                    "uuid": "80e302b7-97a6-4d5e-8db8-a2ecb63bf436"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S38",
+                    "pos": {
+                        "x": 164.25,
+                        "y": 115.1841
+                    },
+                    "uuid": "85945bde-65a4-464c-8df1-b3e98a224ac0"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S11",
+                    "pos": {
+                        "x": 96.75,
+                        "y": 74.1
+                    },
+                    "uuid": "86fb7087-6ba8-4b85-b696-07c14f0a9fb5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S16",
+                    "pos": {
+                        "x": 64.5,
+                        "y": 93.1
+                    },
+                    "uuid": "8e4d82fa-aa95-4d41-98ce-c8c301af382f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S3",
+                    "pos": {
+                        "x": 32.25,
+                        "y": 36.48
+                    },
+                    "uuid": "9858a585-1ecc-4893-a1c6-bacba18521ec"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S8",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 55.48
+                    },
+                    "uuid": "9dbd9e26-9782-45c4-9403-4d72b07f29de"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S15",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 55.1
+                    },
+                    "uuid": "a681347c-2da8-48f2-88a6-f192a29fe2c6"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S10",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 93.1
+                    },
+                    "uuid": "b96b731a-92c2-4e6b-a452-39f1d33f53c2"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S34",
+                    "pos": {
+                        "x": 142.75,
+                        "y": 74.1
+                    },
+                    "uuid": "be5ec1ea-219c-4d90-a7fa-10877a9e34cd"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S5",
+                    "pos": {
+                        "x": 64.5,
+                        "y": 55.48
+                    },
+                    "uuid": "c2e16797-bb9c-43d0-8751-7646864e22e4"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S1",
+                    "pos": {
+                        "x": 32.25,
+                        "y": 74.48
+                    },
+                    "uuid": "cb625889-a39e-48a1-b5ca-64b654415724"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S20",
+                    "pos": {
+                        "x": 118.25,
+                        "y": 115.1841
+                    },
+                    "uuid": "cf6556fa-15b5-4ffd-9acb-fe480d703c43"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S7",
+                    "pos": {
+                        "x": 75.25,
+                        "y": 74.48
+                    },
+                    "uuid": "d7d62d74-e40d-48f8-9eac-491ee6420441"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S6",
+                    "pos": {
+                        "x": 53.75,
+                        "y": 36.48
+                    },
+                    "uuid": "d9e49fc4-46fe-482b-8906-61af7c1472eb"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S12",
+                    "pos": {
+                        "x": 96.75,
+                        "y": 36.48
+                    },
+                    "uuid": "da74f95f-1d78-40c1-9f65-cff7fb20eeaa"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S19",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 133.8041
+                    },
+                    "uuid": "dc4d88b9-34c5-41bf-b3b1-2fac278e5dd5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S2",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 55.48
+                    },
+                    "uuid": "e5c9e5a1-eb3c-47d6-be9a-b6b058a3d5d9"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S28",
+                    "pos": {
+                        "x": 175.0,
+                        "y": 55.48
+                    },
+                    "uuid": "e9f39fed-d7bb-4b81-b2f3-618e19551949"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S9",
+                    "pos": {
+                        "x": 75.25,
+                        "y": 36.48
+                    },
+                    "uuid": "ed4be033-e859-4855-b148-62dd9430802f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S17",
+                    "pos": {
+                        "x": 75.25,
+                        "y": 115.1841
+                    },
+                    "uuid": "f106e3cf-c9fd-4997-98a8-021ef1e58b19"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

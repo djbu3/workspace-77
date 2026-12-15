@@ -1,0 +1,52 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:30:31+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [Net-(Q1-Pad2)] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 170.5,
+                        "y": 168.4
+                    },
+                    "uuid": "9e93cc1f-5bc3-4044-868b-53777420f75b"
+                },
+                {
+                    "description": "Pad 9 [Net-(Q1-Pad2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 153.95,
+                        "y": 126.72
+                    },
+                    "uuid": "ad861157-3241-4143-a92c-f608857c44d6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 130.316,
+                        "y": 138.016
+                    },
+                    "uuid": "1dcab76a-5710-44ef-a0a1-05a4a24ea3d3"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

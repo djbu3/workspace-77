@@ -1,0 +1,50 @@
+{
+ "accepted": false,
+ "before": [
+  384,
+  825,
+  0
+ ],
+ "changed_contacts": [],
+ "counts": [
+  386,
+  825,
+  0
+ ],
+ "frozen": "d48bb091dfaaae2b80c3bad99904eaa25e23aac08571974d6058b62be876bf98",
+ "graph_sha": "feba3efa9930e8ba493bc5b52fc20bc8c2a06676eca913566f473153b623902e",
+ "id": "byrantech__laptop__power",
+ "inventory_equal": true,
+ "new": [
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "8da6a969-feba-4be4-b4af-bb1b4bfa8113",
+     "b9b8b63e-51e7-4dc8-82f8-6e3095c01024"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2250 mm)"
+   ],
+   2
+  ],
+  [
+   [
+    "warning",
+    "silk_overlap",
+    [
+     "7c899753-dc5a-4e2c-8753-cc98150ae731",
+     "a1c8c226-9bba-45ba-a5b5-8cd175daf0d7"
+    ],
+    "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.1328 mm)"
+   ],
+   1
+  ]
+ ],
+ "raw_sha": "4cedd93b88d9ebde8f017dabba1e9a1c11e69fc415bc1d20ed0588d65f2342f7",
+ "reason": "target persists, new markers, no net reduction",
+ "refill_sha": "e5c8be32485f8d6434546a5c28ade42cd35b83f8849c4c4615fddefd29887c72",
+ "target": 1,
+ "x": -2,
+ "y": 0
+}

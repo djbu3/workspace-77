@@ -1,0 +1,74 @@
+{
+ "fallback": {},
+ "id": "kkckrnz__treble__treble",
+ "index": 0,
+ "marker": {
+  "description": "Front solder mask aperture bridges items with different nets",
+  "items": [
+   {
+    "description": "PCB text 'TREBLE' on F.Mask",
+    "pos": {
+     "x": 207.0,
+     "y": 162.75
+    },
+    "uuid": "39dab9cf-47b9-4282-82d4-101f0e29e35a"
+   },
+   {
+    "description": "PCB text 'TREBLE' on F.Cu",
+    "pos": {
+     "x": 207.0,
+     "y": 162.75
+    },
+    "uuid": "02be9bae-0f54-4700-a766-1235d6729c0b"
+   }
+  ],
+  "severity": "error",
+  "type": "solder_mask_bridge"
+ },
+ "objects": {
+  "02be9bae-0f54-4700-a766-1235d6729c0b": {
+   "box": [
+    196.671703,
+    159.891382,
+    217.328297,
+    165.608618
+   ],
+   "kind": "drawing",
+   "layer": "F.Cu"
+  },
+  "39dab9cf-47b9-4282-82d4-101f0e29e35a": {
+   "box": [
+    196.671703,
+    159.891382,
+    217.328297,
+    165.608618
+   ],
+   "kind": "drawing",
+   "layer": "F.Mask"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/kkckrnz/treble/blob/8331d464c5ed022c7c6651ce4ac48201cc1715ac/kicad/treble_v1.0/treble.kicad_pcb"
+}

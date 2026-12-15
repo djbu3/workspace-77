@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:40:23+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad S3 [GND] of J8",
+                    "pos": {
+                        "x": 128.997,
+                        "y": 112.829
+                    },
+                    "uuid": "f654ee2b-2db8-4bce-bc9c-5539e8828b82"
+                },
+                {
+                    "description": "NPTH pad of SW1",
+                    "pos": {
+                        "x": 128.537,
+                        "y": 110.447
+                    },
+                    "uuid": "e43dbe34-ed17-4e35-a5c7-2f1679b3c415"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad S3 [GND] of J8",
+                    "pos": {
+                        "x": 128.997,
+                        "y": 112.829
+                    },
+                    "uuid": "f654ee2b-2db8-4bce-bc9c-5539e8828b82"
+                },
+                {
+                    "description": "NPTH pad of SW1",
+                    "pos": {
+                        "x": 128.537,
+                        "y": 110.447
+                    },
+                    "uuid": "e43dbe34-ed17-4e35-a5c7-2f1679b3c415"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3051 mm)",
+            "items": [
+                {
+                    "description": "Segment of J6 on Edge.Cuts",
+                    "pos": {
+                        "x": 155.851,
+                        "y": 72.937
+                    },
+                    "uuid": "dde3dba8-1b81-466c-93a3-c284ff4da1ef"
+                },
+                {
+                    "description": "Track [AUDIO_MONO] on B.Cu, length 7.7230 mm",
+                    "pos": {
+                        "x": 159.004,
+                        "y": 72.263
+                    },
+                    "uuid": "4f558776-75b4-4cee-aca2-4d2506d0d064"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3454 mm)",
+            "items": [
+                {
+                    "description": "Segment of J6 on Edge.Cuts",
+                    "pos": {
+                        "x": 164.351,
+                        "y": 72.937
+                    },
+                    "uuid": "13475e15-f37c-4de8-857e-1722b0c39513"
+                },
+                {
+                    "description": "Track [AUDIO_MONO] on B.Cu, length 10.5698 mm",
+                    "pos": {
+                        "x": 170.415,
+                        "y": 79.737
+                    },
+                    "uuid": "5cf49a1f-c360-4936-80d9-cde6f74d2057"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 128.197,
+                        "y": 120.079
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005e8d1543"
+                },
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 131.537,
+                        "y": 104.447
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005e8d1580"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S3 [GND] of J8",
+                    "pos": {
+                        "x": 128.997,
+                        "y": 112.829
+                    },
+                    "uuid": "f654ee2b-2db8-4bce-bc9c-5539e8828b82"
+                },
+                {
+                    "description": "NPTH pad of SW1",
+                    "pos": {
+                        "x": 128.537,
+                        "y": 110.447
+                    },
+                    "uuid": "e43dbe34-ed17-4e35-a5c7-2f1679b3c415"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

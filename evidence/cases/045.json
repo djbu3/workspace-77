@@ -1,0 +1,68 @@
+{
+ "fallback": {},
+ "id": "Ladniy__TK44__TK44",
+ "index": 58,
+ "marker": {
+  "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+  "items": [
+   {
+    "description": "Footprint D3",
+    "pos": {
+     "x": 128.07,
+     "y": 124.29
+    },
+    "uuid": "6b5f3da8-29f9-42ad-aa8f-ad2b128165de"
+   }
+  ],
+  "severity": "error",
+  "type": "footprint_type_mismatch"
+ },
+ "objects": {
+  "6b5f3da8-29f9-42ad-aa8f-ad2b128165de": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "D_SOD-123",
+   "locked": false,
+   "pads": [
+    "466a6493-b5c2-4120-993c-5c2bc7674a73",
+    "88db7ae4-70d5-4ff3-b447-200f8c0132c9",
+    "0f3f40de-d0f2-4241-8977-07b967c49e69",
+    "5b7583c2-9176-41c7-ac74-c18d77c125a2"
+   ],
+   "pos": [
+    128.07,
+    124.29
+   ],
+   "ref": "D3",
+   "value": "1N5819"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Ladniy/TK44/blob/b4f470cccce0f2e080851dd49cce4b4010973f2a/pcb/TK44/TK44.kicad_pcb"
+}

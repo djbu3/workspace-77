@@ -1,0 +1,62 @@
+{
+ "fallback": {},
+ "id": "RainbowLabsDE__USB2Speakon__USB2Speakon_PCB",
+ "index": 1,
+ "marker": {
+  "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+  "items": [
+   {
+    "description": "Via [Net-(J1-D--PadA7)] on F.Cu - B.Cu",
+    "pos": {
+     "x": 143.5354,
+     "y": 91.1606
+    },
+    "uuid": "fe1d01ec-432a-43ba-82e9-9d550bc87c53"
+   }
+  ],
+  "severity": "error",
+  "type": "drill_out_of_range"
+ },
+ "objects": {
+  "fe1d01ec-432a-43ba-82e9-9d550bc87c53": {
+   "drill": 0.2,
+   "end": [
+    143.5354,
+    91.1606
+   ],
+   "kind": "PCB_VIA",
+   "layer": "*",
+   "locked": false,
+   "net": "Net-(J1-D--PadA7)",
+   "start": [
+    143.5354,
+    91.1606
+   ],
+   "width": 0.45
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.08889999999999999,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.254,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7,
+  "min_text_thickness": 0.12,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.08889999999999999,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.25,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/RainbowLabsDE/USB2Speakon/blob/69c398a24398514b7fbed54ed7135db6eff4d0b0/USB2Speakon_PCB/USB2Speakon_PCB.kicad_pcb"
+}

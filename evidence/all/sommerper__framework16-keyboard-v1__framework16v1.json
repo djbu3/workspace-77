@@ -1,0 +1,37 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:51:06+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2335 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 135.521583,
+                        "y": 107.330527
+                    },
+                    "uuid": "cf7f118a-0106-4839-b021-6a73d82c0d21"
+                },
+                {
+                    "description": "Teardrop [P16] on B.Cu",
+                    "pos": {
+                        "x": 136.045923,
+                        "y": 104.912164
+                    },
+                    "uuid": "5c779fae-70c5-459c-a5eb-2e3d8af34672"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

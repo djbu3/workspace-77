@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:33:16+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 115.57
+                    },
+                    "uuid": "8642f3a9-13f9-4772-9ee1-32d883656fe4"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of IC8",
+                    "pos": {
+                        "x": 85.085,
+                        "y": 97.78
+                    },
+                    "uuid": "10ffb394-ea1d-4834-b349-ba5531b93046"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U7_SOCKET1",
+                    "pos": {
+                        "x": 104.145,
+                        "y": 86.35
+                    },
+                    "uuid": "3448ff94-5357-4238-8fff-42378e598aa7"
+                },
+                {
+                    "description": "Footprint IC5",
+                    "pos": {
+                        "x": 111.765,
+                        "y": 86.35
+                    },
+                    "uuid": "aed232ef-ae50-4351-8e74-d00f34a427c3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

@@ -1,0 +1,1462 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:54+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 11 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 86.492,
+                        "y": 83.5954
+                    },
+                    "uuid": "5a94b617-957a-4e96-a87c-ebdf13fed862"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 116 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 91.056,
+                        "y": 61.4255
+                    },
+                    "uuid": "867309be-387c-4d37-b779-7c2641d63f07"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 1 [GND] of R14 on B.Cu",
+                    "pos": {
+                        "x": 93.216,
+                        "y": 50.4444
+                    },
+                    "uuid": "3e6e600e-7353-49a0-a699-401951558ef0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of R12 on B.Cu",
+                    "pos": {
+                        "x": 99.764,
+                        "y": 77.724
+                    },
+                    "uuid": "4a71be72-af3f-4be7-953b-23aee18898d5"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on B.Cu",
+                    "pos": {
+                        "x": 82.296,
+                        "y": 67.31
+                    },
+                    "uuid": "811e0689-322d-47d5-ab9f-5553df7e21ec"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 1 [GND] of C11 on B.Cu",
+                    "pos": {
+                        "x": 100.33,
+                        "y": 64.29
+                    },
+                    "uuid": "f002560f-3538-4a66-ae78-69e1be9cfa07"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C45 on B.Cu",
+                    "pos": {
+                        "x": 89.69,
+                        "y": 73.66
+                    },
+                    "uuid": "6b5f5fb5-7496-49ad-880d-ea8f7d983b74"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 1 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 98.986,
+                        "y": 52.286
+                    },
+                    "uuid": "35378cde-ae2d-47cb-b323-8f4cbea74c14"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C21 on B.Cu",
+                    "pos": {
+                        "x": 93.726,
+                        "y": 79.7
+                    },
+                    "uuid": "703db624-b168-47f9-9561-6e985b8b3824"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C10 on B.Cu",
+                    "pos": {
+                        "x": 85.626,
+                        "y": 62.738
+                    },
+                    "uuid": "d793d41b-082a-468b-b09d-68865cfedf60"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [GND] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 113.149401,
+                        "y": 38.062821
+                    },
+                    "uuid": "c70d66b2-d05b-4970-96f6-37a18517cdc0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C31 on B.Cu",
+                    "pos": {
+                        "x": 90.2208,
+                        "y": 55.6488
+                    },
+                    "uuid": "c63979cd-ba25-4665-b100-70ead07d2880"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 86.7156,
+                        "y": 44.6024
+                    },
+                    "uuid": "16393806-e934-42db-abab-7c7beee54630"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 66.985,
+                        "y": 73.555
+                    },
+                    "uuid": "513ae51e-ec33-46d7-a35a-d4587ac61033"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 98.044,
+                        "y": 50.8
+                    },
+                    "uuid": "b89fcb99-b4d3-407e-8ebe-82317fc7da14"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 86.7156,
+                        "y": 44.6024
+                    },
+                    "uuid": "16393806-e934-42db-abab-7c7beee54630"
+                },
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 66.985,
+                        "y": 73.555
+                    },
+                    "uuid": "513ae51e-ec33-46d7-a35a-d4587ac61033"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C47",
+                    "pos": {
+                        "x": 97.79,
+                        "y": 66.548
+                    },
+                    "uuid": "3cdfe782-22d9-4d40-9acb-aa64126cac2f"
+                },
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 97.79,
+                        "y": 68.326
+                    },
+                    "uuid": "d7951167-1b98-43ea-adde-33045d00eb44"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 81.788,
+                        "y": 83.566
+                    },
+                    "uuid": "abe341ce-616b-43d2-b599-1bb342d84c23"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 87.122,
+                        "y": 87.122
+                    },
+                    "uuid": "f2733280-4631-43ad-be2a-10649c6dad07"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 102.108,
+                        "y": 63.5
+                    },
+                    "uuid": "ae0d3cab-56f1-4edc-bdc3-aace04508ad2"
+                },
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 101.092,
+                        "y": 60.678
+                    },
+                    "uuid": "d15198cf-1287-49ad-94db-e7e967107fc2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/SCL] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 81.128353,
+                        "y": 82.9684
+                    },
+                    "uuid": "00e93e5c-4d62-4a95-a23a-ec93474d166f"
+                },
+                {
+                    "description": "Zone 'GND' [/SCL] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 81.375,
+                        "y": 83.615
+                    },
+                    "uuid": "af54f9ea-93f9-47ea-b9f1-3e6971a39bcd"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 93.755141,
+                        "y": 54.506464
+                    },
+                    "uuid": "059d9df9-60eb-42fa-a037-d4384cb85e4a"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.204859,
+                        "y": 53.697536
+                    },
+                    "uuid": "e3438088-32d3-4093-a584-dc28e6d8fdce"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA2] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.546049,
+                        "y": 60.329372
+                    },
+                    "uuid": "0a360263-01ef-4636-8a0b-aab6d0924867"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA2] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.033951,
+                        "y": 59.558628
+                    },
+                    "uuid": "67881958-afc9-4faf-8300-15860a070334"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V8] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 101.121141,
+                        "y": 73.302464
+                    },
+                    "uuid": "17fcbbde-0a81-4971-ab1c-aba65105ceff"
+                },
+                {
+                    "description": "Zone 'GND' [+1V8] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.941536,
+                        "y": 72.673141
+                    },
+                    "uuid": "46e85f5b-e0d2-4354-97f4-09ee94b3cc8e"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA1] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.853649,
+                        "y": 59.719772
+                    },
+                    "uuid": "1f02fa39-a521-4274-ac92-fa7a0a5a46ae"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA1] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.712228,
+                        "y": 59.090449
+                    },
+                    "uuid": "24610f21-e44f-456b-bcd8-fd8164adbd72"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.489,
+                        "y": 81.942
+                    },
+                    "uuid": "210c0fa1-e38f-433b-8d86-38f9b525ecd0"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.587,
+                        "y": 82.13
+                    },
+                    "uuid": "246328fe-8658-4575-a51e-5129f2494adb"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.489,
+                        "y": 81.942
+                    },
+                    "uuid": "210c0fa1-e38f-433b-8d86-38f9b525ecd0"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.819141,
+                        "y": 82.446464
+                    },
+                    "uuid": "5869c4d5-35e2-4ab9-8e3c-5faf2bde7140"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.587,
+                        "y": 82.13
+                    },
+                    "uuid": "246328fe-8658-4575-a51e-5129f2494adb"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.819141,
+                        "y": 82.446464
+                    },
+                    "uuid": "5869c4d5-35e2-4ab9-8e3c-5faf2bde7140"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.099417,
+                        "y": 59.477161
+                    },
+                    "uuid": "2b375ce8-bd8a-4d10-bb9c-10eb6ff7f606"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/SD_DATA3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 96.784049,
+                        "y": 60.329372
+                    },
+                    "uuid": "a238d14b-af55-4c77-8195-90017f627f51"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 93.501141,
+                        "y": 83.589464
+                    },
+                    "uuid": "43d5b5e2-fe8e-490c-9e97-7215ccda5ca2"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.1015,
+                        "y": 83.058
+                    },
+                    "uuid": "b9a79ea7-a237-430d-87b3-404d5e993170"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 81.6044,
+                        "y": 72.9874
+                    },
+                    "uuid": "5925a456-aa8f-4d39-81f4-824ecfd36f55"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 81.9268,
+                        "y": 72.361
+                    },
+                    "uuid": "8e05705f-34cf-42ef-8a97-99ae33c0e691"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.827464,
+                        "y": 88.997859
+                    },
+                    "uuid": "6fdc5bbe-dfed-437e-8f85-35d6d2998bd4"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.666951,
+                        "y": 88.387628
+                    },
+                    "uuid": "755d3aed-c636-4a9c-b482-61f069413bc4"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.827464,
+                        "y": 88.997859
+                    },
+                    "uuid": "6fdc5bbe-dfed-437e-8f85-35d6d2998bd4"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.8548,
+                        "y": 88.5662
+                    },
+                    "uuid": "a1485412-a26a-4375-9fd5-920dc1b7c7de"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.666951,
+                        "y": 88.387628
+                    },
+                    "uuid": "755d3aed-c636-4a9c-b482-61f069413bc4"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.8548,
+                        "y": 88.5662
+                    },
+                    "uuid": "a1485412-a26a-4375-9fd5-920dc1b7c7de"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/U2_TX] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.756,
+                        "y": 75.098
+                    },
+                    "uuid": "80e2129d-7f6a-4614-8b9f-6752ec4cda04"
+                },
+                {
+                    "description": "Zone 'GND' [/U2_TX] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.328,
+                        "y": 74.776
+                    },
+                    "uuid": "fcbb85ab-7363-4514-81af-3f40511c0507"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/USB_DN] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.885364,
+                        "y": 55.304759
+                    },
+                    "uuid": "a332f6fc-adeb-4fea-9bcb-6410af13ba5c"
+                },
+                {
+                    "description": "Zone 'GND' [/USB_DN] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.3666,
+                        "y": 54.6222
+                    },
+                    "uuid": "ac807e15-9d1f-4589-961f-b3c7fe1efac9"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/SCL] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.7026,
+                        "y": 83.2224
+                    },
+                    "uuid": "cf516534-dcdb-4df4-8ae5-235abb03da64"
+                },
+                {
+                    "description": "Zone 'GND' [/SCL] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 83.5926,
+                        "y": 82.9684
+                    },
+                    "uuid": "fb90ef9b-8f21-4f46-a53a-8dc82e4ecf53"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/0.9VREF] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.510049,
+                        "y": 77.517372
+                    },
+                    "uuid": "d46084b1-efdc-4c51-85be-c280a301cc4b"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/0.9VREF] on F.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.368628,
+                        "y": 76.888049
+                    },
+                    "uuid": "e78807f0-dc8a-423c-896c-91ee93ca58d2"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 92.178536,
+                        "y": 62.640141
+                    },
+                    "uuid": "23cdf1a4-2743-4382-8b29-3b4dcca370f3"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 92.5269,
+                        "y": 62.4161
+                    },
+                    "uuid": "e6a6a5bf-2827-4fce-83ea-931f5628cad1"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.985464,
+                        "y": 65.663859
+                    },
+                    "uuid": "275424d1-cd01-45e0-a8a1-750680129c9f"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.176536,
+                        "y": 65.214141
+                    },
+                    "uuid": "2ee0a43a-5385-4eea-9d22-531969d187bf"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/U2_RX] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 89.065484,
+                        "y": 75.371404
+                    },
+                    "uuid": "c0ff9a74-b346-470f-89af-67265a35f939"
+                },
+                {
+                    "description": "Zone 'GND' [/U2_RX] on In1.Cu, priority 16962",
+                    "pos": {
+                        "x": 89.754435,
+                        "y": 74.886032
+                    },
+                    "uuid": "f2a1f43e-f7a3-4efd-b75d-07a6727bc952"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/0.9VREF] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.785,
+                        "y": 76.581
+                    },
+                    "uuid": "04bd2819-3d21-4037-983c-17812263f1bc"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/0.9VREF] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.881,
+                        "y": 77.577
+                    },
+                    "uuid": "ad962994-cd0e-4c84-aa64-9d50f556ac2f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 86.521359,
+                        "y": 66.969036
+                    },
+                    "uuid": "1b4b9fda-2cda-445b-8181-efcf49a68efd"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 86.700964,
+                        "y": 67.598359
+                    },
+                    "uuid": "83228c8d-9ea4-4b41-8762-bd2e83f41ae1"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 87.780464,
+                        "y": 60.168859
+                    },
+                    "uuid": "222b9ba8-301f-42c0-8203-5f99ab7bf2ba"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 86.931,
+                        "y": 60.071
+                    },
+                    "uuid": "8e864111-4dfb-4a48-b934-05b3cca8caa5"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 86.792962,
+                        "y": 62.865
+                    },
+                    "uuid": "28708f74-782e-4474-9b28-a2ce35070a4f"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 87.503,
+                        "y": 63.141038
+                    },
+                    "uuid": "a5d0ad06-028d-4fdd-ad8d-85d8e6a9f6ab"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [Net-(C14-Pad2)] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.96824,
+                        "y": 61.14034
+                    },
+                    "uuid": "3433b9c2-7b99-4555-a42b-a4f6f219e8a0"
+                },
+                {
+                    "description": "Zone 'GND' [Net-(C14-Pad2)] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.141,
+                        "y": 61.316
+                    },
+                    "uuid": "c9c13249-6796-4744-a170-431956824811"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 96.783,
+                        "y": 66.901
+                    },
+                    "uuid": "3556c1a0-6fa4-4583-8247-bb2aafd6ba10"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 96.168141,
+                        "y": 67.587464
+                    },
+                    "uuid": "ce49a9cd-aeb8-4377-ab0f-52680e96b515"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.372628,
+                        "y": 63.002049
+                    },
+                    "uuid": "3b1b0061-8ac9-427c-a8dd-a5273968ec74"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.514049,
+                        "y": 63.631372
+                    },
+                    "uuid": "bde69a40-6a0a-4117-8b17-0bf96c4222f5"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.372628,
+                        "y": 63.002049
+                    },
+                    "uuid": "3b1b0061-8ac9-427c-a8dd-a5273968ec74"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.658,
+                        "y": 62.801
+                    },
+                    "uuid": "d6ce866f-dbc9-4c6b-9560-32598cc4cd89"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.504,
+                        "y": 78.55
+                    },
+                    "uuid": "405b147b-96f5-4083-b9a7-00ee29139d1b"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.965,
+                        "y": 78.105
+                    },
+                    "uuid": "652a3dff-cbec-40b2-bb0f-43f9dea0bf33"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.504,
+                        "y": 78.55
+                    },
+                    "uuid": "405b147b-96f5-4083-b9a7-00ee29139d1b"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.822,
+                        "y": 77.978
+                    },
+                    "uuid": "a082f69b-854f-43d9-b288-ce9bb2f54902"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+5V] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.141,
+                        "y": 50.419
+                    },
+                    "uuid": "410568ad-3e35-4e6b-a3c0-17f3a4565d25"
+                },
+                {
+                    "description": "Zone 'GND' [+5V] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.991264,
+                        "y": 50.567659
+                    },
+                    "uuid": "d9392b98-7f68-495f-b153-1196d3fced79"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+5V] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.456,
+                        "y": 53.848
+                    },
+                    "uuid": "4fb50a67-62ae-4652-bde3-6e227b3c29cc"
+                },
+                {
+                    "description": "Zone 'GND' [+5V] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 87.786141,
+                        "y": 54.379464
+                    },
+                    "uuid": "93eec41b-ea75-4a57-a1c2-f7c6b66a78ef"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.965,
+                        "y": 78.105
+                    },
+                    "uuid": "652a3dff-cbec-40b2-bb0f-43f9dea0bf33"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.822,
+                        "y": 77.978
+                    },
+                    "uuid": "a082f69b-854f-43d9-b288-ce9bb2f54902"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 93.855994,
+                        "y": 58.733757
+                    },
+                    "uuid": "72a469c1-d2a4-4afc-8baf-606f25b17358"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 94.387458,
+                        "y": 59.403616
+                    },
+                    "uuid": "e617cb44-4144-45e1-aa22-ea1529e35912"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 93.79,
+                        "y": 77.851
+                    },
+                    "uuid": "76411f8b-1d18-4686-b971-4b2ea0ace1ec"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 93.487128,
+                        "y": 78.321524
+                    },
+                    "uuid": "8b110c16-2268-4a10-b53b-60534dc80db4"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [Net-(C12-Pad2)] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 101.438,
+                        "y": 62.131
+                    },
+                    "uuid": "77851098-2520-436d-9f8d-e54b8f43f32b"
+                },
+                {
+                    "description": "Zone 'GND' [Net-(C12-Pad2)] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.548,
+                        "y": 62.385
+                    },
+                    "uuid": "be5a4e6a-a1f7-48ed-855a-4dfff519c9a0"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.916211,
+                        "y": 78.232
+                    },
+                    "uuid": "784deb8b-9398-4335-bd5e-d53d2498e9ab"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 96.393,
+                        "y": 78.296
+                    },
+                    "uuid": "7b5dfa3b-1a19-44b7-b91b-17fae02505a9"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.613,
+                        "y": 83.92
+                    },
+                    "uuid": "7fc6ef06-05df-481a-a8ce-4198112acf30"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 82.814049,
+                        "y": 84.205372
+                    },
+                    "uuid": "dea28df0-7666-4108-ae89-951b0dc4967a"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 99.7326,
+                        "y": 48.7934
+                    },
+                    "uuid": "8382873a-e503-4d28-aa4d-fafbec459dec"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 100.536764,
+                        "y": 48.562032
+                    },
+                    "uuid": "d0ff5e7d-7dcd-4673-8f9c-008aa45950d1"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.425,
+                        "y": 63.691
+                    },
+                    "uuid": "96d1ddef-18ed-40ab-856a-ad0856e26194"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.171,
+                        "y": 62.801
+                    },
+                    "uuid": "e8b0c0e0-5100-4423-b412-69674d8d6e09"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V8] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.536,
+                        "y": 78.296
+                    },
+                    "uuid": "ac127f6b-14a3-484c-9bb9-90c9edc88bc7"
+                },
+                {
+                    "description": "Zone 'GND' [+1V8] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 97.854,
+                        "y": 77.724
+                    },
+                    "uuid": "fd4540c6-b111-48e2-8264-718f4e5a0433"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [/V3s_core/X24IN] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 98.703049,
+                        "y": 71.392372
+                    },
+                    "uuid": "b70e0c07-5b97-42de-bff8-6281ef7e4186"
+                },
+                {
+                    "description": "Zone 'GND' [/V3s_core/X24IN] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 99.190951,
+                        "y": 70.621628
+                    },
+                    "uuid": "e2b13a82-f539-4fe5-9f7d-64f401d4d602"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V8] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 103.124,
+                        "y": 67.857412
+                    },
+                    "uuid": "cc721a07-5ef1-4124-ad26-f80808b7090a"
+                },
+                {
+                    "description": "Zone 'GND' [+1V8] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 102.786141,
+                        "y": 68.617464
+                    },
+                    "uuid": "dba8cd48-1976-4e56-8bdb-8a13d90f2b5f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 88.254951,
+                        "y": 70.353628
+                    },
+                    "uuid": "ccb49950-3a77-4832-8793-bdbdf88e359d"
+                },
+                {
+                    "description": "Zone 'GND' [+1V2] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 87.767049,
+                        "y": 71.124372
+                    },
+                    "uuid": "e9466e4a-36fa-4e02-b90d-5d1203e1d64c"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.514049,
+                        "y": 63.631372
+                    },
+                    "uuid": "bde69a40-6a0a-4117-8b17-0bf96c4222f5"
+                },
+                {
+                    "description": "Zone 'GND' [+3V3] on B.Cu, priority 16962",
+                    "pos": {
+                        "x": 95.658,
+                        "y": 62.801
+                    },
+                    "uuid": "d6ce866f-dbc9-4c6b-9560-32598cc4cd89"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

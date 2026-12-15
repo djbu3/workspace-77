@@ -1,0 +1,1440 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:38:59+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(SW44-Pad2)] on B.Cu, length 2.5562 mm",
+                    "pos": {
+                        "x": 54.91,
+                        "y": 84.37
+                    },
+                    "uuid": "b867fb16-61a5-4031-9766-9c1c9e8171a2"
+                },
+                {
+                    "description": "PTH pad 22 [unconnected-(U1-Pad22)] of U1",
+                    "pos": {
+                        "x": 54.91,
+                        "y": 84.37
+                    },
+                    "uuid": "dd00c2e1-6027-4717-b312-4fab3ee52002"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 115.09375
+                    },
+                    "uuid": "19264aae-fe9e-4afc-84ac-56ec33a3b20d"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 218.2375,
+                        "y": 115.09375
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 115.09375
+                    },
+                    "uuid": "19264aae-fe9e-4afc-84ac-56ec33a3b20d"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 218.2375,
+                        "y": 115.09375
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 226.3775,
+                        "y": 110.01375
+                    },
+                    "uuid": "1a734ace-0cd0-489a-9380-915322ff12bd"
+                },
+                {
+                    "description": "PTH pad S1 [Net-(D31-Pad2)] of SW46",
+                    "pos": {
+                        "x": 226.3375,
+                        "y": 108.09375
+                    },
+                    "uuid": "15189cef-9045-423b-b4f6-a763d4e75704"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 226.3775,
+                        "y": 110.01375
+                    },
+                    "uuid": "1a734ace-0cd0-489a-9380-915322ff12bd"
+                },
+                {
+                    "description": "PTH pad S1 [Net-(D31-Pad2)] of SW46",
+                    "pos": {
+                        "x": 226.3375,
+                        "y": 108.09375
+                    },
+                    "uuid": "15189cef-9045-423b-b4f6-a763d4e75704"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 228.9175,
+                        "y": 115.09375
+                    },
+                    "uuid": "7e232027-e1fd-4d55-a751-dd67130d7d22"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 229.4375,
+                        "y": 115.09375
+                    },
+                    "uuid": "8a427111-6480-4b0c-b097-d8b6a0ee1819"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW31",
+                    "pos": {
+                        "x": 228.9175,
+                        "y": 115.09375
+                    },
+                    "uuid": "7e232027-e1fd-4d55-a751-dd67130d7d22"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 229.4375,
+                        "y": 115.09375
+                    },
+                    "uuid": "8a427111-6480-4b0c-b097-d8b6a0ee1819"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_0] of SW31 on B.Cu",
+                    "pos": {
+                        "x": 216.2775,
+                        "y": 112.55375
+                    },
+                    "uuid": "073c8287-235c-4712-a9a0-60a07a1119d5"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 218.2375,
+                        "y": 115.09375
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW34",
+                    "pos": {
+                        "x": 166.6875,
+                        "y": 115.09375
+                    },
+                    "uuid": "1d1a7683-c090-4798-9b40-7ed0d9f3ce3b"
+                },
+                {
+                    "description": "Pad 2 [/col_4] of SW41 on B.Cu",
+                    "pos": {
+                        "x": 164.7225,
+                        "y": 117.63375
+                    },
+                    "uuid": "b547dd70-2ea7-4cfd-a1ee-911561975d81"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 147.6375,
+                        "y": 115.09375
+                    },
+                    "uuid": "a1701438-3c8b-4b49-8695-36ec7f9ae4d2"
+                },
+                {
+                    "description": "Pad 2 [/col_4] of SW43 on B.Cu",
+                    "pos": {
+                        "x": 145.6725,
+                        "y": 117.63375
+                    },
+                    "uuid": "15ea3484-2685-47cb-9e01-ec01c6d477b8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 128.5875,
+                        "y": 115.09375
+                    },
+                    "uuid": "24a492d9-25a9-4fba-b51b-3effb576b351"
+                },
+                {
+                    "description": "Pad 2 [/col_5] of SW42 on B.Cu",
+                    "pos": {
+                        "x": 126.6225,
+                        "y": 117.63375
+                    },
+                    "uuid": "d6040293-95f0-436a-938c-ad69875a4be8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 54.9275,
+                        "y": 110.01375
+                    },
+                    "uuid": "37728c8e-efcc-462c-a749-47b6bfcbaf37"
+                },
+                {
+                    "description": "PTH pad S1 [Net-(D40-Pad2)] of SW47",
+                    "pos": {
+                        "x": 54.8875,
+                        "y": 108.09375
+                    },
+                    "uuid": "da862bae-4511-4bb9-b18d-fa60a2737feb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 54.9275,
+                        "y": 110.01375
+                    },
+                    "uuid": "37728c8e-efcc-462c-a749-47b6bfcbaf37"
+                },
+                {
+                    "description": "PTH pad S1 [Net-(D40-Pad2)] of SW47",
+                    "pos": {
+                        "x": 54.8875,
+                        "y": 108.09375
+                    },
+                    "uuid": "da862bae-4511-4bb9-b18d-fa60a2737feb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 47.3075,
+                        "y": 115.09375
+                    },
+                    "uuid": "469f89fd-f629-46b7-b106-a0088168c9ec"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 46.7875,
+                        "y": 115.09375
+                    },
+                    "uuid": "645bdbdc-8f65-42ef-a021-2d3e7d74a739"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 47.3075,
+                        "y": 115.09375
+                    },
+                    "uuid": "469f89fd-f629-46b7-b106-a0088168c9ec"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 46.7875,
+                        "y": 115.09375
+                    },
+                    "uuid": "645bdbdc-8f65-42ef-a021-2d3e7d74a739"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 57.4675,
+                        "y": 115.09375
+                    },
+                    "uuid": "d8dc9b6c-67d0-4a0d-a791-6f7d43ef3652"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 57.9875,
+                        "y": 115.09375
+                    },
+                    "uuid": "f503ea07-bcf1-4924-930a-6f7e9cd312f8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW40",
+                    "pos": {
+                        "x": 57.4675,
+                        "y": 115.09375
+                    },
+                    "uuid": "d8dc9b6c-67d0-4a0d-a791-6f7d43ef3652"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 57.9875,
+                        "y": 115.09375
+                    },
+                    "uuid": "f503ea07-bcf1-4924-930a-6f7e9cd312f8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_9] of SW40 on B.Cu",
+                    "pos": {
+                        "x": 44.8275,
+                        "y": 112.55375
+                    },
+                    "uuid": "444b2eaf-241d-42e5-8717-27a83d099c5b"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 46.7875,
+                        "y": 115.09375
+                    },
+                    "uuid": "645bdbdc-8f65-42ef-a021-2d3e7d74a739"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 157.1625,
+                        "y": 115.09375
+                    },
+                    "uuid": "c5565d96-c729-4597-a74f-7f75befcc39d"
+                },
+                {
+                    "description": "Pad 2 [/col_3] of SW34 on B.Cu",
+                    "pos": {
+                        "x": 159.1275,
+                        "y": 112.55375
+                    },
+                    "uuid": "f5a3f95b-1a53-41b4-b208-bf168c9d9c6d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW42",
+                    "pos": {
+                        "x": 119.0625,
+                        "y": 115.09375
+                    },
+                    "uuid": "6f5a9f10-1b2c-4916-b4e5-cb5bd0f851a0"
+                },
+                {
+                    "description": "Pad 2 [/col_5] of SW36 on B.Cu",
+                    "pos": {
+                        "x": 121.0275,
+                        "y": 112.55375
+                    },
+                    "uuid": "15a5a11b-0ea1-4f6e-b356-cc2d530615ed"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW43",
+                    "pos": {
+                        "x": 138.1125,
+                        "y": 115.09375
+                    },
+                    "uuid": "720ec55a-7c69-4064-b792-ef3dbba4eab9"
+                },
+                {
+                    "description": "Pad 2 [/col_4] of SW35 on B.Cu",
+                    "pos": {
+                        "x": 140.0775,
+                        "y": 112.55375
+                    },
+                    "uuid": "7043f61a-4f1e-4cab-9031-a6449e41a893"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 130.9625,
+                        "y": 122.07875
+                    },
+                    "uuid": "044de712-d3da-40ed-9c9f-d91ef285c74c"
+                },
+                {
+                    "description": "Pad 1 [Net-(D35-Pad2)] of SW43 on B.Cu",
+                    "pos": {
+                        "x": 131.8225,
+                        "y": 120.17375
+                    },
+                    "uuid": "662bafcb-dcfb-4471-a8a9-f5c777fdf249"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 150.0125,
+                        "y": 122.07875
+                    },
+                    "uuid": "74012f9c-57f0-452a-9ea1-1e3437e264b8"
+                },
+                {
+                    "description": "Pad 1 [Net-(D35-Pad2)] of SW41 on B.Cu",
+                    "pos": {
+                        "x": 150.8725,
+                        "y": 120.17375
+                    },
+                    "uuid": "70abf340-8b3e-403e-a5e2-d8f35caa2f87"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1875 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 218.2375,
+                        "y": 115.09375
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                },
+                {
+                    "description": "Pad 2 [/col_0] of SW31 on B.Cu",
+                    "pos": {
+                        "x": 216.2775,
+                        "y": 112.55375
+                    },
+                    "uuid": "073c8287-235c-4712-a9a0-60a07a1119d5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1875 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 46.7875,
+                        "y": 115.09375
+                    },
+                    "uuid": "645bdbdc-8f65-42ef-a021-2d3e7d74a739"
+                },
+                {
+                    "description": "Pad 2 [/col_9] of SW40 on B.Cu",
+                    "pos": {
+                        "x": 44.8275,
+                        "y": 112.55375
+                    },
+                    "uuid": "444b2eaf-241d-42e5-8717-27a83d099c5b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW44",
+                    "pos": {
+                        "x": 52.3875,
+                        "y": 103.1875
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006258d851"
+                },
+                {
+                    "description": "Footprint SW45",
+                    "pos": {
+                        "x": 52.3875,
+                        "y": 103.1875
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000625907f6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2274 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_2] on B.Cu, length 2.8552 mm",
+                    "pos": {
+                        "x": 67.533401,
+                        "y": 96.298851
+                    },
+                    "uuid": "31880686-d14b-45e6-a2ae-8550fa4d37d7"
+                },
+                {
+                    "description": "NPTH pad of SW29",
+                    "pos": {
+                        "x": 66.3575,
+                        "y": 96.04375
+                    },
+                    "uuid": "bf26cee8-9c9f-4547-9a40-e7028b986d1e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_2] on B.Cu, length 1.7520 mm",
+                    "pos": {
+                        "x": 69.452501,
+                        "y": 92.627749
+                    },
+                    "uuid": "59a4dc33-016c-4cea-b648-6fe1c8836f68"
+                },
+                {
+                    "description": "NPTH pad of SW29",
+                    "pos": {
+                        "x": 67.6275,
+                        "y": 93.50375
+                    },
+                    "uuid": "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_2] on B.Cu, length 1.2985 mm",
+                    "pos": {
+                        "x": 65.181599,
+                        "y": 76.259653
+                    },
+                    "uuid": "d732dada-3bdf-40ee-b2d0-4e0254c2408c"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 66.3575,
+                        "y": 76.99375
+                    },
+                    "uuid": "58e02161-61cc-4d0f-bdc8-c497a25ae380"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2274 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_2] on B.Cu, length 2.7140 mm",
+                    "pos": {
+                        "x": 69.452501,
+                        "y": 94.379751
+                    },
+                    "uuid": "e31b63b1-e50c-436f-8b2d-c664bc43a016"
+                },
+                {
+                    "description": "NPTH pad of SW29",
+                    "pos": {
+                        "x": 66.3575,
+                        "y": 96.04375
+                    },
+                    "uuid": "bf26cee8-9c9f-4547-9a40-e7028b986d1e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_2] on B.Cu, length 4.7013 mm",
+                    "pos": {
+                        "x": 65.802499,
+                        "y": 70.937501
+                    },
+                    "uuid": "e91ad237-6778-4565-a41c-5451c22b839e"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 67.6275,
+                        "y": 74.45375
+                    },
+                    "uuid": "f76f4233-905d-4cb5-a153-eed7fe8e458e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D20-Pad2)] on B.Cu, length 4.7514 mm",
+                    "pos": {
+                        "x": 52.101149,
+                        "y": 73.738751
+                    },
+                    "uuid": "408b3778-6552-41b5-9096-89c71f84e5ce"
+                },
+                {
+                    "description": "NPTH pad of SW20",
+                    "pos": {
+                        "x": 54.9275,
+                        "y": 71.91375
+                    },
+                    "uuid": "45fc93ca-f8ba-48a8-9189-1c9886475cd3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_3] on F.Cu, length 1.8445 mm",
+                    "pos": {
+                        "x": 107.218599,
+                        "y": 115.825151
+                    },
+                    "uuid": "8b7bd606-8d7f-4fbd-a2d5-a4d4e067ee34"
+                },
+                {
+                    "description": "NPTH pad of SW37",
+                    "pos": {
+                        "x": 109.5375,
+                        "y": 115.09375
+                    },
+                    "uuid": "750e60a2-e808-4253-8275-b79930fb2714"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2426 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_3] on F.Cu, length 19.1803 mm",
+                    "pos": {
+                        "x": 161.0625,
+                        "y": 106.129084
+                    },
+                    "uuid": "95ef63d7-a7a2-4718-a404-714eb6412ee9"
+                },
+                {
+                    "description": "NPTH pad of SW34",
+                    "pos": {
+                        "x": 166.6875,
+                        "y": 115.09375
+                    },
+                    "uuid": "1d1a7683-c090-4798-9b40-7ed0d9f3ce3b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_3] on F.Cu, length 14.0235 mm",
+                    "pos": {
+                        "x": 189.000021,
+                        "y": 120.229749
+                    },
+                    "uuid": "9d7822b4-339e-43c0-b115-d4b16189cc93"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 185.7375,
+                        "y": 122.07875
+                    },
+                    "uuid": "abe07c9a-17c3-43b5-b7a6-ae867ac27ea7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_3] on F.Cu, length 10.8485 mm",
+                    "pos": {
+                        "x": 87.224979,
+                        "y": 120.229749
+                    },
+                    "uuid": "d827258b-50c4-46fc-b3a5-4b37a0dc9ee6"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 90.4875,
+                        "y": 122.07875
+                    },
+                    "uuid": "730b670c-9bcf-4dcd-9a8d-fcaa61fb0955"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_3] on F.Cu, length 1.8090 mm",
+                    "pos": {
+                        "x": 110.252499,
+                        "y": 110.946777
+                    },
+                    "uuid": "fae21104-6d06-49da-9a8b-b74f2e8a3574"
+                },
+                {
+                    "description": "NPTH pad of SW37",
+                    "pos": {
+                        "x": 112.0775,
+                        "y": 110.01375
+                    },
+                    "uuid": "7114de55-86d9-46c1-a412-07f5eb895435"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2341 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D35-Pad2)] on B.Cu, length 8.1540 mm",
+                    "pos": {
+                        "x": 153.9275,
+                        "y": 110.01375
+                    },
+                    "uuid": "442f453a-9b44-44ab-a898-82f45629c72d"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 152.7175,
+                        "y": 115.09375
+                    },
+                    "uuid": "1053b01a-057e-4e79-a21c-42780a737ea9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D35-Pad2)] on B.Cu, length 2.8010 mm",
+                    "pos": {
+                        "x": 136.448501,
+                        "y": 121.998751
+                    },
+                    "uuid": "be52ce9f-4498-483f-a791-994a787b7224"
+                },
+                {
+                    "description": "NPTH pad of SW43",
+                    "pos": {
+                        "x": 135.5725,
+                        "y": 120.17375
+                    },
+                    "uuid": "18d3014d-7089-41b5-ab03-53cc0a265580"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D36-Pad2)] on B.Cu, length 2.8010 mm",
+                    "pos": {
+                        "x": 117.398501,
+                        "y": 118.348749
+                    },
+                    "uuid": "7c7cfeb1-8cd1-4c5f-8e65-42b386d94011"
+                },
+                {
+                    "description": "NPTH pad of SW42",
+                    "pos": {
+                        "x": 116.5225,
+                        "y": 120.17375
+                    },
+                    "uuid": "d2db53d0-2821-4ebe-bf21-b864eac8ca44"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D36-Pad2)] on B.Cu, length 2.4750 mm",
+                    "pos": {
+                        "x": 131.856599,
+                        "y": 113.034651
+                    },
+                    "uuid": "d9452562-ce7e-4680-9c6e-6998b86cb475"
+                },
+                {
+                    "description": "NPTH pad of SW43",
+                    "pos": {
+                        "x": 133.0325,
+                        "y": 115.09375
+                    },
+                    "uuid": "d115a0df-1034-4583-83af-ff1cb8acfa17"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_4] on B.Cu, length 2.8010 mm",
+                    "pos": {
+                        "x": 141.902501,
+                        "y": 110.728749
+                    },
+                    "uuid": "fb66491d-bc49-47b5-a124-d31f60ba1b6d"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 143.8275,
+                        "y": 112.55375
+                    },
+                    "uuid": "f8a90052-1a8b-4ce5-a1fd-87db944dceac"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_5] on B.Cu, length 1.9690 mm",
+                    "pos": {
+                        "x": 126.602501,
+                        "y": 111.677749
+                    },
+                    "uuid": "005f6ea1-3526-4e97-86e4-41388e3bc145"
+                },
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 124.7775,
+                        "y": 112.55375
+                    },
+                    "uuid": "d7df1f01-3f56-437b-a452-e88ad90a9805"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_5] on B.Cu, length 2.8010 mm",
+                    "pos": {
+                        "x": 122.852501,
+                        "y": 110.728749
+                    },
+                    "uuid": "70b53718-ed58-494c-b8a6-19eb974c07c4"
+                },
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 124.7775,
+                        "y": 112.55375
+                    },
+                    "uuid": "d7df1f01-3f56-437b-a452-e88ad90a9805"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_5] on B.Cu, length 3.2992 mm",
+                    "pos": {
+                        "x": 126.268599,
+                        "y": 113.980677
+                    },
+                    "uuid": "ab276e50-f838-4362-9aac-7d16f40393c4"
+                },
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 128.5875,
+                        "y": 115.09375
+                    },
+                    "uuid": "24a492d9-25a9-4fba-b51b-3effb576b351"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_8] on F.Cu, length 1.7520 mm",
+                    "pos": {
+                        "x": 73.101499,
+                        "y": 73.738751
+                    },
+                    "uuid": "6a82e1e6-8e23-40fe-9f7f-da90c0712b96"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 73.9775,
+                        "y": 71.91375
+                    },
+                    "uuid": "de91796c-56de-4405-8fcc-748bd6a08e86"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/row_1] on B.Cu, length 5.7193 mm",
+                    "pos": {
+                        "x": 69.452501,
+                        "y": 75.546775
+                    },
+                    "uuid": "15fcf661-f7ee-4981-92aa-29fa30316a60"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 67.6275,
+                        "y": 74.45375
+                    },
+                    "uuid": "f76f4233-905d-4cb5-a153-eed7fe8e458e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(SW44-Pad2) and unconnected-(U1-Pad22))",
+            "items": [
+                {
+                    "description": "Track [Net-(SW44-Pad2)] on B.Cu, length 2.5562 mm",
+                    "pos": {
+                        "x": 54.91,
+                        "y": 84.37
+                    },
+                    "uuid": "b867fb16-61a5-4031-9766-9c1c9e8171a2"
+                },
+                {
+                    "description": "PTH pad 22 [unconnected-(U1-Pad22)] of U1",
+                    "pos": {
+                        "x": 54.91,
+                        "y": 84.37
+                    },
+                    "uuid": "dd00c2e1-6027-4717-b312-4fab3ee52002"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(SW44-Pad2)] on B.Cu, length 7.1493 mm",
+                    "pos": {
+                        "x": 53.102499,
+                        "y": 86.177501
+                    },
+                    "uuid": "e8a669b7-c663-4fa5-9b1f-ce9eb01dc726"
+                },
+                {
+                    "description": "NPTH pad of SW30",
+                    "pos": {
+                        "x": 54.9275,
+                        "y": 90.96375
+                    },
+                    "uuid": "5290e0d7-1f24-4c0b-91ff-28c5a304ab9a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_4] on F.Cu, length 1.7422 mm",
+                    "pos": {
+                        "x": 160.096499,
+                        "y": 119.458751
+                    },
+                    "uuid": "49fbb162-ed97-4907-b60a-506613a9940b"
+                },
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 160.9725,
+                        "y": 117.63375
+                    },
+                    "uuid": "fe4869dc-e96e-4bb4-a38d-2ca990635f2d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_4] on F.Cu, length 63.0851 mm",
+                    "pos": {
+                        "x": 137.934849,
+                        "y": 98.362651
+                    },
+                    "uuid": "4b3ca595-07d8-471d-a599-10e87e77b20e"
+                },
+                {
+                    "description": "NPTH pad of SW27",
+                    "pos": {
+                        "x": 109.5375,
+                        "y": 96.04375
+                    },
+                    "uuid": "aa52a4ee-249d-4f84-a65a-9c1702b5bb75"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/col_4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 162.946068,
+                        "y": 118.351411
+                    },
+                    "uuid": "4fe3cd02-8864-4b3e-a1a0-2dfa4d191ca2"
+                },
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 160.9725,
+                        "y": 117.63375
+                    },
+                    "uuid": "fe4869dc-e96e-4bb4-a38d-2ca990635f2d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [/col_4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.6375,
+                        "y": 117.687653
+                    },
+                    "uuid": "f656a274-a08d-4499-8245-beb474616c55"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 147.6375,
+                        "y": 115.09375
+                    },
+                    "uuid": "a1701438-3c8b-4b49-8695-36ec7f9ae4d2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_4] on B.Cu, length 3.2992 mm",
+                    "pos": {
+                        "x": 145.318599,
+                        "y": 113.980677
+                    },
+                    "uuid": "556af892-f4e4-492b-b72b-6477c8bec323"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 147.6375,
+                        "y": 115.09375
+                    },
+                    "uuid": "a1701438-3c8b-4b49-8695-36ec7f9ae4d2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [/col_4] on B.Cu, length 1.9690 mm",
+                    "pos": {
+                        "x": 145.652501,
+                        "y": 111.677749
+                    },
+                    "uuid": "5aec5c76-9c76-4aad-b7fa-9f497abad71a"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 143.8275,
+                        "y": 112.55375
+                    },
+                    "uuid": "f8a90052-1a8b-4ce5-a1fd-87db944dceac"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_0] of SW31 on B.Cu",
+                    "pos": {
+                        "x": 216.2775,
+                        "y": 112.55375
+                    },
+                    "uuid": "073c8287-235c-4712-a9a0-60a07a1119d5"
+                },
+                {
+                    "description": "NPTH pad of SW46",
+                    "pos": {
+                        "x": 218.2375,
+                        "y": 115.09375
+                    },
+                    "uuid": "152cd84e-bbed-4df5-a866-d1ab977b0966"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_3] of SW34 on B.Cu",
+                    "pos": {
+                        "x": 159.1275,
+                        "y": 112.55375
+                    },
+                    "uuid": "f5a3f95b-1a53-41b4-b208-bf168c9d9c6d"
+                },
+                {
+                    "description": "NPTH pad of SW41",
+                    "pos": {
+                        "x": 157.1625,
+                        "y": 115.09375
+                    },
+                    "uuid": "c5565d96-c729-4597-a74f-7f75befcc39d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_4] of SW35 on B.Cu",
+                    "pos": {
+                        "x": 140.0775,
+                        "y": 112.55375
+                    },
+                    "uuid": "7043f61a-4f1e-4cab-9031-a6449e41a893"
+                },
+                {
+                    "description": "NPTH pad of SW43",
+                    "pos": {
+                        "x": 138.1125,
+                        "y": 115.09375
+                    },
+                    "uuid": "720ec55a-7c69-4064-b792-ef3dbba4eab9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_5] of SW36 on B.Cu",
+                    "pos": {
+                        "x": 121.0275,
+                        "y": 112.55375
+                    },
+                    "uuid": "15a5a11b-0ea1-4f6e-b356-cc2d530615ed"
+                },
+                {
+                    "description": "NPTH pad of SW42",
+                    "pos": {
+                        "x": 119.0625,
+                        "y": 115.09375
+                    },
+                    "uuid": "6f5a9f10-1b2c-4916-b4e5-cb5bd0f851a0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/col_9] of SW40 on B.Cu",
+                    "pos": {
+                        "x": 44.8275,
+                        "y": 112.55375
+                    },
+                    "uuid": "444b2eaf-241d-42e5-8717-27a83d099c5b"
+                },
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 46.7875,
+                        "y": 115.09375
+                    },
+                    "uuid": "645bdbdc-8f65-42ef-a021-2d3e7d74a739"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D35-Pad2)] of SW41 on B.Cu",
+                    "pos": {
+                        "x": 150.8725,
+                        "y": 120.17375
+                    },
+                    "uuid": "70abf340-8b3e-403e-a5e2-d8f35caa2f87"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 150.0125,
+                        "y": 122.07875
+                    },
+                    "uuid": "74012f9c-57f0-452a-9ea1-1e3437e264b8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D35-Pad2)] of SW43 on B.Cu",
+                    "pos": {
+                        "x": 131.8225,
+                        "y": 120.17375
+                    },
+                    "uuid": "662bafcb-dcfb-4471-a8a9-f5c777fdf249"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 130.9625,
+                        "y": 122.07875
+                    },
+                    "uuid": "044de712-d3da-40ed-9c9f-d91ef285c74c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

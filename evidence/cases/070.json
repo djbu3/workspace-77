@@ -1,0 +1,190 @@
+{
+ "fallback": {},
+ "id": "PTALTS-LK__RKD-OLD__RKD",
+ "index": 8,
+ "marker": {
+  "description": "Items shorting two nets (nets GND and )",
+  "items": [
+   {
+    "description": "Pad 1 [GND] of K5 on B.Cu",
+    "pos": {
+     "x": 138.885126,
+     "y": 99.322
+    },
+    "uuid": "d00d7f56-b5b7-4b19-803e-bbdb5e64ba21"
+   },
+   {
+    "description": "Pad 1 [<no net>] of K5 on B.Cu",
+    "pos": {
+     "x": 138.885126,
+     "y": 97.679
+    },
+    "uuid": "060acf0f-e47e-4629-8424-91235dd97d5d"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "060acf0f-e47e-4629-8424-91235dd97d5d": {
+   "box": [
+    137.869126,
+    96.404,
+    139.901126,
+    98.954
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "",
+   "parent": "6834da84-01c3-4339-9d67-76a6cc32a2d1",
+   "polygon": [
+    [
+     [
+      [
+       139.901126,
+       96.404
+      ],
+      [
+       139.901126,
+       98.954
+      ],
+      [
+       137.869126,
+       98.954
+      ],
+      [
+       137.869126,
+       96.404
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    138.885126,
+    97.679
+   ],
+   "ref": "K5",
+   "smd": true
+  },
+  "6834da84-01c3-4339-9d67-76a6cc32a2d1": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Key",
+   "locked": false,
+   "pads": [
+    "ef0c93bc-dc8d-414a-91c4-343b322882b4",
+    "ae610761-96f1-4236-a856-d072ee2a4a1b",
+    "60165747-57a7-448d-9027-f770b03b9d35",
+    "9572dc43-6ca4-4041-a145-e4f7844f0fe7",
+    "b01c085f-5309-4cc2-b1dc-a1f08bf16754",
+    "dbb624b1-a4ea-4240-b44a-7058e6dde6dd",
+    "599325a0-79e4-4e32-9327-3344b73a117f",
+    "bd23d489-47a4-4250-96a4-8c6a27b225a7",
+    "965dae5d-5ace-499e-bbfa-86e64ab900dd",
+    "29c127e8-7fbe-4a7b-ae9f-13ea44a5f7de",
+    "062f21b1-b747-4f11-bf3a-578d4c97073c",
+    "0dbc22b3-2cce-4144-a06b-a83a8ea8bd7f",
+    "5a06cf38-42fa-4c66-ad4d-f1a8f1a08417",
+    "d00d7f56-b5b7-4b19-803e-bbdb5e64ba21",
+    "303467fa-41e9-4b6f-baf9-b0f3bc703e15",
+    "060acf0f-e47e-4629-8424-91235dd97d5d",
+    "5d81ec13-b16b-43e2-b780-c6517a1aeabf",
+    "971b998b-6f04-4708-a920-fb0789305a27",
+    "9b80ce6c-8b2f-48cd-b414-d8ff39ad6dc4",
+    "5e3c63c6-7414-4bcd-af0c-40e45c81bf51",
+    "c4e5bca7-747c-4310-b954-ccdceca377c4"
+   ],
+   "pos": [
+    142.885126,
+    106.32
+   ],
+   "ref": "K5",
+   "value": "Key"
+  },
+  "d00d7f56-b5b7-4b19-803e-bbdb5e64ba21": {
+   "box": [
+    137.870426,
+    98.9537,
+    139.899826,
+    99.6903
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "GND",
+   "parent": "6834da84-01c3-4339-9d67-76a6cc32a2d1",
+   "polygon": [
+    [
+     [
+      [
+       137.870426,
+       98.9537
+      ],
+      [
+       139.899826,
+       98.9537
+      ],
+      [
+       139.419826,
+       99.6903
+      ],
+      [
+       138.350426,
+       99.6903
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    138.885126,
+    99.322
+   ],
+   "ref": "K5",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.1,
+  "min_hole_clearance": 0.127,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.2,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/PTALTS-LK/RKD-OLD/blob/6de58651df272a850bf6061d888790c9b974a8fd/PCB/stand+sdvx/Type-C/RKD.kicad_pcb"
+}

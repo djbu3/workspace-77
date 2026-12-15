@@ -1,0 +1,232 @@
+{
+ "fallback": {},
+ "id": "mzuelch__CATs-Eurosynth__Slimline_Clock_Divider_SMD_Main",
+ "index": 5,
+ "marker": {
+  "description": "Items shorting two nets (nets  and Net-(IC3-Pad2))",
+  "items": [
+   {
+    "description": "Pad 3 [<no net>] of IC3 on F.Cu",
+    "pos": {
+     "x": 22.925,
+     "y": 26.035
+    },
+    "uuid": "0bc4a849-5f93-40a7-8f00-efd98ea94086"
+   },
+   {
+    "description": "Track [Net-(IC3-Pad2)] on F.Cu, length 1.2700 mm",
+    "pos": {
+     "x": 22.925,
+     "y": 24.765
+    },
+    "uuid": "3843b0fe-0527-4128-8f26-3759f682d208"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "0bc4a849-5f93-40a7-8f00-efd98ea94086": {
+   "box": [
+    21.95,
+    25.735,
+    23.9,
+    26.335
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "3",
+   "net": "",
+   "parent": "188bd81e-55cf-4eb8-ac51-32c0165c3b7f",
+   "polygon": [
+    [
+     [
+      [
+       21.95,
+       25.870225
+      ],
+      [
+       21.958703,
+       25.826473
+      ],
+      [
+       21.991856,
+       25.776856
+      ],
+      [
+       22.041473,
+       25.743703
+      ],
+      [
+       22.085226,
+       25.735001
+      ],
+      [
+       23.764775,
+       25.735
+      ],
+      [
+       23.808527,
+       25.743703
+      ],
+      [
+       23.858144,
+       25.776856
+      ],
+      [
+       23.891297,
+       25.826473
+      ],
+      [
+       23.899999,
+       25.870226
+      ],
+      [
+       23.9,
+       26.199775
+      ],
+      [
+       23.891297,
+       26.243527
+      ],
+      [
+       23.858144,
+       26.293144
+      ],
+      [
+       23.808527,
+       26.326297
+      ],
+      [
+       23.764774,
+       26.334999
+      ],
+      [
+       22.085225,
+       26.335
+      ],
+      [
+       22.041473,
+       26.326297
+      ],
+      [
+       21.991856,
+       26.293144
+      ],
+      [
+       21.958703,
+       26.243527
+      ],
+      [
+       21.950001,
+       26.199774
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    22.925,
+    26.035
+   ],
+   "ref": "IC3",
+   "smd": true
+  },
+  "188bd81e-55cf-4eb8-ac51-32c0165c3b7f": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        29.095,
+        22.73
+       ],
+       [
+        29.095,
+        31.88
+       ],
+       [
+        21.705,
+        31.88
+       ],
+       [
+        21.705,
+        22.73
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SOIC-14_3.9x8.7mm_P1.27mm",
+   "locked": false,
+   "pads": [
+    "fbc71af7-de54-4238-9761-e2dd07bc84ed",
+    "253438e1-b2d5-45c8-bcfc-742c8344ecea",
+    "0bc4a849-5f93-40a7-8f00-efd98ea94086",
+    "95576a76-91bb-4db4-bcad-45ffa1fb7580",
+    "20b6f547-8f23-4ca0-8198-b15b71fba76d",
+    "ce1871bd-0dbe-421e-af45-ef8b1716fbf2",
+    "9c614a92-4db0-4682-b200-e8121deaa926",
+    "102c4f15-f7f0-47b3-b463-90324a621426",
+    "dc2f95e5-e18b-4da3-b935-6bac0924cb34",
+    "deb67a9b-326e-4e7c-9ffe-380d8b743b4a",
+    "d92a0282-1577-4ce4-be7e-0b4d890f47ad",
+    "422c943d-0851-47e8-8fa0-a7c617f12578",
+    "e6c57be4-076b-4791-b5f7-950dec1eba7d",
+    "0f8c7f8e-c569-41d5-a9c5-be2602986fec"
+   ],
+   "pos": [
+    25.4,
+    27.305
+   ],
+   "ref": "IC3",
+   "value": "CD4069UBM96"
+  },
+  "3843b0fe-0527-4128-8f26-3759f682d208": {
+   "end": [
+    22.925,
+    26.035
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "F.Cu",
+   "locked": false,
+   "net": "Net-(IC3-Pad2)",
+   "start": [
+    22.925,
+    24.765
+   ],
+   "width": 0.25
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/mzuelch/CATs-Eurosynth/blob/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Slim Line/Clock Divider/Electronics/Main/Slimline Clock Divider SMD Main.kicad_pcb"
+}

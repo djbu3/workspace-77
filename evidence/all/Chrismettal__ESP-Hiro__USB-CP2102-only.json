@@ -1,0 +1,190 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:47:03+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of  on B.Silkscreen",
+                    "pos": {
+                        "x": 159.9745,
+                        "y": 116.95
+                    },
+                    "uuid": "d461c9d7-dafe-41a3-b7e3-5b6dd035440a"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q6-Pad1)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 119.05
+                    },
+                    "uuid": "ffae1097-9e87-41fc-8ea7-8ec9480860c0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 2 [Net-(JP3-Pad2)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 120.95
+                    },
+                    "uuid": "0bc7d13f-602a-4036-82a2-36d2849e06f4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q7-Pad1)] of Q7 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 124.13
+                    },
+                    "uuid": "fa568241-6825-4c02-b464-5c49d7ee7fbd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 183.0,
+                        "y": 132.0
+                    },
+                    "uuid": "4da6f978-4c03-432f-8fa6-d95255777a2b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J6",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 128.444
+                    },
+                    "uuid": "ecfbee29-b8a1-4746-aa3e-c3e4d3ffe776"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(JP1-Pad2) and Net-(Q6-Pad1))",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q6-Pad1)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 119.05
+                    },
+                    "uuid": "ffae1097-9e87-41fc-8ea7-8ec9480860c0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(JP1-Pad2) and Net-(Q7-Pad1))",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q7-Pad1)] of Q7 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 124.13
+                    },
+                    "uuid": "fa568241-6825-4c02-b464-5c49d7ee7fbd"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(JP3-Pad2) and Net-(JP1-Pad2))",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(JP3-Pad2)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 120.95
+                    },
+                    "uuid": "0bc7d13f-602a-4036-82a2-36d2849e06f4"
+                },
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+ "fallback": {},
+ "id": "murexrobotics__electrical__carrier",
+ "index": 21,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint R24",
+    "pos": {
+     "x": 85.430095,
+     "y": 123.5796
+    },
+    "uuid": "00554d71-0a3f-4388-9226-64b808108678"
+   },
+   {
+    "description": "Footprint C23",
+    "pos": {
+     "x": 85.430095,
+     "y": 125.5096
+    },
+    "uuid": "02946353-9c55-46ed-b84e-9d76ff6649cb"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "00554d71-0a3f-4388-9226-64b808108678": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        86.155095,
+        122.1046
+       ],
+       [
+        86.155095,
+        125.0546
+       ],
+       [
+        84.705095,
+        125.0546
+       ],
+       [
+        84.705095,
+        122.1046
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "121338d3-afaf-4c92-bb73-1e4c94c9a0bb",
+    "e404fbf3-3195-4286-81b0-819bde4ea6d9"
+   ],
+   "pos": [
+    85.430095,
+    123.5796
+   ],
+   "ref": "R24",
+   "value": "470k"
+  },
+  "02946353-9c55-46ed-b84e-9d76ff6649cb": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        85.885095,
+        124.6046
+       ],
+       [
+        85.885095,
+        126.4146
+       ],
+       [
+        84.975095,
+        126.4146
+       ],
+       [
+        84.975095,
+        124.6046
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "C_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "f3e32c01-f4ff-4017-b0bf-418bf3eb8888",
+    "582b536d-bc5d-4ee2-96ec-8b8e470c11d0"
+   ],
+   "pos": [
+    85.430095,
+    125.5096
+   ],
+   "ref": "C23",
+   "value": "1uF X5R"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.09,
+  "min_connection": 0.09,
+  "min_copper_edge_clearance": 0.5,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.09,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.45,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/murexrobotics/electrical/blob/049cf2bf07f3f448b1e78f0db10a797d004448b9/carrier/carrier.kicad_pcb"
+}

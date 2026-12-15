@@ -1,0 +1,456 @@
+{
+ "fallback": {},
+ "id": "nandfarm__PowerRiser__PowerRiser_v2.2",
+ "index": 1,
+ "marker": {
+  "description": "Board edge clearance violation (board setup constraints edge clearance 0.4000 mm; actual 0.1415 mm)",
+  "items": [
+   {
+    "description": "Segment of Conn1 on Edge.Cuts",
+    "pos": {
+     "x": 190.49,
+     "y": 95.395
+    },
+    "uuid": "4b1a194d-4ff9-42f3-a007-859d1ae49930"
+   },
+   {
+    "description": "PTH pad A24 [GND] of J1",
+    "pos": {
+     "x": 192.04,
+     "y": 94.72
+    },
+    "uuid": "65ed3d68-5180-4165-8255-3a112247a907"
+   }
+  ],
+  "severity": "error",
+  "type": "copper_edge_clearance"
+ },
+ "objects": {
+  "4b1a194d-4ff9-42f3-a007-859d1ae49930": {
+   "box": [
+    190.44,
+    95.345,
+    191.94,
+    95.445
+   ],
+   "kind": "graphic",
+   "layer": "Edge.Cuts",
+   "parent": "d7c9fa11-5d32-4504-824c-89b5c1ef8e1c"
+  },
+  "65ed3d68-5180-4165-8255-3a112247a907": {
+   "box": [
+    191.49,
+    94.17,
+    192.59,
+    95.27
+   ],
+   "drill": [
+    0.7,
+    0.7
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "A24",
+   "net": "GND",
+   "parent": "7881c919-6340-438d-ada7-579df21b69b6",
+   "polygon": [
+    [
+     [
+      [
+       192.59,
+       94.647591
+      ],
+      [
+       192.552518,
+       94.507708
+      ],
+      [
+       192.48011,
+       94.382292
+      ],
+      [
+       192.377708,
+       94.27989
+      ],
+      [
+       192.252292,
+       94.207482
+      ],
+      [
+       192.112409,
+       94.17
+      ],
+      [
+       191.967591,
+       94.17
+      ],
+      [
+       191.827708,
+       94.207482
+      ],
+      [
+       191.702292,
+       94.27989
+      ],
+      [
+       191.59989,
+       94.382292
+      ],
+      [
+       191.527482,
+       94.507708
+      ],
+      [
+       191.49,
+       94.647591
+      ],
+      [
+       191.49,
+       94.792409
+      ],
+      [
+       191.527482,
+       94.932292
+      ],
+      [
+       191.59989,
+       95.057708
+      ],
+      [
+       191.702292,
+       95.16011
+      ],
+      [
+       191.827708,
+       95.232518
+      ],
+      [
+       191.967591,
+       95.27
+      ],
+      [
+       192.112409,
+       95.27
+      ],
+      [
+       192.252292,
+       95.232518
+      ],
+      [
+       192.377708,
+       95.16011
+      ],
+      [
+       192.48011,
+       95.057708
+      ],
+      [
+       192.552518,
+       94.932292
+      ],
+      [
+       192.59,
+       94.792409
+      ],
+      [
+       192.59,
+       94.647591
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    192.04,
+    94.72
+   ],
+   "ref": "J1",
+   "smd": false
+  },
+  "7881c919-6340-438d-ada7-579df21b69b6": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "CONN-TH_98P-P1.00-V_3183-XXXXXPXT",
+   "locked": false,
+   "pads": [
+    "4fcb3b11-c8f4-4cc1-99f8-a2773a01c387",
+    "78035930-27f5-49de-a565-a3ab30a9854e",
+    "fcc220bc-6ffd-45a7-9c07-415f22726251",
+    "d8113477-ce52-46b1-bc07-b4848c24a7c0",
+    "3c1bf017-0361-46d2-892a-8ad371188629",
+    "1974fb0c-a4c0-4ad7-ba9e-884df53db58c",
+    "4da649e4-e883-4533-9373-fc1ea8f3307e",
+    "16e715ef-68ff-435d-9674-57b404bd20ff",
+    "c7494c98-8457-4f9d-9ec8-1ad9de4fb9b8",
+    "93f608f3-17d6-4a10-a02c-3e1932d68d83",
+    "68568f09-c32e-4ca5-9f8b-7f3ce24011f2",
+    "cd5d15d8-30d0-42ea-a8c4-ca09eac8a265",
+    "2d213280-8a2d-4195-979a-52f3d84f6582",
+    "0f0e86b7-e796-448c-9e75-f44408a63410",
+    "5a92b723-93bb-4ff2-8a51-773a4c277a19",
+    "bf4baf5b-72f1-491e-a0d2-1211830ec47f",
+    "ec6de823-aa7a-4045-84b6-426a85cae121",
+    "7217f99c-08c7-4ef8-a60f-7399f029b44e",
+    "4a09ab79-552c-4ffa-8298-8ce7dcc0225c",
+    "2407a77b-f847-426c-a35f-4a54f2b9a996",
+    "df2d8fb4-3fc3-4f99-98ed-0bd099caeb70",
+    "c1741126-664a-4358-8804-497ba456a212",
+    "b9f8e382-f972-4b5f-8693-67ec380be3ce",
+    "bc519c16-aa0c-4cd8-9710-6e6b0eb35c83",
+    "64511a33-22e1-47f3-9cfc-182f18bba84f",
+    "65ed3d68-5180-4165-8255-3a112247a907",
+    "b27f2712-7434-486b-9dd1-708f57e74945",
+    "8c654504-3732-4744-971c-2b4bd293b5e7",
+    "66b5991b-b412-4028-83ab-b79d293727a1",
+    "b28e633c-b4d5-49b5-8d98-e50cf6257583",
+    "c8a596ce-d430-4304-b2e0-5ce1480d3dd5",
+    "9635a918-0456-4972-bbae-5973693e8ad2",
+    "bb123b25-7dc2-467c-b737-c17510f3a3d1",
+    "bcf380f8-ee5f-4cc2-a05b-a72796b74ef6",
+    "81108e22-b792-4de3-a59c-78757c821f2d",
+    "24fc28cf-99d6-4190-8944-7637cf7b6e78",
+    "fd3fc6ca-4205-4a7e-ae5d-7cb1389e4a99",
+    "4afeceb5-77f5-4b82-a8d3-ca912a3e9d8d",
+    "1624ae82-ef3f-4bc0-b5bd-54ab09828520",
+    "429d7a27-abeb-41f9-bceb-5ecb72b603c6",
+    "86d0276b-e9e1-462d-bb3c-6c074ac6a449",
+    "cc0a6ccb-2d33-4b25-b846-ae76a00a1f21",
+    "ba7e352b-6b10-48d5-97d8-cb4c744f5649",
+    "c663256e-1c8d-48b2-824b-9d16aee213cf",
+    "743057df-4e39-4bda-abd1-b9ccf0e6f5a3",
+    "1c57cba1-f9ad-4bec-90b4-d3e9ab3c5ab8",
+    "71f85a6f-a525-4490-b009-3a476e313e96",
+    "762d9a1c-8485-4e7c-94f4-58bc070b4093",
+    "05cc787e-fba0-4fa8-9938-95f2247285e2",
+    "20de7eee-d175-4e81-ad4f-13dc7b581e3e",
+    "5cdd3a04-da74-4d11-a2ff-102a5a9267d1",
+    "721e57c3-951a-445e-9d38-6f71ec0adc41",
+    "c8b3e504-c014-473f-9704-7ed745b7cb9f",
+    "03321591-b7c5-43f5-b3f6-7ef9a1818a5e",
+    "ce52d688-7996-417b-9ddf-64c7cb63f1c1",
+    "9f20402e-422e-47f4-9c5e-864d159bcbb0",
+    "3816e415-695f-4132-972a-38abb8eaaf44",
+    "bc91d9d2-ecc9-409a-8a3d-5edede6061c1",
+    "2df7bc1a-928b-4897-9cd6-96188339e98a",
+    "313680a5-befa-4531-9ef3-75baa01082ed",
+    "58a15e88-4a32-4d3f-bbfc-09b12f6c2e37",
+    "7ab87e01-ff9c-419d-82b9-125adb917c37",
+    "433a3eb6-20fa-41aa-833e-3534b30099ca",
+    "d9561b45-ac51-41d5-bd7a-add582e653f1",
+    "97ad433d-1046-46ac-bf85-e3fb60f80603",
+    "113d3237-63f1-40a8-9036-b89e9a1ee712",
+    "1a149d31-ae5d-4c72-97e6-b09dea1af084",
+    "939c5e62-c495-42a8-9d73-741036da34fc",
+    "ed4dfcb2-0b63-4982-8fb6-a88edb45cbcd",
+    "16ca031b-534d-4563-aa4c-b87939559378",
+    "6bf2d2dd-7095-4710-a5d2-e19a8d2df1c2",
+    "474f9b8a-6701-444f-8df9-6c2914d6999e",
+    "b12d560b-10a0-48f6-81be-cc5f41824c50",
+    "5881f25a-cfee-4198-81a2-d959f56c858a",
+    "70c951a7-260f-4c09-9aed-a62f4503fff1",
+    "d363fd54-4e5f-4997-b094-1c7313513b1e",
+    "851a52b0-88db-4065-b519-f80c176d0542",
+    "26272747-b469-4950-af76-8b38f608806f",
+    "19a52587-92e1-4a09-89de-13354a9c69d4",
+    "ae0d1709-7061-4943-a36e-d54503f76008",
+    "8da331d0-b592-44dd-a828-cc956e28036a",
+    "022defec-ce3a-4c39-8a5a-b2d4801c332b",
+    "084c807a-c191-4f2e-8872-91e3df24e0bb",
+    "0bd5ec47-258e-497b-abb5-fc66a6e2db6e",
+    "ae5c13f1-8036-4abf-84bf-2151c4bf1fd0",
+    "7d0e094f-2def-45d3-aee9-84008df2a24f",
+    "14c50b4e-204e-475e-9be4-16a285957982",
+    "a8effb6c-b02a-4095-a191-77970e1d5e38",
+    "06fe5093-1012-4544-b963-1efcf0b1400b",
+    "b4fcf8d9-3bf4-4ab2-8b05-192ebd00a94b",
+    "69516b82-84e3-4426-9a71-211eec9235af",
+    "c8cec327-4161-489f-bf3b-a7caf2f78635",
+    "3e927332-6d20-4f2f-86a6-c4243fc8837b",
+    "972ac6ce-a89d-465a-8d8a-f5ff7d0e2e26",
+    "c9cd170c-192f-4b7c-98de-3ae5d0fd4db8",
+    "f7fb9f6f-94e9-4b47-b518-f94a8d8644d8",
+    "fb68c2ce-2c73-4884-92ea-275d79b54270",
+    "6a202786-6552-438b-bc08-88f7f28322d7",
+    "c8f94b49-dd89-4847-a707-70fcca1877c0",
+    "e0e9518e-1d7b-4061-803e-b5e06dcf989f"
+   ],
+   "pos": [
+    192.039873,
+    91.469936
+   ],
+   "ref": "J1",
+   "value": "Bus_PCI_Express_x8"
+  },
+  "d7c9fa11-5d32-4504-824c-89b5c1ef8e1c": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Mx20qx_PCIe_FP",
+   "locked": false,
+   "pads": [
+    "9799e349-e623-4fed-83e3-be3a097455f2",
+    "42107939-aec5-4c55-8a15-ef863cfeb3b8",
+    "c6e0f0f7-cb74-46b4-a83a-17361a8c5a20",
+    "1fbe8701-2e2e-4416-9e05-4a6d49b5b573",
+    "3bbdb059-7bf2-4fb5-aeb5-66cf7d1824b9",
+    "fb795af7-3eb2-486d-8b7f-11e494c0a99a",
+    "9effda53-17f3-497f-b7bc-83ad294f1255",
+    "7e0f9159-f1c5-4908-9bb6-c0ddf8429b25",
+    "d4ee5189-9c4b-41d2-98b9-3d27de3f246b",
+    "11985596-3655-4c54-8d43-cbe4d15c1277",
+    "d8bf0a8a-430d-4479-8402-d3cf6215b824",
+    "7c59e34d-58f2-4c7c-9d9a-cd4753c89c51",
+    "a895eb1e-625a-43c2-9171-2cd50d48f95f",
+    "0c8241b7-735b-40d9-9ce4-cc067cebab8e",
+    "ecf8517e-2d77-42e1-aeca-fbff81795101",
+    "1b63d40c-034b-4e97-a03e-b8598106d3ee",
+    "a17b555f-08dd-46f5-abea-6c8219b8989b",
+    "c44dbe50-f47c-414e-b31a-4730dadf8e09",
+    "a255b49b-0f3e-484d-91d0-6f71a74299fd",
+    "e31d7283-25bf-49e2-acd0-038fba22be53",
+    "7055abaf-972a-43f1-8cf6-800b425e659b",
+    "3a5f343b-c5de-4ad1-853e-cefe5818b7e4",
+    "1ecc1ef2-0687-4b49-a3c1-13c8eb5723ec",
+    "d4c58a19-eca7-4deb-bca9-49cf39d579ee",
+    "31ac81ed-2f41-4476-8480-744e8c37b580",
+    "6b0a40d5-2e60-4b54-b57d-2e18c0dcc146",
+    "bd4a9182-732d-4ef6-94fd-618389230f65",
+    "88131f98-4734-4693-8d8c-a1cb8c647a3e",
+    "36776759-727b-40b3-9d4d-fc87a0eab18e",
+    "835bd2c2-f5da-4939-8d26-ea9600055533",
+    "4d019836-f712-4383-8a96-22b4838aaa4a",
+    "18945d10-a5c8-486e-8087-bf6dfb23f808",
+    "9ea48b85-027c-4d7d-bf7f-80e2ad18c7bb",
+    "11be6b53-8fb5-46ea-97ba-522d15bd68d7",
+    "0ec4d907-afdf-4aa1-9446-346fa04546c0",
+    "042d9868-713d-4457-9ee4-19a377450d34",
+    "18518509-f867-4e99-9024-bfc3713d3483",
+    "3cd15ab8-7946-4c7c-92c6-f9832cce2cee",
+    "d4d02e02-9ff8-405a-99e2-4c9599b1c692",
+    "e88f01eb-dacd-4edc-ac1e-5b57c7c4e5eb",
+    "e00314e9-1b13-4a2e-a152-fa1b6b1b1f7a",
+    "9c6a1abb-7689-4ac5-8660-4b35e384f6d7",
+    "0336e9e7-10ad-4c31-bbb6-62a259a277bd",
+    "38632a6f-df2d-40b8-bba3-08ba53558ee6",
+    "07d3e338-a7c5-4ac2-b64d-c00ed8a9b906",
+    "eef6ccbf-e424-4674-b03d-4385097bc391",
+    "d55d1365-c1d6-40f4-93fe-b9e0ff977a69",
+    "d8683f6e-5ccb-46b3-82eb-91218e0033d9",
+    "0983cd8e-04db-4f40-93dc-fad51af3b5d2",
+    "bf48cb09-58c3-461c-b2c9-bd6b53d2c29c",
+    "b5a8a62b-547c-4813-9150-6bf2794e9d7f",
+    "492c66fb-f5dc-445d-ab86-ba5ba80abdd6",
+    "d326d902-811e-457b-b721-90893d80b7ba",
+    "3c7237f7-c072-4104-8856-b0be30bb708f",
+    "f69ef1f0-1dd3-4926-8fa3-7f00e5fc8abb",
+    "dd7e081c-f5e2-40ff-8539-31584055e4f1",
+    "d5cb942c-57c2-4577-957a-51a2ed09154d",
+    "51489bcb-e718-4470-8c5d-29a4888f508d",
+    "3d372bc0-9a8a-4467-9d75-fbb942902548",
+    "5c7edcb4-0c01-4613-af0c-f97fd21038b0",
+    "c0ee3e4f-a32d-4c45-81e0-0151db5a115b",
+    "7dd63d96-af7f-41cc-bc87-4ac8b5cb3544",
+    "4dd1ac4c-62b6-476b-8c3d-e4935cbb12f7",
+    "a9013f5e-6e89-4238-95d3-282d2c9705f6",
+    "88f10e25-5bd7-43b7-9b84-adba07528b82",
+    "900ad270-e2da-442a-a738-6a7030b470b2",
+    "43f81a99-12af-4e83-8e8e-f9a047affe49",
+    "14ed2c07-ba05-4603-a41e-c2e1ef20c783",
+    "47956f01-4a2a-471d-baf1-4b3247164a30",
+    "633304b6-afe3-43f0-83d3-454df6da9b51",
+    "9ad1a363-2b52-4a35-ba9a-108069695943",
+    "81eb306b-0cf3-4998-a0d2-893d7df49830",
+    "2d4f4290-3535-4aab-9e8a-8e28112ae964",
+    "969d2e38-7dbf-4360-9f71-2704bb4b021a",
+    "61ef6524-cc81-4de2-aac9-b9f0ab6b2de0",
+    "6af61b5e-fb94-44d0-9f28-b7b6b38df84a",
+    "45cb4718-65ef-4fe3-99d9-291ab8b88cba",
+    "cfdbf5b5-b964-4113-8f53-b7c8b49b681b",
+    "b9bd386a-4a58-4d92-bfad-fed1a677a60e",
+    "14e17087-d1df-4677-bba8-d6e292ec9e91",
+    "ae01374d-063d-4ee8-8c66-886d0bc75f22",
+    "71dafd39-a153-4c62-9d49-f9f6f5a70c7e",
+    "5bde16c2-b3b0-4f0f-8fe5-752336811d0d",
+    "096565be-70d5-4c6d-94fa-bfc693409405",
+    "68258ba9-a1a5-40de-8831-d8ed2fa45076",
+    "9440cceb-29a4-42b3-8cb8-4f0b9552a393",
+    "2c53b3f4-b540-45a6-a81e-bd3ae62682d6",
+    "a6ee7a74-5f0d-4297-bcb0-6b4b810663c9",
+    "c28a5d42-8b52-4723-bfe9-31405192cea3",
+    "d03fbe4b-b7ba-421b-88c1-d9247bbc88fc",
+    "4a9af317-92d8-4a5d-854e-d8361034679e",
+    "93511061-d16e-4944-ba4b-cb8c79900882",
+    "3322d07c-ae6c-4e7e-bb87-3279a845dfaa",
+    "b5b414d2-5090-4af1-aad3-2fcea7ac3841",
+    "9b088542-87e4-43de-aa88-4d6604677341",
+    "b2578073-c0e3-41af-b367-42af8e18d6a6",
+    "e9d7a5cb-3d09-4f0b-ba4b-e0d257714951",
+    "f3b895d4-9353-4b7f-bd83-b5230b6fd33b",
+    "4f71a0bf-87e7-45b4-8317-183f308496ff",
+    "768b8646-c8d6-4873-be03-e8cd4d07f615",
+    "eeed9399-8a4b-456a-b1f1-f74aaa5e228f",
+    "e252c093-41e9-4186-8fe4-eefb36869c46",
+    "6a41a80b-3fc7-4980-866d-d073bd9cfe9e",
+    "af196431-c883-468b-80a7-5c2b0ee5edba",
+    "5ee82e58-741f-4571-8816-77742718c510",
+    "6552a6d6-0590-42fd-b71d-3d0a7c8ad0e2",
+    "ae66e85d-ff57-499c-9d69-24db0d032075",
+    "1e669820-09cf-46c2-8f38-463d7db6c277",
+    "d420347a-8cc1-49f9-b8f5-700df2d50cc1",
+    "9f36f22c-0ff3-41bd-a5c7-f7802b353ab5",
+    "8425f6ec-1bf7-4205-bc02-5899881b55d9",
+    "b1942076-490a-426b-8a11-d35840d3e9f5",
+    "88f6cd79-b8a8-4b40-9ec9-c80e07738306",
+    "c7882ed8-17a3-4bea-b622-0a178e1768e0",
+    "ff1795e3-e6f8-4e5e-a3ff-061857bb57b7",
+    "8d55f884-4a93-409d-8cd4-f33d559bd2ba",
+    "5760c24c-03d1-4e9c-914d-73bcf12bdc36",
+    "28d6386f-17c5-465c-b5f9-73697a38b32e",
+    "4e3d20e1-f863-429f-ab0a-0e22fe0e05c8",
+    "7c4b0c19-0a84-4913-8ee2-26112057c7b3"
+   ],
+   "pos": [
+    153.69,
+    97.52
+   ],
+   "ref": "Conn1",
+   "value": "~"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.09,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.4,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.2,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.09,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/nandfarm/PowerRiser/blob/40b768cad5bf1061fceacd70387fc7fd336b3f14/PowerRiser_v2.2/PowerRiser_v2.2.kicad_pcb"
+}

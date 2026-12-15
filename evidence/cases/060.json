@@ -1,0 +1,81 @@
+{
+ "fallback": {},
+ "id": "camrbuss__pinci__pinci",
+ "index": 149,
+ "marker": {
+  "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+  "items": [
+   {
+    "description": "Segment of SW1 on Edge.Cuts",
+    "pos": {
+     "x": 39.925,
+     "y": 17.948708
+    },
+    "uuid": "bc87c7ba-71fd-4524-bc98-c16f849a1707"
+   }
+  ],
+  "severity": "error",
+  "type": "invalid_outline"
+ },
+ "objects": {
+  "6861e76b-410c-4943-8a4c-feea469b799e": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Kailh_PG1232",
+   "locked": false,
+   "pads": [
+    "ed26ae34-af17-421a-8b2d-2b716a8adec6",
+    "f155b793-f310-4cd3-8d25-796d34721cbc",
+    "ea66198b-5194-4f3b-8a3e-98abc1563b9e",
+    "a2f7bc36-796f-4203-bf90-818ed7f5935e",
+    "e9bb090a-23f9-410c-9d15-b98956a6cdae",
+    "a89e9b47-7d2b-4979-89d4-c38e65080baa"
+   ],
+   "pos": [
+    34.0,
+    15.5
+   ],
+   "ref": "SW1",
+   "value": "SW_Push_Dual"
+  },
+  "bc87c7ba-71fd-4524-bc98-c16f849a1707": {
+   "box": [
+    39.9245,
+    17.948208,
+    39.9255,
+    17.949208
+   ],
+   "kind": "graphic",
+   "layer": "Edge.Cuts",
+   "parent": "6861e76b-410c-4943-8a4c-feea469b799e"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.19999999999999998,
+  "min_copper_edge_clearance": 0.381,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.254,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.5499999999999999,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/camrbuss/pinci/blob/4956f50cf3902504b41de4bbb62cca7649930eb4/pcb/pinci.kicad_pcb"
+}

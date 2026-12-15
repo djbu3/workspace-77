@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:32:48+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [/PSU/Pack+] on F.Cu, priority 11",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 129.9
+                    },
+                    "uuid": "66c5c93f-1355-4867-a1f4-045612525ba5"
+                },
+                {
+                    "description": "Pad 1 [/PSU/Pack+] of R4 on F.Cu",
+                    "pos": {
+                        "x": 143.6875,
+                        "y": 129.2
+                    },
+                    "uuid": "1a137791-d566-4796-b227-aaae5bcc9ca2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and 2 more, priority 1",
+                    "pos": {
+                        "x": 148.1,
+                        "y": 113.9
+                    },
+                    "uuid": "e5ebb559-2328-4fef-acf6-6b9cb5888fce"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on B.Cu",
+                    "pos": {
+                        "x": 128.29012,
+                        "y": 109.10988
+                    },
+                    "uuid": "152b0b54-43d6-4e13-9661-b9cf9883ec7f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 130.3
+                    },
+                    "uuid": "544c6bd7-fdec-442b-8788-7ba463c48be0"
+                },
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 113.9
+                    },
+                    "uuid": "c9e4d0e9-dfb9-4e66-a57e-d90139ba236f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 130.3
+                    },
+                    "uuid": "544c6bd7-fdec-442b-8788-7ba463c48be0"
+                },
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 113.9
+                    },
+                    "uuid": "c9e4d0e9-dfb9-4e66-a57e-d90139ba236f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 130.3
+                    },
+                    "uuid": "544c6bd7-fdec-442b-8788-7ba463c48be0"
+                },
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 113.9
+                    },
+                    "uuid": "c9e4d0e9-dfb9-4e66-a57e-d90139ba236f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 130.3
+                    },
+                    "uuid": "544c6bd7-fdec-442b-8788-7ba463c48be0"
+                },
+                {
+                    "description": "Zone [GNDPWR] on F.Cu, B.Cu and 2 more, priority 0",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 113.9
+                    },
+                    "uuid": "c9e4d0e9-dfb9-4e66-a57e-d90139ba236f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

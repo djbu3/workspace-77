@@ -1,0 +1,773 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:08+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4192 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 147.066,
+                        "y": 109.1692
+                    },
+                    "uuid": "4aa572c5-d664-493e-93fd-ff790f37b872"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4479 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.78,
+                        "y": 97.028
+                    },
+                    "uuid": "6ba0a479-8ce8-4e78-b700-79cad1f9abaf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4479 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.78,
+                        "y": 95.504
+                    },
+                    "uuid": "84058877-a79f-4d35-a399-c4636b938320"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3941 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 161.544,
+                        "y": 109.982
+                    },
+                    "uuid": "92790564-c833-460d-9357-e0b32459db91"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4479 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.78,
+                        "y": 92.456
+                    },
+                    "uuid": "b440bedc-e86e-4c32-aa1c-25faa5598dd2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4479 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.78,
+                        "y": 93.98
+                    },
+                    "uuid": "bf3916d2-d050-4b81-8325-45b04943eb2a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3431 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Track [Net-(U4-GPIO1/TOUCH1/ADC1_CH0)] on F.Cu, length 1.0776 mm",
+                    "pos": {
+                        "x": 144.907,
+                        "y": 83.185
+                    },
+                    "uuid": "1a1a48ea-fc5e-4b29-938a-f92e32ab3cc8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3455 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Track [Net-(U4-GPIO1/TOUCH1/ADC1_CH0)] on F.Cu, length 4.8260 mm",
+                    "pos": {
+                        "x": 145.669,
+                        "y": 82.423
+                    },
+                    "uuid": "e471ef18-321e-4a3e-abc2-a995fd4eb890"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4041 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Pad 1 [GND] of C7 on F.Cu",
+                    "pos": {
+                        "x": 158.75,
+                        "y": 110.059
+                    },
+                    "uuid": "b4fe31f2-f50f-48c1-9355-081d3976c79d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3838 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Pad 1 [Net-(U4-EN)] of R7 on B.Cu",
+                    "pos": {
+                        "x": 150.622,
+                        "y": 109.78
+                    },
+                    "uuid": "35c5cf30-cb51-4d92-a46a-1dad7db2a71d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4395 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Pad 1 [GND] of C8 on B.Cu",
+                    "pos": {
+                        "x": 158.75,
+                        "y": 110.0205
+                    },
+                    "uuid": "aa8cb79e-e4ff-4b9d-a920-de224180b975"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4170 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 156.878576,
+                        "y": 80.296983
+                    },
+                    "uuid": "3172c09b-54d3-4dc9-8226-bdc83ebd1f17"
+                },
+                {
+                    "description": "Pad 2 [GND] of R8 on B.Cu",
+                    "pos": {
+                        "x": 167.412,
+                        "y": 107.5944
+                    },
+                    "uuid": "e9e23df4-6dfb-4af3-97fd-0d30c8bf3297"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1434 mm)",
+            "items": [
+                {
+                    "description": "Track [+BATT] on B.Cu, length 3.5921 mm",
+                    "pos": {
+                        "x": 158.242,
+                        "y": 83.058
+                    },
+                    "uuid": "0dc4a4ce-251c-42c5-a94f-ab99408af02c"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 159.258,
+                        "y": 85.09
+                    },
+                    "uuid": "b369beda-2e00-4e30-95c2-662b5d1d8c2f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1572 mm)",
+            "items": [
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 4.1402 mm",
+                    "pos": {
+                        "x": 149.4536,
+                        "y": 109.4232
+                    },
+                    "uuid": "1b94467d-f283-4176-8f78-67b20c49da57"
+                },
+                {
+                    "description": "Track [Net-(U4-EN)] on F.Cu, length 1.7961 mm",
+                    "pos": {
+                        "x": 151.982,
+                        "y": 108.966
+                    },
+                    "uuid": "415ff36c-6154-467e-a65f-c624e298ced1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1870 mm)",
+            "items": [
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 3.0988 mm",
+                    "pos": {
+                        "x": 155.3972,
+                        "y": 107.188
+                    },
+                    "uuid": "3cec2fdc-f0c7-4cae-9bcd-7317939c470b"
+                },
+                {
+                    "description": "Via [/ESP32/MIC_WS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 156.718,
+                        "y": 106.426
+                    },
+                    "uuid": "f76e6c57-d8e9-4a7c-8ad0-70b9be5151ae"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1783 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.0414 mm",
+                    "pos": {
+                        "x": 171.6024,
+                        "y": 93.726
+                    },
+                    "uuid": "08c64d11-5291-439b-9a05-ae040deec9db"
+                },
+                {
+                    "description": "Via [/ESP32/ESP_USB_D-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.958,
+                        "y": 95.1124
+                    },
+                    "uuid": "e0988a0c-e997-4b6d-bbfe-5bb1ef46e3f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1783 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.1356 mm",
+                    "pos": {
+                        "x": 172.3388,
+                        "y": 94.4624
+                    },
+                    "uuid": "ce20136b-5e78-4841-b6e1-fb96c5e24720"
+                },
+                {
+                    "description": "Via [/ESP32/ESP_USB_D-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.958,
+                        "y": 95.1124
+                    },
+                    "uuid": "e0988a0c-e997-4b6d-bbfe-5bb1ef46e3f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 4.7871 mm",
+                    "pos": {
+                        "x": 171.958,
+                        "y": 101.459974
+                    },
+                    "uuid": "45eb2cfd-8074-42b2-805d-5e403098be81"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on F.Cu, length 7.0110 mm",
+                    "pos": {
+                        "x": 168.428,
+                        "y": 104.495
+                    },
+                    "uuid": "4952bb8d-5570-4604-af59-d4dee6f51113"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1920 mm)",
+            "items": [
+                {
+                    "description": "Pad 14 [/ESP32/ESP_USB_D+] of U4 on F.Cu",
+                    "pos": {
+                        "x": 161.417,
+                        "y": 104.495
+                    },
+                    "uuid": "1eb981ca-5ea2-43de-92d2-eb111a57ee26"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 1.2930 mm",
+                    "pos": {
+                        "x": 162.075,
+                        "y": 105.537
+                    },
+                    "uuid": "911d25e3-a26b-4454-b6b7-47423a77b282"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on F.Cu, length 7.0110 mm",
+                    "pos": {
+                        "x": 168.428,
+                        "y": 104.495
+                    },
+                    "uuid": "4952bb8d-5570-4604-af59-d4dee6f51113"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 0.9786 mm",
+                    "pos": {
+                        "x": 162.767,
+                        "y": 104.845
+                    },
+                    "uuid": "a43734aa-cf52-48b8-bfb2-bc1faa75a5fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on F.Cu, length 7.0110 mm",
+                    "pos": {
+                        "x": 168.428,
+                        "y": 104.495
+                    },
+                    "uuid": "4952bb8d-5570-4604-af59-d4dee6f51113"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 5.8060 mm",
+                    "pos": {
+                        "x": 168.572974,
+                        "y": 104.845
+                    },
+                    "uuid": "d1e98588-85a6-4d45-84a8-ebe3ac88f078"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1456 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on B.Cu, length 1.5152 mm",
+                    "pos": {
+                        "x": 170.942,
+                        "y": 95.758
+                    },
+                    "uuid": "07a38f3b-bcf0-4b93-a8f1-4378879c3ff3"
+                },
+                {
+                    "description": "Via [/ESP32/ESP_USB_D-] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.958,
+                        "y": 95.1124
+                    },
+                    "uuid": "e0988a0c-e997-4b6d-bbfe-5bb1ef46e3f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on F.Cu, length 3.5553 mm",
+                    "pos": {
+                        "x": 170.942,
+                        "y": 101.981
+                    },
+                    "uuid": "40004844-9bbc-4c52-9c3f-833c621c68f1"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 5.8060 mm",
+                    "pos": {
+                        "x": 168.572974,
+                        "y": 104.845
+                    },
+                    "uuid": "d1e98588-85a6-4d45-84a8-ebe3ac88f078"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/ESP_USB_D-] on F.Cu, length 4.7871 mm",
+                    "pos": {
+                        "x": 171.958,
+                        "y": 101.459974
+                    },
+                    "uuid": "45eb2cfd-8074-42b2-805d-5e403098be81"
+                },
+                {
+                    "description": "Track [/ESP32/ESP_USB_D+] on F.Cu, length 6.2230 mm",
+                    "pos": {
+                        "x": 170.942,
+                        "y": 95.758
+                    },
+                    "uuid": "61305735-027c-48c4-9739-db28c402e49d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1366 mm)",
+            "items": [
+                {
+                    "description": "Pad 18 [/ESP32/SPK_BCLK] of U4 on F.Cu",
+                    "pos": {
+                        "x": 162.667,
+                        "y": 98.92
+                    },
+                    "uuid": "90adf3dc-c5d8-41a2-a158-f6736f0272cb"
+                },
+                {
+                    "description": "Track [/ESP32/SPK_DATA] on F.Cu, length 1.4001 mm",
+                    "pos": {
+                        "x": 163.957,
+                        "y": 98.64
+                    },
+                    "uuid": "d069a005-fa08-4452-a485-6b7e2ac7e704"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1295 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/SPK_WS] on F.Cu, length 1.0409 mm",
+                    "pos": {
+                        "x": 163.703,
+                        "y": 100.926
+                    },
+                    "uuid": "52fd4063-a751-4377-85f0-4630147542df"
+                },
+                {
+                    "description": "Via [/ESP32/SPK_DATA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.351305,
+                        "y": 100.836156
+                    },
+                    "uuid": "567c5624-19ab-4688-96d3-d1816051d9fc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1572 mm)",
+            "items": [
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 4.1402 mm",
+                    "pos": {
+                        "x": 149.4536,
+                        "y": 109.4232
+                    },
+                    "uuid": "1b94467d-f283-4176-8f78-67b20c49da57"
+                },
+                {
+                    "description": "Track [Net-(U4-EN)] on F.Cu, length 0.9339 mm",
+                    "pos": {
+                        "x": 149.5044,
+                        "y": 108.3056
+                    },
+                    "uuid": "c021e9a2-0574-4e64-bc83-a530afe95db8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1572 mm)",
+            "items": [
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 4.1402 mm",
+                    "pos": {
+                        "x": 149.4536,
+                        "y": 109.4232
+                    },
+                    "uuid": "1b94467d-f283-4176-8f78-67b20c49da57"
+                },
+                {
+                    "description": "Track [Net-(U4-EN)] on F.Cu, length 1.8172 mm",
+                    "pos": {
+                        "x": 150.1648,
+                        "y": 108.966
+                    },
+                    "uuid": "ec0808ef-cebc-42f5-9f64-ec73a7641910"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1928 mm)",
+            "items": [
+                {
+                    "description": "Via [/ESP32/SPK_DATA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.351305,
+                        "y": 100.836156
+                    },
+                    "uuid": "567c5624-19ab-4688-96d3-d1816051d9fc"
+                },
+                {
+                    "description": "Track [/ESP32/SPK_BCLK] on B.Cu, length 5.5230 mm",
+                    "pos": {
+                        "x": 166.767,
+                        "y": 101.554
+                    },
+                    "uuid": "d85c4a90-e4a2-4003-bbba-fc2d2d9d1838"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1366 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/SPK_WS] on F.Cu, length 1.0409 mm",
+                    "pos": {
+                        "x": 163.703,
+                        "y": 100.926
+                    },
+                    "uuid": "52fd4063-a751-4377-85f0-4630147542df"
+                },
+                {
+                    "description": "Pad 16 [unconnected-(U4-GPIO46-Pad16)] of U4 on F.Cu",
+                    "pos": {
+                        "x": 162.667,
+                        "y": 101.46
+                    },
+                    "uuid": "f1412bb7-f2ed-4528-a7ca-397c5b2e1f5d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1610 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/SPK_WS] on F.Cu, length 1.1566 mm",
+                    "pos": {
+                        "x": 163.703,
+                        "y": 102.0826
+                    },
+                    "uuid": "d4ec3ab4-6714-4869-8f64-d9c741b90efa"
+                },
+                {
+                    "description": "Pad 16 [unconnected-(U4-GPIO46-Pad16)] of U4 on F.Cu",
+                    "pos": {
+                        "x": 162.667,
+                        "y": 101.46
+                    },
+                    "uuid": "f1412bb7-f2ed-4528-a7ca-397c5b2e1f5d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/Speaker/SPK-] on B.Cu, length 1.4874 mm",
+                    "pos": {
+                        "x": 169.280657,
+                        "y": 99.8665
+                    },
+                    "uuid": "50d85e7b-6456-445c-a2cf-fdde3d33e855"
+                },
+                {
+                    "description": "Pad 11 [GND] of U5 on B.Cu",
+                    "pos": {
+                        "x": 168.9545,
+                        "y": 100.3665
+                    },
+                    "uuid": "aa9fb828-7e4b-45d7-9885-e7964ef9fe78"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1654 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(MK1-SEL)] on B.Cu, length 5.7784 mm",
+                    "pos": {
+                        "x": 163.068,
+                        "y": 109.0676
+                    },
+                    "uuid": "a6e30980-c0bf-48b2-8a0a-2c25a577330f"
+                },
+                {
+                    "description": "Pad 1 [GND] of C8 on B.Cu",
+                    "pos": {
+                        "x": 158.75,
+                        "y": 110.0205
+                    },
+                    "uuid": "aa8cb79e-e4ff-4b9d-a920-de224180b975"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

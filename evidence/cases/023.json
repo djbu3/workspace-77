@@ -1,0 +1,137 @@
+{
+ "fallback": {},
+ "id": "AutopilotPi__AutoPilotPi-Hardware__AutoPilotPi",
+ "index": 15,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint C47",
+    "pos": {
+     "x": 97.79,
+     "y": 66.548
+    },
+    "uuid": "3cdfe782-22d9-4d40-9acb-aa64126cac2f"
+   },
+   {
+    "description": "Footprint C46",
+    "pos": {
+     "x": 97.79,
+     "y": 68.326
+    },
+    "uuid": "d7951167-1b98-43ea-adde-33045d00eb44"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "3cdfe782-22d9-4d40-9acb-aa64126cac2f": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        98.245,
+        65.643
+       ],
+       [
+        98.245,
+        67.453
+       ],
+       [
+        97.335,
+        67.453
+       ],
+       [
+        97.335,
+        65.643
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "C_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "8faf5a65-cbb4-4465-9413-bef9c9788820",
+    "a3d9dff9-7484-4939-a562-420e6497bfa6"
+   ],
+   "pos": [
+    97.79,
+    66.548
+   ],
+   "ref": "C47",
+   "value": "0.1u"
+  },
+  "d7951167-1b98-43ea-adde-33045d00eb44": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        98.245,
+        67.421
+       ],
+       [
+        98.245,
+        69.231
+       ],
+       [
+        97.335,
+        69.231
+       ],
+       [
+        97.335,
+        67.421
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "C_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "eafb9099-f4eb-4dd0-968d-7ebad2e4a5c7",
+    "d353044a-8636-4ba3-a449-e69def513409"
+   ],
+   "pos": [
+    97.79,
+    68.326
+   ],
+   "ref": "C46",
+   "value": "0.1u"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.09989999999999999,
+  "min_copper_edge_clearance": 0.39999999999999997,
+  "min_hole_clearance": 0.127,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.19999999999999998,
+  "min_track_width": 0.08889999999999999,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.44999999999999996,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/AutopilotPi/AutoPilotPi-Hardware/blob/4e645e7ffab37204f6c5a48db6ec6ca25803c6ba/AutoPilotPi.kicad_pcb"
+}

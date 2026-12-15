@@ -1,0 +1,105 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:50:48+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J1",
+                    "pos": {
+                        "x": 182.245,
+                        "y": 29.21
+                    },
+                    "uuid": "4bd08dc4-d7d6-477f-9ccc-fe4ecb7fa543"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "Pad T [GND] of TRRS2 on F.Cu",
+                    "pos": {
+                        "x": 190.952,
+                        "y": 73.626
+                    },
+                    "uuid": "6d1b32f9-6bf3-4988-bd31-f2495a8e9755"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of J3",
+                    "pos": {
+                        "x": 192.246,
+                        "y": 29.14
+                    },
+                    "uuid": "23874b4e-859a-4a5e-abc9-a05a2030c247"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(J3-Pad2)] of J3",
+                    "pos": {
+                        "x": 190.246,
+                        "y": 29.14
+                    },
+                    "uuid": "fd6a5500-49dd-4248-ac82-713dbd922d85"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of J3",
+                    "pos": {
+                        "x": 188.246,
+                        "y": 29.14
+                    },
+                    "uuid": "8bb19dbc-7db2-4b16-a4a4-33664e8981e8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

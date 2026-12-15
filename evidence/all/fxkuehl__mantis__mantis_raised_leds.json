@@ -1,0 +1,716 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:49:30+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [<no net>] on F.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "7a257b03-d345-480f-99d5-8bf13dfdc20a"
+                },
+                {
+                    "description": "PTH pad 3 [<no net>] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 85.73
+                    },
+                    "uuid": "3abac4e2-b3ce-4193-858d-ba0c4b81f84b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [<no net>] on F.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "7a257b03-d345-480f-99d5-8bf13dfdc20a"
+                },
+                {
+                    "description": "PTH pad 2 [<no net>] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 88.27
+                    },
+                    "uuid": "b777f5ff-edd2-4554-b34a-e941a882d0fd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED8 on B.Cu",
+                    "pos": {
+                        "x": 222.85,
+                        "y": 145.2591
+                    },
+                    "uuid": "e8a30a4a-b90d-43dc-9cd2-b512b8cb2467"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED6 on B.Cu",
+                    "pos": {
+                        "x": 245.278091,
+                        "y": 144.044934
+                    },
+                    "uuid": "89fa7fcb-3c2b-4c1b-b3ed-e2a1cf745f7d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 246.362547,
+                        "y": 108.719166
+                    },
+                    "uuid": "03feac72-98b7-4654-a672-d344349eb6a0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of LED level shifter",
+                    "pos": {
+                        "x": 249.135,
+                        "y": 75.57
+                    },
+                    "uuid": "45da367c-fc2c-42ee-903c-c1df37d60691"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of PAD3",
+                    "pos": {
+                        "x": 240.229226,
+                        "y": 76.961726
+                    },
+                    "uuid": "572def52-9267-40af-9e6d-1bcf66b96a05"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED10 on B.Cu",
+                    "pos": {
+                        "x": 260.121909,
+                        "y": 107.844166
+                    },
+                    "uuid": "36709ce8-feaf-4ca8-a999-4108fb101352"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 171.45
+                    },
+                    "uuid": "c7ad34ce-0a16-4350-a82c-8b7ab30888e1"
+                },
+                {
+                    "description": "Pad 3 [GND] of LED12 on B.Cu",
+                    "pos": {
+                        "x": 279.6,
+                        "y": 132.575
+                    },
+                    "uuid": "a4eb21c6-285b-40a9-9401-daa21a94bf6e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint B1",
+                    "pos": {
+                        "x": 254.0,
+                        "y": 67.314533
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005bf2cc94"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 209.5,
+                        "y": 123.5
+                    },
+                    "uuid": "065b9982-55f2-4822-977e-07e8a06e7b35"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 231.0,
+                        "y": 123.5
+                    },
+                    "uuid": "071522c0-d0ed-49b9-906e-6295f67fb0dc"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D9",
+                    "pos": {
+                        "x": 280.031089,
+                        "y": 91.51
+                    },
+                    "uuid": "143ed874-a01f-4ced-ba4e-bbb66ddd1f70"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED16",
+                    "pos": {
+                        "x": 287.75,
+                        "y": 144.3841
+                    },
+                    "uuid": "15699041-ed40-45ee-87d8-f5e206a88536"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 238.718911,
+                        "y": 150.8341
+                    },
+                    "uuid": "1f8b2c0c-b042-4e2e-80f6-4959a27b238f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED14",
+                    "pos": {
+                        "x": 262.179681,
+                        "y": 146.7341
+                    },
+                    "uuid": "22962957-1efd-404d-83db-5b233b6c15b0"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED8",
+                    "pos": {
+                        "x": 220.25,
+                        "y": 144.3841
+                    },
+                    "uuid": "35c09d1f-2914-4d1e-a002-df30af772f3b"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 238.718911,
+                        "y": 110.13
+                    },
+                    "uuid": "382ca670-6ae8-4de6-90f9-f241d1337171"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED9",
+                    "pos": {
+                        "x": 272.929681,
+                        "y": 87.41
+                    },
+                    "uuid": "4344bc11-e822-474b-8d61-d12211e719b1"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D11",
+                    "pos": {
+                        "x": 290.781089,
+                        "y": 106.63
+                    },
+                    "uuid": "43707e99-bdd7-4b02-9974-540ed6c2b0aa"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D16",
+                    "pos": {
+                        "x": 287.75,
+                        "y": 152.5841
+                    },
+                    "uuid": "6241e6d3-a754-45b6-9f7c-e43019b93226"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED6",
+                    "pos": {
+                        "x": 245.820319,
+                        "y": 146.7341
+                    },
+                    "uuid": "6a2bcc72-047b-4846-8583-1109e3552669"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 220.25,
+                        "y": 152.5841
+                    },
+                    "uuid": "6e435cd4-da2b-4602-a0aa-5dd988834dff"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED2",
+                    "pos": {
+                        "x": 245.820319,
+                        "y": 106.03
+                    },
+                    "uuid": "71f8d568-0f23-4ff2-8e60-1600ce517a48"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D13",
+                    "pos": {
+                        "x": 298.5,
+                        "y": 123.5
+                    },
+                    "uuid": "72b36951-3ec7-4569-9c88-cf9b4afe1cae"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED15",
+                    "pos": {
+                        "x": 313.320319,
+                        "y": 146.7341
+                    },
+                    "uuid": "751d823e-1d7b-4501-9658-d06d459b0e16"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED13",
+                    "pos": {
+                        "x": 298.5,
+                        "y": 131.7
+                    },
+                    "uuid": "761c8e29-382a-475c-a37a-7201cc9cd0f5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D14",
+                    "pos": {
+                        "x": 269.281089,
+                        "y": 150.8341
+                    },
+                    "uuid": "7a74c4b1-6243-4a12-85a2-bc41d346e7aa"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED7",
+                    "pos": {
+                        "x": 194.679681,
+                        "y": 146.7341
+                    },
+                    "uuid": "7b766787-7689-40b8-9ef5-c0b1af45a9ae"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D10",
+                    "pos": {
+                        "x": 269.281089,
+                        "y": 110.13
+                    },
+                    "uuid": "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED10",
+                    "pos": {
+                        "x": 262.179681,
+                        "y": 106.03
+                    },
+                    "uuid": "b0b4c3cb-e7ea-49c0-8162-be3bbab3e4ec"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 217.218911,
+                        "y": 106.63
+                    },
+                    "uuid": "c1c799a0-3c93-493a-9ad7-8a0561bc69ee"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 227.968911,
+                        "y": 91.51
+                    },
+                    "uuid": "c701ee8e-1214-4781-a973-17bef7b6e3eb"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 201.781089,
+                        "y": 150.8341
+                    },
+                    "uuid": "d21cc5e4-177a-4e1d-a8d5-060ed33e5b8e"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D15",
+                    "pos": {
+                        "x": 306.218911,
+                        "y": 150.8341
+                    },
+                    "uuid": "d7e4abd8-69f5-4706-b12e-898194e5bf56"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED12",
+                    "pos": {
+                        "x": 277.0,
+                        "y": 131.7
+                    },
+                    "uuid": "d95c6650-fcd9-4184-97fe-fde43ea5c0cd"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED5",
+                    "pos": {
+                        "x": 209.5,
+                        "y": 131.7
+                    },
+                    "uuid": "e0830067-5b66-4ce1-b2d1-aaa8af20baf7"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint D12",
+                    "pos": {
+                        "x": 277.0,
+                        "y": 123.5
+                    },
+                    "uuid": "e091e263-c616-48ef-a460-465c70218987"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 235.070319,
+                        "y": 87.41
+                    },
+                    "uuid": "e70b6168-f98e-4322-bc55-500948ef7b77"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED3",
+                    "pos": {
+                        "x": 224.320319,
+                        "y": 110.73
+                    },
+                    "uuid": "eac8d865-0226-4958-b547-6b5592f39713"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED11",
+                    "pos": {
+                        "x": 283.679681,
+                        "y": 110.73
+                    },
+                    "uuid": "eb473bfd-fc2d-4cf0-8714-6b7dd95b0a03"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint LED4",
+                    "pos": {
+                        "x": 231.0,
+                        "y": 131.7
+                    },
+                    "uuid": "fa00d3f4-bb71-4b1d-aa40-ae9267e2c41f"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

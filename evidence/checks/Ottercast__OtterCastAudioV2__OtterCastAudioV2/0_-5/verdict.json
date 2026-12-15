@@ -1,0 +1,100 @@
+{
+ "accepted": false,
+ "before": [
+  220,
+  459,
+  0
+ ],
+ "changed_contacts": [
+  "0674c5a1-ca4b-4b6b-aa60-3847e1a37d52",
+  "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+ ],
+ "counts": [
+  221,
+  461,
+  0
+ ],
+ "frozen": "d48bb091dfaaae2b80c3bad99904eaa25e23aac08571974d6058b62be876bf98",
+ "graph_sha": "a755eb1d6203c3157bce157fcfd571caea7578b0723082928c869f176259931f",
+ "id": "Ottercast__OtterCastAudioV2__OtterCastAudioV2",
+ "inventory_equal": true,
+ "new": [
+  [
+   [
+    "error",
+    "clearance",
+    [
+     "05fda319-28dc-4877-8331-02cb10501361",
+     "835d4ac3-3fb1-48d9-8c28-6093fe917376"
+    ],
+    "Clearance violation ( clearance 0.1100 mm; actual 0.0351 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "clearance",
+    [
+     "835d4ac3-3fb1-48d9-8c28-6093fe917376",
+     "9cdc04e7-a7c1-410b-8dd7-1b5a287afb98"
+    ],
+    "Clearance violation ( clearance 0.1100 mm; actual 0.0351 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "4373547b-d3a9-4735-9a12-7e388d4b1d9d",
+     "b7bf6e08-7978-4190-aff5-c90d967f0f9c"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2350 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "4373547b-d3a9-4735-9a12-7e388d4b1d9d",
+     "88cb65f4-7e9e-44eb-8692-3b6e2e788a94"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2350 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "warning",
+    "silk_overlap",
+    [
+     "2be498d5-e7b2-4098-b853-d60412f65c3b",
+     "f2a44eaf-666f-422c-bb4d-a717499c3d1a"
+    ],
+    "Silkscreen overlap"
+   ],
+   1
+  ],
+  [
+   [
+    "warning",
+    "silk_over_copper",
+    [
+     "f2a44eaf-666f-422c-bb4d-a717499c3d1a"
+    ],
+    "Silkscreen clipped by solder mask"
+   ],
+   1
+  ]
+ ],
+ "raw_sha": "974a9398353e5f105b65277bc3e2c7a654703bcd823720d1cb0e5532631bd8ae",
+ "reason": "pad contacts, new markers, no net reduction",
+ "refill_sha": "4a739361fb73cee974162e1a4dbf4638fc8faef5c61e1b58d74132a93010915a",
+ "target": 0,
+ "x": 0,
+ "y": -5
+}

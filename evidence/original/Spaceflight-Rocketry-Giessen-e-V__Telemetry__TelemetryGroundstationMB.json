@@ -1,0 +1,2245 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:26:59+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of J7",
+                    "pos": {
+                        "x": 162.335,
+                        "y": 71.5
+                    },
+                    "uuid": "377ae49e-015f-41d2-931c-5981a1cec19e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of J7",
+                    "pos": {
+                        "x": 165.755,
+                        "y": 68.96
+                    },
+                    "uuid": "31a50140-91a2-40a7-9629-b7d2b8991680"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of J3",
+                    "pos": {
+                        "x": 196.335,
+                        "y": 71.5
+                    },
+                    "uuid": "cac36131-f8f8-401d-9b8b-d2c59e37b074"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of J3",
+                    "pos": {
+                        "x": 199.755,
+                        "y": 68.96
+                    },
+                    "uuid": "bba5e046-301c-4a09-b9e0-38c411474467"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad A1_B12 [GND] of J12 on F.Cu",
+                    "pos": {
+                        "x": 169.6925,
+                        "y": 132.825
+                    },
+                    "uuid": "674fa569-a828-4cae-af52-75ac3bcf22d1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 35 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 127.425,
+                        "y": 82.25
+                    },
+                    "uuid": "c4d869d1-4252-48e5-9b37-cf3598fcd1bc"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 57 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 133.3375,
+                        "y": 90.6625
+                    },
+                    "uuid": "a4740874-8d51-4324-a761-2e05439e748a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 2 [GND] of R34 on F.Cu",
+                    "pos": {
+                        "x": 114.5,
+                        "y": 98.0
+                    },
+                    "uuid": "7fc912f1-3bb4-480e-b21d-3fd2578bda00"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 7 [GND] of J5",
+                    "pos": {
+                        "x": 128.335,
+                        "y": 71.5
+                    },
+                    "uuid": "a6bdd764-ff7e-4708-9f87-7e388090e63a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of J5",
+                    "pos": {
+                        "x": 131.755,
+                        "y": 68.96
+                    },
+                    "uuid": "5396704c-0c57-465d-835d-c4237e6cba1f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 2 [GND] of C10 on F.Cu",
+                    "pos": {
+                        "x": 141.375,
+                        "y": 90.25
+                    },
+                    "uuid": "015909cf-1ff1-442f-b9fb-34f4ce607eb1"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 3 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 131.662752
+                    },
+                    "uuid": "9d7379b0-1822-48f3-9a36-eb2f3fa5c691"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 12 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 130.6625
+                    },
+                    "uuid": "9a3ea081-695e-4c29-a602-9f8fa82810db"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad A1_B12 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 207.9375,
+                        "y": 113.612689
+                    },
+                    "uuid": "ffb27b2c-44db-4940-9b9c-c2da623e9351"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 3 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 113.662752
+                    },
+                    "uuid": "be8b33f4-7993-43a3-86e5-e984e98fe28c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 12 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 112.6625
+                    },
+                    "uuid": "8bdd2620-fcbc-4f87-afef-c4968301b277"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad A1_B12 [GND] of J4 on F.Cu",
+                    "pos": {
+                        "x": 207.9375,
+                        "y": 95.612689
+                    },
+                    "uuid": "ba4f7e1a-2818-4ab2-8ac9-35ab56373b71"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 2 [GND] of R33 on F.Cu",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 98.0
+                    },
+                    "uuid": "27865ff8-55d6-4202-844d-17dcbf0b88ad"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad A1_B12 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 207.9375,
+                        "y": 131.612689
+                    },
+                    "uuid": "ed28cc6a-a70e-4884-a107-218c3f01b1d6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 3 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 95.662752
+                    },
+                    "uuid": "0ad1bfbe-2e06-44e1-abe8-fb8b7639ae7a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 12 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 94.6625
+                    },
+                    "uuid": "b0f05afb-8ec2-4ef1-b78e-14d7ee24a7f5"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 36.0
+                    },
+                    "uuid": "cdc0cf1f-6264-4e4b-971d-5d527f5d7cc9"
+                },
+                {
+                    "description": "Pad 1 [GND] of C12 on F.Cu",
+                    "pos": {
+                        "x": 144.6625,
+                        "y": 86.5
+                    },
+                    "uuid": "4430129e-3251-41a4-b004-a2600f4ee124"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U2-RS485/GPIO.1-Pad1)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 132.66275
+                    },
+                    "uuid": "d1ad9663-c9d8-40e7-8b3e-8192b95eac27"
+                },
+                {
+                    "description": "Pad 2 [unconnected-(U2-CLK/GPIO.0-Pad2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 132.162878
+                    },
+                    "uuid": "c6e5e893-c35d-4ba1-92f6-764cf0c0aecc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U2-RS485/GPIO.1-Pad1)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 132.66275
+                    },
+                    "uuid": "d1ad9663-c9d8-40e7-8b3e-8192b95eac27"
+                },
+                {
+                    "description": "Pad 20 [Net-(U2-~{TXT}/GPIO.2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 132.809689
+                    },
+                    "uuid": "18194dab-bf81-447b-aa31-95e2bdde1f79"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U2-CLK/GPIO.0-Pad2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 132.162878
+                    },
+                    "uuid": "c6e5e893-c35d-4ba1-92f6-764cf0c0aecc"
+                },
+                {
+                    "description": "Pad 20 [Net-(U2-~{TXT}/GPIO.2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 132.809689
+                    },
+                    "uuid": "18194dab-bf81-447b-aa31-95e2bdde1f79"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U2-CLK/GPIO.0-Pad2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 132.162878
+                    },
+                    "uuid": "c6e5e893-c35d-4ba1-92f6-764cf0c0aecc"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [D+2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 131.162626
+                    },
+                    "uuid": "d45120f3-03c9-4f67-afd6-ca91b96d21b6"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 130.6625
+                    },
+                    "uuid": "301c55cd-e70d-4360-8f1b-0e5ab5da2102"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 130.6625
+                    },
+                    "uuid": "301c55cd-e70d-4360-8f1b-0e5ab5da2102"
+                },
+                {
+                    "description": "Pad 6 [+3V3] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 130.162628
+                    },
+                    "uuid": "b978da8a-b7e2-4b42-9933-ed464eff8c0a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-2] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 130.6625
+                    },
+                    "uuid": "301c55cd-e70d-4360-8f1b-0e5ab5da2102"
+                },
+                {
+                    "description": "Pad 7 [+3V3] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 130.015689
+                    },
+                    "uuid": "b016dd31-e3b6-4bb7-b1f9-8e7d7ebd1caf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [+3V3] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 130.015689
+                    },
+                    "uuid": "b016dd31-e3b6-4bb7-b1f9-8e7d7ebd1caf"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(U2-VBUS)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 130.015689
+                    },
+                    "uuid": "e868c2b0-ba11-4327-8296-1c8210553941"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 9 [unconnected-(U2-~{RST}-Pad9)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 130.015689
+                    },
+                    "uuid": "1c13606f-1648-4bea-8f64-fb65fc0eeebd"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 130.015689
+                    },
+                    "uuid": "8107e0e1-f6b4-43ee-9c31-72f8efe982d6"
+                },
+                {
+                    "description": "Pad 11 [unconnected-(U2-~{SUSPEND}-Pad11)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 130.162628
+                    },
+                    "uuid": "17ed6c9b-ea57-44ab-9941-e19e47f87cf5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 130.015689
+                    },
+                    "uuid": "8107e0e1-f6b4-43ee-9c31-72f8efe982d6"
+                },
+                {
+                    "description": "Pad 12 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 130.6625
+                    },
+                    "uuid": "9a3ea081-695e-4c29-a602-9f8fa82810db"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 130.015689
+                    },
+                    "uuid": "8107e0e1-f6b4-43ee-9c31-72f8efe982d6"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 11 [unconnected-(U2-~{SUSPEND}-Pad11)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 130.162628
+                    },
+                    "uuid": "17ed6c9b-ea57-44ab-9941-e19e47f87cf5"
+                },
+                {
+                    "description": "Pad 12 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 130.6625
+                    },
+                    "uuid": "9a3ea081-695e-4c29-a602-9f8fa82810db"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 13 [unconnected-(U2-~{WAKEUP}-Pad13)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 131.162626
+                    },
+                    "uuid": "b4b0c0dd-de96-4721-95e7-ba0fbeea2d72"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 14 [unconnected-(U2-SUSPEND-Pad14)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 131.662752
+                    },
+                    "uuid": "66f0ea4b-389b-4d27-a726-4253181463de"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP2-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 132.162878
+                    },
+                    "uuid": "3b6dc7b1-8996-4473-9699-84adb4dee0c7"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP2-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 132.162878
+                    },
+                    "uuid": "3b6dc7b1-8996-4473-9699-84adb4dee0c7"
+                },
+                {
+                    "description": "Pad 16 [unconnected-(U2-~{RTS}-Pad16)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 132.66275
+                    },
+                    "uuid": "38bf8e70-edf4-4e3e-9db6-6b511304b535"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP2-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 132.162878
+                    },
+                    "uuid": "3b6dc7b1-8996-4473-9699-84adb4dee0c7"
+                },
+                {
+                    "description": "Pad 17 [Net-(D10-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 132.809689
+                    },
+                    "uuid": "02c86c1a-fac8-475b-b9c7-ea2d052479a4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 16 [unconnected-(U2-~{RTS}-Pad16)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 132.66275
+                    },
+                    "uuid": "38bf8e70-edf4-4e3e-9db6-6b511304b535"
+                },
+                {
+                    "description": "Pad 17 [Net-(D10-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 132.809689
+                    },
+                    "uuid": "02c86c1a-fac8-475b-b9c7-ea2d052479a4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 17 [Net-(D10-A)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 132.809689
+                    },
+                    "uuid": "02c86c1a-fac8-475b-b9c7-ea2d052479a4"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 18 [Net-(U2-TXD)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 132.809689
+                    },
+                    "uuid": "35fdabfe-ac32-4e6a-b5ec-4c3cbcee18a6"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 19 [unconnected-(U2-~{RXT}/GPIO.3-Pad19)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 132.809689
+                    },
+                    "uuid": "3b2baabe-705c-46f9-93ab-e6eb31ab1994"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 20 [Net-(U2-~{TXT}/GPIO.2)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 132.809689
+                    },
+                    "uuid": "18194dab-bf81-447b-aa31-95e2bdde1f79"
+                },
+                {
+                    "description": "Pad 21 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 131.412689
+                    },
+                    "uuid": "465c26ae-12e1-4177-aab1-ac7a8bd4a623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U1-RS485/GPIO.1-Pad1)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 114.66275
+                    },
+                    "uuid": "0e0a4406-5f67-4404-87d2-8ca53a65667f"
+                },
+                {
+                    "description": "Pad 2 [unconnected-(U1-CLK/GPIO.0-Pad2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 114.162878
+                    },
+                    "uuid": "ccb12f1d-5c1d-4254-899a-f4dfc1082186"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U1-RS485/GPIO.1-Pad1)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 114.66275
+                    },
+                    "uuid": "0e0a4406-5f67-4404-87d2-8ca53a65667f"
+                },
+                {
+                    "description": "Pad 20 [Net-(U1-~{TXT}/GPIO.2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 114.809689
+                    },
+                    "uuid": "3d65008b-3989-4684-9afa-c332e655eb42"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U1-CLK/GPIO.0-Pad2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 114.162878
+                    },
+                    "uuid": "ccb12f1d-5c1d-4254-899a-f4dfc1082186"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U1-CLK/GPIO.0-Pad2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 114.162878
+                    },
+                    "uuid": "ccb12f1d-5c1d-4254-899a-f4dfc1082186"
+                },
+                {
+                    "description": "Pad 20 [Net-(U1-~{TXT}/GPIO.2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 114.809689
+                    },
+                    "uuid": "3d65008b-3989-4684-9afa-c332e655eb42"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [D+1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 113.162626
+                    },
+                    "uuid": "8fc3d5c9-5548-4122-9e39-2ef87af267e9"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 112.6625
+                    },
+                    "uuid": "f0d917fd-ac88-4a92-b0d1-319dbbc7ed17"
+                },
+                {
+                    "description": "Pad 7 [+3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 112.015689
+                    },
+                    "uuid": "defe1a0c-5561-4884-b8e3-75828ceada82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 112.6625
+                    },
+                    "uuid": "f0d917fd-ac88-4a92-b0d1-319dbbc7ed17"
+                },
+                {
+                    "description": "Pad 6 [+3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 112.162628
+                    },
+                    "uuid": "a4e6c8a0-0184-46ea-b558-dafba2f5097a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 112.6625
+                    },
+                    "uuid": "f0d917fd-ac88-4a92-b0d1-319dbbc7ed17"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [+3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 112.015689
+                    },
+                    "uuid": "defe1a0c-5561-4884-b8e3-75828ceada82"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(U1-VBUS)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 112.015689
+                    },
+                    "uuid": "e16f4174-36c1-4dbb-a72e-bd59d30d5977"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 9 [unconnected-(U1-~{RST}-Pad9)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 112.015689
+                    },
+                    "uuid": "9e755a17-c5e7-4a5e-bdb5-eb51fc0ce83b"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U1-NC-Pad10)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 112.015689
+                    },
+                    "uuid": "b791e800-1498-4504-8927-386c7e704d42"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U1-NC-Pad10)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 112.015689
+                    },
+                    "uuid": "b791e800-1498-4504-8927-386c7e704d42"
+                },
+                {
+                    "description": "Pad 11 [unconnected-(U1-~{SUSPEND}-Pad11)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 112.162628
+                    },
+                    "uuid": "6600ba3a-c04e-4f29-86d0-a0a1c169fd7f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U1-NC-Pad10)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 112.015689
+                    },
+                    "uuid": "b791e800-1498-4504-8927-386c7e704d42"
+                },
+                {
+                    "description": "Pad 12 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 112.6625
+                    },
+                    "uuid": "8bdd2620-fcbc-4f87-afef-c4968301b277"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 11 [unconnected-(U1-~{SUSPEND}-Pad11)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 112.162628
+                    },
+                    "uuid": "6600ba3a-c04e-4f29-86d0-a0a1c169fd7f"
+                },
+                {
+                    "description": "Pad 12 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 112.6625
+                    },
+                    "uuid": "8bdd2620-fcbc-4f87-afef-c4968301b277"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 13 [unconnected-(U1-~{WAKEUP}-Pad13)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 113.162626
+                    },
+                    "uuid": "d7fb1b64-ab72-492a-8a4c-958ac0e233e0"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 14 [unconnected-(U1-SUSPEND-Pad14)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 113.662752
+                    },
+                    "uuid": "12bed9cc-3eda-42cf-bbdb-95413192257e"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP1-A)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 114.162878
+                    },
+                    "uuid": "3be73412-39e6-472a-b3ce-82007699564a"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP1-A)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 114.162878
+                    },
+                    "uuid": "3be73412-39e6-472a-b3ce-82007699564a"
+                },
+                {
+                    "description": "Pad 16 [unconnected-(U1-~{RTS}-Pad16)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 114.66275
+                    },
+                    "uuid": "70180438-cf01-4c7a-b807-59fd33e6edbc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP1-A)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 114.162878
+                    },
+                    "uuid": "3be73412-39e6-472a-b3ce-82007699564a"
+                },
+                {
+                    "description": "Pad 17 [TX5] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 114.809689
+                    },
+                    "uuid": "6ad8ae71-1235-4d75-b45d-34380d2ddeb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 16 [unconnected-(U1-~{RTS}-Pad16)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 114.66275
+                    },
+                    "uuid": "70180438-cf01-4c7a-b807-59fd33e6edbc"
+                },
+                {
+                    "description": "Pad 17 [TX5] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 114.809689
+                    },
+                    "uuid": "6ad8ae71-1235-4d75-b45d-34380d2ddeb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 17 [TX5] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 114.809689
+                    },
+                    "uuid": "6ad8ae71-1235-4d75-b45d-34380d2ddeb7"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 18 [RX5] of U1 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 114.809689
+                    },
+                    "uuid": "ac916850-8b1c-4266-9c5f-03d2508a5673"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 19 [Net-(U1-~{RXT}/GPIO.3)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 114.809689
+                    },
+                    "uuid": "98e1ab17-cf21-4892-9fa0-bbe66daeb544"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 20 [Net-(U1-~{TXT}/GPIO.2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 114.809689
+                    },
+                    "uuid": "3d65008b-3989-4684-9afa-c332e655eb42"
+                },
+                {
+                    "description": "Pad 21 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 113.412689
+                    },
+                    "uuid": "d024fcbf-d759-4904-8a71-b0dde5ff91cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U3-RS485/GPIO.1-Pad1)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 96.66275
+                    },
+                    "uuid": "e7466e51-dd01-4c83-a562-f1ab6f83c304"
+                },
+                {
+                    "description": "Pad 2 [unconnected-(U3-CLK/GPIO.0-Pad2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 96.162878
+                    },
+                    "uuid": "40fcf284-62cd-4181-b545-a9a69f02f606"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U3-RS485/GPIO.1-Pad1)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 96.66275
+                    },
+                    "uuid": "e7466e51-dd01-4c83-a562-f1ab6f83c304"
+                },
+                {
+                    "description": "Pad 20 [Net-(U3-~{TXT}/GPIO.2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 96.809689
+                    },
+                    "uuid": "c9709808-9662-4120-bee5-ae2168ce18af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U3-CLK/GPIO.0-Pad2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 96.162878
+                    },
+                    "uuid": "40fcf284-62cd-4181-b545-a9a69f02f606"
+                },
+                {
+                    "description": "Pad 20 [Net-(U3-~{TXT}/GPIO.2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 96.809689
+                    },
+                    "uuid": "c9709808-9662-4120-bee5-ae2168ce18af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U3-CLK/GPIO.0-Pad2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 96.162878
+                    },
+                    "uuid": "40fcf284-62cd-4181-b545-a9a69f02f606"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [D+3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 95.162626
+                    },
+                    "uuid": "1212a2a5-703c-45b7-98bb-eb99182fbb4b"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 94.6625
+                    },
+                    "uuid": "5cfe14e7-51b4-414d-86c1-7d41a13cf5e8"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 94.6625
+                    },
+                    "uuid": "5cfe14e7-51b4-414d-86c1-7d41a13cf5e8"
+                },
+                {
+                    "description": "Pad 6 [+3V3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 94.162628
+                    },
+                    "uuid": "7ef6932e-f76c-49ad-b8ea-a123a9d698cd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [D-3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.647,
+                        "y": 94.6625
+                    },
+                    "uuid": "5cfe14e7-51b4-414d-86c1-7d41a13cf5e8"
+                },
+                {
+                    "description": "Pad 7 [+3V3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 94.015689
+                    },
+                    "uuid": "68511c34-e804-45fa-bc09-a8ab87a42f29"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [+3V3] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 94.015689
+                    },
+                    "uuid": "68511c34-e804-45fa-bc09-a8ab87a42f29"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [Net-(U3-VBUS)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 94.015689
+                    },
+                    "uuid": "75e54fd3-21a0-41fa-bf22-a660352e6e1f"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 9 [unconnected-(U3-~{RST}-Pad9)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 94.015689
+                    },
+                    "uuid": "a9a270e7-6d35-4a04-b300-d9f9b55de6dc"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U3-NC-Pad10)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 94.015689
+                    },
+                    "uuid": "1e7eeccf-07c5-4389-95c8-7170fb51a7c7"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U3-NC-Pad10)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 94.015689
+                    },
+                    "uuid": "1e7eeccf-07c5-4389-95c8-7170fb51a7c7"
+                },
+                {
+                    "description": "Pad 12 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 94.6625
+                    },
+                    "uuid": "b0f05afb-8ec2-4ef1-b78e-14d7ee24a7f5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U3-NC-Pad10)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 94.015689
+                    },
+                    "uuid": "1e7eeccf-07c5-4389-95c8-7170fb51a7c7"
+                },
+                {
+                    "description": "Pad 11 [unconnected-(U3-~{SUSPEND}-Pad11)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 94.162628
+                    },
+                    "uuid": "1973de67-15f2-4db7-856f-f01aff470040"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 11 [unconnected-(U3-~{SUSPEND}-Pad11)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 94.162628
+                    },
+                    "uuid": "1973de67-15f2-4db7-856f-f01aff470040"
+                },
+                {
+                    "description": "Pad 12 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 94.6625
+                    },
+                    "uuid": "b0f05afb-8ec2-4ef1-b78e-14d7ee24a7f5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 13 [unconnected-(U3-~{WAKEUP}-Pad13)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 95.162626
+                    },
+                    "uuid": "9414ee7e-2270-48cb-a840-1850faa05b61"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 14 [unconnected-(U3-SUSPEND-Pad14)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 95.662752
+                    },
+                    "uuid": "2821f9ba-e407-4d9d-90f7-008b0c5f2229"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP3-A)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 96.162878
+                    },
+                    "uuid": "ce33cca0-d07a-45d8-a067-a2f69d9903cd"
+                },
+                {
+                    "description": "Pad 16 [unconnected-(U3-~{RTS}-Pad16)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 96.66275
+                    },
+                    "uuid": "cf6c26e1-55b0-47ac-b24f-f6877c890414"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1604 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP3-A)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 96.162878
+                    },
+                    "uuid": "ce33cca0-d07a-45d8-a067-a2f69d9903cd"
+                },
+                {
+                    "description": "Pad 17 [TX2] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 96.809689
+                    },
+                    "uuid": "b9df3b4a-5c1e-4f98-b0dc-9f6b0cb4a8ef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP3-A)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 197.853,
+                        "y": 96.162878
+                    },
+                    "uuid": "ce33cca0-d07a-45d8-a067-a2f69d9903cd"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Pad 16 [unconnected-(U3-~{RTS}-Pad16)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.0,
+                        "y": 96.66275
+                    },
+                    "uuid": "cf6c26e1-55b0-47ac-b24f-f6877c890414"
+                },
+                {
+                    "description": "Pad 17 [TX2] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 96.809689
+                    },
+                    "uuid": "b9df3b4a-5c1e-4f98-b0dc-9f6b0cb4a8ef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 17 [TX2] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.499811,
+                        "y": 96.809689
+                    },
+                    "uuid": "b9df3b4a-5c1e-4f98-b0dc-9f6b0cb4a8ef"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 18 [RX2] of U3 on F.Cu",
+                    "pos": {
+                        "x": 198.999937,
+                        "y": 96.809689
+                    },
+                    "uuid": "9cdcda6b-fe73-4721-9b74-515d45904cdc"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 19 [Net-(U3-~{RXT}/GPIO.3)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.500063,
+                        "y": 96.809689
+                    },
+                    "uuid": "c0543ca2-7923-4feb-a0f8-715f61593b23"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1397 mm)",
+            "items": [
+                {
+                    "description": "Pad 20 [Net-(U3-~{TXT}/GPIO.2)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 200.000189,
+                        "y": 96.809689
+                    },
+                    "uuid": "c9709808-9662-4120-bee5-ae2168ce18af"
+                },
+                {
+                    "description": "Pad 21 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 199.25,
+                        "y": 95.412689
+                    },
+                    "uuid": "7e4e79cd-a2b8-47a2-b487-91a91195e6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

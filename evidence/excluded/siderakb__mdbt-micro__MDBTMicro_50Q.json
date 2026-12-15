@@ -1,0 +1,64 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:04+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.1832 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.673,
+                        "y": 57.023
+                    },
+                    "uuid": "55cd8bac-48cf-47c7-948e-c2c8405931fb"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 51.9562,
+                        "y": 54.978
+                    },
+                    "uuid": "00dbeaa3-2a11-49fd-b478-51d381181b28"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.2000 mm; actual 0.1832 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.673,
+                        "y": 44.704
+                    },
+                    "uuid": "40ec1f8c-2b1c-4b53-b407-10424bc29c11"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 51.9562,
+                        "y": 43.828
+                    },
+                    "uuid": "c521c84a-668b-44f9-8059-96272c7838c8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

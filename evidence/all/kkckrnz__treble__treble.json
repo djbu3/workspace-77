@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:51:17+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PCB text 'TREBLE' on F.Mask",
+                    "pos": {
+                        "x": 207.0,
+                        "y": 162.75
+                    },
+                    "uuid": "39dab9cf-47b9-4282-82d4-101f0e29e35a"
+                },
+                {
+                    "description": "PCB text 'TREBLE' on F.Cu",
+                    "pos": {
+                        "x": 207.0,
+                        "y": 162.75
+                    },
+                    "uuid": "02be9bae-0f54-4700-a766-1235d6729c0b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'TREBLE' on F.Cu",
+                    "pos": {
+                        "x": 207.0,
+                        "y": 162.75
+                    },
+                    "uuid": "02be9bae-0f54-4700-a766-1235d6729c0b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "da59d32e-3fb3-4602-a751-f6661432e161"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

@@ -1,0 +1,256 @@
+{
+ "fallback": {},
+ "id": "stas2k__galspanic__galspanic",
+ "index": 232,
+ "marker": {
+  "description": "Items shorting two nets (nets  and VCC)",
+  "items": [
+   {
+    "description": "Polygon [<no net>] of JP5 on F.Cu",
+    "pos": {
+     "x": 65.705,
+     "y": 92.191
+    },
+    "uuid": "a2e954eb-f547-4f37-a6f0-a5b78a7477ef"
+   },
+   {
+    "description": "Pad 1 [VCC] of JP5 on F.Cu",
+    "pos": {
+     "x": 65.405,
+     "y": 91.791
+    },
+    "uuid": "ec34a024-276c-4933-a295-1e35161677e4"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "20a9a2a2-d88b-47ac-a0c7-4a5e816ee393": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        66.65,
+        90.796
+       ],
+       [
+        66.65,
+        95.386
+       ],
+       [
+        64.16,
+        95.386
+       ],
+       [
+        64.16,
+        90.796
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm",
+   "locked": false,
+   "pads": [
+    "ec34a024-276c-4933-a295-1e35161677e4",
+    "8036c2d7-66d5-4cf7-8fa5-f396459b713b",
+    "2440a0da-d768-4c90-897f-6aa48148939c"
+   ],
+   "pos": [
+    65.405,
+    93.091
+   ],
+   "ref": "JP5",
+   "value": "SolderJumper_3_Bridged12"
+  },
+  "a2e954eb-f547-4f37-a6f0-a5b78a7477ef": {
+   "box": [
+    65.105,
+    92.191,
+    65.705,
+    92.691
+   ],
+   "kind": "graphic",
+   "layer": "F.Cu",
+   "parent": "20a9a2a2-d88b-47ac-a0c7-4a5e816ee393"
+  },
+  "ec34a024-276c-4933-a295-1e35161677e4": {
+   "box": [
+    64.655,
+    91.291,
+    66.155,
+    92.341
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "VCC",
+   "parent": "20a9a2a2-d88b-47ac-a0c7-4a5e816ee393",
+   "polygon": [
+    [
+     [
+      [
+       65.72212,
+       91.28617
+      ],
+      [
+       65.849287,
+       91.320245
+      ],
+      [
+       65.850493,
+       91.320745
+      ],
+      [
+       65.964507,
+       91.386571
+      ],
+      [
+       65.965543,
+       91.387365
+      ],
+      [
+       66.058635,
+       91.480457
+      ],
+      [
+       66.059429,
+       91.481493
+      ],
+      [
+       66.125255,
+       91.595507
+      ],
+      [
+       66.125755,
+       91.596713
+      ],
+      [
+       66.15983,
+       91.72388
+      ],
+      [
+       66.16,
+       91.725174
+      ],
+      [
+       66.16,
+       92.341
+      ],
+      [
+       66.158536,
+       92.344536
+      ],
+      [
+       66.155,
+       92.346
+      ],
+      [
+       64.655,
+       92.346
+      ],
+      [
+       64.651464,
+       92.344536
+      ],
+      [
+       64.65,
+       92.341
+      ],
+      [
+       64.65,
+       91.725174
+      ],
+      [
+       64.65017,
+       91.72388
+      ],
+      [
+       64.684245,
+       91.596713
+      ],
+      [
+       64.684745,
+       91.595507
+      ],
+      [
+       64.750571,
+       91.481493
+      ],
+      [
+       64.751365,
+       91.480457
+      ],
+      [
+       64.844457,
+       91.387365
+      ],
+      [
+       64.845493,
+       91.386571
+      ],
+      [
+       64.959507,
+       91.320745
+      ],
+      [
+       64.960713,
+       91.320245
+      ],
+      [
+       65.08788,
+       91.28617
+      ],
+      [
+       65.089174,
+       91.286
+      ],
+      [
+       65.720826,
+       91.286
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    65.405,
+    91.791
+   ],
+   "ref": "JP5",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.15239999999999998,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.254,
+  "min_track_width": 0.15239999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_annulus": 0.127,
+  "min_via_diameter": 0.508,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/stas2k/galspanic/blob/b90ae3bb29a3ca4bceba48cc3b01dd7f7ca8adb1/galspanic.kicad_pcb"
+}

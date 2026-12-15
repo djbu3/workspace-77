@@ -1,0 +1,250 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:24+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint HS1",
+                    "pos": {
+                        "x": 21.055,
+                        "y": 65.65
+                    },
+                    "uuid": "4a57d722-bfb7-4d61-951e-d9055087e873"
+                },
+                {
+                    "description": "Footprint U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 69.05
+                    },
+                    "uuid": "b50b3616-b3c8-47f7-b607-759ffbd32ac9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "Track [A2] on F.Cu, length 6.1956 mm",
+                    "pos": {
+                        "x": 54.5752,
+                        "y": 61.0248
+                    },
+                    "uuid": "0a5eef24-4540-47ef-bea8-9eeee60ed327"
+                },
+                {
+                    "description": "PTH pad 6 [A3] of U14",
+                    "pos": {
+                        "x": 59.182,
+                        "y": 61.976
+                    },
+                    "uuid": "bda8cc6c-e6df-4484-bcc1-e50a4e484403"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 10 [D5] of J8",
+                    "pos": {
+                        "x": 145.16,
+                        "y": 149.46
+                    },
+                    "uuid": "91a123bd-3ec0-44eb-9d1e-601c22571caf"
+                },
+                {
+                    "description": "Track [D2] on B.Cu, length 3.2200 mm",
+                    "pos": {
+                        "x": 144.07,
+                        "y": 150.55
+                    },
+                    "uuid": "fa263f51-8051-4a68-8120-5e2ae8201eff"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of C9",
+                    "pos": {
+                        "x": 190.2606,
+                        "y": 96.7994
+                    },
+                    "uuid": "59106fd9-6674-4fe9-a80a-c08f640e6f46"
+                },
+                {
+                    "description": "Track [A3] on B.Cu, length 27.1912 mm",
+                    "pos": {
+                        "x": 189.2206,
+                        "y": 119.7206
+                    },
+                    "uuid": "80b3f94b-0d46-42d6-9d31-55e72e34db03"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1986 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of C15",
+                    "pos": {
+                        "x": 160.6188,
+                        "y": 56.9214
+                    },
+                    "uuid": "0344cb78-ade2-4866-b06c-54e556af4def"
+                },
+                {
+                    "description": "Track [/IRQ_DUART] on F.Cu, length 37.4000 mm",
+                    "pos": {
+                        "x": 132.6,
+                        "y": 58.0
+                    },
+                    "uuid": "3c9d8028-443f-49ac-9205-952a393376fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "Track [/DTACK_EXP] on B.Cu, length 51.6988 mm",
+                    "pos": {
+                        "x": 191.3006,
+                        "y": 127.1994
+                    },
+                    "uuid": "1ffc50d7-9f89-4ea7-8510-d954a094ea4b"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C9",
+                    "pos": {
+                        "x": 190.2606,
+                        "y": 96.7994
+                    },
+                    "uuid": "59106fd9-6674-4fe9-a80a-c08f640e6f46"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 10 [A11] of U1",
+                    "pos": {
+                        "x": 117.08,
+                        "y": 82.16
+                    },
+                    "uuid": "7ec79e4a-e65f-4571-8985-d12fafa7c48a"
+                },
+                {
+                    "description": "Track [A10] on B.Cu, length 12.5200 mm",
+                    "pos": {
+                        "x": 116.1288,
+                        "y": 81.2088
+                    },
+                    "uuid": "b0cd5f6f-2a3d-4545-afc2-69dd5fc25c55"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [VCC] of U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 69.05
+                    },
+                    "uuid": "215f579f-e85b-4c00-8921-a84dcabfb362"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-K)] of U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 67.35
+                    },
+                    "uuid": "813be41f-c3ac-49ea-ba1b-453a63a4aec0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 65.65
+                    },
+                    "uuid": "1fea03a2-9cbf-4373-81b1-74049f2bd2c5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [+5V] of U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 63.95
+                    },
+                    "uuid": "7e12b6bd-99b1-469b-880c-a30f2a4b5735"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0875 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of U15",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 62.25
+                    },
+                    "uuid": "408c91e5-0378-45c9-9c73-4b46681fcddf"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

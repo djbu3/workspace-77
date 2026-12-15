@@ -1,0 +1,4131 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:54+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S20",
+                    "pos": {
+                        "x": 131.605692,
+                        "y": 80.824008
+                    },
+                    "uuid": "d3cc27ff-f66c-4a5d-83f3-a9561d05fda5"
+                },
+                {
+                    "description": "Pad 1 [row4] of S20 on B.Cu",
+                    "pos": {
+                        "x": 129.880692,
+                        "y": 83.024008
+                    },
+                    "uuid": "6c99dfe2-fbf4-466a-b8ff-7ed4cf72537f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S20",
+                    "pos": {
+                        "x": 121.605692,
+                        "y": 80.824008
+                    },
+                    "uuid": "8f923f6c-99f0-48ae-844a-39fd24062f3c"
+                },
+                {
+                    "description": "Pad 1 [row4] of S20 on F.Cu",
+                    "pos": {
+                        "x": 123.330692,
+                        "y": 83.024008
+                    },
+                    "uuid": "a6e9dfa7-fb63-4a60-b377-f408a371b517"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S22",
+                    "pos": {
+                        "x": 149.605694,
+                        "y": 117.324005
+                    },
+                    "uuid": "d833df53-d590-46fa-ab4e-4e80ca2d6b77"
+                },
+                {
+                    "description": "Pad 1 [row5] of S22 on B.Cu",
+                    "pos": {
+                        "x": 147.880694,
+                        "y": 119.524005
+                    },
+                    "uuid": "04d97899-781e-445b-bd62-4ff7628c55fa"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S22",
+                    "pos": {
+                        "x": 139.605694,
+                        "y": 117.324005
+                    },
+                    "uuid": "911f84b4-74e1-4dfe-a47d-6babfbe5982c"
+                },
+                {
+                    "description": "Pad 1 [row5] of S22 on F.Cu",
+                    "pos": {
+                        "x": 141.330694,
+                        "y": 119.524005
+                    },
+                    "uuid": "f9693cfa-47ba-4d63-9506-f28f95a0cb44"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S1",
+                    "pos": {
+                        "x": 60.243975,
+                        "y": 128.723116
+                    },
+                    "uuid": "90e40ef2-d9c6-4fd4-9ba2-db47d6daa80b"
+                },
+                {
+                    "description": "Pad 1 [row0] of S1 on B.Cu",
+                    "pos": {
+                        "x": 58.717281,
+                        "y": 131.065088
+                    },
+                    "uuid": "6bf39f70-66e5-45a7-a51c-7f45bd1efe72"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S1",
+                    "pos": {
+                        "x": 50.282028,
+                        "y": 129.594674
+                    },
+                    "uuid": "55d95ee0-ebe8-440f-8234-4591249b9ef5"
+                },
+                {
+                    "description": "Pad 1 [row0] of S1 on F.Cu",
+                    "pos": {
+                        "x": 52.192206,
+                        "y": 131.635959
+                    },
+                    "uuid": "130ebe48-20b4-4095-8fed-7d92172396a8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S9",
+                    "pos": {
+                        "x": 95.605691,
+                        "y": 97.824003
+                    },
+                    "uuid": "d29f53c2-1b9b-4787-80f8-1ec6ddf2ccbb"
+                },
+                {
+                    "description": "Pad 1 [row2] of S9 on B.Cu",
+                    "pos": {
+                        "x": 93.880691,
+                        "y": 100.024003
+                    },
+                    "uuid": "d5b49a21-e178-4813-b78b-40d70241266e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S9",
+                    "pos": {
+                        "x": 85.605691,
+                        "y": 97.824003
+                    },
+                    "uuid": "d3d85dd8-b438-4abc-979e-cf0d8f037117"
+                },
+                {
+                    "description": "Pad 1 [row2] of S9 on F.Cu",
+                    "pos": {
+                        "x": 87.330691,
+                        "y": 100.024003
+                    },
+                    "uuid": "9312ba2a-6c7d-4315-a65f-8737342b273f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S23",
+                    "pos": {
+                        "x": 149.60569,
+                        "y": 100.324001
+                    },
+                    "uuid": "1b6f22e5-dd24-4d9f-a1e3-c3df9f051382"
+                },
+                {
+                    "description": "Pad 1 [row5] of S23 on B.Cu",
+                    "pos": {
+                        "x": 147.88069,
+                        "y": 102.524001
+                    },
+                    "uuid": "cb0c3742-0e07-48a7-a84f-dd6af06429b5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S23",
+                    "pos": {
+                        "x": 139.60569,
+                        "y": 100.324001
+                    },
+                    "uuid": "7c7f34eb-39d4-4637-962b-2957ecb537d5"
+                },
+                {
+                    "description": "Pad 1 [row5] of S23 on F.Cu",
+                    "pos": {
+                        "x": 141.33069,
+                        "y": 102.524001
+                    },
+                    "uuid": "89db864a-236c-4307-ac4f-8b3547a5656a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S2",
+                    "pos": {
+                        "x": 58.762336,
+                        "y": 111.787805
+                    },
+                    "uuid": "043b3c4f-229c-4d50-a618-810ad801f142"
+                },
+                {
+                    "description": "Pad 1 [row0] of S2 on B.Cu",
+                    "pos": {
+                        "x": 57.235642,
+                        "y": 114.129777
+                    },
+                    "uuid": "0c13724e-679c-4e1c-af38-ea6f0629aa05"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S2",
+                    "pos": {
+                        "x": 48.800389,
+                        "y": 112.659363
+                    },
+                    "uuid": "83a2edbe-6e00-4d1c-96c7-90ac713506cf"
+                },
+                {
+                    "description": "Pad 1 [row0] of S2 on F.Cu",
+                    "pos": {
+                        "x": 50.710567,
+                        "y": 114.700648
+                    },
+                    "uuid": "af1da7d8-66a1-4b52-b222-3383ed07d970"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S12",
+                    "pos": {
+                        "x": 113.605694,
+                        "y": 126.214005
+                    },
+                    "uuid": "b2d1d35f-2d94-40be-8961-92e05ef25c88"
+                },
+                {
+                    "description": "Pad 1 [row1] of S12 on B.Cu",
+                    "pos": {
+                        "x": 111.880694,
+                        "y": 128.414005
+                    },
+                    "uuid": "c52a720c-19f1-44ec-9237-59fcf3da8c3b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S12",
+                    "pos": {
+                        "x": 103.605694,
+                        "y": 126.214005
+                    },
+                    "uuid": "104a5b69-e457-432a-a9a3-5e4c500a1972"
+                },
+                {
+                    "description": "Pad 1 [row1] of S12 on F.Cu",
+                    "pos": {
+                        "x": 105.330694,
+                        "y": 128.414005
+                    },
+                    "uuid": "1777e1cc-7b82-45c8-9d1a-061728432724"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S24",
+                    "pos": {
+                        "x": 149.605702,
+                        "y": 83.324002
+                    },
+                    "uuid": "7b2701f8-f92c-4c11-9cfb-be2e3e23acd2"
+                },
+                {
+                    "description": "Pad 1 [row5] of S24 on B.Cu",
+                    "pos": {
+                        "x": 147.880702,
+                        "y": 85.524002
+                    },
+                    "uuid": "b16162b2-cc69-45cf-b734-7c2169d7ebdf"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S24",
+                    "pos": {
+                        "x": 139.605702,
+                        "y": 83.324002
+                    },
+                    "uuid": "3c40213e-9486-4791-b9a7-e6733f44253f"
+                },
+                {
+                    "description": "Pad 1 [row5] of S24 on F.Cu",
+                    "pos": {
+                        "x": 141.330702,
+                        "y": 85.524002
+                    },
+                    "uuid": "d49bedaa-9bd4-40e7-b56e-c97696813ac7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S3",
+                    "pos": {
+                        "x": 57.280683,
+                        "y": 94.852494
+                    },
+                    "uuid": "894abc57-b44b-49ae-9614-85cba5324933"
+                },
+                {
+                    "description": "Pad 1 [row0] of S3 on B.Cu",
+                    "pos": {
+                        "x": 55.753989,
+                        "y": 97.194466
+                    },
+                    "uuid": "c1648d22-b483-483f-9c44-c9f7ee9e5328"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S3",
+                    "pos": {
+                        "x": 47.318736,
+                        "y": 95.724052
+                    },
+                    "uuid": "41f139ac-ea81-4da7-81bd-c9aae944332b"
+                },
+                {
+                    "description": "Pad 1 [row0] of S3 on F.Cu",
+                    "pos": {
+                        "x": 49.228914,
+                        "y": 97.765337
+                    },
+                    "uuid": "0297e30e-b49d-48c2-932e-014ca45a08df"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S10",
+                    "pos": {
+                        "x": 95.605696,
+                        "y": 80.824001
+                    },
+                    "uuid": "15d6e012-f2f7-4459-b716-0239b5171128"
+                },
+                {
+                    "description": "Pad 1 [row2] of S10 on B.Cu",
+                    "pos": {
+                        "x": 93.880696,
+                        "y": 83.024001
+                    },
+                    "uuid": "6f4302e2-799e-4f72-831e-0542ae1a2a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S10",
+                    "pos": {
+                        "x": 85.605696,
+                        "y": 80.824001
+                    },
+                    "uuid": "8506f3d7-536f-43f8-9d88-2da51b3abcb4"
+                },
+                {
+                    "description": "Pad 1 [row2] of S10 on F.Cu",
+                    "pos": {
+                        "x": 87.330696,
+                        "y": 83.024001
+                    },
+                    "uuid": "fff3c97f-8d22-4611-91bd-03514cea801c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S6",
+                    "pos": {
+                        "x": 75.212191,
+                        "y": 93.28369000000001
+                    },
+                    "uuid": "76f0473e-0816-415d-8d85-74793442d85a"
+                },
+                {
+                    "description": "Pad 1 [row1] of S6 on B.Cu",
+                    "pos": {
+                        "x": 73.685497,
+                        "y": 95.625662
+                    },
+                    "uuid": "38e435fa-b1fe-48c5-a635-8786c62ef3c5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S6",
+                    "pos": {
+                        "x": 65.250244,
+                        "y": 94.155248
+                    },
+                    "uuid": "0c823781-6ab8-40bb-aeea-b631eb49e71b"
+                },
+                {
+                    "description": "Pad 1 [row1] of S6 on F.Cu",
+                    "pos": {
+                        "x": 67.160422,
+                        "y": 96.196533
+                    },
+                    "uuid": "cf88874a-358d-4064-b5a3-31cb3e3c73d2"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S16",
+                    "pos": {
+                        "x": 113.605697,
+                        "y": 58.214005
+                    },
+                    "uuid": "d3b68646-a5a3-4d3c-a6f5-491fc85b3c59"
+                },
+                {
+                    "description": "Pad 1 [row3] of S16 on B.Cu",
+                    "pos": {
+                        "x": 111.880697,
+                        "y": 60.414005
+                    },
+                    "uuid": "bd8756cc-82d8-4376-96aa-11905c364885"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S16",
+                    "pos": {
+                        "x": 103.605697,
+                        "y": 58.214005
+                    },
+                    "uuid": "b21a7a3c-a74f-4fa4-8803-dcfcf7a8b807"
+                },
+                {
+                    "description": "Pad 1 [row3] of S16 on F.Cu",
+                    "pos": {
+                        "x": 105.330697,
+                        "y": 60.414005
+                    },
+                    "uuid": "4c13388c-e796-45a0-a3d5-3f101da3ae70"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S5",
+                    "pos": {
+                        "x": 76.693836,
+                        "y": 110.218996
+                    },
+                    "uuid": "d315c04c-59f2-4e5c-968e-b1967e2c6ff7"
+                },
+                {
+                    "description": "Pad 1 [row1] of S5 on B.Cu",
+                    "pos": {
+                        "x": 75.167142,
+                        "y": 112.560968
+                    },
+                    "uuid": "170c949d-3be8-4921-9dd8-77db4072682d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S5",
+                    "pos": {
+                        "x": 66.731889,
+                        "y": 111.090554
+                    },
+                    "uuid": "3e94bb81-4dce-4f14-83b0-1956ab5206fd"
+                },
+                {
+                    "description": "Pad 1 [row1] of S5 on F.Cu",
+                    "pos": {
+                        "x": 68.642067,
+                        "y": 113.131839
+                    },
+                    "uuid": "be22db98-9154-4475-9c96-4bf9824cc775"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S8",
+                    "pos": {
+                        "x": 95.605702,
+                        "y": 114.824006
+                    },
+                    "uuid": "0ca9443d-a3ba-475a-b2a1-2ea784685f97"
+                },
+                {
+                    "description": "Pad 1 [row2] of S8 on B.Cu",
+                    "pos": {
+                        "x": 93.880702,
+                        "y": 117.024006
+                    },
+                    "uuid": "6802f46e-3be8-4e4f-8d61-824a24186a20"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S8",
+                    "pos": {
+                        "x": 85.605702,
+                        "y": 114.824006
+                    },
+                    "uuid": "b2754bcc-b7cd-45f8-8d9c-319f829ae827"
+                },
+                {
+                    "description": "Pad 1 [row2] of S8 on F.Cu",
+                    "pos": {
+                        "x": 87.330702,
+                        "y": 117.024006
+                    },
+                    "uuid": "75511ad5-4d69-45af-abee-f6bfcdcfa77a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S27",
+                    "pos": {
+                        "x": 169.838038,
+                        "y": 140.497746
+                    },
+                    "uuid": "af917639-0607-4ca3-84a6-b6a7641fb4bf"
+                },
+                {
+                    "description": "Pad 1 [row4] of S27 on B.Cu",
+                    "pos": {
+                        "x": 170.880794,
+                        "y": 143.09164
+                    },
+                    "uuid": "19ad3160-c448-4c6d-bf51-cd49d91b73db"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S27",
+                    "pos": {
+                        "x": 164.838038,
+                        "y": 149.158
+                    },
+                    "uuid": "a3df75f8-21ac-4bcd-becb-51e3ccd495cc"
+                },
+                {
+                    "description": "Pad 1 [row4] of S27 on F.Cu",
+                    "pos": {
+                        "x": 167.605794,
+                        "y": 148.764106
+                    },
+                    "uuid": "ed3dfe7a-c16a-4d2e-b531-767bde6f2b3b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 131.605699,
+                        "y": 97.824005
+                    },
+                    "uuid": "cd8b43ee-017d-4b9e-b13e-d1f728ec1d37"
+                },
+                {
+                    "description": "Pad 1 [row4] of S19 on B.Cu",
+                    "pos": {
+                        "x": 129.880699,
+                        "y": 100.024005
+                    },
+                    "uuid": "08fbf776-ffa8-4b2b-b5ad-50c45e7ab21b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 121.605699,
+                        "y": 97.824005
+                    },
+                    "uuid": "57e64c0c-26f8-4764-a1e6-d14eee93a843"
+                },
+                {
+                    "description": "Pad 1 [row4] of S19 on F.Cu",
+                    "pos": {
+                        "x": 123.330699,
+                        "y": 100.024005
+                    },
+                    "uuid": "91f8d041-8351-4635-9947-40d706ced367"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S14",
+                    "pos": {
+                        "x": 113.605694,
+                        "y": 92.214004
+                    },
+                    "uuid": "b373ed9d-be9a-4fee-8f30-083e4f8f4c91"
+                },
+                {
+                    "description": "Pad 1 [row3] of S14 on B.Cu",
+                    "pos": {
+                        "x": 111.880694,
+                        "y": 94.414004
+                    },
+                    "uuid": "b5bfb23b-fbc9-4a44-8619-bc40862379b0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S14",
+                    "pos": {
+                        "x": 103.605694,
+                        "y": 92.214004
+                    },
+                    "uuid": "557eb9f4-eed9-4e39-9e6c-8dddd6337dc5"
+                },
+                {
+                    "description": "Pad 1 [row3] of S14 on F.Cu",
+                    "pos": {
+                        "x": 105.330694,
+                        "y": 94.414004
+                    },
+                    "uuid": "1b17ba93-da7a-4231-8b93-b5e76f085b62"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S13",
+                    "pos": {
+                        "x": 113.605698,
+                        "y": 109.214004
+                    },
+                    "uuid": "4167cc01-0082-4c46-b452-d30649c9af43"
+                },
+                {
+                    "description": "Pad 1 [row3] of S13 on B.Cu",
+                    "pos": {
+                        "x": 111.880698,
+                        "y": 111.414004
+                    },
+                    "uuid": "6e60c210-47d9-4d1d-9bfe-c2dad1311818"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S13",
+                    "pos": {
+                        "x": 103.605698,
+                        "y": 109.214004
+                    },
+                    "uuid": "baca8942-87af-4673-8788-0419295551fd"
+                },
+                {
+                    "description": "Pad 1 [row3] of S13 on F.Cu",
+                    "pos": {
+                        "x": 105.330698,
+                        "y": 111.414004
+                    },
+                    "uuid": "84424ac9-ad09-4ad1-8a1d-9c8c6ba0922a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S18",
+                    "pos": {
+                        "x": 131.605698,
+                        "y": 114.824008
+                    },
+                    "uuid": "9ffc1c86-1404-4066-97ea-f7fe883b9619"
+                },
+                {
+                    "description": "Pad 1 [row4] of S18 on B.Cu",
+                    "pos": {
+                        "x": 129.880698,
+                        "y": 117.024008
+                    },
+                    "uuid": "52310250-6e20-4c16-8757-0061f955fc00"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S18",
+                    "pos": {
+                        "x": 121.605698,
+                        "y": 114.824008
+                    },
+                    "uuid": "4953b42b-2792-4787-b5d3-6c66fe69cec1"
+                },
+                {
+                    "description": "Pad 1 [row4] of S18 on F.Cu",
+                    "pos": {
+                        "x": 123.330698,
+                        "y": 117.024008
+                    },
+                    "uuid": "904d806d-235a-415f-be2e-6f4599e50e5c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S15",
+                    "pos": {
+                        "x": 113.605698,
+                        "y": 75.214005
+                    },
+                    "uuid": "aa85ca48-9f1d-4b00-98aa-50ccce781847"
+                },
+                {
+                    "description": "Pad 1 [row3] of S15 on B.Cu",
+                    "pos": {
+                        "x": 111.880698,
+                        "y": 77.414005
+                    },
+                    "uuid": "e2e8a551-8b4b-4169-ba2a-bbee2266930f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S15",
+                    "pos": {
+                        "x": 103.605698,
+                        "y": 75.214005
+                    },
+                    "uuid": "c0a0b395-3cc0-412c-b346-f7744abed4c7"
+                },
+                {
+                    "description": "Pad 1 [row3] of S15 on F.Cu",
+                    "pos": {
+                        "x": 105.330698,
+                        "y": 77.414005
+                    },
+                    "uuid": "dd7561d7-c658-463f-8681-52c8831f2806"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S21",
+                    "pos": {
+                        "x": 131.60569,
+                        "y": 63.824001
+                    },
+                    "uuid": "48a25d32-25dd-4280-a555-f694ab652cea"
+                },
+                {
+                    "description": "Pad 1 [row4] of S21 on B.Cu",
+                    "pos": {
+                        "x": 129.88069,
+                        "y": 66.024001
+                    },
+                    "uuid": "11e5c364-6ca0-452f-adfc-c10109cef3c5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S21",
+                    "pos": {
+                        "x": 121.60569,
+                        "y": 63.824001
+                    },
+                    "uuid": "e99eed51-0d0d-49cb-af15-b6562ae03353"
+                },
+                {
+                    "description": "Pad 1 [row4] of S21 on F.Cu",
+                    "pos": {
+                        "x": 123.33069,
+                        "y": 66.024001
+                    },
+                    "uuid": "8bcd0c6b-5023-40d9-ac10-4859cc135f47"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S11",
+                    "pos": {
+                        "x": 95.605698,
+                        "y": 63.824002
+                    },
+                    "uuid": "df09022d-59c3-4ae9-b643-8352be1f7d22"
+                },
+                {
+                    "description": "Pad 1 [row2] of S11 on B.Cu",
+                    "pos": {
+                        "x": 93.880698,
+                        "y": 66.024002
+                    },
+                    "uuid": "34c6ca28-eeb4-47e2-90fd-07ceb689172e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S11",
+                    "pos": {
+                        "x": 85.605698,
+                        "y": 63.824002
+                    },
+                    "uuid": "0ec90f5d-a82e-4f79-ba00-7d6af4adb82c"
+                },
+                {
+                    "description": "Pad 1 [row2] of S11 on F.Cu",
+                    "pos": {
+                        "x": 87.330698,
+                        "y": 66.024002
+                    },
+                    "uuid": "dbd467a2-fd84-4500-a3c0-94bd8a9cb7e0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S26",
+                    "pos": {
+                        "x": 150.464759,
+                        "y": 137.380325
+                    },
+                    "uuid": "cfe94c9d-b117-49fe-b7e5-c6e4eb3dfbe6"
+                },
+                {
+                    "description": "Pad 1 [row3] of S26 on B.Cu",
+                    "pos": {
+                        "x": 148.229135,
+                        "y": 139.058899
+                    },
+                    "uuid": "3c415678-50cc-4052-a5ea-209af96afe6e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S26",
+                    "pos": {
+                        "x": 140.8055,
+                        "y": 134.792135
+                    },
+                    "uuid": "68d051a0-7bee-4d85-b67d-bbf100d82921"
+                },
+                {
+                    "description": "Pad 1 [row3] of S26 on F.Cu",
+                    "pos": {
+                        "x": 141.902321,
+                        "y": 137.363634
+                    },
+                    "uuid": "3b142564-fa02-4ecf-b400-13edbd933450"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S7",
+                    "pos": {
+                        "x": 73.73055,
+                        "y": 76.348379
+                    },
+                    "uuid": "e5bf3a0d-caa8-44f6-a6d1-8b5ea497a25c"
+                },
+                {
+                    "description": "Pad 1 [row1] of S7 on B.Cu",
+                    "pos": {
+                        "x": 72.203856,
+                        "y": 78.690351
+                    },
+                    "uuid": "7897b7ed-faa7-438d-a7ae-629f59366b65"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S7",
+                    "pos": {
+                        "x": 63.768603,
+                        "y": 77.219937
+                    },
+                    "uuid": "73c42c8c-a3cb-4752-b3e6-13bd8af2bf89"
+                },
+                {
+                    "description": "Pad 1 [row1] of S7 on F.Cu",
+                    "pos": {
+                        "x": 65.678781,
+                        "y": 79.261222
+                    },
+                    "uuid": "04d8e753-1fe8-49f9-bf18-5197aaa0c950"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S25",
+                    "pos": {
+                        "x": 149.605694,
+                        "y": 66.324002
+                    },
+                    "uuid": "49e0b0c5-3ebd-43fc-9632-20e1ba401fbe"
+                },
+                {
+                    "description": "Pad 1 [row5] of S25 on B.Cu",
+                    "pos": {
+                        "x": 147.880694,
+                        "y": 68.524002
+                    },
+                    "uuid": "4ade704b-d6b3-4a57-a778-2e68332aa45d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S25",
+                    "pos": {
+                        "x": 139.605694,
+                        "y": 66.324002
+                    },
+                    "uuid": "3579f2ad-a8f2-4a43-b0f8-a8c5bcbd7c5e"
+                },
+                {
+                    "description": "Pad 1 [row5] of S25 on F.Cu",
+                    "pos": {
+                        "x": 141.330694,
+                        "y": 68.524002
+                    },
+                    "uuid": "4443a0f4-d13f-4ad5-b4a7-ad9b639e82d1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [inner_num] of S25 on B.Cu",
+                    "pos": {
+                        "x": 136.330694,
+                        "y": 66.324002
+                    },
+                    "uuid": "4a0da02a-edd0-47bb-8ea6-c798ea8489fb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of _5",
+                    "pos": {
+                        "x": 135.6057,
+                        "y": 69.823998
+                    },
+                    "uuid": "52adc031-c5c6-4b72-b233-01ffa02b0755"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S4",
+                    "pos": {
+                        "x": 78.175493,
+                        "y": 127.154308
+                    },
+                    "uuid": "35d11723-4ee6-4702-83b6-a3da10a4d1c8"
+                },
+                {
+                    "description": "Pad 1 [row1] of S4 on B.Cu",
+                    "pos": {
+                        "x": 76.648799,
+                        "y": 129.49628
+                    },
+                    "uuid": "6831aa48-bec2-49f9-b7fb-046144e0b45b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S4",
+                    "pos": {
+                        "x": 68.213546,
+                        "y": 128.025866
+                    },
+                    "uuid": "95ebee41-873e-4eb2-a25e-b0e711c12abc"
+                },
+                {
+                    "description": "Pad 1 [row1] of S4 on F.Cu",
+                    "pos": {
+                        "x": 70.123724,
+                        "y": 130.067151
+                    },
+                    "uuid": "b6c28197-efee-41da-81b0-e328e722578b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S17",
+                    "pos": {
+                        "x": 131.605699,
+                        "y": 131.823999
+                    },
+                    "uuid": "905a31d8-bf2a-4e44-813f-2cda775043bf"
+                },
+                {
+                    "description": "Pad 1 [row2] of S17 on B.Cu",
+                    "pos": {
+                        "x": 129.880699,
+                        "y": 134.023999
+                    },
+                    "uuid": "49484b22-065a-4102-b41a-9125b1d38fc1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of S17",
+                    "pos": {
+                        "x": 121.605699,
+                        "y": 131.823999
+                    },
+                    "uuid": "0f10d5cb-d1c4-417c-89c8-d8bd889fd39b"
+                },
+                {
+                    "description": "Pad 1 [row2] of S17 on F.Cu",
+                    "pos": {
+                        "x": 123.330699,
+                        "y": 134.023999
+                    },
+                    "uuid": "bd54baa8-3196-4b66-b608-e66b66cf8ff7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.828192,
+                        "y": 53.074008
+                    },
+                    "uuid": "84ebba4e-f39e-48d4-a13f-1d81260e0f91"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on F.Cu",
+                    "pos": {
+                        "x": 160.4057,
+                        "y": 53.674001
+                    },
+                    "uuid": "abb35258-0713-46c5-93bb-3ee6a68e0cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.828192,
+                        "y": 53.074008
+                    },
+                    "uuid": "84ebba4e-f39e-48d4-a13f-1d81260e0f91"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on B.Cu",
+                    "pos": {
+                        "x": 160.4057,
+                        "y": 53.674001
+                    },
+                    "uuid": "e2d2cd00-1df2-4f13-be3e-139ad90cf8a7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.828192,
+                        "y": 53.074008
+                    },
+                    "uuid": "84ebba4e-f39e-48d4-a13f-1d81260e0f91"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on F.Cu",
+                    "pos": {
+                        "x": 167.8057,
+                        "y": 53.674001
+                    },
+                    "uuid": "5c24f7b1-5c5f-4b9a-a43a-40c5c1667dfa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 154.828192,
+                        "y": 53.074008
+                    },
+                    "uuid": "84ebba4e-f39e-48d4-a13f-1d81260e0f91"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on B.Cu",
+                    "pos": {
+                        "x": 167.8057,
+                        "y": 53.674001
+                    },
+                    "uuid": "f296a225-6d67-4f3a-aae1-89b1c0b0f4c3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 41.25809,
+                        "y": 83.819066
+                    },
+                    "uuid": "5cbfd8fd-8086-4a31-a0ed-dc01585112fa"
+                },
+                {
+                    "description": "Pad 2 [outer_bottom] of S1 on B.Cu",
+                    "pos": {
+                        "x": 47.01949,
+                        "y": 129.880109
+                    },
+                    "uuid": "b66d071d-91b4-4853-8622-269b2ed128db"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 41.25809,
+                        "y": 83.819066
+                    },
+                    "uuid": "5cbfd8fd-8086-4a31-a0ed-dc01585112fa"
+                },
+                {
+                    "description": "Pad 2 [outer_home] of S2 on B.Cu",
+                    "pos": {
+                        "x": 45.537851,
+                        "y": 112.944798
+                    },
+                    "uuid": "41e4408d-9679-4188-b4f7-96f3589e055d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 41.25809,
+                        "y": 83.819066
+                    },
+                    "uuid": "5cbfd8fd-8086-4a31-a0ed-dc01585112fa"
+                },
+                {
+                    "description": "Pad 2 [outer_top] of S3 on B.Cu",
+                    "pos": {
+                        "x": 44.056198,
+                        "y": 96.009487
+                    },
+                    "uuid": "1b37b6af-8059-4183-a818-c7284a71ba5b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [middle_bottom] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 111.712584,
+                        "y": 100.279237
+                    },
+                    "uuid": "0cd78343-131e-416c-99e7-9e47be1b51fc"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.969379,
+                        "y": 104.935001
+                    },
+                    "uuid": "feba5586-82b7-478b-828f-04aa71af6804"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 5.0186 mm",
+                    "pos": {
+                        "x": 147.408376,
+                        "y": 73.474006
+                    },
+                    "uuid": "3914596d-e726-4cb1-9284-8225a306015e"
+                },
+                {
+                    "description": "Track [inner_top] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 146.254718,
+                        "y": 74.38705
+                    },
+                    "uuid": "76bea9f5-faa1-472d-8c58-eabce8a169d2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [inner_top] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 147.720387,
+                        "y": 74.387057
+                    },
+                    "uuid": "9304f051-a45c-42d5-bff7-1c3552a98999"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 6.0262 mm",
+                    "pos": {
+                        "x": 150.957073,
+                        "y": 77.022704
+                    },
+                    "uuid": "f43359b4-6aa9-4515-9890-c75c6574ea79"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.979367,
+                        "y": 70.934996
+                    },
+                    "uuid": "0f70e2da-f4e8-4d47-84a4-bcc732ce0d58"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.145057,
+                        "y": 70.534997
+                    },
+                    "uuid": "5e362dbe-6f50-4420-9463-520448172b36"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [outer_bottom] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 57.589182,
+                        "y": 119.993414
+                    },
+                    "uuid": "223ee600-09db-40a1-8b7b-1fa64bdd28fb"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.2798 mm",
+                    "pos": {
+                        "x": 66.111295,
+                        "y": 119.869844
+                    },
+                    "uuid": "dee26b07-3d84-4c5e-8d24-b55de7f1dc94"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 98.012887,
+                        "y": 66.534995
+                    },
+                    "uuid": "31cbd0e6-6d1c-4845-b214-f4c5673278b7"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 97.847204,
+                        "y": 66.134996
+                    },
+                    "uuid": "a834a37e-7a5b-4c06-a432-30ebc52855b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [outer_bottom] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 56.12909,
+                        "y": 120.121155
+                    },
+                    "uuid": "32e34389-c694-46a4-8c06-49cc70cc70db"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 2.3218 mm",
+                    "pos": {
+                        "x": 58.859239,
+                        "y": 120.504323
+                    },
+                    "uuid": "843636de-6602-4638-a2d6-b1ecc97cf0b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 5.4537 mm",
+                    "pos": {
+                        "x": 103.300949,
+                        "y": 66.134998
+                    },
+                    "uuid": "2a18452d-cef2-4b0d-82d8-3dede92047bd"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.6971 mm",
+                    "pos": {
+                        "x": 104.666636,
+                        "y": 65.334996
+                    },
+                    "uuid": "31f074f0-6bb5-4e96-b37e-771e1821e526"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 4.6476 mm",
+                    "pos": {
+                        "x": 148.887118,
+                        "y": 74.387062
+                    },
+                    "uuid": "1a899b1d-7ece-4644-94d5-478eed35962a"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 5.0186 mm",
+                    "pos": {
+                        "x": 147.408376,
+                        "y": 73.474006
+                    },
+                    "uuid": "3914596d-e726-4cb1-9284-8225a306015e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [middle_bottom] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 110.246913,
+                        "y": 100.279247
+                    },
+                    "uuid": "3a3f0a23-df2e-40b7-81d6-474f05547ffd"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.969379,
+                        "y": 104.935001
+                    },
+                    "uuid": "feba5586-82b7-478b-828f-04aa71af6804"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.979367,
+                        "y": 70.934996
+                    },
+                    "uuid": "0f70e2da-f4e8-4d47-84a4-bcc732ce0d58"
+                },
+                {
+                    "description": "Track [middle_top] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 110.254726,
+                        "y": 66.27706
+                    },
+                    "uuid": "368dbe2b-4c19-446b-813c-fdcfdf8cfd02"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 2.8182 mm",
+                    "pos": {
+                        "x": 93.673883,
+                        "y": 70.874005
+                    },
+                    "uuid": "4883dfd7-dde3-45d3-9c65-2f6081989334"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 97.847204,
+                        "y": 66.134996
+                    },
+                    "uuid": "a834a37e-7a5b-4c06-a432-30ebc52855b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 5.4537 mm",
+                    "pos": {
+                        "x": 103.466633,
+                        "y": 66.534996
+                    },
+                    "uuid": "4ce41171-adcf-421c-9e9a-1d00a0b14e41"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 97.847204,
+                        "y": 66.134996
+                    },
+                    "uuid": "a834a37e-7a5b-4c06-a432-30ebc52855b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1779 mm)",
+            "items": [
+                {
+                    "description": "Track [outer_top] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 53.173374,
+                        "y": 86.24768
+                    },
+                    "uuid": "54637a10-9c60-4419-8d6a-60dbc392a16e"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 55.214672,
+                        "y": 86.049058
+                    },
+                    "uuid": "6e650edc-eefe-4ad6-ba55-e74de70c635e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [outer_top] of D16 on F.Cu",
+                    "pos": {
+                        "x": 53.163387,
+                        "y": 86.228526
+                    },
+                    "uuid": "11a0edad-98a9-493d-91b8-75e295ef7115"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6591 mm",
+                    "pos": {
+                        "x": 54.239658,
+                        "y": 85.230924
+                    },
+                    "uuid": "4cef544d-8559-4499-98a9-0137effa35ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1779 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 55.214672,
+                        "y": 86.049058
+                    },
+                    "uuid": "6e650edc-eefe-4ad6-ba55-e74de70c635e"
+                },
+                {
+                    "description": "Track [outer_top] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 54.633477,
+                        "y": 86.119943
+                    },
+                    "uuid": "a0ee8224-bdac-478b-a983-774e8154713b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1503 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 126.755695,
+                        "y": 70.974
+                    },
+                    "uuid": "5088e7f0-13dd-4705-82bf-7fa49cbda693"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2505 mm",
+                    "pos": {
+                        "x": 126.739954,
+                        "y": 70.574002
+                    },
+                    "uuid": "7592b673-18cd-4ec2-b1ab-a62c135a4f55"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.6971 mm",
+                    "pos": {
+                        "x": 104.500945,
+                        "y": 64.934994
+                    },
+                    "uuid": "2afee3f2-9ba3-4e7e-8e87-59ed6bc5ac86"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.4343 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 65.335001
+                    },
+                    "uuid": "5a8bb9d6-1e9d-479e-a870-a55761e4ab2b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1639 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 124.955692,
+                        "y": 71.789743
+                    },
+                    "uuid": "6b5b09c3-4ab3-4140-8a67-11ba6eb0610f"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.3591 mm",
+                    "pos": {
+                        "x": 124.955698,
+                        "y": 69.574003
+                    },
+                    "uuid": "c13e9dd8-bb96-4727-bfbb-45247d9c884b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.135066,
+                        "y": 104.535002
+                    },
+                    "uuid": "14a0e669-14b8-4dcb-908b-3402d3577c3d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.969379,
+                        "y": 104.935001
+                    },
+                    "uuid": "feba5586-82b7-478b-828f-04aa71af6804"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 90.855707,
+                        "y": 104.574005
+                    },
+                    "uuid": "17df04fd-31aa-45f2-96f6-5ad0c3fef6f8"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 90.755702,
+                        "y": 104.974007
+                    },
+                    "uuid": "9a5f026d-a409-4c52-b382-a5249685e37b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 2.3219 mm",
+                    "pos": {
+                        "x": 58.98944,
+                        "y": 120.091404
+                    },
+                    "uuid": "305cec85-1e76-4297-a3cf-d324285358ca"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.2798 mm",
+                    "pos": {
+                        "x": 66.111295,
+                        "y": 119.869844
+                    },
+                    "uuid": "dee26b07-3d84-4c5e-8d24-b55de7f1dc94"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [index_home] of D10 on F.Cu",
+                    "pos": {
+                        "x": 128.255698,
+                        "y": 103.574004
+                    },
+                    "uuid": "27a9c1c4-4a1c-4404-a0b4-61a8277ff48e"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.6984 mm",
+                    "pos": {
+                        "x": 129.454061,
+                        "y": 104.474001
+                    },
+                    "uuid": "3ae8babd-b535-4a55-824b-9f25d2f9abdf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.979367,
+                        "y": 70.934996
+                    },
+                    "uuid": "0f70e2da-f4e8-4d47-84a4-bcc732ce0d58"
+                },
+                {
+                    "description": "Track [middle_top] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 111.72039,
+                        "y": 66.277053
+                    },
+                    "uuid": "dccd1d64-ae57-4c71-b630-f79956138c98"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 1.1469 mm",
+                    "pos": {
+                        "x": 124.955697,
+                        "y": 103.724004
+                    },
+                    "uuid": "41a5a013-67e8-4be5-8742-05889e5af4a1"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.1316 mm",
+                    "pos": {
+                        "x": 124.100948,
+                        "y": 104.935
+                    },
+                    "uuid": "890cd530-f186-4433-b97c-694d35a33086"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1779 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 12.6409 mm",
+                    "pos": {
+                        "x": 67.807444,
+                        "y": 84.947334
+                    },
+                    "uuid": "6eaf382a-a97b-4a5e-8ac9-630518ed095a"
+                },
+                {
+                    "description": "Track [outer_top] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 54.633477,
+                        "y": 86.119943
+                    },
+                    "uuid": "a0ee8224-bdac-478b-a983-774e8154713b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 10.3516 mm",
+                    "pos": {
+                        "x": 142.100945,
+                        "y": 107.334995
+                    },
+                    "uuid": "51a3e978-8a34-4f08-8440-86a3a050672d"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 142.955701,
+                        "y": 106.080245
+                    },
+                    "uuid": "56c0f824-850f-4179-a78d-fc70a9360dfe"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.7184 mm",
+                    "pos": {
+                        "x": 144.855696,
+                        "y": 73.074001
+                    },
+                    "uuid": "4cd50160-8628-44f3-b0af-409082aaef2c"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 143.855696,
+                        "y": 74.374006
+                    },
+                    "uuid": "721e1f09-b4e7-4e34-81a1-80349779e78c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 3.8494 mm",
+                    "pos": {
+                        "x": 106.084704,
+                        "y": 98.834996
+                    },
+                    "uuid": "67ae0e4f-bc8e-41e3-b3d4-e66ada70dd0d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 3.7000 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 99.234998
+                    },
+                    "uuid": "6cb2faa1-e372-4822-b014-c284ecffc254"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 10.1416 mm",
+                    "pos": {
+                        "x": 142.000951,
+                        "y": 73.435
+                    },
+                    "uuid": "7991ae82-3892-403f-824f-e14574726e07"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 132.025058,
+                        "y": 73.034997
+                    },
+                    "uuid": "9176ca8e-b3a4-4299-8d0c-97312b75a7a3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 54.510376,
+                        "y": 118.835207
+                    },
+                    "uuid": "7c112a1e-bd26-41ad-ba01-98d281d7d7bc"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 54.644854,
+                        "y": 119.224964
+                    },
+                    "uuid": "b87468a7-843a-4987-8b29-154d6ba3a789"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 106.955697,
+                        "y": 64.080252
+                    },
+                    "uuid": "4286d2eb-2a8a-485b-a089-50ae06db739c"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 106.955698,
+                        "y": 66.189746
+                    },
+                    "uuid": "79e97e4c-41cb-476d-a397-7e28963d01e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 3.0937 mm",
+                    "pos": {
+                        "x": 101.100947,
+                        "y": 100.534997
+                    },
+                    "uuid": "42a57866-f3aa-4ad4-97f7-dc112c121d1f"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 102.23526,
+                        "y": 98.835001
+                    },
+                    "uuid": "7c3412f4-72be-4124-9079-a02f227076a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.145057,
+                        "y": 70.534997
+                    },
+                    "uuid": "5e362dbe-6f50-4420-9463-520448172b36"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6527 mm",
+                    "pos": {
+                        "x": 111.408376,
+                        "y": 65.364002
+                    },
+                    "uuid": "7edd5347-231f-4d42-9219-74278eb81ba8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_home] on F.Cu, length 7.2063 mm",
+                    "pos": {
+                        "x": 98.881912,
+                        "y": 98.493625
+                    },
+                    "uuid": "2920d7b6-85cc-4a74-a206-7f2641ddfb50"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 3.0937 mm",
+                    "pos": {
+                        "x": 100.935261,
+                        "y": 100.135
+                    },
+                    "uuid": "7c95ca85-b02b-4eac-b76b-df79e567a2f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.145057,
+                        "y": 70.534997
+                    },
+                    "uuid": "5e362dbe-6f50-4420-9463-520448172b36"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 7.1216 mm",
+                    "pos": {
+                        "x": 124.100949,
+                        "y": 70.935
+                    },
+                    "uuid": "8625056a-580f-4a3f-a2c8-64aae8addfce"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [index_bottom] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 129.712569,
+                        "y": 105.89924
+                    },
+                    "uuid": "238225c4-c03d-4f91-b432-a2e0894e323f"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 10.3516 mm",
+                    "pos": {
+                        "x": 142.100945,
+                        "y": 107.334995
+                    },
+                    "uuid": "51a3e978-8a34-4f08-8440-86a3a050672d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [index_bottom] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 128.246908,
+                        "y": 105.899236
+                    },
+                    "uuid": "3e0f2249-9085-4fe6-9d35-6654ab59bd17"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.749368,
+                        "y": 107.334999
+                    },
+                    "uuid": "570c59bb-8280-4d76-8d1f-58186dcbd8a2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [index_top] on F.Cu, length 7.2964 mm",
+                    "pos": {
+                        "x": 129.720383,
+                        "y": 71.897053
+                    },
+                    "uuid": "1aa91735-1244-422e-ae82-dfe3294c79e9"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.859376,
+                        "y": 73.434995
+                    },
+                    "uuid": "9464b88c-4a22-4fa4-b355-ace48d4ac5da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 69.856328,
+                        "y": 117.534563
+                    },
+                    "uuid": "7d145e26-b8f0-4ad4-92e5-503500f6bbbc"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 2.2627 mm",
+                    "pos": {
+                        "x": 67.565757,
+                        "y": 118.136487
+                    },
+                    "uuid": "9111170f-a7fb-4977-a5b0-040e57fbfd40"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 7.0096 mm",
+                    "pos": {
+                        "x": 124.144702,
+                        "y": 104.534994
+                    },
+                    "uuid": "8878521f-5a0f-49f3-8af1-b061798513b8"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.969379,
+                        "y": 104.935001
+                    },
+                    "uuid": "feba5586-82b7-478b-828f-04aa71af6804"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 3.7000 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 99.234998
+                    },
+                    "uuid": "6cb2faa1-e372-4822-b014-c284ecffc254"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.2318 mm",
+                    "pos": {
+                        "x": 106.955697,
+                        "y": 97.964
+                    },
+                    "uuid": "8fc66c0f-0620-4052-9e34-6c370a8a7290"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2715 mm",
+                    "pos": {
+                        "x": 70.765594,
+                        "y": 118.759057
+                    },
+                    "uuid": "50784a8d-f51f-4902-826e-f852be0717e9"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.1301 mm",
+                    "pos": {
+                        "x": 70.582722,
+                        "y": 116.668878
+                    },
+                    "uuid": "98a97736-40cd-4730-96d7-5bba28350e9f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.2627 mm",
+                    "pos": {
+                        "x": 67.565757,
+                        "y": 118.136487
+                    },
+                    "uuid": "9111170f-a7fb-4977-a5b0-040e57fbfd40"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.9484 mm",
+                    "pos": {
+                        "x": 65.911378,
+                        "y": 119.485811
+                    },
+                    "uuid": "ac030f4f-9bb8-425e-8ca1-3f864e8ecbb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.2627 mm",
+                    "pos": {
+                        "x": 67.565757,
+                        "y": 118.136487
+                    },
+                    "uuid": "9111170f-a7fb-4977-a5b0-040e57fbfd40"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.2627 mm",
+                    "pos": {
+                        "x": 67.365843,
+                        "y": 117.752454
+                    },
+                    "uuid": "b5e1c8ef-9680-42a6-ad55-a90a4cb7b85d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 126.855692,
+                        "y": 104.874006
+                    },
+                    "uuid": "3829521e-b74b-48d4-832f-e0fda720d893"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 126.755697,
+                        "y": 104.474001
+                    },
+                    "uuid": "b8d2727d-501b-44de-98b7-0a5d5fb7fa43"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 90.755699,
+                        "y": 70.474008
+                    },
+                    "uuid": "798b4329-96fe-4f12-aa7a-7d3ddbb54e3b"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 90.855699,
+                        "y": 70.874004
+                    },
+                    "uuid": "94336602-f2d3-4758-a2fa-6e19f4eddeee"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.859376,
+                        "y": 73.434995
+                    },
+                    "uuid": "9464b88c-4a22-4fa4-b355-ace48d4ac5da"
+                },
+                {
+                    "description": "Track [index_top] on F.Cu, length 1.4657 mm",
+                    "pos": {
+                        "x": 128.25473,
+                        "y": 71.897053
+                    },
+                    "uuid": "d35e824b-4a25-485f-8d2c-ae03896d3e2b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.8241 mm",
+                    "pos": {
+                        "x": 129.564064,
+                        "y": 70.574005
+                    },
+                    "uuid": "3e9abbc8-b748-4ad9-b608-67750c75dc23"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.859376,
+                        "y": 73.434995
+                    },
+                    "uuid": "9464b88c-4a22-4fa4-b355-ace48d4ac5da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [inner_top] of D26 on F.Cu",
+                    "pos": {
+                        "x": 146.255696,
+                        "y": 74.374007
+                    },
+                    "uuid": "155c909d-deca-485b-bee6-5c7be3379e79"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6527 mm",
+                    "pos": {
+                        "x": 144.755693,
+                        "y": 73.474003
+                    },
+                    "uuid": "ade9c2ab-4183-4162-b545-e91fac668855"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 9.9759 mm",
+                    "pos": {
+                        "x": 142.000949,
+                        "y": 73.035001
+                    },
+                    "uuid": "636acbb3-4920-4ff9-ad51-62b3480cc961"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.3280 mm",
+                    "pos": {
+                        "x": 142.939958,
+                        "y": 74.374005
+                    },
+                    "uuid": "d06ee26e-7650-4aa0-8f3e-b0d2761134f0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 10.3516 mm",
+                    "pos": {
+                        "x": 142.100945,
+                        "y": 107.334995
+                    },
+                    "uuid": "51a3e978-8a34-4f08-8440-86a3a050672d"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.915054,
+                        "y": 106.935002
+                    },
+                    "uuid": "bb0b3bba-259d-4908-b799-8198d7a33823"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 2.7084 mm",
+                    "pos": {
+                        "x": 111.564067,
+                        "y": 98.964004
+                    },
+                    "uuid": "dbb31c7a-da4e-4576-828d-a5b60fb759ce"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.969379,
+                        "y": 104.935001
+                    },
+                    "uuid": "feba5586-82b7-478b-828f-04aa71af6804"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.3218 mm",
+                    "pos": {
+                        "x": 58.859239,
+                        "y": 120.504323
+                    },
+                    "uuid": "843636de-6602-4638-a2d6-b1ecc97cf0b3"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.7107 mm",
+                    "pos": {
+                        "x": 57.210791,
+                        "y": 118.598947
+                    },
+                    "uuid": "ded42dcb-4ce1-4dfb-8e44-bdf4b27ffc90"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_home] on F.Cu, length 7.2063 mm",
+                    "pos": {
+                        "x": 98.881912,
+                        "y": 98.493625
+                    },
+                    "uuid": "2920d7b6-85cc-4a74-a206-7f2641ddfb50"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 97.841578,
+                        "y": 100.135
+                    },
+                    "uuid": "e58cd3b2-f0e0-4c2b-a48e-7385186e1a82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 98.007264,
+                        "y": 100.534997
+                    },
+                    "uuid": "646ab867-7b42-4881-8d06-76ba0338f9a1"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.5469 mm",
+                    "pos": {
+                        "x": 93.402557,
+                        "y": 104.574006
+                    },
+                    "uuid": "effc8686-4b83-4efa-af48-96beb9ce1c87"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 108.755697,
+                        "y": 99.364002
+                    },
+                    "uuid": "466ff54c-1219-49f7-860b-6b5d6fe5bd14"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 108.855698,
+                        "y": 98.964002
+                    },
+                    "uuid": "f1626459-0794-474a-8002-5501fc70b6f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 10.3516 mm",
+                    "pos": {
+                        "x": 142.100945,
+                        "y": 107.334995
+                    },
+                    "uuid": "51a3e978-8a34-4f08-8440-86a3a050672d"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 10.1859 mm",
+                    "pos": {
+                        "x": 142.100949,
+                        "y": 106.934996
+                    },
+                    "uuid": "fc2ce4bc-c18b-4d54-aea6-34e8b6341cf5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1503 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2505 mm",
+                    "pos": {
+                        "x": 126.739954,
+                        "y": 70.574002
+                    },
+                    "uuid": "7592b673-18cd-4ec2-b1ab-a62c135a4f55"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6427 mm",
+                    "pos": {
+                        "x": 129.398385,
+                        "y": 70.974005
+                    },
+                    "uuid": "e2c87625-d399-4d39-aa9c-9698faf24edd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.8441 mm",
+                    "pos": {
+                        "x": 111.574056,
+                        "y": 64.964006
+                    },
+                    "uuid": "c9bc47ce-c24a-4cf3-86d7-c8a40f4cf9ba"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 108.7557,
+                        "y": 65.364003
+                    },
+                    "uuid": "e3a5165b-002f-4c3b-9692-e521457bfe13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.8569 mm",
+                    "pos": {
+                        "x": 147.574063,
+                        "y": 73.074004
+                    },
+                    "uuid": "185c348f-285f-4b1e-997c-c508780b591a"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6527 mm",
+                    "pos": {
+                        "x": 144.755693,
+                        "y": 73.474003
+                    },
+                    "uuid": "ade9c2ab-4183-4162-b545-e91fac668855"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_num] on F.Cu, length 7.2063 mm",
+                    "pos": {
+                        "x": 98.889722,
+                        "y": 64.491437
+                    },
+                    "uuid": "25895a63-5744-4d52-bd22-5a35f390d16d"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 5.4537 mm",
+                    "pos": {
+                        "x": 103.300949,
+                        "y": 66.134998
+                    },
+                    "uuid": "2a18452d-cef2-4b0d-82d8-3dede92047bd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.6971 mm",
+                    "pos": {
+                        "x": 104.500945,
+                        "y": 64.934994
+                    },
+                    "uuid": "2afee3f2-9ba3-4e7e-8e87-59ed6bc5ac86"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.6971 mm",
+                    "pos": {
+                        "x": 104.666636,
+                        "y": 65.334996
+                    },
+                    "uuid": "31f074f0-6bb5-4e96-b37e-771e1821e526"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.8241 mm",
+                    "pos": {
+                        "x": 129.564064,
+                        "y": 70.574005
+                    },
+                    "uuid": "3e9abbc8-b748-4ad9-b608-67750c75dc23"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6427 mm",
+                    "pos": {
+                        "x": 129.398385,
+                        "y": 70.974005
+                    },
+                    "uuid": "e2c87625-d399-4d39-aa9c-9698faf24edd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 106.955697,
+                        "y": 64.080252
+                    },
+                    "uuid": "4286d2eb-2a8a-485b-a089-50ae06db739c"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.4343 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 65.335001
+                    },
+                    "uuid": "5a8bb9d6-1e9d-479e-a870-a55761e4ab2b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.7525 mm",
+                    "pos": {
+                        "x": 93.508197,
+                        "y": 70.474003
+                    },
+                    "uuid": "489b1adc-abe1-4e8e-905b-69454ba32603"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 90.855699,
+                        "y": 70.874004
+                    },
+                    "uuid": "94336602-f2d3-4758-a2fa-6e19f4eddeee"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 2.7184 mm",
+                    "pos": {
+                        "x": 144.855696,
+                        "y": 73.074001
+                    },
+                    "uuid": "4cd50160-8628-44f3-b0af-409082aaef2c"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6527 mm",
+                    "pos": {
+                        "x": 144.755693,
+                        "y": 73.474003
+                    },
+                    "uuid": "ade9c2ab-4183-4162-b545-e91fac668855"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 1.6971 mm",
+                    "pos": {
+                        "x": 104.666636,
+                        "y": 65.334996
+                    },
+                    "uuid": "31f074f0-6bb5-4e96-b37e-771e1821e526"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.6000 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 64.934997
+                    },
+                    "uuid": "622aea48-caec-4bb4-babd-85da532d975f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 9.9759 mm",
+                    "pos": {
+                        "x": 142.000949,
+                        "y": 73.035001
+                    },
+                    "uuid": "636acbb3-4920-4ff9-ad51-62b3480cc961"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.859376,
+                        "y": 73.434995
+                    },
+                    "uuid": "9464b88c-4a22-4fa4-b355-ace48d4ac5da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 2.8182 mm",
+                    "pos": {
+                        "x": 93.673883,
+                        "y": 70.874005
+                    },
+                    "uuid": "4883dfd7-dde3-45d3-9c65-2f6081989334"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 90.755699,
+                        "y": 70.474008
+                    },
+                    "uuid": "798b4329-96fe-4f12-aa7a-7d3ddbb54e3b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 143.855696,
+                        "y": 74.374006
+                    },
+                    "uuid": "721e1f09-b4e7-4e34-81a1-80349779e78c"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 143.855699,
+                        "y": 72.074004
+                    },
+                    "uuid": "8b63e675-d5c2-4bab-a3ed-82518469ff54"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col0] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 132.025058,
+                        "y": 73.034997
+                    },
+                    "uuid": "9176ca8e-b3a4-4299-8d0c-97312b75a7a3"
+                },
+                {
+                    "description": "Track [col1] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.859376,
+                        "y": 73.434995
+                    },
+                    "uuid": "9464b88c-4a22-4fa4-b355-ace48d4ac5da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_num] on F.Cu, length 7.2063 mm",
+                    "pos": {
+                        "x": 98.889722,
+                        "y": 64.491437
+                    },
+                    "uuid": "25895a63-5744-4d52-bd22-5a35f390d16d"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 97.847204,
+                        "y": 66.134996
+                    },
+                    "uuid": "a834a37e-7a5b-4c06-a432-30ebc52855b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1508 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 2.6527 mm",
+                    "pos": {
+                        "x": 111.408376,
+                        "y": 65.364002
+                    },
+                    "uuid": "7edd5347-231f-4d42-9219-74278eb81ba8"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.2364 mm",
+                    "pos": {
+                        "x": 108.729951,
+                        "y": 64.964001
+                    },
+                    "uuid": "bc867227-3f45-4714-a929-e4a31eb0cc12"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.1216 mm",
+                    "pos": {
+                        "x": 124.100949,
+                        "y": 70.935
+                    },
+                    "uuid": "8625056a-580f-4a3f-a2c8-64aae8addfce"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.3591 mm",
+                    "pos": {
+                        "x": 124.955698,
+                        "y": 69.574003
+                    },
+                    "uuid": "c13e9dd8-bb96-4727-bfbb-45247d9c884b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.979367,
+                        "y": 70.934996
+                    },
+                    "uuid": "0f70e2da-f4e8-4d47-84a4-bcc732ce0d58"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 2.8441 mm",
+                    "pos": {
+                        "x": 111.574056,
+                        "y": 64.964006
+                    },
+                    "uuid": "c9bc47ce-c24a-4cf3-86d7-c8a40f4cf9ba"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1023 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.1016 mm",
+                    "pos": {
+                        "x": 161.263668,
+                        "y": 89.366003
+                    },
+                    "uuid": "276d0c71-38fe-4fcf-a5f5-762220c30f3d"
+                },
+                {
+                    "description": "Track [SDA] on F.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 160.309726,
+                        "y": 92.937054
+                    },
+                    "uuid": "cad2799f-7702-442e-853e-87bab0096c9c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1995 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 10.8921 mm",
+                    "pos": {
+                        "x": 164.834724,
+                        "y": 101.394976
+                    },
+                    "uuid": "520a1c9d-5b52-43a6-a48a-1be9db15b833"
+                },
+                {
+                    "description": "Via [ENCA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 164.085236,
+                        "y": 108.68705
+                    },
+                    "uuid": "f6170bc3-32f9-41e2-8cfe-1f49d5d3e0ec"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1547 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 160.309726,
+                        "y": 92.937054
+                    },
+                    "uuid": "cad2799f-7702-442e-853e-87bab0096c9c"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.7250 mm",
+                    "pos": {
+                        "x": 160.484721,
+                        "y": 88.587053
+                    },
+                    "uuid": "e26a305e-0704-4256-9225-07e0a9d811a2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 10.1416 mm",
+                    "pos": {
+                        "x": 142.000951,
+                        "y": 73.435
+                    },
+                    "uuid": "7991ae82-3892-403f-824f-e14574726e07"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 1.3502 mm",
+                    "pos": {
+                        "x": 142.955692,
+                        "y": 72.080249
+                    },
+                    "uuid": "e6fabc48-8ec7-4b59-a212-f1235780a8cc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_home] on F.Cu, length 1.5294 mm",
+                    "pos": {
+                        "x": 93.786291,
+                        "y": 103.589239
+                    },
+                    "uuid": "09e9bd88-89e1-4399-84b1-9b32043d9d45"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 97.841578,
+                        "y": 100.135
+                    },
+                    "uuid": "e58cd3b2-f0e0-4c2b-a48e-7385186e1a82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 5.5250 mm",
+                    "pos": {
+                        "x": 166.95973,
+                        "y": 94.062054
+                    },
+                    "uuid": "15d72692-6dcf-4eb5-ac3e-327cee9d6a1a"
+                },
+                {
+                    "description": "Track [SCL] on F.Cu, length 0.9546 mm",
+                    "pos": {
+                        "x": 163.534725,
+                        "y": 93.662051
+                    },
+                    "uuid": "3c64602c-3e7f-4367-b8db-12c5521cf568"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 1.5910 mm",
+                    "pos": {
+                        "x": 161.434717,
+                        "y": 94.062054
+                    },
+                    "uuid": "18fe75e8-060a-4cad-a1c6-582f0bebf443"
+                },
+                {
+                    "description": "Track [CS] on F.Cu, length 9.8250 mm",
+                    "pos": {
+                        "x": 159.234732,
+                        "y": 94.462053
+                    },
+                    "uuid": "5dca1139-5339-4d33-b241-74ccabaaf7a0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1023 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.1016 mm",
+                    "pos": {
+                        "x": 161.263668,
+                        "y": 89.366003
+                    },
+                    "uuid": "276d0c71-38fe-4fcf-a5f5-762220c30f3d"
+                },
+                {
+                    "description": "Track [SDA] on F.Cu, length 1.0253 mm",
+                    "pos": {
+                        "x": 160.309725,
+                        "y": 89.087061
+                    },
+                    "uuid": "89e291a8-69fd-4b37-ac81-fef9af6c72f7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col1] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 116.979367,
+                        "y": 70.934996
+                    },
+                    "uuid": "0f70e2da-f4e8-4d47-84a4-bcc732ce0d58"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.8496 mm",
+                    "pos": {
+                        "x": 123.994706,
+                        "y": 70.534998
+                    },
+                    "uuid": "ec42a68c-28c5-404d-803d-11cd2f671a89"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.8125 mm",
+                    "pos": {
+                        "x": 93.568246,
+                        "y": 104.974005
+                    },
+                    "uuid": "02d3f734-deac-4e37-b3c6-3a441fd2948d"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 97.841578,
+                        "y": 100.135
+                    },
+                    "uuid": "e58cd3b2-f0e0-4c2b-a48e-7385186e1a82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.4327 mm",
+                    "pos": {
+                        "x": 129.288375,
+                        "y": 104.874
+                    },
+                    "uuid": "17f8ddc2-6499-4d5a-b2c4-8199ca1d044c"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.915054,
+                        "y": 106.935002
+                    },
+                    "uuid": "bb0b3bba-259d-4908-b799-8198d7a33823"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS] on F.Cu, length 9.8250 mm",
+                    "pos": {
+                        "x": 159.234732,
+                        "y": 94.462053
+                    },
+                    "uuid": "5dca1139-5339-4d33-b241-74ccabaaf7a0"
+                },
+                {
+                    "description": "Track [SDA] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 167.959725,
+                        "y": 93.062047
+                    },
+                    "uuid": "9c130a7e-9dc2-4fe8-aeb2-7c1b592e2137"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 5.5250 mm",
+                    "pos": {
+                        "x": 166.95973,
+                        "y": 94.062054
+                    },
+                    "uuid": "15d72692-6dcf-4eb5-ac3e-327cee9d6a1a"
+                },
+                {
+                    "description": "Track [SCL] on F.Cu, length 1.2500 mm",
+                    "pos": {
+                        "x": 164.784733,
+                        "y": 93.662049
+                    },
+                    "uuid": "52037e99-b4e4-48a0-85d7-3662b625408b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 5.5250 mm",
+                    "pos": {
+                        "x": 166.95973,
+                        "y": 94.062054
+                    },
+                    "uuid": "15d72692-6dcf-4eb5-ac3e-327cee9d6a1a"
+                },
+                {
+                    "description": "Track [SCL] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 165.384722,
+                        "y": 93.062054
+                    },
+                    "uuid": "c13a8abe-2386-403b-bfc8-947fe46a533c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SDA] on F.Cu, length 5.5250 mm",
+                    "pos": {
+                        "x": 166.95973,
+                        "y": 94.062054
+                    },
+                    "uuid": "15d72692-6dcf-4eb5-ac3e-327cee9d6a1a"
+                },
+                {
+                    "description": "Track [CS] on F.Cu, length 9.8250 mm",
+                    "pos": {
+                        "x": 159.234732,
+                        "y": 94.462053
+                    },
+                    "uuid": "5dca1139-5339-4d33-b241-74ccabaaf7a0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [NN_SCL_GND] of Nice!View1",
+                    "pos": {
+                        "x": 161.565699,
+                        "y": 92.374001
+                    },
+                    "uuid": "6559e716-6fbb-4d5e-bee8-e1b25d015c83"
+                },
+                {
+                    "description": "Track [RST] on B.Cu, length 29.2029 mm",
+                    "pos": {
+                        "x": 160.415699,
+                        "y": 69.231082
+                    },
+                    "uuid": "a189d259-2982-4616-8344-c748c3dbb313"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.135066,
+                        "y": 104.535002
+                    },
+                    "uuid": "14a0e669-14b8-4dcb-908b-3402d3577c3d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 2.6427 mm",
+                    "pos": {
+                        "x": 111.398381,
+                        "y": 99.364004
+                    },
+                    "uuid": "262f8613-21a2-4b9a-955b-c784c04bba4f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 126.855692,
+                        "y": 104.874006
+                    },
+                    "uuid": "3829521e-b74b-48d4-832f-e0fda720d893"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.6984 mm",
+                    "pos": {
+                        "x": 129.454061,
+                        "y": 104.474001
+                    },
+                    "uuid": "3ae8babd-b535-4a55-824b-9f25d2f9abdf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [ring_num] on F.Cu, length 1.5294 mm",
+                    "pos": {
+                        "x": 93.794104,
+                        "y": 69.587068
+                    },
+                    "uuid": "3a5e1356-70bb-4aa0-bbd9-47a5b3c194ad"
+                },
+                {
+                    "description": "Track [col0] on F.Cu, length 6.1363 mm",
+                    "pos": {
+                        "x": 97.847204,
+                        "y": 66.134996
+                    },
+                    "uuid": "a834a37e-7a5b-4c06-a432-30ebc52855b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 3.0937 mm",
+                    "pos": {
+                        "x": 101.100947,
+                        "y": 100.534997
+                    },
+                    "uuid": "42a57866-f3aa-4ad4-97f7-dc112c121d1f"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 97.841578,
+                        "y": 100.135
+                    },
+                    "uuid": "e58cd3b2-f0e0-4c2b-a48e-7385186e1a82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 108.755697,
+                        "y": 99.364002
+                    },
+                    "uuid": "466ff54c-1219-49f7-860b-6b5d6fe5bd14"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.7084 mm",
+                    "pos": {
+                        "x": 111.564067,
+                        "y": 98.964004
+                    },
+                    "uuid": "dbb31c7a-da4e-4576-828d-a5b60fb759ce"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0869 mm)",
+            "items": [
+                {
+                    "description": "Track [switch_from] on F.Cu, length 3.3250 mm",
+                    "pos": {
+                        "x": 162.084721,
+                        "y": 55.887053
+                    },
+                    "uuid": "64b22111-f8c8-4fe0-8958-4a48358994a1"
+                },
+                {
+                    "description": "Pad 2 [RAW] of T1 on F.Cu",
+                    "pos": {
+                        "x": 163.3557,
+                        "y": 56.849001
+                    },
+                    "uuid": "6cad1268-fa9c-4353-bfca-8bc742c22ec0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0869 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of T1 on F.Cu",
+                    "pos": {
+                        "x": 161.8557,
+                        "y": 56.849001
+                    },
+                    "uuid": "72f54fa3-2b30-422c-9dec-d61b3120ddd2"
+                },
+                {
+                    "description": "Track [switch_from] on F.Cu, length 1.4327 mm",
+                    "pos": {
+                        "x": 161.071682,
+                        "y": 54.873996
+                    },
+                    "uuid": "bb64dd7c-be31-4f0b-b296-9fd7c7021f21"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2715 mm",
+                    "pos": {
+                        "x": 70.765594,
+                        "y": 118.759057
+                    },
+                    "uuid": "50784a8d-f51f-4902-826e-f852be0717e9"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 69.856328,
+                        "y": 117.534563
+                    },
+                    "uuid": "7d145e26-b8f0-4ad4-92e5-503500f6bbbc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 3.4804 mm",
+                    "pos": {
+                        "x": 131.749368,
+                        "y": 107.334999
+                    },
+                    "uuid": "570c59bb-8280-4d76-8d1f-58186dcbd8a2"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 10.1859 mm",
+                    "pos": {
+                        "x": 142.100949,
+                        "y": 106.934996
+                    },
+                    "uuid": "fc2ce4bc-c18b-4d54-aea6-34e8b6341cf5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 2.3219 mm",
+                    "pos": {
+                        "x": 58.98944,
+                        "y": 120.091404
+                    },
+                    "uuid": "305cec85-1e76-4297-a3cf-d324285358ca"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 2.4451 mm",
+                    "pos": {
+                        "x": 57.080601,
+                        "y": 119.011867
+                    },
+                    "uuid": "57e7e44f-6ae2-459e-acac-d23542b4e535"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 98.007264,
+                        "y": 100.534997
+                    },
+                    "uuid": "646ab867-7b42-4881-8d06-76ba0338f9a1"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.2777 mm",
+                    "pos": {
+                        "x": 97.841578,
+                        "y": 100.135
+                    },
+                    "uuid": "e58cd3b2-f0e0-4c2b-a48e-7385186e1a82"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.2343 mm",
+                    "pos": {
+                        "x": 69.791574,
+                        "y": 117.94176
+                    },
+                    "uuid": "6537e931-ad9b-4ea7-b9cf-0c8d343caa1f"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.2627 mm",
+                    "pos": {
+                        "x": 67.365843,
+                        "y": 117.752454
+                    },
+                    "uuid": "b5e1c8ef-9680-42a6-ad55-a90a4cb7b85d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 3.7000 mm",
+                    "pos": {
+                        "x": 106.100949,
+                        "y": 99.234998
+                    },
+                    "uuid": "6cb2faa1-e372-4822-b014-c284ecffc254"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 102.23526,
+                        "y": 98.835001
+                    },
+                    "uuid": "7c3412f4-72be-4124-9079-a02f227076a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 2.3218 mm",
+                    "pos": {
+                        "x": 58.859239,
+                        "y": 120.504323
+                    },
+                    "uuid": "843636de-6602-4638-a2d6-b1ecc97cf0b3"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 6.9484 mm",
+                    "pos": {
+                        "x": 65.911378,
+                        "y": 119.485811
+                    },
+                    "uuid": "ac030f4f-9bb8-425e-8ca1-3f864e8ecbb7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 7.8786 mm",
+                    "pos": {
+                        "x": 117.135066,
+                        "y": 104.535002
+                    },
+                    "uuid": "14a0e669-14b8-4dcb-908b-3402d3577c3d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.1316 mm",
+                    "pos": {
+                        "x": 124.100948,
+                        "y": 104.935
+                    },
+                    "uuid": "890cd530-f186-4433-b97c-694d35a33086"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1623 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 90.755702,
+                        "y": 104.974007
+                    },
+                    "uuid": "9a5f026d-a409-4c52-b382-a5249685e37b"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.5469 mm",
+                    "pos": {
+                        "x": 93.402557,
+                        "y": 104.574006
+                    },
+                    "uuid": "effc8686-4b83-4efa-af48-96beb9ce1c87"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col3] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 54.644854,
+                        "y": 119.224964
+                    },
+                    "uuid": "b87468a7-843a-4987-8b29-154d6ba3a789"
+                },
+                {
+                    "description": "Track [col2] on F.Cu, length 2.7107 mm",
+                    "pos": {
+                        "x": 57.210791,
+                        "y": 118.598947
+                    },
+                    "uuid": "ded42dcb-4ce1-4dfb-8e44-bdf4b27ffc90"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 7.0096 mm",
+                    "pos": {
+                        "x": 124.144702,
+                        "y": 104.534994
+                    },
+                    "uuid": "8878521f-5a0f-49f3-8af1-b061798513b8"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 124.955698,
+                        "y": 105.789746
+                    },
+                    "uuid": "baafc61d-1105-4e04-9c30-8a8684605043"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 142.955701,
+                        "y": 106.080245
+                    },
+                    "uuid": "56c0f824-850f-4179-a78d-fc70a9360dfe"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 142.955698,
+                        "y": 108.189747
+                    },
+                    "uuid": "d204b15e-7d0f-4938-b5c8-3ff4149b0eab"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1503 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 3.8494 mm",
+                    "pos": {
+                        "x": 106.084704,
+                        "y": 98.834996
+                    },
+                    "uuid": "67ae0e4f-bc8e-41e3-b3d4-e66ada70dd0d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.2088 mm",
+                    "pos": {
+                        "x": 106.955696,
+                        "y": 100.089752
+                    },
+                    "uuid": "d24e823a-5454-49cd-bc0e-abce38b4a98a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 3.8494 mm",
+                    "pos": {
+                        "x": 106.084704,
+                        "y": 98.834996
+                    },
+                    "uuid": "67ae0e4f-bc8e-41e3-b3d4-e66ada70dd0d"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 102.400945,
+                        "y": 99.234999
+                    },
+                    "uuid": "d5c1e78c-882e-48ba-ada1-f25970fae659"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [col2] on F.Cu, length 6.9484 mm",
+                    "pos": {
+                        "x": 65.911378,
+                        "y": 119.485811
+                    },
+                    "uuid": "ac030f4f-9bb8-425e-8ca1-3f864e8ecbb7"
+                },
+                {
+                    "description": "Track [col3] on F.Cu, length 7.2798 mm",
+                    "pos": {
+                        "x": 66.111295,
+                        "y": 119.869844
+                    },
+                    "uuid": "dee26b07-3d84-4c5e-8d24-b55de7f1dc94"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5000 mm; actual 0.1386 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [P1_RAW] of MCU1",
+                    "pos": {
+                        "x": 171.725688,
+                        "y": 57.904005
+                    },
+                    "uuid": "85939a11-c6a0-4daf-9efe-bc4ed752056c"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.46,
+                        "y": 53.08
+                    },
+                    "uuid": "805c6391-78c1-4bb6-94e0-170807477515"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5000 mm; actual 0.1386 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [RAW_P1] of MCU1",
+                    "pos": {
+                        "x": 156.485688,
+                        "y": 57.904005
+                    },
+                    "uuid": "296f21ba-099e-460a-94b9-26e1e570842d"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.46,
+                        "y": 53.08
+                    },
+                    "uuid": "805c6391-78c1-4bb6-94e0-170807477515"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [inner_num] of S25 on B.Cu",
+                    "pos": {
+                        "x": 136.330694,
+                        "y": 66.324002
+                    },
+                    "uuid": "4a0da02a-edd0-47bb-8ea6-c798ea8489fb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of _5",
+                    "pos": {
+                        "x": 135.6057,
+                        "y": 69.823998
+                    },
+                    "uuid": "52adc031-c5c6-4b72-b233-01ffa02b0755"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

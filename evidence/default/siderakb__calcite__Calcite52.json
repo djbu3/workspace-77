@@ -1,0 +1,1187 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:26+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 105.537
+                    },
+                    "uuid": "15075297-c0ca-453b-afda-5cff95c87d37"
+                },
+                {
+                    "description": "Footprint KEY37",
+                    "pos": {
+                        "x": 40.64,
+                        "y": 115.062
+                    },
+                    "uuid": "1b551719-bdd7-4454-85d9-5ea377384372"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 105.537
+                    },
+                    "uuid": "15075297-c0ca-453b-afda-5cff95c87d37"
+                },
+                {
+                    "description": "Footprint KEY25",
+                    "pos": {
+                        "x": 40.64,
+                        "y": 96.012
+                    },
+                    "uuid": "be552168-4dd4-4263-9060-ea74ae243a45"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 67.437
+                    },
+                    "uuid": "1aa16213-54b0-447d-b485-112c41cf3e0e"
+                },
+                {
+                    "description": "Footprint KEY1",
+                    "pos": {
+                        "x": 40.64,
+                        "y": 57.912
+                    },
+                    "uuid": "31a24f77-3287-4f60-b8ed-6ca7e0ed5cba"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 67.437
+                    },
+                    "uuid": "1aa16213-54b0-447d-b485-112c41cf3e0e"
+                },
+                {
+                    "description": "Footprint KEY13",
+                    "pos": {
+                        "x": 40.64,
+                        "y": 76.962
+                    },
+                    "uuid": "3f34456e-d5c9-4bce-8011-524ba68820a0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY48",
+                    "pos": {
+                        "x": 250.19,
+                        "y": 115.062
+                    },
+                    "uuid": "1d9bb082-8239-4be4-9035-2e02c5b8e93d"
+                },
+                {
+                    "description": "Footprint H10",
+                    "pos": {
+                        "x": 256.83,
+                        "y": 105.537
+                    },
+                    "uuid": "94ddb102-72e3-4b32-ab94-d6f7c1474139"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H9",
+                    "pos": {
+                        "x": 256.83,
+                        "y": 67.437
+                    },
+                    "uuid": "3542232f-32a4-4c57-bd8f-c30e8b1ba308"
+                },
+                {
+                    "description": "Footprint KEY12",
+                    "pos": {
+                        "x": 250.19,
+                        "y": 57.912
+                    },
+                    "uuid": "b60f3975-2853-48da-89ea-d2b2cf128faa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H9",
+                    "pos": {
+                        "x": 256.83,
+                        "y": 67.437
+                    },
+                    "uuid": "3542232f-32a4-4c57-bd8f-c30e8b1ba308"
+                },
+                {
+                    "description": "Footprint KEY24",
+                    "pos": {
+                        "x": 250.19,
+                        "y": 76.962
+                    },
+                    "uuid": "e323b45b-9fd1-40cc-a88a-65acf9df88cb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY36",
+                    "pos": {
+                        "x": 250.19,
+                        "y": 96.012
+                    },
+                    "uuid": "556d5090-c884-49f9-ba7b-e36295c5031f"
+                },
+                {
+                    "description": "Footprint H10",
+                    "pos": {
+                        "x": 256.83,
+                        "y": 105.537
+                    },
+                    "uuid": "94ddb102-72e3-4b32-ab94-d6f7c1474139"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 54.09,
+                        "y": 49.53
+                    },
+                    "uuid": "8c536caa-8dff-47ea-b12b-b519eadb45f5"
+                },
+                {
+                    "description": "Footprint KEY2",
+                    "pos": {
+                        "x": 59.69,
+                        "y": 57.912
+                    },
+                    "uuid": "8e5949bd-5080-491c-9403-c2c79a4c9a1f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY2",
+                    "pos": {
+                        "x": 59.69,
+                        "y": 57.912
+                    },
+                    "uuid": "8e5949bd-5080-491c-9403-c2c79a4c9a1f"
+                },
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 51.435,
+                        "y": 49.53
+                    },
+                    "uuid": "abcdf21d-30c2-40dd-9d04-ce9a4dedb231"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1586 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.1873 mm",
+                    "pos": {
+                        "x": 51.955,
+                        "y": 54.21
+                    },
+                    "uuid": "39882a47-4ebf-4cd2-a8b8-17b61de991c3"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.4079 mm",
+                    "pos": {
+                        "x": 52.455,
+                        "y": 55.404489
+                    },
+                    "uuid": "506ffb91-842f-461d-952e-6f8dcaeb1b5b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 0.8678 mm",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 58.336396
+                    },
+                    "uuid": "7c0b9927-f359-471e-b065-b2b6fe03c219"
+                },
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.8750 mm",
+                    "pos": {
+                        "x": 49.825,
+                        "y": 56.55
+                    },
+                    "uuid": "d7b16bc8-986b-4080-84fe-8f9412a73ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.9514 mm",
+                    "pos": {
+                        "x": 51.955,
+                        "y": 55.397288
+                    },
+                    "uuid": "5c8aab85-bffa-444e-a4c7-8400d5c93820"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 0.9709 mm",
+                    "pos": {
+                        "x": 51.459489,
+                        "y": 56.4
+                    },
+                    "uuid": "9c2680a1-bd03-4a3e-af09-d556ec47a943"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.0925 mm",
+                    "pos": {
+                        "x": 49.635,
+                        "y": 59.7225
+                    },
+                    "uuid": "5ca19d35-702b-46b7-bff2-6349abe16475"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 2.0175 mm",
+                    "pos": {
+                        "x": 50.365,
+                        "y": 61.74
+                    },
+                    "uuid": "a48288ec-94d8-41f8-8810-a859b9f5618a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.6228 mm",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 56.713604
+                    },
+                    "uuid": "c069fd66-c6b7-48a7-8804-05cd539da56b"
+                },
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.8750 mm",
+                    "pos": {
+                        "x": 49.825,
+                        "y": 56.55
+                    },
+                    "uuid": "d7b16bc8-986b-4080-84fe-8f9412a73ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D1] on F.Cu, length 5.4400 mm",
+                    "pos": {
+                        "x": 61.37,
+                        "y": 65.57
+                    },
+                    "uuid": "a2f49a62-11bf-40c3-b947-710972861e5b"
+                },
+                {
+                    "description": "Via [/RP2040/QSPI_D2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.3,
+                        "y": 66.1
+                    },
+                    "uuid": "c598ef61-c404-4797-89a6-78ba7ec535ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.8750 mm",
+                    "pos": {
+                        "x": 49.825,
+                        "y": 56.55
+                    },
+                    "uuid": "d7b16bc8-986b-4080-84fe-8f9412a73ac1"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 0.4435 mm",
+                    "pos": {
+                        "x": 50.488604,
+                        "y": 56.4
+                    },
+                    "uuid": "e0116621-b6b6-4869-935c-7d95221d4de8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D1] on B.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 53.6,
+                        "y": 65.4
+                    },
+                    "uuid": "1820118c-e807-4905-9465-98f271289a56"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 1.8766 mm",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 65.05
+                    },
+                    "uuid": "51e7b9af-7a20-4cb8-8b3f-54c9b9f73d77"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.6152 mm",
+                    "pos": {
+                        "x": 49.2,
+                        "y": 62.175
+                    },
+                    "uuid": "17bcf897-0c28-4ae1-97b7-a92bb41a808c"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 0.6152 mm",
+                    "pos": {
+                        "x": 50.8,
+                        "y": 62.175
+                    },
+                    "uuid": "fc42f23f-8d94-42be-afde-9b233911f48d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D1] on B.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 55.4,
+                        "y": 66.1
+                    },
+                    "uuid": "18ddacde-401d-4eba-9b7b-c76bdd7408c5"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 1.8766 mm",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 65.05
+                    },
+                    "uuid": "51e7b9af-7a20-4cb8-8b3f-54c9b9f73d77"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 1.0925 mm",
+                    "pos": {
+                        "x": 49.635,
+                        "y": 59.7225
+                    },
+                    "uuid": "5ca19d35-702b-46b7-bff2-6349abe16475"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.0925 mm",
+                    "pos": {
+                        "x": 50.365,
+                        "y": 59.7225
+                    },
+                    "uuid": "ffdaddf5-b793-4783-9455-3a0cf9cdf7e0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 1.8766 mm",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 65.05
+                    },
+                    "uuid": "51e7b9af-7a20-4cb8-8b3f-54c9b9f73d77"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D1] on B.Cu, length 1.1000 mm",
+                    "pos": {
+                        "x": 54.7,
+                        "y": 65.4
+                    },
+                    "uuid": "c329a12b-402d-4fca-b3c8-7ad54f1fcb8f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.6152 mm",
+                    "pos": {
+                        "x": 49.2,
+                        "y": 62.175
+                    },
+                    "uuid": "17bcf897-0c28-4ae1-97b7-a92bb41a808c"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 2.0175 mm",
+                    "pos": {
+                        "x": 50.365,
+                        "y": 61.74
+                    },
+                    "uuid": "a48288ec-94d8-41f8-8810-a859b9f5618a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 0.7391 mm",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 65.423401
+                    },
+                    "uuid": "478c6a3b-e936-4ae5-b312-d5deb248a64a"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 0.8887 mm",
+                    "pos": {
+                        "x": 52.6,
+                        "y": 65.328427
+                    },
+                    "uuid": "67cfd544-9022-4506-95ed-c82e08d3f09f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1586 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.9773 mm",
+                    "pos": {
+                        "x": 51.282288,
+                        "y": 56.07
+                    },
+                    "uuid": "3d188748-3edc-43b7-b6fd-8ce93c95f8ac"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.4079 mm",
+                    "pos": {
+                        "x": 52.455,
+                        "y": 55.404489
+                    },
+                    "uuid": "506ffb91-842f-461d-952e-6f8dcaeb1b5b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 1.8766 mm",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 65.05
+                    },
+                    "uuid": "51e7b9af-7a20-4cb8-8b3f-54c9b9f73d77"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 3.4716 mm",
+                    "pos": {
+                        "x": 53.228427,
+                        "y": 64.7
+                    },
+                    "uuid": "70d96e97-5a2b-4ac2-a544-a0d089739127"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1586 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.4079 mm",
+                    "pos": {
+                        "x": 52.455,
+                        "y": 55.404489
+                    },
+                    "uuid": "506ffb91-842f-461d-952e-6f8dcaeb1b5b"
+                },
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.9514 mm",
+                    "pos": {
+                        "x": 51.955,
+                        "y": 55.397288
+                    },
+                    "uuid": "5c8aab85-bffa-444e-a4c7-8400d5c93820"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 1.4849 mm",
+                    "pos": {
+                        "x": 56.3,
+                        "y": 66.1
+                    },
+                    "uuid": "5ecfedb1-758e-4f84-9445-14bb895514a0"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 3.4716 mm",
+                    "pos": {
+                        "x": 53.228427,
+                        "y": 64.7
+                    },
+                    "uuid": "70d96e97-5a2b-4ac2-a544-a0d089739127"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1632 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.6788 mm",
+                    "pos": {
+                        "x": 50.305,
+                        "y": 56.07
+                    },
+                    "uuid": "7bf2a8de-ab7d-4237-93cb-687e39fdc581"
+                },
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 1.6228 mm",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 56.713604
+                    },
+                    "uuid": "c069fd66-c6b7-48a7-8804-05cd539da56b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 3.4716 mm",
+                    "pos": {
+                        "x": 53.228427,
+                        "y": 64.7
+                    },
+                    "uuid": "70d96e97-5a2b-4ac2-a544-a0d089739127"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D2] on B.Cu, length 0.5281 mm",
+                    "pos": {
+                        "x": 53.373401,
+                        "y": 65.05
+                    },
+                    "uuid": "fdb802b6-9d61-4e46-8bb8-71d6fd6b7658"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 0.8887 mm",
+                    "pos": {
+                        "x": 52.6,
+                        "y": 65.328427
+                    },
+                    "uuid": "67cfd544-9022-4506-95ed-c82e08d3f09f"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 1.2494 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 65.233453
+                    },
+                    "uuid": "837b59ad-9e66-4cf3-81d9-6cb8557d327c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 3.4716 mm",
+                    "pos": {
+                        "x": 53.228427,
+                        "y": 64.7
+                    },
+                    "uuid": "70d96e97-5a2b-4ac2-a544-a0d089739127"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 1.2494 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 65.233453
+                    },
+                    "uuid": "837b59ad-9e66-4cf3-81d9-6cb8557d327c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 0.8341 mm",
+                    "pos": {
+                        "x": 52.6,
+                        "y": 66.1625
+                    },
+                    "uuid": "7e118c9e-43a4-441f-bd50-f5c1ef8ef60e"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 1.2494 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 65.233453
+                    },
+                    "uuid": "837b59ad-9e66-4cf3-81d9-6cb8557d327c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 4.5040 mm",
+                    "pos": {
+                        "x": 53.083453,
+                        "y": 64.35
+                    },
+                    "uuid": "d6d0ff68-b9f5-41b8-ba12-b4dd00db3109"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D0] on B.Cu, length 3.8962 mm",
+                    "pos": {
+                        "x": 56.7,
+                        "y": 64.7
+                    },
+                    "uuid": "de99fa12-e38b-4538-87cf-4b3eae112398"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D3] on B.Cu, length 1.6101 mm",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 65.138479
+                    },
+                    "uuid": "02bc5a4a-6d9e-43ac-a317-a755142b87b8"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 1.2494 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 65.233453
+                    },
+                    "uuid": "837b59ad-9e66-4cf3-81d9-6cb8557d327c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D3] on B.Cu, length 1.6101 mm",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 65.138479
+                    },
+                    "uuid": "02bc5a4a-6d9e-43ac-a317-a755142b87b8"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 0.9290 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 66.1625
+                    },
+                    "uuid": "844a747e-ece1-4438-b0fb-b6e10046a5b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 2.0175 mm",
+                    "pos": {
+                        "x": 50.365,
+                        "y": 61.74
+                    },
+                    "uuid": "a48288ec-94d8-41f8-8810-a859b9f5618a"
+                },
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 2.0175 mm",
+                    "pos": {
+                        "x": 49.635,
+                        "y": 61.74
+                    },
+                    "uuid": "caf96cbb-c40f-46e5-a9a7-2a5cd326a654"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1610 mm)",
+            "items": [
+                {
+                    "description": "Track [/USB_D+] on B.Cu, length 0.8678 mm",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 58.336396
+                    },
+                    "uuid": "7c0b9927-f359-471e-b065-b2b6fe03c219"
+                },
+                {
+                    "description": "Track [/USB_D-] on B.Cu, length 0.7425 mm",
+                    "pos": {
+                        "x": 49.825,
+                        "y": 58.425
+                    },
+                    "uuid": "dd1e62d8-cadf-4bd6-a29e-f6483554b944"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D3] on B.Cu, length 5.4615 mm",
+                    "pos": {
+                        "x": 52.938479,
+                        "y": 64.0
+                    },
+                    "uuid": "9a74cfd6-324b-467e-9c82-768265126ac0"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 2.5951 mm",
+                    "pos": {
+                        "x": 57.5875,
+                        "y": 64.35
+                    },
+                    "uuid": "b24dfa26-66cf-4d04-bf95-7902c0b71603"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_D3] on B.Cu, length 1.6101 mm",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 65.138479
+                    },
+                    "uuid": "02bc5a4a-6d9e-43ac-a317-a755142b87b8"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 4.5040 mm",
+                    "pos": {
+                        "x": 53.083453,
+                        "y": 64.35
+                    },
+                    "uuid": "d6d0ff68-b9f5-41b8-ba12-b4dd00db3109"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/RP2040/QSPI_SCLK] on B.Cu, length 1.2494 mm",
+                    "pos": {
+                        "x": 52.2,
+                        "y": 65.233453
+                    },
+                    "uuid": "837b59ad-9e66-4cf3-81d9-6cb8557d327c"
+                },
+                {
+                    "description": "Track [/RP2040/QSPI_D3] on B.Cu, length 5.4615 mm",
+                    "pos": {
+                        "x": 52.938479,
+                        "y": 64.0
+                    },
+                    "uuid": "9a74cfd6-324b-467e-9c82-768265126ac0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 219.525048,
+                        "y": 131.363189
+                    },
+                    "uuid": "de9a26dd-d139-4d6d-9c04-c9cfc0e524c4"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 228.603995,
+                        "y": 130.936873
+                    },
+                    "uuid": "0c10e68f-17c7-4141-a6fe-9c56e8d92bc9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 214.672416,
+                        "y": 128.563189
+                    },
+                    "uuid": "36fcdebd-2a1e-475b-be29-d38fdb13d3c9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 210.325048,
+                        "y": 128.563189
+                    },
+                    "uuid": "6d768672-8506-4572-b05d-3ed22cabb143"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 202.394418,
+                        "y": 128.098891
+                    },
+                    "uuid": "768b7edf-d027-4f12-b72e-b4f8849ad229"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 231.958188,
+                        "y": 129.737711
+                    },
+                    "uuid": "1daef001-eb92-4726-9934-b17afd57a500"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 237.043055,
+                        "y": 128.088631
+                    },
+                    "uuid": "6ac14e0b-dd4e-482b-a1d8-239b8c87014f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 223.358845,
+                        "y": 128.088631
+                    },
+                    "uuid": "3a3fa1a1-ed55-4403-b1cf-2df969f085e4"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 206.030311,
+                        "y": 128.563015
+                    },
+                    "uuid": "0caa4e05-1a83-4edc-a459-c916975da84c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [+3V3] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 49.25,
+                        "y": 67.25
+                    },
+                    "uuid": "bd6bc959-8800-4b6d-b9c8-124c4ab070c7"
+                },
+                {
+                    "description": "Zone [+3V3] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 54.25,
+                        "y": 72.75
+                    },
+                    "uuid": "cc433ee2-f7f0-4325-b69f-85d23b747341"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

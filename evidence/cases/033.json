@@ -1,0 +1,313 @@
+{
+ "fallback": {},
+ "id": "diminDDL__PiUPS__PiUPS",
+ "index": 40,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint R5",
+    "pos": {
+     "x": 74.325,
+     "y": 90.725
+    },
+    "uuid": "af97fe9e-da59-4421-9e50-1af23b1a4438"
+   },
+   {
+    "description": "Footprint J4",
+    "pos": {
+     "x": 98.932,
+     "y": 70.77
+    },
+    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "af97fe9e-da59-4421-9e50-1af23b1a4438": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        75.27,
+        88.88
+       ],
+       [
+        75.27,
+        92.57
+       ],
+       [
+        73.38,
+        92.57
+       ],
+       [
+        73.38,
+        88.88
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+   "locked": false,
+   "pads": [
+    "78619559-b8a1-47b1-9267-03c2de06edc9",
+    "b8996277-c9cf-486c-9142-51a12320af77"
+   ],
+   "pos": [
+    74.325,
+    90.725
+   ],
+   "ref": "R5",
+   "value": "10k"
+  },
+  "c49ab76b-956b-4f91-9162-04575e1380aa": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        122.927,
+        107.775
+       ],
+       [
+        122.927,
+        125.765
+       ],
+       [
+        116.937,
+        125.765
+       ],
+       [
+        116.937,
+        107.775
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        105.927,
+        112.575
+       ],
+       [
+        105.927,
+        123.265
+       ],
+       [
+        90.937,
+        123.265
+       ],
+       [
+        90.937,
+        112.575
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        80.727,
+        118.275
+       ],
+       [
+        80.727,
+        123.265
+       ],
+       [
+        73.237,
+        123.265
+       ],
+       [
+        73.237,
+        118.275
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        153.527,
+        105.075
+       ],
+       [
+        153.527,
+        120.965
+       ],
+       [
+        132.537,
+        120.965
+       ],
+       [
+        132.537,
+        105.075
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        81.027,
+        87.175
+       ],
+       [
+        81.027,
+        101.765
+       ],
+       [
+        66.437,
+        101.765
+       ],
+       [
+        66.437,
+        87.175
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        153.527,
+        87.775
+       ],
+       [
+        153.527,
+        100.865
+       ],
+       [
+        136.437,
+        100.865
+       ],
+       [
+        136.437,
+        87.775
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        153.527,
+        69.775
+       ],
+       [
+        153.527,
+        82.865
+       ],
+       [
+        136.437,
+        82.865
+       ],
+       [
+        136.437,
+        69.775
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "raspberrypi_2_3",
+   "locked": true,
+   "pads": [
+    "30709b2e-b777-45ae-a45c-e8627bbcdf60",
+    "56ab2f9d-f360-4763-a520-1236cf082aa2",
+    "ce254a98-626d-4944-a254-7ebaf160b2e4",
+    "d91ae5d5-90c9-4521-8710-e306638e1d50",
+    "9be17d83-c03d-487e-9efa-a76b82585d2d",
+    "625e3052-1c14-4135-976a-a01fab06bf93",
+    "64d71a0e-1f9b-4121-b1f9-2b8fe4b008cd",
+    "3ae687af-a370-49bd-a6af-3f0baf624b28",
+    "d1d1dc4e-d4c0-4c1b-89a8-7c5b54da10aa",
+    "f585d7d1-f1a1-4835-8f60-06724af80d96",
+    "0bb56580-7c7b-4a07-81a9-6478122b7111",
+    "7e2f017f-2c97-448a-ab8b-17567e3c1c2f",
+    "cea87f8a-420f-4976-9ad0-c490e627ad4a",
+    "0ab88ea6-6ab0-4c93-97a6-6645ffc1fea4",
+    "ec4b80f5-340f-43fb-948e-2ccab7409f7c",
+    "53da69db-784a-46eb-b91e-611813d174f2",
+    "254ea0ff-09bb-4eaa-8232-0fa704917312",
+    "7391fb21-9f66-484d-878a-08ea789a19b0",
+    "e4e31b89-2a75-4783-8d52-0e52f19b0728",
+    "85bb901c-768c-4e3e-8ee5-cc37766906e1",
+    "47926ffc-0ebc-4981-8e98-2622aa725b97",
+    "d8509a30-21b8-4e87-9152-ca4e287c29c9",
+    "351d060e-9887-4c44-b18a-71461eba917f",
+    "06a8a3ab-8469-4735-9ea7-927230255c3c",
+    "8f405102-e467-4434-82b2-1efc457439f6",
+    "a6648e85-cf1f-4c6e-b36f-3c645ebbb19c",
+    "86ec7b89-254a-41a9-b6a0-d78a115797fe",
+    "e2f53c68-ca6a-48d5-bc19-a0aaaf3a614c",
+    "fc261d9b-81e5-4822-a034-1095f5388546",
+    "8dc96ddf-9ff1-4965-9720-f2e619089516",
+    "9b167437-1ccc-486f-96db-61aa4777dea0",
+    "a7ce2217-dec9-467a-b0cf-d63a7ed394c3",
+    "1ad8a7b2-d633-4b15-b19b-9e2c75a99c69",
+    "c490024f-376d-4e1a-bade-7f5a0c3c0ece",
+    "d32c6eff-78a7-4a1d-a094-9060650e14b9",
+    "c0388096-ec3e-4eac-896b-a86b6deb687a",
+    "32d6e249-5071-4c42-929c-bac58b5fed15",
+    "989556d6-4baf-48f6-986d-a06cc68a76b1",
+    "30e19534-836f-4b91-9a20-b7fe2d146a33",
+    "7f8438ea-61b6-41ab-befc-70a45d6f4dd3",
+    "3b440bca-0e1a-42ca-9c0e-cde84ea8ed64",
+    "ed1e1dcc-a8b8-426c-8464-c970a56ea0f6",
+    "098496a7-3352-4aaf-8f5a-abed7d6056d8",
+    "413d1fc7-097e-4160-b1f6-1da71c879f01"
+   ],
+   "pos": [
+    98.932,
+    70.77
+   ],
+   "ref": "J4",
+   "value": "Raspberry_Pi_2_3"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "courtyards_overlap|132532001|108325001|c49ab76b-956b-4f91-9162-04575e1380aa|a8bbd4ef-035b-49c9-b2d3-f9a3cba36793",
+  "courtyards_overlap|134189548|106325001|c49ab76b-956b-4f91-9162-04575e1380aa|ea934743-52f1-4434-9301-74737ab23fca",
+  "courtyards_overlap|134850001|106525001|c49ab76b-956b-4f91-9162-04575e1380aa|4fc0a176-0c13-43e4-bf6e-71b5330041ce",
+  "courtyards_overlap|136870001|110445001|c49ab76b-956b-4f91-9162-04575e1380aa|f957c373-b32a-4d48-95b6-ee2f94d3bb4b",
+  "courtyards_overlap|149600001|106950001|c49ab76b-956b-4f91-9162-04575e1380aa|c0549ec4-58f3-4233-a6aa-7710cfe07956",
+  "courtyards_overlap|149600001|99400001|c49ab76b-956b-4f91-9162-04575e1380aa|a9cff340-807b-423b-9a71-4a6e4fe1d03d",
+  "courtyards_overlap|151499999|105070001|c49ab76b-956b-4f91-9162-04575e1380aa|931ee07c-57da-4ad8-afeb-3c201ff0bd46",
+  "courtyards_overlap|153474999|105070001|c49ab76b-956b-4f91-9162-04575e1380aa|6f61af0a-24b7-49ed-9edf-873069062204",
+  "courtyards_overlap|78999999|118270001|c49ab76b-956b-4f91-9162-04575e1380aa|498e113d-b58b-47ef-98f2-a17673fc466a",
+  "courtyards_overlap|79238650|118270001|c49ab76b-956b-4f91-9162-04575e1380aa|8ff8ff6e-d217-46cc-b48c-9a03cdac2032"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.2,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.254,
+  "min_microvia_diameter": 0.6,
+  "min_microvia_drill": 0.3,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.6,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/diminDDL/PiUPS/blob/423f9aa1606c04cad0df986af8045d4db65deac5/PiUPS/PiUPS.kicad_pcb"
+}

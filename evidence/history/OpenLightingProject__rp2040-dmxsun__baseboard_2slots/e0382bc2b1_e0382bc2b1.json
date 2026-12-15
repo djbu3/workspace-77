@@ -1,0 +1,37 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:27:02+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 172.574,
+                        "y": 41.764
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060554eda"
+                },
+                {
+                    "description": "Footprint J15",
+                    "pos": {
+                        "x": 149.8,
+                        "y": 35.3
+                    },
+                    "uuid": "30c7e0e5-d2ad-404c-a4aa-22e75535eede"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

@@ -1,0 +1,106 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:49:51+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "96ea64e1-9568-4f20-bb36-741e7d476678"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of U2",
+                    "pos": {
+                        "x": 21.575,
+                        "y": 57.16
+                    },
+                    "uuid": "3b3f3fca-2138-4431-a2c0-99b7edf94769"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "96ea64e1-9568-4f20-bb36-741e7d476678"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of U1",
+                    "pos": {
+                        "x": 21.575,
+                        "y": 27.935
+                    },
+                    "uuid": "76f2bfa2-9ef5-40e0-97fc-44aae5f0f155"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "96ea64e1-9568-4f20-bb36-741e7d476678"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of U1",
+                    "pos": {
+                        "x": 29.195,
+                        "y": 27.935
+                    },
+                    "uuid": "ee8bc577-8a80-4c3d-a67d-e6eec779095a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 22.32,
+                        "y": 81.28
+                    },
+                    "uuid": "5032b52d-fb14-4fb1-916e-c43f68350d75"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 78.74
+                    },
+                    "uuid": "8722c8a4-fdb0-4357-8559-49ae618ba880"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

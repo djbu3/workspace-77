@@ -1,0 +1,175 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:14+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": -28.29,
+                        "y": -91.375
+                    },
+                    "uuid": "4da93759-2bb1-48ee-b099-893d72a07294"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of J2",
+                    "pos": {
+                        "x": 14.8,
+                        "y": -58.535
+                    },
+                    "uuid": "2f243fc8-31fe-4802-86d0-193d741100d8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": -28.29,
+                        "y": -91.375
+                    },
+                    "uuid": "4da93759-2bb1-48ee-b099-893d72a07294"
+                },
+                {
+                    "description": "PTH pad 11 [GND] of J2",
+                    "pos": {
+                        "x": 11.38,
+                        "y": -61.075
+                    },
+                    "uuid": "d6889131-f3cb-478d-a342-086d95ac5d0e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -4.4
+                    },
+                    "uuid": "49394017-d9c9-4dbe-a7c7-63d78b8cbd60"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of M3",
+                    "pos": {
+                        "x": 4.4,
+                        "y": -44.4
+                    },
+                    "uuid": "c4e0a90e-c963-4fec-b59e-b2d41dfb4abf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 35.6,
+                        "y": -4.4
+                    },
+                    "uuid": "75498180-43b3-4199-8a4c-27ac038b1c0c"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of M1",
+                    "pos": {
+                        "x": 35.6,
+                        "y": -4.4
+                    },
+                    "uuid": "7e8c9216-6581-47bd-af58-ec4120b5ea4c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 4.4,
+                        "y": -4.4
+                    },
+                    "uuid": "25767d87-9507-4b3c-a8d4-680e32667641"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of M4",
+                    "pos": {
+                        "x": 4.4,
+                        "y": -4.4
+                    },
+                    "uuid": "0a420227-248e-4483-bc16-857161687fb0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 35.6,
+                        "y": -65.6
+                    },
+                    "uuid": "bd5311e6-cefb-4b42-827d-bb853f9a2fe6"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of M2",
+                    "pos": {
+                        "x": 35.6,
+                        "y": -65.6
+                    },
+                    "uuid": "0dbf28b2-ec2c-4fe5-891d-5ba3acf333ee"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1620 mm)",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 12.855,
+                        "y": -16.75
+                    },
+                    "uuid": "833b4d37-42d7-4ed3-827d-e12f80497c83"
+                },
+                {
+                    "description": "Track [Net-(U1-RF)] on F.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 14.125,
+                        "y": -14.2
+                    },
+                    "uuid": "a7c58a3e-5524-4164-8386-018c52514c19"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

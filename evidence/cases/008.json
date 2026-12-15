@@ -1,0 +1,88 @@
+{
+ "fallback": {},
+ "id": "MAKERSUN99__MAUS__topo",
+ "index": 0,
+ "marker": {
+  "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1136 mm)",
+  "items": [
+   {
+    "description": "Track [PB2] on B.Cu, length 3.3020 mm",
+    "pos": {
+     "x": 134.0358,
+     "y": 94.8436
+    },
+    "uuid": "899ad187-f4e8-4b6d-ae57-1e20f9b547d8"
+   },
+   {
+    "description": "Track [+5V] on B.Cu, length 0.6831 mm",
+    "pos": {
+     "x": 135.3824,
+     "y": 97.0022
+    },
+    "uuid": "93e0e4b6-4583-4a85-a359-10024bdb2f26"
+   }
+  ],
+  "severity": "error",
+  "type": "clearance"
+ },
+ "objects": {
+  "899ad187-f4e8-4b6d-ae57-1e20f9b547d8": {
+   "end": [
+    134.0358,
+    98.1456
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "B.Cu",
+   "locked": false,
+   "net": "PB2",
+   "start": [
+    134.0358,
+    94.8436
+   ],
+   "width": 0.5
+  },
+  "93e0e4b6-4583-4a85-a359-10024bdb2f26": {
+   "end": [
+    134.8994,
+    97.4852
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "B.Cu",
+   "locked": false,
+   "net": "+5V",
+   "start": [
+    135.3824,
+    97.0022
+   ],
+   "width": 1.0
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/MAKERSUN99/MAUS/blob/dd063841cfb87142c6eca14eb32629ddde7397c3/HARDWARE/topo.kicad_pcb"
+}

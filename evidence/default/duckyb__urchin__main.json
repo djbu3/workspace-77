@@ -1,0 +1,2138 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:04+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 184.041963,
+                        "y": 68.845564
+                    },
+                    "uuid": "14376f5c-0a50-48c6-a56d-dabe250cb8c2"
+                },
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 182.264,
+                        "y": 70.585893
+                    },
+                    "uuid": "340c6eae-0165-4204-911d-cff8a3618eb8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 184.041963,
+                        "y": 68.845564
+                    },
+                    "uuid": "14376f5c-0a50-48c6-a56d-dabe250cb8c2"
+                },
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 182.264,
+                        "y": 70.585893
+                    },
+                    "uuid": "340c6eae-0165-4204-911d-cff8a3618eb8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 74.784,
+                        "y": 70.585893
+                    },
+                    "uuid": "3692a11d-4be7-4328-aecf-f060da5a47cb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 72.75625,
+                        "y": 68.813718
+                    },
+                    "uuid": "cfba4179-77dd-40ce-8a0b-d65804f97e0a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 74.784,
+                        "y": 70.585893
+                    },
+                    "uuid": "3692a11d-4be7-4328-aecf-f060da5a47cb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 72.75625,
+                        "y": 68.813718
+                    },
+                    "uuid": "cfba4179-77dd-40ce-8a0b-d65804f97e0a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 68.846065
+                    },
+                    "uuid": "34e740de-5492-4754-aef0-af58bf56b6a5"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 66.346065
+                    },
+                    "uuid": "9c366d8c-0d6b-4e3e-b821-4d7bca1d18c8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 68.846065
+                    },
+                    "uuid": "34e740de-5492-4754-aef0-af58bf56b6a5"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 66.346065
+                    },
+                    "uuid": "9c366d8c-0d6b-4e3e-b821-4d7bca1d18c8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 68.814219
+                    },
+                    "uuid": "40fcd3d1-0f79-4612-bb2b-33dd1bbe595d"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 66.314219
+                    },
+                    "uuid": "b73755b2-a10f-46d2-8412-1cc55c2df86d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 68.814219
+                    },
+                    "uuid": "40fcd3d1-0f79-4612-bb2b-33dd1bbe595d"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 66.314219
+                    },
+                    "uuid": "b73755b2-a10f-46d2-8412-1cc55c2df86d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.127,
+                        "y": 53.34
+                    },
+                    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+                },
+                {
+                    "description": "Pad 2 [Net-(D27-Pad2)] of SW27 on B.Cu",
+                    "pos": {
+                        "x": 126.256252,
+                        "y": 56.514218
+                    },
+                    "uuid": "56483b00-72b1-49bb-a1e4-165b1835ac09"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2502 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 221.166792,
+                        "y": 36.096188
+                    },
+                    "uuid": "2476c371-cea6-4e5b-85ab-6781fb7b9c51"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 222.416788,
+                        "y": 38.096192
+                    },
+                    "uuid": "5fed8039-85aa-4449-8ffd-52887a6661ee"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 35.189247
+                    },
+                    "uuid": "3008cc4c-226a-4cbb-8aca-02905a4371b2"
+                },
+                {
+                    "description": "Pad 2 [Net-(D22-Pad2)] of SW22 on B.Cu",
+                    "pos": {
+                        "x": 126.256254,
+                        "y": 39.514221
+                    },
+                    "uuid": "09310d6b-28f5-43bd-82b7-39e34edc09da"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2504 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 225.535831,
+                        "y": 105.447887
+                    },
+                    "uuid": "a95c64dc-985a-4138-a33c-99f3c81415aa"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 233.303139,
+                        "y": 87.993969
+                    },
+                    "uuid": "ef196175-2a53-433c-9128-c88de3d518fc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 2 [Net-(D32-Pad2)] of SW32 on B.Cu",
+                    "pos": {
+                        "x": 126.25625,
+                        "y": 73.514221
+                    },
+                    "uuid": "c15bb49a-5fc4-453b-84ad-1e8815dd2af3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3442 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 35.189247
+                    },
+                    "uuid": "3008cc4c-226a-4cbb-8aca-02905a4371b2"
+                },
+                {
+                    "description": "Pad 1 [R_ROW0] of D22 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 45.62475
+                    },
+                    "uuid": "d970bc41-70ee-4632-99a9-0f33733a7fab"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3442 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 35.189247
+                    },
+                    "uuid": "3008cc4c-226a-4cbb-8aca-02905a4371b2"
+                },
+                {
+                    "description": "Pad 1 [R_ROW0] of D22 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 45.62475
+                    },
+                    "uuid": "9f5d4f56-70e8-4bf4-8c0a-0db7d288d88b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3453 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 35.189247
+                    },
+                    "uuid": "3008cc4c-226a-4cbb-8aca-02905a4371b2"
+                },
+                {
+                    "description": "Pad 2 [Net-(D22-Pad2)] of D22 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 42.07475
+                    },
+                    "uuid": "b893a630-e54c-4571-92b4-691988923784"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3453 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 35.189247
+                    },
+                    "uuid": "3008cc4c-226a-4cbb-8aca-02905a4371b2"
+                },
+                {
+                    "description": "Pad 2 [Net-(D22-Pad2)] of D22 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 42.07475
+                    },
+                    "uuid": "2fcbf63d-378e-4716-b806-e5605865fcdb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 225.535831,
+                        "y": 105.447887
+                    },
+                    "uuid": "a95c64dc-985a-4138-a33c-99f3c81415aa"
+                },
+                {
+                    "description": "Pad 2 [Net-(D17-Pad2)] of SW17 on B.Cu",
+                    "pos": {
+                        "x": 230.740143,
+                        "y": 94.68329
+                    },
+                    "uuid": "a30503b7-d366-4886-93e5-cab468016047"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3435 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.127,
+                        "y": 53.34
+                    },
+                    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+                },
+                {
+                    "description": "Pad 1 [R_ROW1] of D27 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 63.15075
+                    },
+                    "uuid": "7576996d-7c0e-4bd0-ae94-6d1dadb80be4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3435 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.127,
+                        "y": 53.34
+                    },
+                    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+                },
+                {
+                    "description": "Pad 1 [R_ROW1] of D27 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 63.15075
+                    },
+                    "uuid": "a8f8a7da-8ddb-4d69-986a-9a4ab42fb013"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3435 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.127,
+                        "y": 53.34
+                    },
+                    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+                },
+                {
+                    "description": "Pad 2 [Net-(D27-Pad2)] of D27 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 59.60075
+                    },
+                    "uuid": "faae57af-d528-439d-863f-712592e568db"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3435 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.127,
+                        "y": 53.34
+                    },
+                    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+                },
+                {
+                    "description": "Pad 2 [Net-(D27-Pad2)] of D27 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 59.60075
+                    },
+                    "uuid": "b5b58abc-612d-4dc3-8bd5-fe09ff71f601"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3460 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 1 [R_ROW2] of D32 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 80.16875
+                    },
+                    "uuid": "4e244153-65d4-4664-b440-7b811e003d4f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3460 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 1 [R_ROW2] of D32 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 80.16875
+                    },
+                    "uuid": "9279f466-9abb-48a0-8728-da36fc720452"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 2 [Net-(D32-Pad2)] of D32 on F.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 76.61875
+                    },
+                    "uuid": "f4d62787-7408-4c60-87a3-c82379d3ba09"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 2 [Net-(D32-Pad2)] of D32 on B.Cu",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 76.61875
+                    },
+                    "uuid": "224db47b-7193-4c4c-8f7b-81a11d0cdc7c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 220.416793,
+                        "y": 35.346187
+                    },
+                    "uuid": "fffd78a7-9c16-41a1-8741-9e7d954d885d"
+                },
+                {
+                    "description": "Pad 2 [Net-(D5-Pad2)] of SW5 on B.Cu",
+                    "pos": {
+                        "x": 219.541963,
+                        "y": 30.545567
+                    },
+                    "uuid": "dd1b3273-259f-44e9-9384-2b358d4565c6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2499 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 237.198,
+                        "y": 38.0956
+                    },
+                    "uuid": "217b5d98-0599-40fe-b60b-06ec74cd7ef7"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 237.19811,
+                        "y": 38.095735
+                    },
+                    "uuid": "73db1f05-aa70-476d-bccc-5aaaa3f8dd31"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2499 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 32.381316,
+                        "y": 39.314229
+                    },
+                    "uuid": "50c88aeb-d120-47c1-9c03-360faa4a5d93"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 34.381425,
+                        "y": 38.064346
+                    },
+                    "uuid": "bdbf7b30-84e2-44c4-872c-e7fb8d293acb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2156 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 22.100473,
+                        "y": 39.813628
+                    },
+                    "uuid": "b5ed1105-6434-499d-89ad-e75449907ab0"
+                },
+                {
+                    "description": "Pad 0 [<no net>] of SW_POWER1 on B.Cu",
+                    "pos": {
+                        "x": 30.8272,
+                        "y": 40.4798
+                    },
+                    "uuid": "1f5356ec-3d88-4ebc-a3cb-490ae6466c2c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2161 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 22.100473,
+                        "y": 39.813628
+                    },
+                    "uuid": "b5ed1105-6434-499d-89ad-e75449907ab0"
+                },
+                {
+                    "description": "Pad 0 [<no net>] of SW_POWER1 on B.Cu",
+                    "pos": {
+                        "x": 23.4272,
+                        "y": 40.4798
+                    },
+                    "uuid": "77a52e7e-3dc0-4ecf-a6ef-8b2bdf0cab72"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2504 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 19.710289,
+                        "y": 85.40746
+                    },
+                    "uuid": "831e07f4-bc9c-4bba-b210-3b2544320318"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 23.495074,
+                        "y": 87.962123
+                    },
+                    "uuid": "da8c8771-59d4-47ff-ab63-fbfb47cb5888"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2499 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 19.60021,
+                        "y": 38.06376
+                    },
+                    "uuid": "18558376-8165-4097-9fbf-8f3cf4f47858"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 19.600103,
+                        "y": 38.063889
+                    },
+                    "uuid": "a0a2d7ec-9a2c-4405-93fd-5fcee5a55143"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1842 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 224.916896,
+                        "y": 39.846078
+                    },
+                    "uuid": "142587d9-647c-4ddd-b704-3f5925499e72"
+                },
+                {
+                    "description": "Pad 0 [<no net>] of SW_POWER0 on B.Cu",
+                    "pos": {
+                        "x": 233.6462,
+                        "y": 40.4798
+                    },
+                    "uuid": "f5a758db-b971-4a5c-bd1c-e019e752a39f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1838 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 224.916896,
+                        "y": 39.846078
+                    },
+                    "uuid": "142587d9-647c-4ddd-b704-3f5925499e72"
+                },
+                {
+                    "description": "Pad 0 [<no net>] of SW_POWER0 on B.Cu",
+                    "pos": {
+                        "x": 226.2462,
+                        "y": 40.4798
+                    },
+                    "uuid": "9e678190-df2b-4bbb-8983-ba2023e37a21"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 81.75625,
+                        "y": 42.313719
+                    },
+                    "uuid": "1c97910d-9c80-4645-809c-c68ee5ec46e1"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 73.787,
+                        "y": 51.562
+                    },
+                    "uuid": "b12ba292-f0f2-497c-a1aa-c7e905a274fe"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW14",
+                    "pos": {
+                        "x": 193.040961,
+                        "y": 65.845566
+                    },
+                    "uuid": "3d0a2cc6-e848-4aa2-8100-947a4d6a966e"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 183.261,
+                        "y": 51.562
+                    },
+                    "uuid": "bdf9158d-1679-4fd1-9103-aa30c49eef06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW7",
+                    "pos": {
+                        "x": 157.041964,
+                        "y": 48.346063
+                    },
+                    "uuid": "5f36378a-358c-47a6-987c-bd58766ec0c8"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 183.261,
+                        "y": 51.562
+                    },
+                    "uuid": "bdf9158d-1679-4fd1-9103-aa30c49eef06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW8",
+                    "pos": {
+                        "x": 175.041963,
+                        "y": 42.345565
+                    },
+                    "uuid": "6e89562c-96c5-4e03-8876-d92058ac4caa"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 183.261,
+                        "y": 51.562
+                    },
+                    "uuid": "bdf9158d-1679-4fd1-9103-aa30c49eef06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW13",
+                    "pos": {
+                        "x": 175.041963,
+                        "y": 59.345566
+                    },
+                    "uuid": "7c093ad0-916d-450c-83ba-1395c8f90540"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 183.261,
+                        "y": 51.562
+                    },
+                    "uuid": "bdf9158d-1679-4fd1-9103-aa30c49eef06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW29",
+                    "pos": {
+                        "x": 63.757252,
+                        "y": 65.81372
+                    },
+                    "uuid": "91eb9200-edb0-499c-bcb2-f027edc2b4e6"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 73.787,
+                        "y": 51.562
+                    },
+                    "uuid": "b12ba292-f0f2-497c-a1aa-c7e905a274fe"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW9",
+                    "pos": {
+                        "x": 193.040961,
+                        "y": 48.845565
+                    },
+                    "uuid": "a1bb8b0f-d6ca-4def-ba2a-461bdaa71554"
+                },
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 183.261,
+                        "y": 51.562
+                    },
+                    "uuid": "bdf9158d-1679-4fd1-9103-aa30c49eef06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 73.787,
+                        "y": 51.562
+                    },
+                    "uuid": "b12ba292-f0f2-497c-a1aa-c7e905a274fe"
+                },
+                {
+                    "description": "Footprint SW24",
+                    "pos": {
+                        "x": 63.757252,
+                        "y": 48.813719
+                    },
+                    "uuid": "bfba2bd5-06e4-49fa-9f0f-c432fa11517e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint REF_PUCK_R",
+                    "pos": {
+                        "x": 73.787,
+                        "y": 51.562
+                    },
+                    "uuid": "b12ba292-f0f2-497c-a1aa-c7e905a274fe"
+                },
+                {
+                    "description": "Footprint SW30",
+                    "pos": {
+                        "x": 81.75625,
+                        "y": 59.313720000000004
+                    },
+                    "uuid": "d749baba-8b0e-4787-b553-e8aca51c0549"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 184.041963,
+                        "y": 68.845564
+                    },
+                    "uuid": "14376f5c-0a50-48c6-a56d-dabe250cb8c2"
+                },
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 182.264,
+                        "y": 70.585893
+                    },
+                    "uuid": "340c6eae-0165-4204-911d-cff8a3618eb8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of REF_PUCK_R",
+                    "pos": {
+                        "x": 74.784,
+                        "y": 70.585893
+                    },
+                    "uuid": "3692a11d-4be7-4328-aecf-f060da5a47cb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of H4",
+                    "pos": {
+                        "x": 72.75625,
+                        "y": 68.813718
+                    },
+                    "uuid": "cfba4179-77dd-40ce-8a0b-d65804f97e0a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 68.846065
+                    },
+                    "uuid": "34e740de-5492-4754-aef0-af58bf56b6a5"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 148.041963,
+                        "y": 66.346065
+                    },
+                    "uuid": "9c366d8c-0d6b-4e3e-b821-4d7bca1d18c8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of H2",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 68.814219
+                    },
+                    "uuid": "40fcd3d1-0f79-4612-bb2b-33dd1bbe595d"
+                },
+                {
+                    "description": "PTH pad [<no net>] of Ref**",
+                    "pos": {
+                        "x": 108.75625,
+                        "y": 66.314219
+                    },
+                    "uuid": "b73755b2-a10f-46d2-8412-1cc55c2df86d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW0] of D19",
+                    "pos": {
+                        "x": 72.333496,
+                        "y": 38.2696
+                    },
+                    "uuid": "c40f7dfb-f583-40f2-baa0-980b87d303cd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-Pad2)] of D19",
+                    "pos": {
+                        "x": 72.333896,
+                        "y": 36.9204
+                    },
+                    "uuid": "5739220d-21e4-49a0-b83a-37ad633a6c63"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW0] of D21",
+                    "pos": {
+                        "x": 110.814496,
+                        "y": 29.91935
+                    },
+                    "uuid": "431c38ec-0924-405b-a23c-49600ba9f143"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-Pad2)] of D21",
+                    "pos": {
+                        "x": 110.814896,
+                        "y": 28.57015
+                    },
+                    "uuid": "62ec3111-b6e9-4117-a488-963550f580e9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW1] of D26",
+                    "pos": {
+                        "x": 108.655496,
+                        "y": 51.63635
+                    },
+                    "uuid": "429cd73d-7700-4826-9770-4901853dc181"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-Pad2)] of D26",
+                    "pos": {
+                        "x": 108.655896,
+                        "y": 50.28715
+                    },
+                    "uuid": "e105e7e8-191f-4d46-ae18-09b81f7bcad0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW3] of D33",
+                    "pos": {
+                        "x": 43.968796,
+                        "y": 90.915971
+                    },
+                    "uuid": "9ade8402-33d9-455b-a66c-b82448b08c19"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D33-Pad2)] of D33",
+                    "pos": {
+                        "x": 43.294542,
+                        "y": 89.747329
+                    },
+                    "uuid": "fd7c93b5-37e1-4ac9-9fb9-d0b16f34c2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D10",
+                    "pos": {
+                        "x": 215.607361,
+                        "y": 59.767565
+                    },
+                    "uuid": "94b9d9b4-c635-4856-81c4-b2dc5ba3b25e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-Pad2)] of D10",
+                    "pos": {
+                        "x": 216.956561,
+                        "y": 59.767965
+                    },
+                    "uuid": "3163134b-f781-4536-af50-98c45106d68e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW1] of D24",
+                    "pos": {
+                        "x": 72.206496,
+                        "y": 52.65235
+                    },
+                    "uuid": "6c17e712-9702-454c-8fac-0700791e2e9e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-Pad2)] of D24",
+                    "pos": {
+                        "x": 72.206896,
+                        "y": 51.30315
+                    },
+                    "uuid": "076c2ba3-fde6-4eab-80c6-5cc17c108343"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW1] of D23",
+                    "pos": {
+                        "x": 54.356,
+                        "y": 60.6186
+                    },
+                    "uuid": "579b92c4-dbe5-4d23-b2cd-2f565f16f906"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-Pad2)] of D23",
+                    "pos": {
+                        "x": 54.3564,
+                        "y": 59.2694
+                    },
+                    "uuid": "613395d6-f9ad-498b-8288-4e157d81392b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW0] of D18",
+                    "pos": {
+                        "x": 54.045496,
+                        "y": 35.50735
+                    },
+                    "uuid": "8c7f9fd1-f6f0-48f9-92bd-25edfef3ec09"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-Pad2)] of D18",
+                    "pos": {
+                        "x": 54.045896,
+                        "y": 34.15815
+                    },
+                    "uuid": "f8387a5a-d0d5-46cc-8a5c-6d99b8f9c92a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW0] of D1",
+                    "pos": {
+                        "x": 147.701961,
+                        "y": 44.948165
+                    },
+                    "uuid": "18b86d58-11d4-410f-944c-e77c0e647266"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-Pad2)] of D1",
+                    "pos": {
+                        "x": 147.702361,
+                        "y": 43.598965
+                    },
+                    "uuid": "db75aa4f-b788-427f-8a6a-27d5a5461c36"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW0] of D5",
+                    "pos": {
+                        "x": 215.734361,
+                        "y": 42.876565
+                    },
+                    "uuid": "d3abfd61-7ce0-4894-a96d-880544ec8350"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-Pad2)] of D5",
+                    "pos": {
+                        "x": 217.083561,
+                        "y": 42.876965
+                    },
+                    "uuid": "95eb66cc-b732-44a8-9ee4-cbc9689d04f0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW2] of D15",
+                    "pos": {
+                        "x": 215.480361,
+                        "y": 76.785565
+                    },
+                    "uuid": "54748ef7-e1af-4dc7-9fcf-36b0767b340a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-Pad2)] of D15",
+                    "pos": {
+                        "x": 216.829561,
+                        "y": 76.785965
+                    },
+                    "uuid": "569efc70-63fd-4eda-bc6c-f38da2d12cb8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D9",
+                    "pos": {
+                        "x": 201.676,
+                        "y": 58.2056
+                    },
+                    "uuid": "9c38d35d-ef86-4789-87b5-6b9acc3996c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-Pad2)] of D9",
+                    "pos": {
+                        "x": 201.6764,
+                        "y": 56.8564
+                    },
+                    "uuid": "4e8c3fb4-b317-40be-881e-0d12a2a938ee"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW1] of D25",
+                    "pos": {
+                        "x": 90.621496,
+                        "y": 45.66735
+                    },
+                    "uuid": "6a7fd431-7024-428c-92b7-b34adedd6bab"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-Pad2)] of D25",
+                    "pos": {
+                        "x": 90.621896,
+                        "y": 44.31815
+                    },
+                    "uuid": "06eca1c7-dd79-40ad-b650-12acfa14c6be"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW0] of D22",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 44.52435
+                    },
+                    "uuid": "01bbe4c3-d21a-4393-b05f-94a80a7cf47a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-Pad2)] of D22",
+                    "pos": {
+                        "x": 126.308896,
+                        "y": 43.17515
+                    },
+                    "uuid": "ed7585fe-5296-43a7-8fa6-b8b2def77460"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW0] of D4",
+                    "pos": {
+                        "x": 201.930961,
+                        "y": 33.645165
+                    },
+                    "uuid": "6a0fd9a2-86e9-4459-9d8d-65f2d8b0591c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad2)] of D4",
+                    "pos": {
+                        "x": 201.931361,
+                        "y": 32.295965
+                    },
+                    "uuid": "641791f8-9e20-485e-a8f1-bab4ef9f9fb6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW1] of D27",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 62.05035
+                    },
+                    "uuid": "f40494d8-dd02-4bcc-8c0e-58d9d93181fd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-Pad2)] of D27",
+                    "pos": {
+                        "x": 126.308896,
+                        "y": 60.70115
+                    },
+                    "uuid": "bc8c5de4-e80f-40d0-ba94-39f3a3dd4708"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW2] of D32",
+                    "pos": {
+                        "x": 126.308496,
+                        "y": 79.06835
+                    },
+                    "uuid": "73345679-0747-48f5-ae92-84937e1abdfc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D32-Pad2)] of D32",
+                    "pos": {
+                        "x": 126.308896,
+                        "y": 77.71915
+                    },
+                    "uuid": "7ea508f3-5696-497a-b413-ce7f8c7b7410"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW3] of D17",
+                    "pos": {
+                        "x": 213.277661,
+                        "y": 90.704786
+                    },
+                    "uuid": "5a1425c6-498b-4387-9113-8979fc408db8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-Pad2)] of D17",
+                    "pos": {
+                        "x": 213.952607,
+                        "y": 89.536544
+                    },
+                    "uuid": "fa7a29c7-789d-455a-bce5-7484cb2e0a82"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW2] of D11",
+                    "pos": {
+                        "x": 147.701961,
+                        "y": 79.492165
+                    },
+                    "uuid": "9c078811-6958-4526-bad7-0dc832aa0ae3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-Pad2)] of D11",
+                    "pos": {
+                        "x": 147.702361,
+                        "y": 78.142965
+                    },
+                    "uuid": "6beddc2e-f988-45a4-a265-85d0a40261f3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW2] of D29",
+                    "pos": {
+                        "x": 77.978,
+                        "y": 70.05435
+                    },
+                    "uuid": "c9dc5e48-f2ce-4417-a176-af7ac1a2817a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D29-Pad2)] of D29",
+                    "pos": {
+                        "x": 77.9784,
+                        "y": 68.70515
+                    },
+                    "uuid": "abdf92f2-c6bf-410a-9f22-eebf4b77dc09"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW0] of D2",
+                    "pos": {
+                        "x": 165.608961,
+                        "y": 33.137165
+                    },
+                    "uuid": "7842e2fc-7b4f-409a-87b4-4df4e563e5eb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad2)] of D2",
+                    "pos": {
+                        "x": 165.609361,
+                        "y": 31.787965
+                    },
+                    "uuid": "e1fed7fc-16f9-4bad-9c31-288026990c97"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D8",
+                    "pos": {
+                        "x": 183.896961,
+                        "y": 45.817165
+                    },
+                    "uuid": "88ad6dc8-1ec9-4945-a6ea-d787efdfc052"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-Pad2)] of D8",
+                    "pos": {
+                        "x": 183.897361,
+                        "y": 44.467965
+                    },
+                    "uuid": "e049fd8a-af3b-4e3e-80e5-fb8df888e476"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW3] of D16",
+                    "pos": {
+                        "x": 210.979265,
+                        "y": 89.677277
+                    },
+                    "uuid": "a2914b4b-47bb-4bea-9fc6-7efcdd6593e9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-Pad2)] of D16",
+                    "pos": {
+                        "x": 211.32885,
+                        "y": 88.374153
+                    },
+                    "uuid": "7a546648-b675-4fb7-991d-7a6ef8281eee"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW3] of D34",
+                    "pos": {
+                        "x": 46.021599,
+                        "y": 90.059614
+                    },
+                    "uuid": "a15fc88f-2d5e-456d-9565-24b477cfd572"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D34-Pad2)] of D34",
+                    "pos": {
+                        "x": 45.672787,
+                        "y": 88.756283
+                    },
+                    "uuid": "abf704fb-417c-4240-8026-194e4471e2ab"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW0] of D20",
+                    "pos": {
+                        "x": 90.367496,
+                        "y": 26.87135
+                    },
+                    "uuid": "e3c09691-0e8e-4bca-952b-9142b97b52db"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-Pad2)] of D20",
+                    "pos": {
+                        "x": 90.367896,
+                        "y": 25.52215
+                    },
+                    "uuid": "76a7c0b1-5d49-4b5f-b3c7-ca742a20b7f6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW0] of D3",
+                    "pos": {
+                        "x": 183.769961,
+                        "y": 27.295165
+                    },
+                    "uuid": "c38e1a2b-cc49-4fba-8393-45574a281a3f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-Pad2)] of D3",
+                    "pos": {
+                        "x": 183.770361,
+                        "y": 25.945965
+                    },
+                    "uuid": "21e0bb41-0a82-401e-9841-a7f91acb4656"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW2] of D14",
+                    "pos": {
+                        "x": 201.676961,
+                        "y": 68.316165
+                    },
+                    "uuid": "84c24ad6-6bc3-4d14-913b-7f2835d1e5b3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-Pad2)] of D14",
+                    "pos": {
+                        "x": 201.677361,
+                        "y": 66.966965
+                    },
+                    "uuid": "1e3edaf7-0806-44a7-b241-42b57645c2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW2] of D30",
+                    "pos": {
+                        "x": 90.367496,
+                        "y": 61.28835
+                    },
+                    "uuid": "6f333099-f88c-4148-8189-cf54b25b8a20"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D30-Pad2)] of D30",
+                    "pos": {
+                        "x": 90.367896,
+                        "y": 59.93915
+                    },
+                    "uuid": "024e2821-d8da-45c3-a120-fb2820c67bd8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW2] of D13",
+                    "pos": {
+                        "x": 183.642,
+                        "y": 60.8756
+                    },
+                    "uuid": "14991072-0374-4e86-a186-4ffd130bdc8d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-Pad2)] of D13",
+                    "pos": {
+                        "x": 183.6424,
+                        "y": 59.5264
+                    },
+                    "uuid": "21af0ada-8faa-418e-9677-f71d94352ddb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW2] of D12",
+                    "pos": {
+                        "x": 165.608961,
+                        "y": 67.554165
+                    },
+                    "uuid": "5b6a26ba-4f0d-4c89-801b-c4fa297a3def"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-Pad2)] of D12",
+                    "pos": {
+                        "x": 165.609361,
+                        "y": 66.204965
+                    },
+                    "uuid": "210fd8b2-69ce-4c17-a902-e5719bb9e145"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW2] of D28",
+                    "pos": {
+                        "x": 54.553496,
+                        "y": 71.70235
+                    },
+                    "uuid": "923b3ad3-9e8a-4b9b-ac4a-8c85e4890ca7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-Pad2)] of D28",
+                    "pos": {
+                        "x": 54.553896,
+                        "y": 70.35315
+                    },
+                    "uuid": "806a2d73-4f53-4ee1-8550-b7597c4643a0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D7",
+                    "pos": {
+                        "x": 165.608961,
+                        "y": 50.917165
+                    },
+                    "uuid": "8078175a-9b76-4c46-9cd9-e211519362a6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-Pad2)] of D7",
+                    "pos": {
+                        "x": 165.609361,
+                        "y": 49.567965
+                    },
+                    "uuid": "e666d507-1322-49eb-a211-d07b439a76fb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [R_ROW2] of D31",
+                    "pos": {
+                        "x": 109.417496,
+                        "y": 74.75035
+                    },
+                    "uuid": "469c86fb-162e-4ada-85d5-120a96a91df6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D31-Pad2)] of D31",
+                    "pos": {
+                        "x": 109.417896,
+                        "y": 73.40115
+                    },
+                    "uuid": "cd7b4ce9-91fd-450d-81df-31a29792af8b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [ROW1] of D6",
+                    "pos": {
+                        "x": 147.701,
+                        "y": 61.8886
+                    },
+                    "uuid": "8d4a10c0-d07b-4317-a8a2-70d606e9e83c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0718 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-Pad2)] of D6",
+                    "pos": {
+                        "x": 147.7014,
+                        "y": 60.5394
+                    },
+                    "uuid": "c8c6c036-a7ea-4eb9-812c-9ef1090f210f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

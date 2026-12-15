@@ -1,0 +1,318 @@
+{
+ "fallback": {},
+ "id": "duckyb__urchin__main",
+ "index": 10,
+ "marker": {
+  "description": "Board edge clearance violation",
+  "items": [
+   {
+    "description": "Segment on Edge.Cuts",
+    "pos": {
+     "x": 127.127,
+     "y": 53.34
+    },
+    "uuid": "8ad033a6-1b17-45f9-b58c-8cd62281e838"
+   },
+   {
+    "description": "Pad 2 [Net-(D27-Pad2)] of SW27 on B.Cu",
+    "pos": {
+     "x": 126.256252,
+     "y": 56.514218
+    },
+    "uuid": "56483b00-72b1-49bb-a1e4-165b1835ac09"
+   }
+  ],
+  "severity": "error",
+  "type": "copper_edge_clearance"
+ },
+ "objects": {
+  "197d9c2f-660f-4604-b260-b0fd47b81345": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        119.00418,
+        52.319218
+       ],
+       [
+        121.254181,
+        54.569218
+       ],
+       [
+        124.00418,
+        54.569218
+       ],
+       [
+        124.501252,
+        55.06629
+       ],
+       [
+        124.501252,
+        58.062146
+       ],
+       [
+        124.00418,
+        58.559218
+       ],
+       [
+        121.258324,
+        58.559218
+       ],
+       [
+        119.008323,
+        56.309218
+       ],
+       [
+        116.508324,
+        56.309218
+       ],
+       [
+        116.011252,
+        55.812146
+       ],
+       [
+        116.011252,
+        52.81629
+       ],
+       [
+        116.508324,
+        52.319218
+       ]
+      ]
+     ]
+    ],
+    "F": [
+     [
+      [
+       [
+        125.501252,
+        52.569218
+       ],
+       [
+        125.501252,
+        68.059218
+       ],
+       [
+        110.011252,
+        68.059218
+       ],
+       [
+        110.011252,
+        52.569218
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SW_Hotswap_Kailh_Choc_V1_tweaked",
+   "locked": false,
+   "pads": [
+    "a199319f-b49e-48cb-a956-461cccccd874",
+    "1043eada-1bf2-4730-a00d-72059aa9a816",
+    "905c0e8b-2ad2-46e2-a1fb-af0f576bbee0",
+    "e7ca9365-581f-42ee-b487-039dbafeb239",
+    "146defeb-e6fd-4216-90fe-6ea0561da9d1",
+    "f760a29e-0cdd-4f95-adc8-3894d8257a2e",
+    "56483b00-72b1-49bb-a1e4-165b1835ac09"
+   ],
+   "pos": [
+    117.756252,
+    60.314218
+   ],
+   "ref": "SW27",
+   "value": "Kailh-Choc"
+  },
+  "56483b00-72b1-49bb-a1e4-165b1835ac09": {
+   "box": [
+    124.981252,
+    55.264218,
+    127.531252,
+    57.764218
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "2",
+   "net": "Net-(D27-Pad2)",
+   "parent": "197d9c2f-660f-4604-b260-b0fd47b81345",
+   "polygon": [
+    [
+     [
+      [
+       124.981252,
+       55.489594
+      ],
+      [
+       124.995757,
+       55.416673
+      ],
+      [
+       125.051012,
+       55.333978
+      ],
+      [
+       125.133707,
+       55.278723
+      ],
+      [
+       125.206628,
+       55.264218
+      ],
+      [
+       127.305876,
+       55.264218
+      ],
+      [
+       127.378797,
+       55.278723
+      ],
+      [
+       127.461492,
+       55.333978
+      ],
+      [
+       127.516747,
+       55.416673
+      ],
+      [
+       127.531252,
+       55.489594
+      ],
+      [
+       127.531252,
+       57.538842
+      ],
+      [
+       127.516747,
+       57.611763
+      ],
+      [
+       127.461492,
+       57.694458
+      ],
+      [
+       127.378797,
+       57.749713
+      ],
+      [
+       127.305876,
+       57.764218
+      ],
+      [
+       125.206628,
+       57.764218
+      ],
+      [
+       125.133707,
+       57.749713
+      ],
+      [
+       125.051012,
+       57.694458
+      ],
+      [
+       124.995757,
+       57.611763
+      ],
+      [
+       124.981252,
+       57.538842
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    126.256252,
+    56.514218
+   ],
+   "ref": "SW27",
+   "smd": true
+  },
+  "8ad033a6-1b17-45f9-b58c-8cd62281e838": {
+   "box": [
+    127.102,
+    53.315,
+    127.152,
+    65.811
+   ],
+   "kind": "drawing",
+   "layer": "Edge.Cuts",
+   "polygon": [
+    [
+     [
+      [
+       127.152,
+       65.796355
+      ],
+      [
+       127.137355,
+       65.811
+      ],
+      [
+       127.116645,
+       65.811
+      ],
+      [
+       127.102,
+       65.796355
+      ],
+      [
+       127.102,
+       53.329645
+      ],
+      [
+       127.116645,
+       53.315
+      ],
+      [
+       127.137355,
+       53.315
+      ],
+      [
+       127.152,
+       53.329645
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "copper_edge_clearance|127127000|57514218|8ad033a6-1b17-45f9-b58c-8cd62281e838|56483b00-72b1-49bb-a1e4-165b1835ac09"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.4,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/duckyb/urchin/blob/02b1ab1315f3560f637eeaa8f375541f4fa621b9/main.kicad_pcb"
+}

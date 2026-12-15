@@ -1,0 +1,813 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:24:11+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of REF** on F.Mask",
+                    "pos": {
+                        "x": 104.205814,
+                        "y": 98.968931
+                    },
+                    "uuid": "533586d8-e8d9-4b04-b3b9-0757477a2cc6"
+                },
+                {
+                    "description": "Track [/SWD] on F.Cu, length 3.4295 mm",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 105.1
+                    },
+                    "uuid": "0d38248b-223f-4914-b181-10849faac4af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of REF** on F.Mask",
+                    "pos": {
+                        "x": 104.205814,
+                        "y": 98.968931
+                    },
+                    "uuid": "533586d8-e8d9-4b04-b3b9-0757477a2cc6"
+                },
+                {
+                    "description": "Track [/SWD] on F.Cu, length 3.4295 mm",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 105.1
+                    },
+                    "uuid": "0d38248b-223f-4914-b181-10849faac4af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                },
+                {
+                    "description": "PTH pad 20 [/GPIO16] of J4",
+                    "pos": {
+                        "x": 114.25,
+                        "y": 106.959138
+                    },
+                    "uuid": "4db55cb8-197b-4402-871f-ce582b65664b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                },
+                {
+                    "description": "PTH pad 20 [/GPIO16] of J4",
+                    "pos": {
+                        "x": 112.55,
+                        "y": 106.959138
+                    },
+                    "uuid": "99dfa524-0366-4808-b4e8-328fc38e8656"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                },
+                {
+                    "description": "PTH pad 1 [/GPIO15] of J3",
+                    "pos": {
+                        "x": 93.05,
+                        "y": 106.899138
+                    },
+                    "uuid": "4185c36c-c66e-4dbd-be5d-841e551f4885"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                },
+                {
+                    "description": "PTH pad 1 [/GPIO15] of J3",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "1f9ae101-c652-4998-a503-17aedf3d5746"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of REF** on F.Mask",
+                    "pos": {
+                        "x": 104.205814,
+                        "y": 98.968931
+                    },
+                    "uuid": "533586d8-e8d9-4b04-b3b9-0757477a2cc6"
+                },
+                {
+                    "description": "Track [/SWD] on F.Cu, length 3.4295 mm",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 105.1
+                    },
+                    "uuid": "0d38248b-223f-4914-b181-10849faac4af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 85.15
+                    },
+                    "uuid": "6d05269f-4301-44e2-b613-dfc40fddf17b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 86.0
+                    },
+                    "uuid": "0fd1d1ce-a888-48c7-b6d6-039ea4a9f177"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 86.85
+                    },
+                    "uuid": "e5ea8789-87ee-4032-93a4-d874fa4c3a9c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 85.15
+                    },
+                    "uuid": "343707a4-4464-4983-be01-61ca8a820785"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 86.0
+                    },
+                    "uuid": "b18a2e6e-1663-4342-8c7e-0cc62953c3f5"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 86.85
+                    },
+                    "uuid": "bcca26c3-6d31-4e6c-b6af-d2efe326c8f2"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 85.15
+                    },
+                    "uuid": "2b54ce5a-975c-4bf1-9c88-ea70b6fd6fc0"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 86.0
+                    },
+                    "uuid": "98b73fce-deb5-45eb-b431-9178dbc7d5c9"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2125 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 61 [GND] of U3",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 86.85
+                    },
+                    "uuid": "1e05a9d9-903f-4868-9f79-ae96ec8bfcf1"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [+1V1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.25,
+                        "y": 85.6
+                    },
+                    "uuid": "3618007d-0331-4c8f-8606-b7ba88c9cc3a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [+1V1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.125,
+                        "y": 85.2
+                    },
+                    "uuid": "b4343355-94ec-4ca2-bde0-b799624a8307"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.325,
+                        "y": 80.2
+                    },
+                    "uuid": "07e9dbfc-30e4-4082-9c4d-80854b9e981f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.3,
+                        "y": 90.3
+                    },
+                    "uuid": "18738249-ea29-409b-ade2-3012b28515eb"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.85,
+                        "y": 79.35
+                    },
+                    "uuid": "7b4ac532-8fea-4c95-8aa0-d81029f6b464"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 77.9
+                    },
+                    "uuid": "86fd207f-a692-4790-aeb2-0b17e91a030f"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.9,
+                        "y": 93.5
+                    },
+                    "uuid": "beb55217-4b64-4fc5-868c-ec328e499f2a"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 99.3,
+                        "y": 81.3
+                    },
+                    "uuid": "f6ed4ebf-54fe-43fa-a4a0-2007674e4e3b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 100.575,
+                        "y": 76.825
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000608751e1"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 100.475,
+                        "y": 74.775
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060dd824c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 100.575,
+                        "y": 76.825
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000608751e1"
+                },
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 98.725,
+                        "y": 76.85
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000610273ab"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 66.802
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000608d0f77"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 102.45,
+                        "y": 76.825
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060d9bd10"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 100.475,
+                        "y": 74.775
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060dd824c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 100.475,
+                        "y": 74.775
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060dd824c"
+                },
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 98.725,
+                        "y": 76.85
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000610273ab"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 60.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061059af2"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 109.625,
+                        "y": 67.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006105cf0f"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 107.442,
+                        "y": 69.7484
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006126c17a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 109.9,
+                        "y": 64.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061be1a41"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 86.0
+                    },
+                    "uuid": "2e4797c6-dc03-4510-b3aa-a271a63918d4"
+                },
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 98.5,
+                        "y": 81.7
+                    },
+                    "uuid": "7c6bc393-882f-4b8f-a881-6a14890a3a32"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 99.66,
+                        "y": 66.27
+                    },
+                    "uuid": "7ab1f83f-8e79-45ac-8ec8-ab02a7a1865b"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint FB1",
+                    "pos": {
+                        "x": 107.95,
+                        "y": 66.3
+                    },
+                    "uuid": "9fb734cc-b170-47bd-9e75-57b6ea379ba1"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.65,
+                        "y": 60.875
+                    },
+                    "uuid": "ba0567b5-6674-4078-83b4-947877016040"
+                },
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 97.75,
+                        "y": 62.0
+                    },
+                    "uuid": "dee76580-57d8-4756-8493-20fe3423f638"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 20 [/GPIO16] of J4",
+                    "pos": {
+                        "x": 114.25,
+                        "y": 106.959138
+                    },
+                    "uuid": "4db55cb8-197b-4402-871f-ce582b65664b"
+                },
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 20 [/GPIO16] of J4",
+                    "pos": {
+                        "x": 112.55,
+                        "y": 106.959138
+                    },
+                    "uuid": "99dfa524-0366-4808-b4e8-328fc38e8656"
+                },
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/GPIO15] of J3",
+                    "pos": {
+                        "x": 93.05,
+                        "y": 106.899138
+                    },
+                    "uuid": "4185c36c-c66e-4dbd-be5d-841e551f4885"
+                },
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/GPIO15] of J3",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "1f9ae101-c652-4998-a503-17aedf3d5746"
+                },
+                {
+                    "description": "Dimension '17.7800 mm' on B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 106.899138
+                    },
+                    "uuid": "eb3bd855-c02f-4232-8b2b-b7794c4a85fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

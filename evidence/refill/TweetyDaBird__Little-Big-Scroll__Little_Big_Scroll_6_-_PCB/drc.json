@@ -1,0 +1,90 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:42+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 156.15,
+                        "y": 136.45
+                    },
+                    "uuid": "17ff35b3-d658-499b-9a46-ea36063fed4e"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U1",
+                    "pos": {
+                        "x": 102.58,
+                        "y": 60.05
+                    },
+                    "uuid": "dfb96888-c053-43e0-810e-cc02aa28013b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board has malformed outline (not a closed shape)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 82.6504,
+                        "y": 47.7804
+                    },
+                    "uuid": "5bb28ac8-938b-47e6-ba8c-d6127480f7f9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (self-intersecting)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 82.650399,
+                        "y": 45.78
+                    },
+                    "uuid": "f345e52a-8e0a-425a-b438-90809dd3b799"
+                },
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 82.6504,
+                        "y": 47.7804
+                    },
+                    "uuid": "5bb28ac8-938b-47e6-ba8c-d6127480f7f9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S1",
+                    "pos": {
+                        "x": 112.54,
+                        "y": 48.75
+                    },
+                    "uuid": "b428ab52-f3f6-4dfb-ae66-fd5aa68235e5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

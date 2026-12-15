@@ -1,0 +1,89 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:36:22+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Board edge clearance violation",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 127.131213,
+                        "y": 85.439154
+                    },
+                    "uuid": "e7199ee9-e6c6-4ed7-b3ed-e8802f3fe19b"
+                },
+                {
+                    "description": "Pad 2 [Net-(D32-Pad2)] of SW32 on B.Cu",
+                    "pos": {
+                        "x": 126.25625,
+                        "y": 73.514221
+                    },
+                    "uuid": "c15bb49a-5fc4-453b-84ad-1e8815dd2af3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Board edge clearance violation",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 225.535831,
+                        "y": 105.447887
+                    },
+                    "uuid": "a95c64dc-985a-4138-a33c-99f3c81415aa"
+                },
+                {
+                    "description": "Pad 2 [Net-(D17-Pad2)] of SW17 on B.Cu",
+                    "pos": {
+                        "x": 230.740143,
+                        "y": 94.68329
+                    },
+                    "uuid": "a30503b7-d366-4886-93e5-cab468016047"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Board edge clearance violation",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 220.416793,
+                        "y": 35.346187
+                    },
+                    "uuid": "fffd78a7-9c16-41a1-8741-9e7d954d885d"
+                },
+                {
+                    "description": "Pad 2 [Net-(D5-Pad2)] of SW5 on B.Cu",
+                    "pos": {
+                        "x": 219.541963,
+                        "y": 30.545567
+                    },
+                    "uuid": "dd1b3273-259f-44e9-9384-2b358d4565c6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

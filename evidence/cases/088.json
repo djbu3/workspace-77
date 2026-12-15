@@ -1,0 +1,415 @@
+{
+ "fallback": {},
+ "id": "10-X-eng__KiChad__interf_u",
+ "index": 1,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer bottom_copper; 1 spokes connected to isolated island)",
+  "items": [
+   {
+    "description": "Zone [GND] on bottom_copper, priority 0",
+    "pos": {
+     "x": 193.675,
+     "y": 133.35
+    },
+    "uuid": "00000000-0000-0000-0000-00004cdec22b"
+   },
+   {
+    "description": "PTH pad G2 [GND] of U9",
+    "pos": {
+     "x": 145.415,
+     "y": 82.55
+    },
+    "uuid": "7cc25ef2-8581-477e-8ad4-e0906ba743c8"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00004cdec22b": {
+   "box": [
+    80.645,
+    35.56,
+    193.675,
+    133.35
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "top_copper",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       193.675,
+       133.35
+      ],
+      [
+       193.675,
+       35.56
+      ],
+      [
+       80.645,
+       35.56
+      ],
+      [
+       80.645,
+       133.35
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "00000000-0000-0000-0000-00005a44ec28": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        175.11,
+        65.555
+       ],
+       [
+        175.11,
+        99.545
+       ],
+       [
+        141.12,
+        99.545
+       ],
+       [
+        141.12,
+        65.555
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "top_copper",
+   "lib": "PGA120",
+   "locked": false,
+   "pads": [
+    "72aedb16-38a0-4c48-8e4d-07a063855426",
+    "a02a921c-a2f7-4da1-94cd-faa2f3a5fef1",
+    "52d5486f-2b45-47cb-a946-ae4c7e9a40c7",
+    "da53020d-200c-49be-866c-0e731bc51eab",
+    "33a70b43-001a-446f-83ec-8c80f39d2da6",
+    "6a2d23d7-6f70-4bd5-bfc1-d4fee78ade09",
+    "54deb6a2-9c92-4d36-ae3a-0e090a77cb25",
+    "8c59600a-158f-49f4-9ae8-40eff9bb58ec",
+    "d90e8882-0097-4a2e-a03b-01c197a29f34",
+    "6fcd8051-470c-4f19-b9db-743cb70b0692",
+    "dc8c428c-f04e-4dc1-bc33-dd4c690c5ad0",
+    "dc1f0954-51c0-4a45-80d7-2a7b6f813ee7",
+    "67ac4aa8-4a7c-47c4-a04e-b1705d84ce85",
+    "c1826458-ca34-4ebf-b57b-1154eeaf75d8",
+    "14c0a96e-f69b-4681-805b-d3eb3aac0505",
+    "138bf738-70c3-4ae0-a3a9-122a87c64796",
+    "fd926088-0a51-40b2-b6c5-d6996f8392de",
+    "cfc69057-9ef8-4098-9e7a-7c81a6481673",
+    "60d61831-0c13-4e50-8ab1-9ece04ef1d84",
+    "7a24e592-587c-4c41-b3cf-98dedba468c2",
+    "65b0ce9b-c556-400c-8e99-e813cd2746e2",
+    "7706cfbf-8b65-481e-9bb9-6c578a45ddf5",
+    "71e650e0-0e85-4b81-bba0-d0e5f5753d9c",
+    "d5e9e9bc-daeb-47d9-aaa0-73ffbc659649",
+    "a526c374-47de-406e-856b-7a8e593b866b",
+    "d635f1e3-e4ff-44aa-96c4-32fd427ea542",
+    "4ac6dc65-ec00-4776-ae3d-8b69b275a0b6",
+    "39932ded-bcdd-4e27-82e3-0c6def97ea0b",
+    "f2864cf8-5508-43a0-bf12-76c4d6c55740",
+    "387e8928-4a73-4b3a-ae74-249440996e94",
+    "c1b6cd8b-4c87-4048-8279-a773a4ea45bd",
+    "ff8f0ce7-cfba-43aa-8e85-8248801a3f0f",
+    "30a7310c-ea02-4215-ae14-a73f8ad0f1c2",
+    "892c8d9d-8e69-45b4-b13d-3efaf6b09a98",
+    "c9169089-8cae-4396-84a6-b4400b4f7847",
+    "9f79a78c-7b7f-494b-8445-5c651b2f260c",
+    "3cb9a1c5-dc6e-4c4a-9544-31eb537ab435",
+    "f1474142-09e7-4058-a36a-43f5bbc10764",
+    "f573d9d1-6e08-469c-9b80-fd22fcb2066c",
+    "1ffb292a-5fb2-4bc7-981d-af5343bfdaba",
+    "47d69a3b-90f2-4220-b90d-a879ada51d7d",
+    "9655cfc5-8e30-426c-9535-6607e002f5bf",
+    "ae159541-3817-4379-ba44-f4cb077d75a3",
+    "56d9b6f5-c26a-499c-9ae2-dd178fea2f9a",
+    "1704800a-0f9f-40a5-b0ee-17271495223f",
+    "a8f9f1aa-7af8-49b0-a35c-caf2e05ccebf",
+    "2f115a71-fe91-490d-8611-3aae49047db3",
+    "e318ea18-ed6a-4bf6-9ca8-5844cd5cb9bb",
+    "29603c96-e340-4458-b9eb-972c41a2f28f",
+    "51bb9cf7-7777-4e39-8dbf-8f03acf6eba7",
+    "c7022298-1980-4456-827f-6565ee2edb57",
+    "8beb3fc5-26a9-4954-819d-2dd1280ea528",
+    "4480cfc7-ba7e-40c1-b7db-71184ce0bc64",
+    "a0b8afe2-e8ee-4e67-9013-31186109be57",
+    "9c5d510e-b62b-4067-b9e0-587496daa770",
+    "f5f43a97-a42f-4277-85f0-8efabaa1b896",
+    "be9d200f-c7b8-4a0d-b676-305b3713cf0d",
+    "a7b07638-87f0-4b40-91ab-d3778957d09b",
+    "7cc25ef2-8581-477e-8ad4-e0906ba743c8",
+    "a40e24d9-3f59-4d46-8e40-f060cb70b330",
+    "a887d3fa-3fb6-43a1-8618-647e60045cbf",
+    "f06229fd-6aa0-4347-a209-de04c79f0cf3",
+    "548e36e5-e2a6-4e84-9eee-d02159ab2efe",
+    "eb36f2c8-52be-417e-b78b-937678bd2792",
+    "b3098bbd-74f5-44c3-8cd8-6a113e1999f6",
+    "3f036b15-076a-45f3-9c6d-f44a35e5d292",
+    "c8b1fe19-e333-443e-8996-2a513827d072",
+    "93f0e9ee-264e-4b8e-bb36-eaa89fe81b61",
+    "18e4511d-d995-4f5c-8dca-02a988d2ca2d",
+    "f8208bdb-eb60-41a8-8a4e-6debf0024631",
+    "3e9ebd19-4fa2-4172-9d53-eba58724917d",
+    "8681a654-8c03-4dad-9a8e-74a0886fece6",
+    "f703e444-11b6-4375-a151-cb81c6437feb",
+    "c35738ba-0440-4ffd-982b-c7d7268c5b5a",
+    "bb3a3cd2-7bdf-4247-8b3b-ef7bf52a698b",
+    "d0611d42-eb57-4dad-a1b7-fc2e1d612f04",
+    "142c3928-c956-45e5-abb6-ffda610b7f99",
+    "62abb7d6-d4e4-4b20-a5d4-6fdf243f008b",
+    "bf1fb912-e805-44cb-8b2a-5e6fb08b80e6",
+    "dbaf66c4-1716-4d55-af12-9b02a7e026df",
+    "69194f94-3648-49f6-918d-2028a87c06dc",
+    "befaa695-f3f8-4549-b531-3d6d1de59010",
+    "5160d09f-b715-402e-925a-181eecb967b1",
+    "4fd41f63-314a-4d43-9a3a-787e3f2334ce",
+    "f3a8ec9e-b12a-465c-aea8-6cda54974355",
+    "5685f890-37ef-459b-a94b-bc8934d87d1c",
+    "4c370b78-779c-4d37-85d3-9648daa00921",
+    "fdf410a4-5033-4942-98df-17e198806540",
+    "0cdd9048-c91a-4b28-bbdc-62d3bd856761",
+    "5b63f8bc-5489-4790-85f6-1dafd9429156",
+    "c4dce11a-4d18-414a-89fe-c94c1130c5e2",
+    "95ecb57a-428f-4de5-a03d-935cd312fdd6",
+    "0bfff11d-0668-47a9-b89d-59ac5087d0b0",
+    "11c46e37-522b-4284-b733-ade55ab6cfc3",
+    "8c62df5c-e011-487d-9bc9-7245a405422b",
+    "a7a71ac8-d743-46de-8b06-cd79f49f541f",
+    "5805bf5b-2452-4b2e-b1c6-ad9598c32bfc",
+    "efe91814-1368-426c-9d1c-98bb51e24b7c",
+    "3167e13c-8080-47f0-87cb-f3a60fc89233",
+    "9a9a5ebd-1333-4def-a0e3-907c8cfc38d8",
+    "81f8b430-d7b9-4f83-ab2a-bd7eb7f89cdd",
+    "ddbd6b2c-0ab9-4e06-a6ac-a282013c0b7d",
+    "bc8de70c-5fbe-4666-9652-bafc00edf8d8",
+    "98e14f2f-5df8-4895-a437-69d17b9b862a",
+    "9842a1a2-4c6f-41f6-a251-04b98eb82741",
+    "2eddf449-0692-443f-b16c-268fb2fab485",
+    "2484e611-2bbe-404a-9fc7-4b962bdfd18c",
+    "04a64f71-a6dc-4607-ba85-984ab9b36819",
+    "7bb15aae-91f4-462a-beef-672cefff63ae",
+    "2c12f8ae-0838-4bcc-a8a5-b27b10e4873d",
+    "ac8e9d61-a83d-45e7-9460-f768224534bb",
+    "6e764964-adaf-47d9-a975-317c16b123c7",
+    "35f7e5fe-e7c7-42f2-8d56-5ea15512df5a",
+    "6708220a-41eb-49bb-be89-ea9ea60f2153",
+    "70254be7-a425-4f0a-bd69-6a5c57bc256c",
+    "c95f0a2a-8920-4a9d-8967-971d22fe196e",
+    "4e823521-5933-401c-b940-5e5d99229a2d",
+    "16b19757-f386-41a7-af9e-d86829c29759",
+    "e9c13aeb-de74-4b33-972e-9aba75b16cb6",
+    "89754b09-c83b-4cda-8bf4-9edcbe2f4165"
+   ],
+   "pos": [
+    158.115,
+    82.55
+   ],
+   "ref": "U9",
+   "value": "4003APG120"
+  },
+  "7cc25ef2-8581-477e-8ad4-e0906ba743c8": {
+   "box": [
+    144.715,
+    81.85,
+    146.115,
+    83.25
+   ],
+   "drill": [
+    0.8,
+    0.8
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "G2",
+   "net": "GND",
+   "parent": "00000000-0000-0000-0000-00005a44ec28",
+   "polygon": [
+    [
+     [
+      [
+       146.115,
+       82.481056
+      ],
+      [
+       146.088099,
+       82.345818
+      ],
+      [
+       146.035332,
+       82.218426
+      ],
+      [
+       145.958726,
+       82.103776
+      ],
+      [
+       145.861224,
+       82.006274
+      ],
+      [
+       145.746574,
+       81.929668
+      ],
+      [
+       145.619182,
+       81.876901
+      ],
+      [
+       145.483944,
+       81.85
+      ],
+      [
+       145.346056,
+       81.85
+      ],
+      [
+       145.210818,
+       81.876901
+      ],
+      [
+       145.083426,
+       81.929668
+      ],
+      [
+       144.968776,
+       82.006274
+      ],
+      [
+       144.871274,
+       82.103776
+      ],
+      [
+       144.794668,
+       82.218426
+      ],
+      [
+       144.741901,
+       82.345818
+      ],
+      [
+       144.715,
+       82.481056
+      ],
+      [
+       144.715,
+       82.618944
+      ],
+      [
+       144.741901,
+       82.754182
+      ],
+      [
+       144.794668,
+       82.881574
+      ],
+      [
+       144.871274,
+       82.996224
+      ],
+      [
+       144.968776,
+       83.093726
+      ],
+      [
+       145.083426,
+       83.170332
+      ],
+      [
+       145.210818,
+       83.223099
+      ],
+      [
+       145.346056,
+       83.25
+      ],
+      [
+       145.483944,
+       83.25
+      ],
+      [
+       145.619182,
+       83.223099
+      ],
+      [
+       145.746574,
+       83.170332
+      ],
+      [
+       145.861224,
+       83.093726
+      ],
+      [
+       145.958726,
+       82.996224
+      ],
+      [
+       146.035332,
+       82.881574
+      ],
+      [
+       146.088099,
+       82.754182
+      ],
+      [
+       146.115,
+       82.618944
+      ],
+      [
+       146.115,
+       82.481056
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    145.415,
+    82.55
+   ],
+   "ref": "U9",
+   "smd": false
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.01,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.5,
+  "min_microvia_drill": 0.127,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.12,
+  "min_through_hole_diameter": 0.5,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.05,
+  "min_via_annulus": 0.05,
+  "min_via_diameter": 0.9,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/10-X-eng/KiChad/blob/eac3b3929404e7587bbe6d9a84fbe953b903789f/demos/interf_u/interf_u.kicad_pcb"
+}

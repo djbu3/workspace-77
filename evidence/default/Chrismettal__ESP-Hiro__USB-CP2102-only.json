@@ -1,0 +1,428 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:07+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q6-Pad1)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 119.05
+                    },
+                    "uuid": "ffae1097-9e87-41fc-8ea7-8ec9480860c0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 2 [Net-(JP3-Pad2)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 120.95
+                    },
+                    "uuid": "0bc7d13f-602a-4036-82a2-36d2849e06f4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q7-Pad1)] of Q7 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 124.13
+                    },
+                    "uuid": "fa568241-6825-4c02-b464-5c49d7ee7fbd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 183.0,
+                        "y": 132.0
+                    },
+                    "uuid": "4da6f978-4c03-432f-8fa6-d95255777a2b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J6",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 128.444
+                    },
+                    "uuid": "ecfbee29-b8a1-4746-aa3e-c3e4d3ffe776"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4908 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 132.0
+                    },
+                    "uuid": "677f24a1-4ebc-44e1-b43c-7f0acc4d70a4"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 9.9564 mm",
+                    "pos": {
+                        "x": 169.665411,
+                        "y": 131.334211
+                    },
+                    "uuid": "8d7edb06-6b5f-4986-bcf6-bbce45e9c418"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4908 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 132.0
+                    },
+                    "uuid": "677f24a1-4ebc-44e1-b43c-7f0acc4d70a4"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 2.1476 mm",
+                    "pos": {
+                        "x": 179.621789,
+                        "y": 131.334211
+                    },
+                    "uuid": "be8bdcef-173a-4ebb-ba5e-4138945a06db"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4908 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 132.0
+                    },
+                    "uuid": "677f24a1-4ebc-44e1-b43c-7f0acc4d70a4"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.7324 mm",
+                    "pos": {
+                        "x": 168.4404,
+                        "y": 130.1092
+                    },
+                    "uuid": "fa7f090e-f6e1-4ed3-808b-733f9c6990c7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3405 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 153.0,
+                        "y": 108.0
+                    },
+                    "uuid": "53b3edc9-c134-4605-a6c6-3d3666815838"
+                },
+                {
+                    "description": "Segment [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 157.633,
+                        "y": 109.039
+                    },
+                    "uuid": "90185194-00e5-4512-8620-4cc3ae5e98ae"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 173.5204,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b33d"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 170.9804,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b351"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 173.5204,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b33d"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 176.0604,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b3dd"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 170.9804,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b351"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 168.4404,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b38d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 165.9004,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b379"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 168.4404,
+                        "y": 130.1092
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006018b38d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 115.744
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f90e"
+                },
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 118.284
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f9f2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J11",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 125.904
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f947"
+                },
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 123.364
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f980"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J11",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 125.904
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f947"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 128.444
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f9b9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 123.364
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f980"
+                },
+                {
+                    "description": "Footprint J12",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 120.824
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019fa2b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 118.284
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019f9f2"
+                },
+                {
+                    "description": "Footprint J12",
+                    "pos": {
+                        "x": 181.1404,
+                        "y": 120.824
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006019fa2b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Items shorting two nets (nets Net-(JP1-Pad2) and Net-(Q6-Pad1))",
+            "items": [
+                {
+                    "description": "Track [Net-(JP1-Pad2)] on F.Cu, length 7.3080 mm",
+                    "pos": {
+                        "x": 172.354999,
+                        "y": 117.947001
+                    },
+                    "uuid": "e4215a18-7428-43c3-863e-4423812f248f"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q6-Pad1)] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 173.1925,
+                        "y": 119.05
+                    },
+                    "uuid": "ffae1097-9e87-41fc-8ea7-8ec9480860c0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

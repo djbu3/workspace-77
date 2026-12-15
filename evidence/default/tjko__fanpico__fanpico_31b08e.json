@@ -1,0 +1,589 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:14+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J4",
+                    "pos": {
+                        "x": 108.1,
+                        "y": 59.6
+                    },
+                    "uuid": "2e9b425f-2a30-4b47-88e3-27566f89bc1b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of U4",
+                    "pos": {
+                        "x": 44.45,
+                        "y": 111.09
+                    },
+                    "uuid": "9e317a13-bc7e-49c1-b671-421f45ea221d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U4",
+                    "pos": {
+                        "x": 57.15,
+                        "y": 111.09
+                    },
+                    "uuid": "3e091e05-91c9-4cbc-8201-c6b6603057bf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C28 on F.Cu",
+                    "pos": {
+                        "x": 163.1625,
+                        "y": 79.8
+                    },
+                    "uuid": "f1b5ec74-530e-4fd6-af8c-f841e125ab16"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 18 [GND] of U4",
+                    "pos": {
+                        "x": 82.55,
+                        "y": 111.09
+                    },
+                    "uuid": "2d3d705f-c97e-4f80-86a0-8e31ac773db2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U4",
+                    "pos": {
+                        "x": 82.55,
+                        "y": 93.31
+                    },
+                    "uuid": "db076131-dfd8-4f2e-a899-b8b31a0d1aab"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 38 [GND] of U4",
+                    "pos": {
+                        "x": 44.45,
+                        "y": 93.31
+                    },
+                    "uuid": "c71652f6-f423-407d-9393-dbfa216a97af"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C26 on F.Cu",
+                    "pos": {
+                        "x": 163.1625,
+                        "y": 91.1
+                    },
+                    "uuid": "20f4b414-077b-4149-bfe6-cea321c69c9b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "66c5ea37-6f67-4eed-aa1a-903e0782e941"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of J18",
+                    "pos": {
+                        "x": 59.84,
+                        "y": 129.935
+                    },
+                    "uuid": "54d6a6fa-8be5-4818-b547-21ff41455558"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of D20 on F.Cu",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 111.975
+                    },
+                    "uuid": "f69ff8b9-806d-4328-a264-de3f66614434"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of D55 on F.Cu",
+                    "pos": {
+                        "x": 152.9,
+                        "y": 75.65
+                    },
+                    "uuid": "284552a7-8109-41a2-9892-f82dd8e2b6ca"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 70.58125,
+                        "y": 120.5
+                    },
+                    "uuid": "db8b0888-5bbe-4890-beb7-7028354b915e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C24 on F.Cu",
+                    "pos": {
+                        "x": 163.1625,
+                        "y": 102.5
+                    },
+                    "uuid": "68c3b944-fd3f-4b6e-bfa0-0db8eba5e5d8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 8 [GND] of U4 on F.Cu",
+                    "pos": {
+                        "x": 57.15,
+                        "y": 111.09
+                    },
+                    "uuid": "d32348d7-00fc-4a9a-babe-49a3e2471db0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 28 [GND] of U4 on F.Cu",
+                    "pos": {
+                        "x": 69.85,
+                        "y": 93.31
+                    },
+                    "uuid": "0e38451f-5b08-41cc-be70-ad4120501b26"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C31 on F.Cu",
+                    "pos": {
+                        "x": 97.475,
+                        "y": 77.1
+                    },
+                    "uuid": "2d6adf65-ddcd-4e9d-be46-f03e39ef04c3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C13 on F.Cu",
+                    "pos": {
+                        "x": 118.1375,
+                        "y": 109.0
+                    },
+                    "uuid": "53605a4d-72d4-4930-b6e2-7aed4797092c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of D12 on F.Cu",
+                    "pos": {
+                        "x": 115.9,
+                        "y": 112.075
+                    },
+                    "uuid": "9791c431-98c8-44c0-a719-dddac1e1319a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of R30 on F.Cu",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 71.0
+                    },
+                    "uuid": "f7f68c57-aaa8-494c-a1eb-288b078622a8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of D8 on F.Cu",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 112.075
+                    },
+                    "uuid": "c10a195e-1b4b-434e-8e76-580c85268e4d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 1 [GND] of D53 on F.Cu",
+                    "pos": {
+                        "x": 152.9,
+                        "y": 97.65
+                    },
+                    "uuid": "a98f27a6-2d4f-4ef9-a749-1ceddea58cfa"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 87.6125,
+                        "y": 119.325
+                    },
+                    "uuid": "7d876aa8-68e6-4c70-a7bd-e737905e277a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "PTH pad 6 [GND] of J18",
+                    "pos": {
+                        "x": 59.84,
+                        "y": 124.855
+                    },
+                    "uuid": "54f6eb49-a7e5-45c4-8b45-72c75280cdcb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "Pad 2 [GND] of C32 on F.Cu",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 76.4
+                    },
+                    "uuid": "95a1dfe3-219b-471b-a661-3494b4d2a14c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 135.5
+                    },
+                    "uuid": "c01f5cc6-0083-48e0-9be7-a9d472f38092"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J1",
+                    "pos": {
+                        "x": 49.432,
+                        "y": 71.0025
+                    },
+                    "uuid": "6e310d6a-33c6-4ccb-a48c-918ed4c75c1b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

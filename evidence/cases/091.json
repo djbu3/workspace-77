@@ -1,0 +1,334 @@
+{
+ "fallback": {},
+ "id": "niw__mfk60__mfk60",
+ "index": 0,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+  "items": [
+   {
+    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+    "pos": {
+     "x": 26.003125,
+     "y": 26.003125
+    },
+    "uuid": "04c40f8d-da4b-4795-91df-674313f69095"
+   },
+   {
+    "description": "Pad 23 [GND] of U1 on B.Cu",
+    "pos": {
+     "x": 53.69375,
+     "y": 53.340625
+    },
+    "uuid": "929bf164-4ae9-48cd-b445-3c84427485d8"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "04c40f8d-da4b-4795-91df-674313f69095": {
+   "box": [
+    26.003125,
+    26.003125,
+    162.115625,
+    119.25
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       26.003125,
+       26.003125
+      ],
+      [
+       138.303125,
+       26.003125
+      ],
+      [
+       138.303125,
+       45.053125
+      ],
+      [
+       147.828125,
+       45.053125
+      ],
+      [
+       147.828125,
+       64.103125
+      ],
+      [
+       152.590625,
+       64.103125
+      ],
+      [
+       152.590625,
+       83.153125
+      ],
+      [
+       162.115625,
+       83.153125
+      ],
+      [
+       162.115625,
+       100.2
+      ],
+      [
+       152.5875,
+       100.203125
+      ],
+      [
+       152.5875,
+       119.25
+      ],
+      [
+       26.003125,
+       119.25
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "0564eded-dbe1-4a19-8371-8c747c6e49e1": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        55.30875,
+        45.888125
+       ],
+       [
+        55.30875,
+        54.118125
+       ],
+       [
+        47.07875,
+        54.118125
+       ],
+       [
+        47.07875,
+        45.888125
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm",
+   "locked": false,
+   "pads": [
+    "7a4f1756-6eeb-4ea6-999b-57836eac9fdd",
+    "2cc21bb2-66a3-4c1d-bc71-4449455535de",
+    "9449ed45-2a91-4562-8b14-9cad166c4153",
+    "9382a9de-d137-479f-b9c2-be8adc845e99",
+    "b0a9e078-bb58-417e-bac4-833ad1ab31f8",
+    "867d0ecf-4102-4642-8742-4f4d7d11babf",
+    "13d2eed2-a142-48e6-8cba-7298ae78a0b8",
+    "e94997d7-da95-4f0a-b7ff-2c0a2aa2cfdc",
+    "fa54d8b4-3cdd-427b-bc50-cc87e80a9c77",
+    "e80b3d85-a2e5-412e-99aa-84f287228a4f",
+    "f1ff681a-1cbd-41b0-9551-ccf4e1461483",
+    "f2bcabcb-5cd6-4d21-b881-64dc59810e93",
+    "554594b2-2bcb-457e-9352-112e7404941d",
+    "c553edef-7ba9-4da9-af73-bdffe7174a76",
+    "69011a5e-4c94-4e5a-856d-b18071880b4f",
+    "367951b0-df83-4f18-abe0-530af1e8f90c",
+    "d1f90849-85b3-438e-8aa1-ec6e7fe06f2c",
+    "6168c503-bb8d-40cc-b9ce-fc97e0b02d98",
+    "64daa247-3c60-4901-a603-0c568e3afb0b",
+    "e8c7601f-693a-469c-adec-39936525197a",
+    "35b9a1a6-d16c-4b6d-a2ce-9496019a078c",
+    "f49fd4a1-c50e-43ec-9beb-842014183ab6",
+    "10923ee8-6ae1-43da-af68-abe31f83a3ee",
+    "a2f37be0-7432-4849-b8ac-9394c2bdff81",
+    "cbeb7be7-db85-44a3-93c0-e3963278d4b3",
+    "f928768b-1212-442b-90f9-c74c3462d88c",
+    "cad52e4a-1d9b-4958-b3f3-407cc8f445e0",
+    "e311eadd-ed1a-478c-9628-e5f596d42920",
+    "f2d331dc-a5a4-49d7-8c97-26aa51441a99",
+    "4643411b-0d3b-49de-ba66-8d98c06265ad",
+    "2cbf585a-ed9e-45ee-a7c1-5ec9c5105f31",
+    "f67a2c6d-d7ba-4dd5-803a-246373d967f4",
+    "3763a124-6b64-4ca0-81f2-1779a0d024fb",
+    "73bd6945-a027-414e-866c-261f6a732fe9",
+    "8dd1f140-28ce-4c93-b15b-376a2f86693d",
+    "0f59581d-2f4c-4e83-b198-15ccec2f5399",
+    "f0954ff2-eba3-45c9-ae4e-cecba8a017d4",
+    "d0d1b5cb-8470-4937-97d0-c3b161aaabad",
+    "929bf164-4ae9-48cd-b445-3c84427485d8",
+    "8b8f7249-4c25-49e2-a942-9b27669dcd12",
+    "b26abaf8-20bb-4607-9ccd-b39b7b207e45",
+    "f940f860-e493-475a-b7a5-72b4ffb5faec",
+    "3bbc6d02-5a0d-4f15-8206-b3036020738d",
+    "435c3e01-f244-4333-b0d2-ea30747896a4",
+    "676f502c-f766-47ed-a4cb-1597ba5cc0bf",
+    "8e608c61-f98c-41aa-8373-1b3ecf6617d2",
+    "a0154043-ca24-4cbb-a42b-1562912136f1",
+    "e72ced28-3204-41e1-ad54-5737f82b7d98",
+    "af66885a-71cf-4b36-8fa6-aa31d5241656",
+    "fe8379e9-357f-4b1c-935f-7e5e13f10a21",
+    "f7371ab9-1636-4600-9753-83e432faeea8",
+    "221ade67-8611-4853-b0a2-470acf400859",
+    "46674b3f-57f8-4dc0-8795-ff5456166918",
+    "904d23cf-2712-4386-a94b-2385a5a4c7b5",
+    "cf807d2c-b5f3-4a91-b288-81827f759a89",
+    "d16f70bb-a1bd-49ba-8550-127a2d59f657",
+    "29cfa819-24d9-4e38-8e50-08cab8f011a3",
+    "9c2d7b14-4117-45b8-abf4-a6a8729a7fc7",
+    "c955627e-799f-4a9b-96d4-1c6e0c4c7da7",
+    "e3e69f57-5046-4be2-b7b8-80209008d053",
+    "7c22ca8f-86fe-46a2-95a1-4d35182b2e19"
+   ],
+   "pos": [
+    51.19375,
+    50.003125
+   ],
+   "ref": "U1",
+   "value": "ATmega32U4-M"
+  },
+  "929bf164-4ae9-48cd-b445-3c84427485d8": {
+   "box": [
+    53.56875,
+    52.803125,
+    53.81875,
+    53.878125
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "23",
+   "net": "GND",
+   "parent": "0564eded-dbe1-4a19-8371-8c747c6e49e1",
+   "polygon": [
+    [
+     [
+      [
+       53.762403,
+       52.803125
+      ],
+      [
+       53.780636,
+       52.806752
+      ],
+      [
+       53.80131,
+       52.820565
+      ],
+      [
+       53.815123,
+       52.841239
+      ],
+      [
+       53.818749,
+       52.859473
+      ],
+      [
+       53.81875,
+       53.821778
+      ],
+      [
+       53.815123,
+       53.840011
+      ],
+      [
+       53.80131,
+       53.860685
+      ],
+      [
+       53.780636,
+       53.874498
+      ],
+      [
+       53.762402,
+       53.878124
+      ],
+      [
+       53.625097,
+       53.878125
+      ],
+      [
+       53.606864,
+       53.874498
+      ],
+      [
+       53.58619,
+       53.860685
+      ],
+      [
+       53.572377,
+       53.840011
+      ],
+      [
+       53.568751,
+       53.821777
+      ],
+      [
+       53.56875,
+       52.859472
+      ],
+      [
+       53.572377,
+       52.841239
+      ],
+      [
+       53.58619,
+       52.820565
+      ],
+      [
+       53.606864,
+       52.806752
+      ],
+      [
+       53.625098,
+       52.803126
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    53.69375,
+    53.340625
+   ],
+   "ref": "U1",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_hole_clearance": 0.32999999999999996,
+  "min_hole_to_hole": 0.5,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.15,
+  "min_text_height": 1.0,
+  "min_text_thickness": 0.15,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/niw/mfk60/blob/9b48f0ad7491d3c423d02cf9daf7dcd99cde7e2a/mfk60.kicad_pcb"
+}

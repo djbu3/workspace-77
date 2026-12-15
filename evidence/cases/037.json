@@ -1,0 +1,142 @@
+{
+ "fallback": {},
+ "id": "sssata__fluxpad__Fluxpad",
+ "index": 20,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint C23",
+    "pos": {
+     "x": 160.2,
+     "y": 125.0
+    },
+    "uuid": "711c59a2-702f-46cf-b52c-02f7307a5356"
+   },
+   {
+    "description": "Footprint R14",
+    "pos": {
+     "x": 161.3,
+     "y": 125.0
+    },
+    "uuid": "e55097ff-c68c-4952-9e57-35ad03aa32a3"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "711c59a2-702f-46cf-b52c-02f7307a5356": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        160.655,
+        124.095
+       ],
+       [
+        160.655,
+        125.905
+       ],
+       [
+        159.745,
+        125.905
+       ],
+       [
+        159.745,
+        124.095
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "C_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "10c8efff-9b01-47d2-8890-edad13d6b467",
+    "4a2861f3-186c-4d4b-9949-a676eef1e2c1"
+   ],
+   "pos": [
+    160.2,
+    125.0
+   ],
+   "ref": "C23",
+   "value": "1uF"
+  },
+  "e55097ff-c68c-4952-9e57-35ad03aa32a3": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        162.025,
+        123.525
+       ],
+       [
+        162.025,
+        126.475
+       ],
+       [
+        160.575,
+        126.475
+       ],
+       [
+        160.575,
+        123.525
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "R_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "2dff5246-c673-4df0-a78b-555fc3bfa05e",
+    "97e53157-3dbe-4363-87fa-c1805ad3383d"
+   ],
+   "pos": [
+    161.3,
+    125.0
+   ],
+   "ref": "R14",
+   "value": "100"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.19999999999999998,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.69,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.3,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/sssata/fluxpad/blob/8b2e752136033a81b9da01566e2e36ccafb966d6/ECAD/FluxpadKicad/Fluxpad.kicad_pcb"
+}

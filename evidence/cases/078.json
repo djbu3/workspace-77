@@ -1,0 +1,183 @@
+{
+ "fallback": {
+  "6f923369-1aed-4529-8b58-6c016cf4f5a7": "reference UUID in board, point at DRC anchor"
+ },
+ "id": "YC-Lam__IP5328P-powerbank_design__usbpd_powerbank",
+ "index": 0,
+ "marker": {
+  "description": "Silkscreen overlap",
+  "items": [
+   {
+    "description": "Segment of J1 on F.Silkscreen",
+    "pos": {
+     "x": 117.25,
+     "y": 60.51
+    },
+    "uuid": "4cf6245b-32bc-4e3d-8983-266cae72bfc9"
+   },
+   {
+    "description": "Reference field of C3",
+    "pos": {
+     "x": 116.76,
+     "y": 62.24
+    },
+    "uuid": "6f923369-1aed-4529-8b58-6c016cf4f5a7"
+   }
+  ],
+  "severity": "error",
+  "type": "silk_overlap"
+ },
+ "objects": {
+  "4cf6245b-32bc-4e3d-8983-266cae72bfc9": {
+   "box": [
+    117.19,
+    60.45,
+    117.31,
+    68.57
+   ],
+   "kind": "graphic",
+   "layer": "F.Silkscreen",
+   "parent": "711a9022-96d1-4323-bc71-6f3e195c4b70"
+  },
+  "6f923369-1aed-4529-8b58-6c016cf4f5a7": {
+   "kind": "field",
+   "layer": "F.SilkS",
+   "pos": [
+    116.76,
+    62.24
+   ]
+  },
+  "711a9022-96d1-4323-bc71-6f3e195c4b70": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        131.245,
+        59.515
+       ],
+       [
+        131.245,
+        61.005
+       ],
+       [
+        130.245,
+        61.005
+       ],
+       [
+        130.245,
+        68.265
+       ],
+       [
+        131.24738,
+        68.265
+       ],
+       [
+        132.145,
+        69.561561
+       ],
+       [
+        132.145,
+        71.008438
+       ],
+       [
+        131.24738,
+        72.305
+       ],
+       [
+        130.245,
+        72.305
+       ],
+       [
+        130.245,
+        74.505
+       ],
+       [
+        116.755,
+        74.505
+       ],
+       [
+        116.755,
+        72.305
+       ],
+       [
+        115.75262,
+        72.305
+       ],
+       [
+        114.855,
+        71.008438
+       ],
+       [
+        114.855,
+        69.561561
+       ],
+       [
+        115.75262,
+        68.265
+       ],
+       [
+        116.755,
+        68.265
+       ],
+       [
+        116.755,
+        61.005
+       ],
+       [
+        115.755,
+        61.005
+       ],
+       [
+        115.755,
+        59.515
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "USB_A_Stewart_SS-52100-001_Horizontal",
+   "locked": false,
+   "pads": [
+    "5b05b3d6-5971-446c-8b10-dee5b92b5068",
+    "199ce545-9fee-4c71-94d0-d6f705c1fdac",
+    "0b14a4c4-4d46-47a8-b358-8616cf54ccec",
+    "2f8fe580-038a-4855-be20-6f5446c08e60",
+    "0b06f477-99ae-4606-ab3a-15fff0de655b",
+    "77e09f9b-caaa-4efa-949a-677ebe02b9eb"
+   ],
+   "pos": [
+    127.0,
+    73.0
+   ],
+   "ref": "J1",
+   "value": "USB_A"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0
+ },
+ "setting": "error",
+ "source": "https://github.com/YC-Lam/IP5328P-powerbank_design/blob/5ee7f8beab0850d2a474630bbdaf65c30a711808/usbpd_powerbank.kicad_pcb"
+}

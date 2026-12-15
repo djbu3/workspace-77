@@ -1,0 +1,253 @@
+{
+ "fallback": {},
+ "id": "crmaykish__mackerel-68k__mackerel-08-v1",
+ "index": 4,
+ "marker": {
+  "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0875 mm)",
+  "items": [
+   {
+    "description": "PTH pad 4 [+5V] of U15",
+    "pos": {
+     "x": 26.0,
+     "y": 63.95
+    },
+    "uuid": "7e12b6bd-99b1-469b-880c-a30f2a4b5735"
+   }
+  ],
+  "severity": "error",
+  "type": "annular_width"
+ },
+ "objects": {
+  "7e12b6bd-99b1-469b-880c-a30f2a4b5735": {
+   "box": [
+    25.1,
+    63.3125,
+    26.9,
+    64.5875
+   ],
+   "drill": [
+    1.1,
+    1.1
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "4",
+   "net": "+5V",
+   "parent": "b50b3616-b3c8-47f7-b607-759ffbd32ac9",
+   "polygon": [
+    [
+     [
+      [
+       26.325288,
+       63.3125
+      ],
+      [
+       26.448452,
+       63.336998
+      ],
+      [
+       26.56447,
+       63.385054
+      ],
+      [
+       26.668883,
+       63.454821
+      ],
+      [
+       26.757679,
+       63.543617
+      ],
+      [
+       26.827446,
+       63.64803
+      ],
+      [
+       26.875502,
+       63.764048
+      ],
+      [
+       26.9,
+       63.887212
+      ],
+      [
+       26.9,
+       64.012788
+      ],
+      [
+       26.875502,
+       64.135952
+      ],
+      [
+       26.827446,
+       64.25197
+      ],
+      [
+       26.757679,
+       64.356383
+      ],
+      [
+       26.668883,
+       64.445179
+      ],
+      [
+       26.56447,
+       64.514946
+      ],
+      [
+       26.448452,
+       64.563002
+      ],
+      [
+       26.325288,
+       64.5875
+      ],
+      [
+       25.674712,
+       64.5875
+      ],
+      [
+       25.551548,
+       64.563002
+      ],
+      [
+       25.43553,
+       64.514946
+      ],
+      [
+       25.331117,
+       64.445179
+      ],
+      [
+       25.242321,
+       64.356383
+      ],
+      [
+       25.172554,
+       64.25197
+      ],
+      [
+       25.124498,
+       64.135952
+      ],
+      [
+       25.1,
+       64.012788
+      ],
+      [
+       25.1,
+       63.887212
+      ],
+      [
+       25.124498,
+       63.764048
+      ],
+      [
+       25.172554,
+       63.64803
+      ],
+      [
+       25.242321,
+       63.543617
+      ],
+      [
+       25.331117,
+       63.454821
+      ],
+      [
+       25.43553,
+       63.385054
+      ],
+      [
+       25.551548,
+       63.336998
+      ],
+      [
+       25.674712,
+       63.3125
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    26.0,
+    63.95
+   ],
+   "ref": "U15",
+   "smd": false
+  },
+  "b50b3616-b3c8-47f7-b607-759ffbd32ac9": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        27.505,
+        60.405
+       ],
+       [
+        27.505,
+        70.895
+       ],
+       [
+        22.605,
+        70.895
+       ],
+       [
+        22.605,
+        60.405
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "TO-220-5_Vertical",
+   "locked": false,
+   "pads": [
+    "215f579f-e85b-4c00-8921-a84dcabfb362",
+    "813be41f-c3ac-49ea-ba1b-453a63a4aec0",
+    "1fea03a2-9cbf-4373-81b1-74049f2bd2c5",
+    "7e12b6bd-99b1-469b-880c-a30f2a4b5735",
+    "408c91e5-0378-45c9-9c73-4b46681fcddf"
+   ],
+   "pos": [
+    26.0,
+    69.05
+   ],
+   "ref": "U15",
+   "value": "LM2576T-5"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.5,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.3,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/crmaykish/mackerel-68k/blob/50786ed64897e037c57989c3322f02ea375584b7/hardware/mackerel-08-v1/mackerel-08-v1.kicad_pcb"
+}

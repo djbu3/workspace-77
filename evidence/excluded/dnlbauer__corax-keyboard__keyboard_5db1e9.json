@@ -1,0 +1,1389 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:36:15+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S20",
+                    "pos": {
+                        "x": 131.605692,
+                        "y": 80.824008
+                    },
+                    "uuid": "d3cc27ff-f66c-4a5d-83f3-a9561d05fda5"
+                },
+                {
+                    "description": "Pad 1 [row4] of S20 on B.Cu",
+                    "pos": {
+                        "x": 129.880692,
+                        "y": 83.024008
+                    },
+                    "uuid": "6c99dfe2-fbf4-466a-b8ff-7ed4cf72537f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S20",
+                    "pos": {
+                        "x": 121.605692,
+                        "y": 80.824008
+                    },
+                    "uuid": "8f923f6c-99f0-48ae-844a-39fd24062f3c"
+                },
+                {
+                    "description": "Pad 1 [row4] of S20 on F.Cu",
+                    "pos": {
+                        "x": 123.330692,
+                        "y": 83.024008
+                    },
+                    "uuid": "a6e9dfa7-fb63-4a60-b377-f408a371b517"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S22",
+                    "pos": {
+                        "x": 149.605694,
+                        "y": 117.324005
+                    },
+                    "uuid": "d833df53-d590-46fa-ab4e-4e80ca2d6b77"
+                },
+                {
+                    "description": "Pad 1 [row5] of S22 on B.Cu",
+                    "pos": {
+                        "x": 147.880694,
+                        "y": 119.524005
+                    },
+                    "uuid": "04d97899-781e-445b-bd62-4ff7628c55fa"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S22",
+                    "pos": {
+                        "x": 139.605694,
+                        "y": 117.324005
+                    },
+                    "uuid": "911f84b4-74e1-4dfe-a47d-6babfbe5982c"
+                },
+                {
+                    "description": "Pad 1 [row5] of S22 on F.Cu",
+                    "pos": {
+                        "x": 141.330694,
+                        "y": 119.524005
+                    },
+                    "uuid": "f9693cfa-47ba-4d63-9506-f28f95a0cb44"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S1",
+                    "pos": {
+                        "x": 60.243975,
+                        "y": 128.723116
+                    },
+                    "uuid": "90e40ef2-d9c6-4fd4-9ba2-db47d6daa80b"
+                },
+                {
+                    "description": "Pad 1 [row0] of S1 on B.Cu",
+                    "pos": {
+                        "x": 58.717281,
+                        "y": 131.065088
+                    },
+                    "uuid": "6bf39f70-66e5-45a7-a51c-7f45bd1efe72"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S1",
+                    "pos": {
+                        "x": 50.282028,
+                        "y": 129.594674
+                    },
+                    "uuid": "55d95ee0-ebe8-440f-8234-4591249b9ef5"
+                },
+                {
+                    "description": "Pad 1 [row0] of S1 on F.Cu",
+                    "pos": {
+                        "x": 52.192206,
+                        "y": 131.635959
+                    },
+                    "uuid": "130ebe48-20b4-4095-8fed-7d92172396a8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S9",
+                    "pos": {
+                        "x": 95.605691,
+                        "y": 97.824003
+                    },
+                    "uuid": "d29f53c2-1b9b-4787-80f8-1ec6ddf2ccbb"
+                },
+                {
+                    "description": "Pad 1 [row2] of S9 on B.Cu",
+                    "pos": {
+                        "x": 93.880691,
+                        "y": 100.024003
+                    },
+                    "uuid": "d5b49a21-e178-4813-b78b-40d70241266e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S9",
+                    "pos": {
+                        "x": 85.605691,
+                        "y": 97.824003
+                    },
+                    "uuid": "d3d85dd8-b438-4abc-979e-cf0d8f037117"
+                },
+                {
+                    "description": "Pad 1 [row2] of S9 on F.Cu",
+                    "pos": {
+                        "x": 87.330691,
+                        "y": 100.024003
+                    },
+                    "uuid": "9312ba2a-6c7d-4315-a65f-8737342b273f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S23",
+                    "pos": {
+                        "x": 149.60569,
+                        "y": 100.324001
+                    },
+                    "uuid": "1b6f22e5-dd24-4d9f-a1e3-c3df9f051382"
+                },
+                {
+                    "description": "Pad 1 [row5] of S23 on B.Cu",
+                    "pos": {
+                        "x": 147.88069,
+                        "y": 102.524001
+                    },
+                    "uuid": "cb0c3742-0e07-48a7-a84f-dd6af06429b5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S23",
+                    "pos": {
+                        "x": 139.60569,
+                        "y": 100.324001
+                    },
+                    "uuid": "7c7f34eb-39d4-4637-962b-2957ecb537d5"
+                },
+                {
+                    "description": "Pad 1 [row5] of S23 on F.Cu",
+                    "pos": {
+                        "x": 141.33069,
+                        "y": 102.524001
+                    },
+                    "uuid": "89db864a-236c-4307-ac4f-8b3547a5656a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S2",
+                    "pos": {
+                        "x": 58.762336,
+                        "y": 111.787805
+                    },
+                    "uuid": "043b3c4f-229c-4d50-a618-810ad801f142"
+                },
+                {
+                    "description": "Pad 1 [row0] of S2 on B.Cu",
+                    "pos": {
+                        "x": 57.235642,
+                        "y": 114.129777
+                    },
+                    "uuid": "0c13724e-679c-4e1c-af38-ea6f0629aa05"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S2",
+                    "pos": {
+                        "x": 48.800389,
+                        "y": 112.659363
+                    },
+                    "uuid": "83a2edbe-6e00-4d1c-96c7-90ac713506cf"
+                },
+                {
+                    "description": "Pad 1 [row0] of S2 on F.Cu",
+                    "pos": {
+                        "x": 50.710567,
+                        "y": 114.700648
+                    },
+                    "uuid": "af1da7d8-66a1-4b52-b222-3383ed07d970"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S12",
+                    "pos": {
+                        "x": 113.605694,
+                        "y": 126.214005
+                    },
+                    "uuid": "b2d1d35f-2d94-40be-8961-92e05ef25c88"
+                },
+                {
+                    "description": "Pad 1 [row1] of S12 on B.Cu",
+                    "pos": {
+                        "x": 111.880694,
+                        "y": 128.414005
+                    },
+                    "uuid": "c52a720c-19f1-44ec-9237-59fcf3da8c3b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S12",
+                    "pos": {
+                        "x": 103.605694,
+                        "y": 126.214005
+                    },
+                    "uuid": "104a5b69-e457-432a-a9a3-5e4c500a1972"
+                },
+                {
+                    "description": "Pad 1 [row1] of S12 on F.Cu",
+                    "pos": {
+                        "x": 105.330694,
+                        "y": 128.414005
+                    },
+                    "uuid": "1777e1cc-7b82-45c8-9d1a-061728432724"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S24",
+                    "pos": {
+                        "x": 149.605702,
+                        "y": 83.324002
+                    },
+                    "uuid": "7b2701f8-f92c-4c11-9cfb-be2e3e23acd2"
+                },
+                {
+                    "description": "Pad 1 [row5] of S24 on B.Cu",
+                    "pos": {
+                        "x": 147.880702,
+                        "y": 85.524002
+                    },
+                    "uuid": "b16162b2-cc69-45cf-b734-7c2169d7ebdf"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S24",
+                    "pos": {
+                        "x": 139.605702,
+                        "y": 83.324002
+                    },
+                    "uuid": "3c40213e-9486-4791-b9a7-e6733f44253f"
+                },
+                {
+                    "description": "Pad 1 [row5] of S24 on F.Cu",
+                    "pos": {
+                        "x": 141.330702,
+                        "y": 85.524002
+                    },
+                    "uuid": "d49bedaa-9bd4-40e7-b56e-c97696813ac7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S3",
+                    "pos": {
+                        "x": 57.280683,
+                        "y": 94.852494
+                    },
+                    "uuid": "894abc57-b44b-49ae-9614-85cba5324933"
+                },
+                {
+                    "description": "Pad 1 [row0] of S3 on B.Cu",
+                    "pos": {
+                        "x": 55.753989,
+                        "y": 97.194466
+                    },
+                    "uuid": "c1648d22-b483-483f-9c44-c9f7ee9e5328"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S3",
+                    "pos": {
+                        "x": 47.318736,
+                        "y": 95.724052
+                    },
+                    "uuid": "41f139ac-ea81-4da7-81bd-c9aae944332b"
+                },
+                {
+                    "description": "Pad 1 [row0] of S3 on F.Cu",
+                    "pos": {
+                        "x": 49.228914,
+                        "y": 97.765337
+                    },
+                    "uuid": "0297e30e-b49d-48c2-932e-014ca45a08df"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S10",
+                    "pos": {
+                        "x": 95.605696,
+                        "y": 80.824001
+                    },
+                    "uuid": "15d6e012-f2f7-4459-b716-0239b5171128"
+                },
+                {
+                    "description": "Pad 1 [row2] of S10 on B.Cu",
+                    "pos": {
+                        "x": 93.880696,
+                        "y": 83.024001
+                    },
+                    "uuid": "6f4302e2-799e-4f72-831e-0542ae1a2a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S10",
+                    "pos": {
+                        "x": 85.605696,
+                        "y": 80.824001
+                    },
+                    "uuid": "8506f3d7-536f-43f8-9d88-2da51b3abcb4"
+                },
+                {
+                    "description": "Pad 1 [row2] of S10 on F.Cu",
+                    "pos": {
+                        "x": 87.330696,
+                        "y": 83.024001
+                    },
+                    "uuid": "fff3c97f-8d22-4611-91bd-03514cea801c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S6",
+                    "pos": {
+                        "x": 75.212191,
+                        "y": 93.28369000000001
+                    },
+                    "uuid": "76f0473e-0816-415d-8d85-74793442d85a"
+                },
+                {
+                    "description": "Pad 1 [row1] of S6 on B.Cu",
+                    "pos": {
+                        "x": 73.685497,
+                        "y": 95.625662
+                    },
+                    "uuid": "38e435fa-b1fe-48c5-a635-8786c62ef3c5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S6",
+                    "pos": {
+                        "x": 65.250244,
+                        "y": 94.155248
+                    },
+                    "uuid": "0c823781-6ab8-40bb-aeea-b631eb49e71b"
+                },
+                {
+                    "description": "Pad 1 [row1] of S6 on F.Cu",
+                    "pos": {
+                        "x": 67.160422,
+                        "y": 96.196533
+                    },
+                    "uuid": "cf88874a-358d-4064-b5a3-31cb3e3c73d2"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S16",
+                    "pos": {
+                        "x": 113.605697,
+                        "y": 58.214005
+                    },
+                    "uuid": "d3b68646-a5a3-4d3c-a6f5-491fc85b3c59"
+                },
+                {
+                    "description": "Pad 1 [row3] of S16 on B.Cu",
+                    "pos": {
+                        "x": 111.880697,
+                        "y": 60.414005
+                    },
+                    "uuid": "bd8756cc-82d8-4376-96aa-11905c364885"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S16",
+                    "pos": {
+                        "x": 103.605697,
+                        "y": 58.214005
+                    },
+                    "uuid": "b21a7a3c-a74f-4fa4-8803-dcfcf7a8b807"
+                },
+                {
+                    "description": "Pad 1 [row3] of S16 on F.Cu",
+                    "pos": {
+                        "x": 105.330697,
+                        "y": 60.414005
+                    },
+                    "uuid": "4c13388c-e796-45a0-a3d5-3f101da3ae70"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S5",
+                    "pos": {
+                        "x": 76.693836,
+                        "y": 110.218996
+                    },
+                    "uuid": "d315c04c-59f2-4e5c-968e-b1967e2c6ff7"
+                },
+                {
+                    "description": "Pad 1 [row1] of S5 on B.Cu",
+                    "pos": {
+                        "x": 75.167142,
+                        "y": 112.560968
+                    },
+                    "uuid": "170c949d-3be8-4921-9dd8-77db4072682d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S5",
+                    "pos": {
+                        "x": 66.731889,
+                        "y": 111.090554
+                    },
+                    "uuid": "3e94bb81-4dce-4f14-83b0-1956ab5206fd"
+                },
+                {
+                    "description": "Pad 1 [row1] of S5 on F.Cu",
+                    "pos": {
+                        "x": 68.642067,
+                        "y": 113.131839
+                    },
+                    "uuid": "be22db98-9154-4475-9c96-4bf9824cc775"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S8",
+                    "pos": {
+                        "x": 95.605702,
+                        "y": 114.824006
+                    },
+                    "uuid": "0ca9443d-a3ba-475a-b2a1-2ea784685f97"
+                },
+                {
+                    "description": "Pad 1 [row2] of S8 on B.Cu",
+                    "pos": {
+                        "x": 93.880702,
+                        "y": 117.024006
+                    },
+                    "uuid": "6802f46e-3be8-4e4f-8d61-824a24186a20"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S8",
+                    "pos": {
+                        "x": 85.605702,
+                        "y": 114.824006
+                    },
+                    "uuid": "b2754bcc-b7cd-45f8-8d9c-319f829ae827"
+                },
+                {
+                    "description": "Pad 1 [row2] of S8 on F.Cu",
+                    "pos": {
+                        "x": 87.330702,
+                        "y": 117.024006
+                    },
+                    "uuid": "75511ad5-4d69-45af-abee-f6bfcdcfa77a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S27",
+                    "pos": {
+                        "x": 169.838038,
+                        "y": 140.497746
+                    },
+                    "uuid": "af917639-0607-4ca3-84a6-b6a7641fb4bf"
+                },
+                {
+                    "description": "Pad 1 [row4] of S27 on B.Cu",
+                    "pos": {
+                        "x": 170.880794,
+                        "y": 143.09164
+                    },
+                    "uuid": "19ad3160-c448-4c6d-bf51-cd49d91b73db"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S27",
+                    "pos": {
+                        "x": 164.838038,
+                        "y": 149.158
+                    },
+                    "uuid": "a3df75f8-21ac-4bcd-becb-51e3ccd495cc"
+                },
+                {
+                    "description": "Pad 1 [row4] of S27 on F.Cu",
+                    "pos": {
+                        "x": 167.605794,
+                        "y": 148.764106
+                    },
+                    "uuid": "ed3dfe7a-c16a-4d2e-b531-767bde6f2b3b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 131.605699,
+                        "y": 97.824005
+                    },
+                    "uuid": "cd8b43ee-017d-4b9e-b13e-d1f728ec1d37"
+                },
+                {
+                    "description": "Pad 1 [row4] of S19 on B.Cu",
+                    "pos": {
+                        "x": 129.880699,
+                        "y": 100.024005
+                    },
+                    "uuid": "08fbf776-ffa8-4b2b-b5ad-50c45e7ab21b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 121.605699,
+                        "y": 97.824005
+                    },
+                    "uuid": "57e64c0c-26f8-4764-a1e6-d14eee93a843"
+                },
+                {
+                    "description": "Pad 1 [row4] of S19 on F.Cu",
+                    "pos": {
+                        "x": 123.330699,
+                        "y": 100.024005
+                    },
+                    "uuid": "91f8d041-8351-4635-9947-40d706ced367"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S14",
+                    "pos": {
+                        "x": 113.605694,
+                        "y": 92.214004
+                    },
+                    "uuid": "b373ed9d-be9a-4fee-8f30-083e4f8f4c91"
+                },
+                {
+                    "description": "Pad 1 [row3] of S14 on B.Cu",
+                    "pos": {
+                        "x": 111.880694,
+                        "y": 94.414004
+                    },
+                    "uuid": "b5bfb23b-fbc9-4a44-8619-bc40862379b0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S14",
+                    "pos": {
+                        "x": 103.605694,
+                        "y": 92.214004
+                    },
+                    "uuid": "557eb9f4-eed9-4e39-9e6c-8dddd6337dc5"
+                },
+                {
+                    "description": "Pad 1 [row3] of S14 on F.Cu",
+                    "pos": {
+                        "x": 105.330694,
+                        "y": 94.414004
+                    },
+                    "uuid": "1b17ba93-da7a-4231-8b93-b5e76f085b62"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S13",
+                    "pos": {
+                        "x": 113.605698,
+                        "y": 109.214004
+                    },
+                    "uuid": "4167cc01-0082-4c46-b452-d30649c9af43"
+                },
+                {
+                    "description": "Pad 1 [row3] of S13 on B.Cu",
+                    "pos": {
+                        "x": 111.880698,
+                        "y": 111.414004
+                    },
+                    "uuid": "6e60c210-47d9-4d1d-9bfe-c2dad1311818"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S13",
+                    "pos": {
+                        "x": 103.605698,
+                        "y": 109.214004
+                    },
+                    "uuid": "baca8942-87af-4673-8788-0419295551fd"
+                },
+                {
+                    "description": "Pad 1 [row3] of S13 on F.Cu",
+                    "pos": {
+                        "x": 105.330698,
+                        "y": 111.414004
+                    },
+                    "uuid": "84424ac9-ad09-4ad1-8a1d-9c8c6ba0922a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S18",
+                    "pos": {
+                        "x": 131.605698,
+                        "y": 114.824008
+                    },
+                    "uuid": "9ffc1c86-1404-4066-97ea-f7fe883b9619"
+                },
+                {
+                    "description": "Pad 1 [row4] of S18 on B.Cu",
+                    "pos": {
+                        "x": 129.880698,
+                        "y": 117.024008
+                    },
+                    "uuid": "52310250-6e20-4c16-8757-0061f955fc00"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S18",
+                    "pos": {
+                        "x": 121.605698,
+                        "y": 114.824008
+                    },
+                    "uuid": "4953b42b-2792-4787-b5d3-6c66fe69cec1"
+                },
+                {
+                    "description": "Pad 1 [row4] of S18 on F.Cu",
+                    "pos": {
+                        "x": 123.330698,
+                        "y": 117.024008
+                    },
+                    "uuid": "904d806d-235a-415f-be2e-6f4599e50e5c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S15",
+                    "pos": {
+                        "x": 113.605698,
+                        "y": 75.214005
+                    },
+                    "uuid": "aa85ca48-9f1d-4b00-98aa-50ccce781847"
+                },
+                {
+                    "description": "Pad 1 [row3] of S15 on B.Cu",
+                    "pos": {
+                        "x": 111.880698,
+                        "y": 77.414005
+                    },
+                    "uuid": "e2e8a551-8b4b-4169-ba2a-bbee2266930f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S15",
+                    "pos": {
+                        "x": 103.605698,
+                        "y": 75.214005
+                    },
+                    "uuid": "c0a0b395-3cc0-412c-b346-f7744abed4c7"
+                },
+                {
+                    "description": "Pad 1 [row3] of S15 on F.Cu",
+                    "pos": {
+                        "x": 105.330698,
+                        "y": 77.414005
+                    },
+                    "uuid": "dd7561d7-c658-463f-8681-52c8831f2806"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S21",
+                    "pos": {
+                        "x": 131.60569,
+                        "y": 63.824001
+                    },
+                    "uuid": "48a25d32-25dd-4280-a555-f694ab652cea"
+                },
+                {
+                    "description": "Pad 1 [row4] of S21 on B.Cu",
+                    "pos": {
+                        "x": 129.88069,
+                        "y": 66.024001
+                    },
+                    "uuid": "11e5c364-6ca0-452f-adfc-c10109cef3c5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S21",
+                    "pos": {
+                        "x": 121.60569,
+                        "y": 63.824001
+                    },
+                    "uuid": "e99eed51-0d0d-49cb-af15-b6562ae03353"
+                },
+                {
+                    "description": "Pad 1 [row4] of S21 on F.Cu",
+                    "pos": {
+                        "x": 123.33069,
+                        "y": 66.024001
+                    },
+                    "uuid": "8bcd0c6b-5023-40d9-ac10-4859cc135f47"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S11",
+                    "pos": {
+                        "x": 95.605698,
+                        "y": 63.824002
+                    },
+                    "uuid": "df09022d-59c3-4ae9-b643-8352be1f7d22"
+                },
+                {
+                    "description": "Pad 1 [row2] of S11 on B.Cu",
+                    "pos": {
+                        "x": 93.880698,
+                        "y": 66.024002
+                    },
+                    "uuid": "34c6ca28-eeb4-47e2-90fd-07ceb689172e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S11",
+                    "pos": {
+                        "x": 85.605698,
+                        "y": 63.824002
+                    },
+                    "uuid": "0ec90f5d-a82e-4f79-ba00-7d6af4adb82c"
+                },
+                {
+                    "description": "Pad 1 [row2] of S11 on F.Cu",
+                    "pos": {
+                        "x": 87.330698,
+                        "y": 66.024002
+                    },
+                    "uuid": "dbd467a2-fd84-4500-a3c0-94bd8a9cb7e0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S26",
+                    "pos": {
+                        "x": 150.464759,
+                        "y": 137.380325
+                    },
+                    "uuid": "cfe94c9d-b117-49fe-b7e5-c6e4eb3dfbe6"
+                },
+                {
+                    "description": "Pad 1 [row3] of S26 on B.Cu",
+                    "pos": {
+                        "x": 148.229135,
+                        "y": 139.058899
+                    },
+                    "uuid": "3c415678-50cc-4052-a5ea-209af96afe6e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S26",
+                    "pos": {
+                        "x": 140.8055,
+                        "y": 134.792135
+                    },
+                    "uuid": "68d051a0-7bee-4d85-b67d-bbf100d82921"
+                },
+                {
+                    "description": "Pad 1 [row3] of S26 on F.Cu",
+                    "pos": {
+                        "x": 141.902321,
+                        "y": 137.363634
+                    },
+                    "uuid": "3b142564-fa02-4ecf-b400-13edbd933450"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S7",
+                    "pos": {
+                        "x": 73.73055,
+                        "y": 76.348379
+                    },
+                    "uuid": "e5bf3a0d-caa8-44f6-a6d1-8b5ea497a25c"
+                },
+                {
+                    "description": "Pad 1 [row1] of S7 on B.Cu",
+                    "pos": {
+                        "x": 72.203856,
+                        "y": 78.690351
+                    },
+                    "uuid": "7897b7ed-faa7-438d-a7ae-629f59366b65"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S7",
+                    "pos": {
+                        "x": 63.768603,
+                        "y": 77.219937
+                    },
+                    "uuid": "73c42c8c-a3cb-4752-b3e6-13bd8af2bf89"
+                },
+                {
+                    "description": "Pad 1 [row1] of S7 on F.Cu",
+                    "pos": {
+                        "x": 65.678781,
+                        "y": 79.261222
+                    },
+                    "uuid": "04d8e753-1fe8-49f9-bf18-5197aaa0c950"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S25",
+                    "pos": {
+                        "x": 149.605694,
+                        "y": 66.324002
+                    },
+                    "uuid": "49e0b0c5-3ebd-43fc-9632-20e1ba401fbe"
+                },
+                {
+                    "description": "Pad 1 [row5] of S25 on B.Cu",
+                    "pos": {
+                        "x": 147.880694,
+                        "y": 68.524002
+                    },
+                    "uuid": "4ade704b-d6b3-4a57-a778-2e68332aa45d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S25",
+                    "pos": {
+                        "x": 139.605694,
+                        "y": 66.324002
+                    },
+                    "uuid": "3579f2ad-a8f2-4a43-b0f8-a8c5bcbd7c5e"
+                },
+                {
+                    "description": "Pad 1 [row5] of S25 on F.Cu",
+                    "pos": {
+                        "x": 141.330694,
+                        "y": 68.524002
+                    },
+                    "uuid": "4443a0f4-d13f-4ad5-b4a7-ad9b639e82d1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Pad 2 [inner_num] of S25 on B.Cu",
+                    "pos": {
+                        "x": 136.330694,
+                        "y": 66.324002
+                    },
+                    "uuid": "4a0da02a-edd0-47bb-8ea6-c798ea8489fb"
+                },
+                {
+                    "description": "PTH pad [<no net>] of _5",
+                    "pos": {
+                        "x": 135.6057,
+                        "y": 69.823998
+                    },
+                    "uuid": "52adc031-c5c6-4b72-b233-01ffa02b0755"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S4",
+                    "pos": {
+                        "x": 78.175493,
+                        "y": 127.154308
+                    },
+                    "uuid": "35d11723-4ee6-4702-83b6-a3da10a4d1c8"
+                },
+                {
+                    "description": "Pad 1 [row1] of S4 on B.Cu",
+                    "pos": {
+                        "x": 76.648799,
+                        "y": 129.49628
+                    },
+                    "uuid": "6831aa48-bec2-49f9-b7fb-046144e0b45b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S4",
+                    "pos": {
+                        "x": 68.213546,
+                        "y": 128.025866
+                    },
+                    "uuid": "95ebee41-873e-4eb2-a25e-b0e711c12abc"
+                },
+                {
+                    "description": "Pad 1 [row1] of S4 on F.Cu",
+                    "pos": {
+                        "x": 70.123724,
+                        "y": 130.067151
+                    },
+                    "uuid": "b6c28197-efee-41da-81b0-e328e722578b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S17",
+                    "pos": {
+                        "x": 131.605699,
+                        "y": 131.823999
+                    },
+                    "uuid": "905a31d8-bf2a-4e44-813f-2cda775043bf"
+                },
+                {
+                    "description": "Pad 1 [row2] of S17 on B.Cu",
+                    "pos": {
+                        "x": 129.880699,
+                        "y": 134.023999
+                    },
+                    "uuid": "49484b22-065a-4102-b41a-9125b1d38fc1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "comment": "",
+            "description": "Front solder mask aperture bridges items with different nets",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "NPTH pad of S17",
+                    "pos": {
+                        "x": 121.605699,
+                        "y": 131.823999
+                    },
+                    "uuid": "0f10d5cb-d1c4-417c-89c8-d8bd889fd39b"
+                },
+                {
+                    "description": "Pad 1 [row2] of S17 on F.Cu",
+                    "pos": {
+                        "x": 123.330699,
+                        "y": 134.023999
+                    },
+                    "uuid": "bd54baa8-3196-4b66-b608-e66b66cf8ff7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

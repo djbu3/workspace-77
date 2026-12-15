@@ -1,0 +1,145 @@
+{
+ "fallback": {},
+ "id": "AzonInc__Doorman__doorman_slot",
+ "index": 0,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint D1",
+    "pos": {
+     "x": 85.85,
+     "y": 104.06
+    },
+    "uuid": "06c28c42-1cff-4f6e-9eac-53e72919ba10"
+   },
+   {
+    "description": "Footprint J3",
+    "pos": {
+     "x": 91.18,
+     "y": 98.52
+    },
+    "uuid": "42f6e2d1-3f5b-456f-a5cb-da7b8c5dbcf0"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "06c28c42-1cff-4f6e-9eac-53e72919ba10": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        86.775,
+        103.595
+       ],
+       [
+        86.775,
+        104.525
+       ],
+       [
+        84.925,
+        104.525
+       ],
+       [
+        84.925,
+        103.595
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "LED_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "f2f986c9-5205-4e0d-9c6e-46148819b366",
+    "64a1050e-5e46-4efe-b533-d1a7c67d30e4"
+   ],
+   "pos": [
+    85.85,
+    104.06
+   ],
+   "ref": "D1",
+   "value": "Red"
+  },
+  "42f6e2d1-3f5b-456f-a5cb-da7b8c5dbcf0": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        97.215,
+        92.675
+       ],
+       [
+        97.215,
+        104.915
+       ],
+       [
+        85.145,
+        104.915
+       ],
+       [
+        85.145,
+        92.675
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "70AAJ4M0",
+   "locked": false,
+   "pads": [
+    "9ba1fbcb-d9b6-4201-8a09-7add6e71d5f3",
+    "b418fc25-3031-4761-a3bc-ec326f265acf",
+    "4ec0cc26-340c-4e0f-b4e5-148b4b67301b",
+    "4b70a6f6-b5fe-4ffe-9bbd-a06c02c97d46",
+    "319c998c-01de-43a3-8075-8d44a3599715",
+    "4e435556-5a06-4331-b776-824bb9fb5979",
+    "4c9b7853-209e-4dc6-b22b-197de28e6d2b",
+    "ec9884ea-fce7-4a9b-bbb0-02f238ec81b1"
+   ],
+   "pos": [
+    91.18,
+    98.52
+   ],
+   "ref": "J3",
+   "value": "70AAJ-4-M0"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.3,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.254,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 1,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.15,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.1016,
+  "min_via_annular_width": 0.1016,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/AzonInc/Doorman/blob/fdec5c030e77bb8e0219d745cc0282139c96836c/pcb_slot/doorman_slot.kicad_pcb"
+}

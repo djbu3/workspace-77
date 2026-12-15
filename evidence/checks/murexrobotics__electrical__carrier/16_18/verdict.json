@@ -1,0 +1,101 @@
+{
+ "accepted": false,
+ "before": [
+  233,
+  548,
+  0
+ ],
+ "changed_contacts": [
+  "121338d3-afaf-4c92-bb73-1e4c94c9a0bb",
+  "582b536d-bc5d-4ee2-96ec-8b8e470c11d0",
+  "f3e32c01-f4ff-4017-b0bf-418bf3eb8888"
+ ],
+ "counts": [
+  235,
+  548,
+  0
+ ],
+ "frozen": "d48bb091dfaaae2b80c3bad99904eaa25e23aac08571974d6058b62be876bf98",
+ "graph_sha": "83f74ca44f83744f89f2817f2290660666c3b83468ebb34cc34ccc0e3333767c",
+ "id": "murexrobotics__electrical__carrier",
+ "inventory_equal": true,
+ "new": [
+  [
+   [
+    "error",
+    "solder_mask_bridge",
+    [
+     "37753b7f-8ed4-42d6-bc27-fe266354efd1",
+     "582b536d-bc5d-4ee2-96ec-8b8e470c11d0"
+    ],
+    "Front solder mask aperture bridges items with different nets"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "shorting_items",
+    [
+     "37753b7f-8ed4-42d6-bc27-fe266354efd1",
+     "582b536d-bc5d-4ee2-96ec-8b8e470c11d0"
+    ],
+    "Items shorting two nets (nets /Power/+3.3v_RAW and GND)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "2c1843fb-a5ad-4ebd-8e92-61e3a4909dcd",
+     "c031c017-cfb5-4317-8f9d-7afb65fb08a2"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "17e04074-344d-4a65-894f-e626bd9bed10",
+     "3a823c20-238a-42d9-8c89-181a4d57e009"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2451 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "56356b77-cd19-4467-9c67-9dc58ffa740c",
+     "adbac2f9-75e2-4f7d-82bd-29ed07d39803"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1858 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "warning",
+    "track_dangling",
+    [
+     "691cab6c-e1c2-401d-bc4a-1a6c976449ae"
+    ],
+    "Track has unconnected end"
+   ],
+   1
+  ]
+ ],
+ "raw_sha": "78ff0ba007c64ddfa6f9c43bda78bb8e6d41c2a2e1106c39e2269317207d76a5",
+ "reason": "pad contacts, target persists, new markers, no net reduction",
+ "refill_sha": "85b657cd41fa6c18fb7f152994ed542a050eb757d60bde6a038be9242082d9ea",
+ "target": 1,
+ "x": 16,
+ "y": 18
+}

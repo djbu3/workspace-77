@@ -1,0 +1,89 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:36:30+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 93.4142,
+                        "y": 33.5858
+                    },
+                    "uuid": "018f9cf6-60bb-4d31-b8d3-5f422153c089"
+                },
+                {
+                    "description": "Segment of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 38.693651,
+                        "y": 79.792894
+                    },
+                    "uuid": "9f437410-5396-4b81-8338-5a1d85e5955c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 93.4142,
+                        "y": 33.5858
+                    },
+                    "uuid": "018f9cf6-60bb-4d31-b8d3-5f422153c089"
+                },
+                {
+                    "description": "Segment of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 51.421573,
+                        "y": 67.064972
+                    },
+                    "uuid": "a4019d6c-ffb9-40a6-b11a-89d5a082e4a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 93.4142,
+                        "y": 33.5858
+                    },
+                    "uuid": "018f9cf6-60bb-4d31-b8d3-5f422153c089"
+                },
+                {
+                    "description": "Segment of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 55.664214,
+                        "y": 71.307613
+                    },
+                    "uuid": "0f0fcaa9-b1c7-4632-a169-d3a53e7b8432"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

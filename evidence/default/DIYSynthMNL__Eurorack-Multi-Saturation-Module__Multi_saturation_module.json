@@ -1,0 +1,290 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:10+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of R10",
+                    "pos": {
+                        "x": 106.1,
+                        "y": 100.36
+                    },
+                    "uuid": "0ed532cf-eb9f-4847-a0ed-955605c8b069"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of R21",
+                    "pos": {
+                        "x": 109.4,
+                        "y": 101.15
+                    },
+                    "uuid": "17fdf42e-d542-4d89-aeb3-9fa3e9f41d86"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J6",
+                    "pos": {
+                        "x": 97.6,
+                        "y": 143.15
+                    },
+                    "uuid": "5164ee57-6ca6-41e4-98dc-a751d2f97b4b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of R17",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 111.74
+                    },
+                    "uuid": "174979d8-9596-43af-85d7-c3fe76f03866"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND1] on F.Cu and B.Cu, priority 1",
+                    "pos": {
+                        "x": 139.4,
+                        "y": 37.4
+                    },
+                    "uuid": "e1677d24-4d87-4e59-b904-37d725340d31"
+                },
+                {
+                    "description": "PTH pad S [GND1] of J1",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 134.1
+                    },
+                    "uuid": "38f5da36-8007-42e7-aa3f-1a423411cba2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of R21",
+                    "pos": {
+                        "x": 109.4,
+                        "y": 101.15
+                    },
+                    "uuid": "17fdf42e-d542-4d89-aeb3-9fa3e9f41d86"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 79.2,
+                        "y": 38.4
+                    },
+                    "uuid": "bc0b471c-dfbe-49e4-a107-5e8c3064b77f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J6",
+                    "pos": {
+                        "x": 97.6,
+                        "y": 143.15
+                    },
+                    "uuid": "5164ee57-6ca6-41e4-98dc-a751d2f97b4b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 40.0
+                    },
+                    "uuid": "a9696f75-761c-4afa-b787-b72dad007a66"
+                },
+                {
+                    "description": "Track [SW1_1] on B.Cu, length 0.8420 mm",
+                    "pos": {
+                        "x": 119.4,
+                        "y": 59.308083
+                    },
+                    "uuid": "5d76eeec-3b41-4434-a157-b2a82ee96111"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 40.0
+                    },
+                    "uuid": "a9696f75-761c-4afa-b787-b72dad007a66"
+                },
+                {
+                    "description": "Track (arc) [SW1_1] on B.Cu, length 1.8771 mm",
+                    "pos": {
+                        "x": 117.01,
+                        "y": 60.15
+                    },
+                    "uuid": "1b2d1193-5a3a-438a-8b41-a9d9dc195f17"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 40.0
+                    },
+                    "uuid": "a9696f75-761c-4afa-b787-b72dad007a66"
+                },
+                {
+                    "description": "Track (arc) [SW1_1] on B.Cu, length 3.4735 mm",
+                    "pos": {
+                        "x": 114.9774,
+                        "y": 59.3081
+                    },
+                    "uuid": "f6039283-cfc0-4d64-ab2f-cb48e8782862"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 30.0
+                    },
+                    "uuid": "7cea8df5-6a58-46fe-8602-7d42601f121b"
+                },
+                {
+                    "description": "PTH pad [<no net>] of H6",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 155.5
+                    },
+                    "uuid": "c5565ef3-613a-46af-a98f-5eb77e95c02a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 30.0
+                    },
+                    "uuid": "7cea8df5-6a58-46fe-8602-7d42601f121b"
+                },
+                {
+                    "description": "PTH pad [<no net>] of H5",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 33.0
+                    },
+                    "uuid": "77c37f1c-af31-4894-98ab-7abe2c24433c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

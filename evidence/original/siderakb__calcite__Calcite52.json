@@ -1,0 +1,259 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:31:28+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 52.705,
+                        "y": 50.165
+                    },
+                    "uuid": "4d60115d-c7cd-4535-a539-d3473a086674"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 219.525048,
+                        "y": 131.363189
+                    },
+                    "uuid": "de9a26dd-d139-4d6d-9c04-c9cfc0e524c4"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 228.603995,
+                        "y": 130.936873
+                    },
+                    "uuid": "0c10e68f-17c7-4141-a6fe-9c56e8d92bc9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 214.672416,
+                        "y": 128.563189
+                    },
+                    "uuid": "36fcdebd-2a1e-475b-be29-d38fdb13d3c9"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 210.325048,
+                        "y": 128.563189
+                    },
+                    "uuid": "6d768672-8506-4572-b05d-3ed22cabb143"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 202.394418,
+                        "y": 128.098891
+                    },
+                    "uuid": "768b7edf-d027-4f12-b72e-b4f8849ad229"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 231.958188,
+                        "y": 129.737711
+                    },
+                    "uuid": "1daef001-eb92-4726-9934-b17afd57a500"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 237.043055,
+                        "y": 128.088631
+                    },
+                    "uuid": "6ac14e0b-dd4e-482b-a1d8-239b8c87014f"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 223.358845,
+                        "y": 128.088631
+                    },
+                    "uuid": "3a3fa1a1-ed55-4403-b1cf-2df969f085e4"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.3000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of G*** on B.Cu",
+                    "pos": {
+                        "x": 206.030311,
+                        "y": 128.563015
+                    },
+                    "uuid": "0caa4e05-1a83-4edc-a459-c916975da84c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 260.985,
+                        "y": 144.78
+                    },
+                    "uuid": "a5fd542b-46b2-48a3-af31-cc3b87c2a052"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [+3V3] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 49.25,
+                        "y": 67.25
+                    },
+                    "uuid": "bd6bc959-8800-4b6d-b9c8-124c4ab070c7"
+                },
+                {
+                    "description": "Zone [+3V3] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 54.25,
+                        "y": 72.75
+                    },
+                    "uuid": "cc433ee2-f7f0-4325-b69f-85d23b747341"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

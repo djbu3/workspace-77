@@ -1,0 +1,185 @@
+{
+ "fallback": {},
+ "id": "TweetyDaBird__Little-Big-Scroll__Little_Big_Scroll_6_-_PCB",
+ "index": 4,
+ "marker": {
+  "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.1085 mm)",
+  "items": [
+   {
+    "description": "Pad A1 [unconnected-(S1-PadA1)] of S1 on B.Cu",
+    "pos": {
+     "x": 110.24,
+     "y": 50.95
+    },
+    "uuid": "54621e63-ac77-44ef-a8a2-e8e8959c6555"
+   },
+   {
+    "description": "Zone [GND] on B.Cu, priority 0",
+    "pos": {
+     "x": 156.15,
+     "y": 136.45
+    },
+    "uuid": "00000000-0000-0000-0000-000061eb5a5f"
+   }
+  ],
+  "severity": "error",
+  "type": "clearance"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-000061eb5a5f": {
+   "box": [
+    71.08,
+    41.92,
+    156.15,
+    136.45
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       156.15,
+       136.45
+      ],
+      [
+       71.08,
+       136.45
+      ],
+      [
+       71.08,
+       41.92
+      ],
+      [
+       156.15,
+       41.92
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "54621e63-ac77-44ef-a8a2-e8e8959c6555": {
+   "box": [
+    109.84,
+    50.15,
+    110.64,
+    51.75
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "A1",
+   "net": "unconnected-(S1-PadA1)",
+   "parent": "b428ab52-f3f6-4dfb-ae66-fd5aa68235e5",
+   "polygon": [
+    [
+     [
+      [
+       109.84,
+       50.15
+      ],
+      [
+       110.64,
+       50.15
+      ],
+      [
+       110.64,
+       51.75
+      ],
+      [
+       109.84,
+       51.75
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    110.24,
+    50.95
+   ],
+   "ref": "S1",
+   "smd": true
+  },
+  "b428ab52-f3f6-4dfb-ae66-fd5aa68235e5": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        116.485,
+        46.405
+       ],
+       [
+        116.485,
+        51.205
+       ],
+       [
+        108.605,
+        51.205
+       ],
+       [
+        108.605,
+        46.405
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "MSK12C02",
+   "locked": false,
+   "pads": [
+    "77977293-3be7-4c56-9102-3858a121fe6e",
+    "7cce32dc-8ed4-464c-ad85-330ecf737cc7",
+    "54621e63-ac77-44ef-a8a2-e8e8959c6555",
+    "8e2e0e42-b476-4bf6-a7cb-46d904abfd6e",
+    "f086c4f0-4b04-4297-af1a-cf16870004b1",
+    "030d2e66-f155-417c-bdd2-232c6d6d9358",
+    "1ccc2929-2e24-4fb6-bbda-4ff44df777b9",
+    "6d101840-609a-4eba-ac9a-6dbbda844fd3",
+    "eb832a15-d259-4ce9-8c67-e79ca1af278a"
+   ],
+   "pos": [
+    112.54,
+    48.75
+   ],
+   "ref": "S1",
+   "value": "MSK12C02"
+  }
+ },
+ "outline_valid": false,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.01,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_paste_clearance": 0.0,
+  "solder_paste_margin_ratio": -0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/TweetyDaBird/Little-Big-Scroll/blob/97dc5f4876bb283ea938eaba5a553b861abf4b4e/Little Big Scroll 6/v1.1.1/PCB/Little Big Scroll 6 - PCB.kicad_pcb"
+}

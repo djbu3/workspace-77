@@ -1,0 +1,253 @@
+{
+ "fallback": {},
+ "id": "Spaceboards__SpaceboardsHardware__Pancake_v8",
+ "index": 20,
+ "marker": {
+  "description": "Items not allowed (keepout area)",
+  "items": [
+   {
+    "description": "NPTH pad of SW12",
+    "pos": {
+     "x": 139.11467,
+     "y": 84.749454
+    },
+    "uuid": "8967b35e-0c2e-4670-abcd-d73c0626745e"
+   }
+  ],
+  "severity": "error",
+  "type": "items_not_allowed"
+ },
+ "objects": {
+  "409d8bcf-a566-4971-a064-a92b217e44da": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        146.10967,
+        72.674454
+       ],
+       [
+        146.10967,
+        86.664454
+       ],
+       [
+        132.11967,
+        86.664454
+       ],
+       [
+        132.11967,
+        72.674454
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SW_MX_1u",
+   "locked": false,
+   "pads": [
+    "62d0390e-a317-4bc6-9aa7-23038b592330",
+    "ea47ea42-179a-407d-a27a-0d05b4125431",
+    "8967b35e-0c2e-4670-abcd-d73c0626745e",
+    "3e1375c5-acb6-4469-91c5-dca3ba7d56e4",
+    "b4d0c233-28e6-4aa7-8f50-76035ce7978c"
+   ],
+   "pos": [
+    139.11467,
+    79.669454
+   ],
+   "ref": "SW12",
+   "value": "SW_Push_45deg"
+  },
+  "8967b35e-0c2e-4670-abcd-d73c0626745e": {
+   "box": [
+    138.23967,
+    83.874454,
+    139.98967,
+    85.624454
+   ],
+   "drill": [
+    1.75,
+    1.75
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "",
+   "net": "",
+   "parent": "409d8bcf-a566-4971-a064-a92b217e44da",
+   "polygon": [
+    [
+     [
+      [
+       139.98967,
+       84.663274
+      ],
+      [
+       139.956044,
+       84.494226
+      ],
+      [
+       139.890085,
+       84.334986
+      ],
+      [
+       139.794327,
+       84.191674
+      ],
+      [
+       139.67245,
+       84.069797
+      ],
+      [
+       139.529138,
+       83.974039
+      ],
+      [
+       139.369898,
+       83.90808
+      ],
+      [
+       139.20085,
+       83.874454
+      ],
+      [
+       139.02849,
+       83.874454
+      ],
+      [
+       138.859442,
+       83.90808
+      ],
+      [
+       138.700202,
+       83.974039
+      ],
+      [
+       138.55689,
+       84.069797
+      ],
+      [
+       138.435013,
+       84.191674
+      ],
+      [
+       138.339255,
+       84.334986
+      ],
+      [
+       138.273296,
+       84.494226
+      ],
+      [
+       138.23967,
+       84.663274
+      ],
+      [
+       138.23967,
+       84.835634
+      ],
+      [
+       138.273296,
+       85.004682
+      ],
+      [
+       138.339255,
+       85.163922
+      ],
+      [
+       138.435013,
+       85.307234
+      ],
+      [
+       138.55689,
+       85.429111
+      ],
+      [
+       138.700202,
+       85.524869
+      ],
+      [
+       138.859442,
+       85.590828
+      ],
+      [
+       139.02849,
+       85.624454
+      ],
+      [
+       139.20085,
+       85.624454
+      ],
+      [
+       139.369898,
+       85.590828
+      ],
+      [
+       139.529138,
+       85.524869
+      ],
+      [
+       139.67245,
+       85.429111
+      ],
+      [
+       139.794327,
+       85.307234
+      ],
+      [
+       139.890085,
+       85.163922
+      ],
+      [
+       139.956044,
+       85.004682
+      ],
+      [
+       139.98967,
+       84.835634
+      ],
+      [
+       139.98967,
+       84.663274
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    139.11467,
+    84.749454
+   ],
+   "ref": "SW12",
+   "smd": false
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.4,
+  "solder_mask_to_copper_clearance": 0.005,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Spaceboards/SpaceboardsHardware/blob/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Waffle/kicad/Pancake_v8.kicad_pcb"
+}

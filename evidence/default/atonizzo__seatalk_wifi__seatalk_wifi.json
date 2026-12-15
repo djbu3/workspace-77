@@ -1,0 +1,244 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:40+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [/C1P] of U3 on F.Cu",
+                    "pos": {
+                        "x": 135.0228,
+                        "y": 98.9082
+                    },
+                    "uuid": "17b42910-52f5-48a0-8893-7cae51ac2344"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.4807 mm",
+                    "pos": {
+                        "x": 135.0228,
+                        "y": 98.2582
+                    },
+                    "uuid": "fd304a6f-f510-47bd-a6c4-632e06bb2679"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1029 mm)",
+            "items": [
+                {
+                    "description": "Track [/TXD] on F.Cu, length 0.8536 mm",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 99.6046
+                    },
+                    "uuid": "8dd0ad18-80e9-4933-83d9-2f1aeddd4947"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.6492,
+                        "y": 99.5426
+                    },
+                    "uuid": "c40be7bd-7f2c-4180-a23a-777bceecf356"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Pad 11 [/TOUT] of U3 on F.Cu",
+                    "pos": {
+                        "x": 140.9228,
+                        "y": 101.5082
+                    },
+                    "uuid": "0c05a75f-5968-4dfe-9026-265b2849af6e"
+                },
+                {
+                    "description": "Track [+3V3] on F.Cu, length 2.3026 mm",
+                    "pos": {
+                        "x": 140.9228,
+                        "y": 100.8582
+                    },
+                    "uuid": "60822ddf-9503-4d10-9fcf-651926fb331d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Via [/UART0_TXD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.8,
+                        "y": 92.4
+                    },
+                    "uuid": "1c87962b-9b29-4bc7-8848-dcc98becaa16"
+                },
+                {
+                    "description": "Pad 21 [/UART0_RXD] of U2 on B.Cu",
+                    "pos": {
+                        "x": 142.85,
+                        "y": 92.4
+                    },
+                    "uuid": "5933bc71-16f7-492f-aa07-05f61bdce7f4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Via [/LED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.8,
+                        "y": 107.2
+                    },
+                    "uuid": "07c85ca9-62c4-4d98-83c8-47c484bf41ea"
+                },
+                {
+                    "description": "Pad 7 [unconnected-(U2-GPIO13-Pad7)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 132.85,
+                        "y": 107.6
+                    },
+                    "uuid": "8040d6d6-014c-4bde-8ad2-7ed6ef3043db"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/BST] of C13 on F.Cu",
+                    "pos": {
+                        "x": 146.3875,
+                        "y": 97.41
+                    },
+                    "uuid": "245bc476-24f7-43de-9d3d-111b73359ce5"
+                },
+                {
+                    "description": "Track [/SW] on F.Cu, length 2.1000 mm",
+                    "pos": {
+                        "x": 147.885,
+                        "y": 98.085
+                    },
+                    "uuid": "2a3342b1-993c-44db-94ea-37ad0e4ea8d8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1581 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [/BST] of C13 on F.Cu",
+                    "pos": {
+                        "x": 146.3875,
+                        "y": 97.41
+                    },
+                    "uuid": "245bc476-24f7-43de-9d3d-111b73359ce5"
+                },
+                {
+                    "description": "Track [/SW] on F.Cu, length 0.2616 mm",
+                    "pos": {
+                        "x": 145.785,
+                        "y": 98.085
+                    },
+                    "uuid": "9cc93e25-8657-41d4-b6c0-798d06f13ae6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1814 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [/SEATALK1] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 130.7686,
+                        "y": 95.9104
+                    },
+                    "uuid": "4ec59f45-5e77-44e5-ae91-151111f50bf1"
+                },
+                {
+                    "description": "Track [/RXD] on F.Cu, length 0.3005 mm",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 96.2
+                    },
+                    "uuid": "a0a2671c-49e1-45f2-95bb-963da52cb225"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1814 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [/SEATALK1] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 130.7686,
+                        "y": 95.9104
+                    },
+                    "uuid": "4ec59f45-5e77-44e5-ae91-151111f50bf1"
+                },
+                {
+                    "description": "Track [/RXD] on F.Cu, length 2.9597 mm",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 99.159732
+                    },
+                    "uuid": "a5ce37fd-c3df-4645-8bf7-6a39882872e0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 17 [/UART1_TXD] of U2 on B.Cu",
+                    "pos": {
+                        "x": 134.85,
+                        "y": 92.4
+                    },
+                    "uuid": "5510dd6a-d1d5-4e39-b44c-555d17e5539e"
+                },
+                {
+                    "description": "Via [/GPIO15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.9,
+                        "y": 92.4
+                    },
+                    "uuid": "caba45f7-b77f-44f9-b14d-c674a2f85b2c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

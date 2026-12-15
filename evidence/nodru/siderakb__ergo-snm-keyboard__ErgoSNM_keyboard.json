@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:38:10+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J1",
+                    "pos": {
+                        "x": 182.245,
+                        "y": 29.21
+                    },
+                    "uuid": "4bd08dc4-d7d6-477f-9ccc-fe4ecb7fa543"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "Pad T [GND] of TRRS2 on F.Cu",
+                    "pos": {
+                        "x": 190.952,
+                        "y": 73.626
+                    },
+                    "uuid": "6d1b32f9-6bf3-4988-bd31-f2495a8e9755"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

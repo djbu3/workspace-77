@@ -1,0 +1,267 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:38:28+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 85.85,
+                        "y": 104.06
+                    },
+                    "uuid": "06c28c42-1cff-4f6e-9eac-53e72919ba10"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 91.18,
+                        "y": 98.52
+                    },
+                    "uuid": "42f6e2d1-3f5b-456f-a5cb-da7b8c5dbcf0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 85.85,
+                        "y": 104.06
+                    },
+                    "uuid": "06c28c42-1cff-4f6e-9eac-53e72919ba10"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 80.6,
+                        "y": 98.51
+                    },
+                    "uuid": "7216b48a-a08b-4bcc-adc3-a19fb85f5a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 83.620001,
+                        "y": 104.06
+                    },
+                    "uuid": "24146c5f-5a26-4bff-b8be-8b4998292a11"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 80.6,
+                        "y": 98.51
+                    },
+                    "uuid": "7216b48a-a08b-4bcc-adc3-a19fb85f5a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 91.18,
+                        "y": 98.52
+                    },
+                    "uuid": "42f6e2d1-3f5b-456f-a5cb-da7b8c5dbcf0"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 80.6,
+                        "y": 98.51
+                    },
+                    "uuid": "7216b48a-a08b-4bcc-adc3-a19fb85f5a7a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 80.6,
+                        "y": 98.51
+                    },
+                    "uuid": "7216b48a-a08b-4bcc-adc3-a19fb85f5a7a"
+                },
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 78.82,
+                        "y": 104.06
+                    },
+                    "uuid": "78b7320c-e070-44b8-af90-36fe9a56a732"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 91.135,
+                        "y": 81.61
+                    },
+                    "uuid": "d52935bd-f98f-4843-af00-d0ebfc342398"
+                },
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 91.14,
+                        "y": 80.16
+                    },
+                    "uuid": "ff732cfa-8083-4dfe-8907-cfbb647cb5dc"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1910 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.67,
+                        "y": 83.07
+                    },
+                    "uuid": "40d48ec7-da9b-4049-b91d-1b1d1d5c0618"
+                },
+                {
+                    "description": "Track [TX] on B.Cu, length 0.4896 mm",
+                    "pos": {
+                        "x": 89.425199,
+                        "y": 82.479
+                    },
+                    "uuid": "8cc4781c-a4ec-4701-bd27-4b88be889ccc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO12] on B.Cu, length 2.2150 mm",
+                    "pos": {
+                        "x": 85.34,
+                        "y": 88.05
+                    },
+                    "uuid": "859a4dbb-c6ab-4654-a676-7581485c18ae"
+                },
+                {
+                    "description": "Via [GPIO13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.93,
+                        "y": 87.46
+                    },
+                    "uuid": "e284fc2b-61a2-4ecb-b869-3d1d2dc08af9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 1.8019 mm",
+                    "pos": {
+                        "x": 87.357349,
+                        "y": 86.05076
+                    },
+                    "uuid": "4bfb22a1-2488-4690-840d-474b1101fc18"
+                },
+                {
+                    "description": "Via [GPIO0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.767349,
+                        "y": 86.693256
+                    },
+                    "uuid": "78a0588b-ca3b-4351-87f2-906ca136784f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Via [GPIO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.357349,
+                        "y": 86.05076
+                    },
+                    "uuid": "df8f35d2-63b1-46a1-a708-37026eabb930"
+                },
+                {
+                    "description": "Pad 27 [unconnected-(U3-IO7-Pad27)] of U3 on F.Cu",
+                    "pos": {
+                        "x": 88.23,
+                        "y": 86.38
+                    },
+                    "uuid": "fdc49ced-add8-4fcb-8bcd-7fd328f471ed"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)",
+            "items": [
+                {
+                    "description": "Via [RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.94,
+                        "y": 85.38
+                    },
+                    "uuid": "acd89834-2e9d-4cf2-ad1a-9463acb820a9"
+                },
+                {
+                    "description": "Via [GPIO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.357349,
+                        "y": 86.05076
+                    },
+                    "uuid": "df8f35d2-63b1-46a1-a708-37026eabb930"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

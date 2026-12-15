@@ -1,0 +1,170 @@
+{
+ "fallback": {},
+ "id": "mprosk__mtg_life_counter__mtg_life_counter",
+ "index": 42,
+ "marker": {
+  "description": "Board edge clearance violation (board setup constraints edge clearance 0.0250 mm; actual 0.0000 mm)",
+  "items": [
+   {
+    "description": "Segment on Edge.Cuts",
+    "pos": {
+     "x": 50.8,
+     "y": 147.32
+    },
+    "uuid": "00000000-0000-0000-0000-00005f4e2636"
+   },
+   {
+    "description": "Pad 1 [/D0(RX)] of J3 on B.Cu",
+    "pos": {
+     "x": 52.705,
+     "y": 114.3
+    },
+    "uuid": "1e3bf881-dff2-4874-8a55-1b587c786834"
+   }
+  ],
+  "severity": "error",
+  "type": "copper_edge_clearance"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00005f4e2636": {
+   "box": [
+    50.775,
+    55.855,
+    50.825,
+    147.345
+   ],
+   "kind": "drawing",
+   "layer": "Edge.Cuts",
+   "polygon": [
+    [
+     [
+      [
+       50.775,
+       55.869645
+      ],
+      [
+       50.789645,
+       55.855
+      ],
+      [
+       50.810355,
+       55.855
+      ],
+      [
+       50.825,
+       55.869645
+      ],
+      [
+       50.825,
+       147.330355
+      ],
+      [
+       50.810355,
+       147.345
+      ],
+      [
+       50.789645,
+       147.345
+      ],
+      [
+       50.775,
+       147.330355
+      ]
+     ]
+    ]
+   ]
+  },
+  "00000000-0000-0000-0000-000061a67055": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "TP_Edge_3",
+   "locked": false,
+   "pads": [
+    "1e3bf881-dff2-4874-8a55-1b587c786834",
+    "28bceb97-68b8-42df-8b09-a7d99eea2f07",
+    "ebea7585-d129-4d33-a923-8373d264380d"
+   ],
+   "pos": [
+    54.61,
+    114.3
+   ],
+   "ref": "J3",
+   "value": "TP_UART"
+  },
+  "1e3bf881-dff2-4874-8a55-1b587c786834": {
+   "box": [
+    50.8,
+    113.3475,
+    54.61,
+    115.2525
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "/D0(RX)",
+   "parent": "00000000-0000-0000-0000-000061a67055",
+   "polygon": [
+    [
+     [
+      [
+       54.61,
+       115.2525
+      ],
+      [
+       50.8,
+       115.2525
+      ],
+      [
+       50.8,
+       113.3475
+      ],
+      [
+       54.61,
+       113.3475
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    52.705,
+    114.3
+   ],
+   "ref": "J3",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.025,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.6,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/mprosk/mtg_life_counter/blob/cacf154bdebce5b228b69c656290dcfb7af31fa9/pcb/mtg_life_counter.kicad_pcb"
+}

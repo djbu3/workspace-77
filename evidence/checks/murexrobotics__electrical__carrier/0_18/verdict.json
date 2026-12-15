@@ -1,0 +1,100 @@
+{
+ "accepted": false,
+ "before": [
+  233,
+  548,
+  0
+ ],
+ "changed_contacts": [
+  "121338d3-afaf-4c92-bb73-1e4c94c9a0bb",
+  "f3e32c01-f4ff-4017-b0bf-418bf3eb8888"
+ ],
+ "counts": [
+  235,
+  548,
+  1
+ ],
+ "frozen": "d48bb091dfaaae2b80c3bad99904eaa25e23aac08571974d6058b62be876bf98",
+ "graph_sha": "070ef364b5b8c35a7ba0b337f286f61886886016c61e7bcf70308e8d106859f6",
+ "id": "murexrobotics__electrical__carrier",
+ "inventory_equal": true,
+ "new": [
+  [
+   [
+    "error",
+    "courtyards_overlap",
+    [
+     "02946353-9c55-46ed-b84e-9d76ff6649cb",
+     "2568c3c7-ed76-4f3e-a30d-d5b2f70f91e6"
+    ],
+    "Courtyards overlap"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "2c1843fb-a5ad-4ebd-8e92-61e3a4909dcd",
+     "c031c017-cfb5-4317-8f9d-7afb65fb08a2"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2000 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "3f1033b0-ac83-45f6-b2ec-f3b186189f6a",
+     "cc7879d2-b72a-49fa-ae74-83718e54edcd"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1995 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "3f1033b0-ac83-45f6-b2ec-f3b186189f6a",
+     "bbaad29f-e212-4f52-960a-2f6d25c7da03"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2031 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "error",
+    "hole_clearance",
+    [
+     "56356b77-cd19-4467-9c67-9dc58ffa740c",
+     "adbac2f9-75e2-4f7d-82bd-29ed07d39803"
+    ],
+    "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1858 mm)"
+   ],
+   1
+  ],
+  [
+   [
+    "warning",
+    "track_dangling",
+    [
+     "691cab6c-e1c2-401d-bc4a-1a6c976449ae"
+    ],
+    "Track has unconnected end"
+   ],
+   1
+  ]
+ ],
+ "raw_sha": "57924cf0d62675e8526d8399aae01caca1d65214518f230cde988a8f737f33a0",
+ "reason": "pad contacts, target persists, opens, new markers, no net reduction",
+ "refill_sha": "00681a66ec20d41d176089efb020a5db709087569fe57aeb5680cf9c23cca14f",
+ "target": 1,
+ "x": 0,
+ "y": 18
+}

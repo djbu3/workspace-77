@@ -1,0 +1,247 @@
+{
+ "fallback": {},
+ "id": "Chrismettal__ESP-Hiro__ESP-Hiro",
+ "index": 37,
+ "marker": {
+  "description": "Items shorting two nets (nets  and )",
+  "items": [
+   {
+    "description": "PTH pad [<no net>] of LOGO1",
+    "pos": {
+     "x": 122.3886,
+     "y": 82.7968
+    },
+    "uuid": "0fce1c59-c888-403c-85f5-9b6d01fef141"
+   },
+   {
+    "description": "Segment [<no net>] of LOGO1 on F.Cu",
+    "pos": {
+     "x": 122.3886,
+     "y": 82.7968
+    },
+    "uuid": "37b2111f-d2f5-4856-b9c5-cbd9e3eb894f"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00006015ccf3": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Binary_6_v0.1",
+   "locked": true,
+   "pads": [
+    "0fce1c59-c888-403c-85f5-9b6d01fef141",
+    "656444ed-d72e-48e4-8de2-dea61c8b4a04",
+    "89b7134d-04cc-49ea-80ab-0c0478d3f46f",
+    "d09380cd-0303-4ff3-8d42-aca268a87b91"
+   ],
+   "pos": [
+    126.224,
+    83.762
+   ],
+   "ref": "LOGO1",
+   "value": "Binary-6"
+  },
+  "0fce1c59-c888-403c-85f5-9b6d01fef141": {
+   "box": [
+    121.5886,
+    81.9968,
+    123.1886,
+    83.5968
+   ],
+   "drill": [
+    1.0,
+    1.0
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": true,
+   "name": "",
+   "net": "",
+   "parent": "00000000-0000-0000-0000-00006015ccf3",
+   "polygon": [
+    [
+     [
+      [
+       123.1886,
+       82.718007
+      ],
+      [
+       123.157857,
+       82.563449
+      ],
+      [
+       123.097551,
+       82.417858
+      ],
+      [
+       123.010001,
+       82.28683
+      ],
+      [
+       122.89857,
+       82.175399
+      ],
+      [
+       122.767542,
+       82.087849
+      ],
+      [
+       122.621951,
+       82.027543
+      ],
+      [
+       122.467393,
+       81.9968
+      ],
+      [
+       122.309807,
+       81.9968
+      ],
+      [
+       122.155249,
+       82.027543
+      ],
+      [
+       122.009658,
+       82.087849
+      ],
+      [
+       121.87863,
+       82.175399
+      ],
+      [
+       121.767199,
+       82.28683
+      ],
+      [
+       121.679649,
+       82.417858
+      ],
+      [
+       121.619343,
+       82.563449
+      ],
+      [
+       121.5886,
+       82.718007
+      ],
+      [
+       121.5886,
+       82.875593
+      ],
+      [
+       121.619343,
+       83.030151
+      ],
+      [
+       121.679649,
+       83.175742
+      ],
+      [
+       121.767199,
+       83.30677
+      ],
+      [
+       121.87863,
+       83.418201
+      ],
+      [
+       122.009658,
+       83.505751
+      ],
+      [
+       122.155249,
+       83.566057
+      ],
+      [
+       122.309807,
+       83.5968
+      ],
+      [
+       122.467393,
+       83.5968
+      ],
+      [
+       122.621951,
+       83.566057
+      ],
+      [
+       122.767542,
+       83.505751
+      ],
+      [
+       122.89857,
+       83.418201
+      ],
+      [
+       123.010001,
+       83.30677
+      ],
+      [
+       123.097551,
+       83.175742
+      ],
+      [
+       123.157857,
+       83.030151
+      ],
+      [
+       123.1886,
+       82.875593
+      ],
+      [
+       123.1886,
+       82.718007
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    122.3886,
+    82.7968
+   ],
+   "ref": "LOGO1",
+   "smd": false
+  },
+  "37b2111f-d2f5-4856-b9c5-cbd9e3eb894f": {
+   "box": [
+    122.2636,
+    82.6718,
+    125.0536,
+    82.9218
+   ],
+   "kind": "graphic",
+   "layer": "F.Cu",
+   "parent": "00000000-0000-0000-0000-00006015ccf3"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.024999999999999998,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Chrismettal/ESP-Hiro/blob/7b2f021dce858ab22e94b242295dada4acbbb70b/PCB/ESP-Hiro/ESP-Hiro.kicad_pcb"
+}

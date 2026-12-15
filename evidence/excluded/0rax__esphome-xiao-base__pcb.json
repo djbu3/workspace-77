@@ -1,0 +1,813 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:24+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '2025 - 0rax - CERN-OHL-S-2.0' on B.Silkscreen",
+                    "pos": {
+                        "x": 51.73,
+                        "y": 34.59
+                    },
+                    "uuid": "1f58a700-1fd4-48d8-87c7-eba274e34123"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '2025 - 0rax - CERN-OHL-S-2.0' on B.Silkscreen",
+                    "pos": {
+                        "x": 51.73,
+                        "y": 34.59
+                    },
+                    "uuid": "1f58a700-1fd4-48d8-87c7-eba274e34123"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.8000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'ESPHome XIAO Base' on B.Silkscreen",
+                    "pos": {
+                        "x": 50.48,
+                        "y": 34.47
+                    },
+                    "uuid": "dd05f61c-a3f8-47fe-aee5-7c2c0cc045e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.8000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of SW3",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 56.0
+                    },
+                    "uuid": "0def268c-40f7-4ede-9f2d-3d71a7069491"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.8000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of SW2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 56.0
+                    },
+                    "uuid": "00a5adce-b435-4773-9cc0-b3dc0f8ddf9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.8000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of SW1",
+                    "pos": {
+                        "x": 39.5,
+                        "y": 56.0
+                    },
+                    "uuid": "60cc26d5-fea9-46f2-8b60-244ee6bb7b34"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D1)",
+                    "pos": {
+                        "x": 35.536,
+                        "y": 50.7336
+                    },
+                    "uuid": "05286039-678e-4be6-9756-a4e5a5171393"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D1)",
+                    "pos": {
+                        "x": 35.536,
+                        "y": 50.7336
+                    },
+                    "uuid": "05286039-678e-4be6-9756-a4e5a5171393"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (TX)",
+                    "pos": {
+                        "x": 48.236,
+                        "y": 50.7336
+                    },
+                    "uuid": "10951b50-355a-4aa3-aee8-398b68bbefad"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (TX)",
+                    "pos": {
+                        "x": 48.236,
+                        "y": 50.7336
+                    },
+                    "uuid": "10951b50-355a-4aa3-aee8-398b68bbefad"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MISO)",
+                    "pos": {
+                        "x": 43.156,
+                        "y": 32.2664
+                    },
+                    "uuid": "258508b4-4ecc-48c3-8706-71c576353465"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MISO)",
+                    "pos": {
+                        "x": 43.156,
+                        "y": 32.2664
+                    },
+                    "uuid": "258508b4-4ecc-48c3-8706-71c576353465"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SCL)",
+                    "pos": {
+                        "x": 45.696,
+                        "y": 50.7336
+                    },
+                    "uuid": "34d5f35b-e688-4a4c-b291-3906b0ae0b89"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SCL)",
+                    "pos": {
+                        "x": 45.696,
+                        "y": 50.7336
+                    },
+                    "uuid": "34d5f35b-e688-4a4c-b291-3906b0ae0b89"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SDA)",
+                    "pos": {
+                        "x": 43.156,
+                        "y": 50.7336
+                    },
+                    "uuid": "5263f426-2fa8-4123-8c5c-e25676857921"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SDA)",
+                    "pos": {
+                        "x": 43.156,
+                        "y": 50.7336
+                    },
+                    "uuid": "5263f426-2fa8-4123-8c5c-e25676857921"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (5V)",
+                    "pos": {
+                        "x": 32.996,
+                        "y": 32.2664
+                    },
+                    "uuid": "6f4af7b6-59c8-4dad-9c50-69cef3058798"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (5V)",
+                    "pos": {
+                        "x": 32.996,
+                        "y": 32.2664
+                    },
+                    "uuid": "6f4af7b6-59c8-4dad-9c50-69cef3058798"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (XIAO)",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 33.1815
+                    },
+                    "uuid": "871a7669-c844-40ee-aeed-ae9dac9ab391"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (XIAO)",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 33.1815
+                    },
+                    "uuid": "871a7669-c844-40ee-aeed-ae9dac9ab391"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MOSI)",
+                    "pos": {
+                        "x": 40.616,
+                        "y": 32.2664
+                    },
+                    "uuid": "89266b92-11d9-4960-9831-03ccc349368d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MOSI)",
+                    "pos": {
+                        "x": 40.616,
+                        "y": 32.2664
+                    },
+                    "uuid": "89266b92-11d9-4960-9831-03ccc349368d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MCU)",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 49.825
+                    },
+                    "uuid": "aa7d0cd6-18b7-41d2-86eb-5115dca92c8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (MCU)",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 49.825
+                    },
+                    "uuid": "aa7d0cd6-18b7-41d2-86eb-5115dca92c8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (RX)",
+                    "pos": {
+                        "x": 48.236,
+                        "y": 32.2664
+                    },
+                    "uuid": "ab6397e1-8d08-4e22-bc3d-0d4018db9226"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (RX)",
+                    "pos": {
+                        "x": 48.236,
+                        "y": 32.2664
+                    },
+                    "uuid": "ab6397e1-8d08-4e22-bc3d-0d4018db9226"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (3.3V)",
+                    "pos": {
+                        "x": 38.076,
+                        "y": 32.2664
+                    },
+                    "uuid": "c252eb09-ba5c-43ef-b486-7361aee75e42"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (3.3V)",
+                    "pos": {
+                        "x": 38.076,
+                        "y": 32.2664
+                    },
+                    "uuid": "c252eb09-ba5c-43ef-b486-7361aee75e42"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (GND)",
+                    "pos": {
+                        "x": 35.536,
+                        "y": 32.2664
+                    },
+                    "uuid": "cafa8559-1201-4757-a321-e5c38bd67613"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (GND)",
+                    "pos": {
+                        "x": 35.536,
+                        "y": 32.2664
+                    },
+                    "uuid": "cafa8559-1201-4757-a321-e5c38bd67613"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D2)",
+                    "pos": {
+                        "x": 38.076,
+                        "y": 50.7336
+                    },
+                    "uuid": "d78ac4ce-e8da-49c4-af07-047ff5e7f33a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D2)",
+                    "pos": {
+                        "x": 38.076,
+                        "y": 50.7336
+                    },
+                    "uuid": "d78ac4ce-e8da-49c4-af07-047ff5e7f33a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SCK)",
+                    "pos": {
+                        "x": 45.696,
+                        "y": 32.2664
+                    },
+                    "uuid": "e1e6d7e0-f6ca-415b-b958-25d0b0d16e5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (SCK)",
+                    "pos": {
+                        "x": 45.696,
+                        "y": 32.2664
+                    },
+                    "uuid": "e1e6d7e0-f6ca-415b-b958-25d0b0d16e5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D3)",
+                    "pos": {
+                        "x": 40.616,
+                        "y": 50.7336
+                    },
+                    "uuid": "e616ae16-f1ec-4bbe-9fcb-9e39183d9192"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D3)",
+                    "pos": {
+                        "x": 40.616,
+                        "y": 50.7336
+                    },
+                    "uuid": "e616ae16-f1ec-4bbe-9fcb-9e39183d9192"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D0)",
+                    "pos": {
+                        "x": 32.996,
+                        "y": 50.7336
+                    },
+                    "uuid": "ee80d670-fc67-463d-99b9-c6d217a75dfb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.6000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of U1 (D0)",
+                    "pos": {
+                        "x": 32.996,
+                        "y": 50.7336
+                    },
+                    "uuid": "ee80d670-fc67-463d-99b9-c6d217a75dfb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.8000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 63.6,
+                        "y": 41.5
+                    },
+                    "uuid": "07671ec3-120b-4ec7-b272-5ee12b249726"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (SDA)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 45.31
+                    },
+                    "uuid": "0d0988ce-9d75-4a6a-9da7-563e099007ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.7000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (SDA)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 45.31
+                    },
+                    "uuid": "0d0988ce-9d75-4a6a-9da7-563e099007ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (SCL)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 42.77
+                    },
+                    "uuid": "4be90f46-7a47-4203-b0c5-56cee9b2851f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.7000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (SCL)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 42.77
+                    },
+                    "uuid": "4be90f46-7a47-4203-b0c5-56cee9b2851f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (GND)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 37.69
+                    },
+                    "uuid": "845db506-6e51-4b6d-b946-640b378d5135"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.7000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (GND)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 37.69
+                    },
+                    "uuid": "845db506-6e51-4b6d-b946-640b378d5135"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Minimum Text' min thickness 0.1500 mm; actual 0.1200 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (VCC)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 40.23
+                    },
+                    "uuid": "8e761eaa-6958-462e-a87c-4947571539a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text height out of range (rule 'Minimum Text' min height 1.0000 mm; actual 0.7000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint text of J1 (VCC)",
+                    "pos": {
+                        "x": 65.341,
+                        "y": 40.23
+                    },
+                    "uuid": "8e761eaa-6958-462e-a87c-4947571539a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        }
+    ]
+}

@@ -1,0 +1,1693 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:19+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 19.6850 mm",
+                    "pos": {
+                        "x": 303.276,
+                        "y": 165.354
+                    },
+                    "uuid": "0e628926-d055-4f1e-987f-39751dbde1f1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.7310 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 56.388
+                    },
+                    "uuid": "221414e6-def1-4ce6-8d35-17606f90bfd8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 2.9210 mm",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 219.71
+                    },
+                    "uuid": "263c0f69-316e-4035-8833-4a6f5e636a09"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 8.0010 mm",
+                    "pos": {
+                        "x": 314.96,
+                        "y": 55.88
+                    },
+                    "uuid": "27a0a01d-3512-4665-92dc-4475d74f26c4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 15.8750 mm",
+                    "pos": {
+                        "x": 307.086,
+                        "y": 185.42
+                    },
+                    "uuid": "2c2ebf97-446c-4c93-8163-3fef4ae8cae5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 234.188
+                    },
+                    "uuid": "8fa256b2-cc61-432b-83d4-cfd2aef8b699"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 7.2390 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 226.06
+                    },
+                    "uuid": "32f3aa71-ba2b-41a0-bd54-8c5d05276581"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 234.188
+                    },
+                    "uuid": "8fa256b2-cc61-432b-83d4-cfd2aef8b699"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.7310 mm",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 226.568
+                    },
+                    "uuid": "3bfba423-a9a9-42e9-bedf-605f9f6b0c5e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 234.188
+                    },
+                    "uuid": "8fa256b2-cc61-432b-83d4-cfd2aef8b699"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 75.4380 mm",
+                    "pos": {
+                        "x": 206.248,
+                        "y": 233.299
+                    },
+                    "uuid": "3cc38029-e06d-42db-b44b-e3bc19f74416"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 16.0020 mm",
+                    "pos": {
+                        "x": 183.134,
+                        "y": 49.657
+                    },
+                    "uuid": "41794a70-8d68-4753-aa7c-b8acfad54acf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 234.188
+                    },
+                    "uuid": "8fa256b2-cc61-432b-83d4-cfd2aef8b699"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 2.1590 mm",
+                    "pos": {
+                        "x": 206.248,
+                        "y": 231.14
+                    },
+                    "uuid": "4713cff0-9e58-47d9-95f3-7dce20b72743"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 59.0550 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 49.657
+                    },
+                    "uuid": "47f4ec70-f5b7-4993-ade7-7357b8efc140"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 14.8590 mm",
+                    "pos": {
+                        "x": 199.136,
+                        "y": 49.657
+                    },
+                    "uuid": "5fbb2af9-1ad8-4511-98d9-4bd00dd40f67"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 40.6400 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 185.42
+                    },
+                    "uuid": "6122b24e-3bc3-42ef-b3fa-0c0b08facdc1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 1.2700 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 219.71
+                    },
+                    "uuid": "64cb5ab6-0d31-481b-b504-a967262b4ee7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 2.3349 mm",
+                    "pos": {
+                        "x": 213.995,
+                        "y": 49.657
+                    },
+                    "uuid": "7d0adde1-ef9b-44a0-b7e3-f934fc971dd9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.6040 mm",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 233.299
+                    },
+                    "uuid": "801a3bb1-4bba-474f-950e-565c2b6dce48"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 13.8430 mm",
+                    "pos": {
+                        "x": 199.136,
+                        "y": 63.5
+                    },
+                    "uuid": "80f0ba86-cdd2-444d-b5b6-21002255c0ae"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.7310 mm",
+                    "pos": {
+                        "x": 130.81,
+                        "y": 56.388
+                    },
+                    "uuid": "85fc9720-ff00-4d78-bcd1-c0951650ee1c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.2230 mm",
+                    "pos": {
+                        "x": 183.134,
+                        "y": 55.88
+                    },
+                    "uuid": "911c34f2-ce15-4b78-a9f5-2edf3fa5f68e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 26.1620 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 218.44
+                    },
+                    "uuid": "959d6d68-6b58-4a38-b255-e608d415cb85"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 109.4740 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 55.88
+                    },
+                    "uuid": "a676777c-ea4c-49d8-afaf-7ba97ec2a79d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 124.206,
+                        "y": 233.299
+                    },
+                    "uuid": "a9410e69-26df-4e05-aebb-2966ba8e4f3a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 21.3360 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 77.724
+                    },
+                    "uuid": "b802ba7e-9569-4693-85d4-ca1ce99c062e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 2.3844 mm",
+                    "pos": {
+                        "x": 275.682,
+                        "y": 51.47
+                    },
+                    "uuid": "c3f67872-6513-4239-9ccd-e797822f3bd1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.2230 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 49.657
+                    },
+                    "uuid": "cd58ed6c-9bc5-4a37-899d-a47de0a6429a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 226.06
+                    },
+                    "uuid": "d9a56152-a21a-4bb6-9af9-657a362849b9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 20.0660 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 165.354
+                    },
+                    "uuid": "df9ae6f7-2fa0-4ff6-8673-a26a97fc28c7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 114.5540 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 192.278
+                    },
+                    "uuid": "e987dc9d-3a02-4424-8ed8-75228e455fe9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 19.0500 mm",
+                    "pos": {
+                        "x": 277.368,
+                        "y": 49.784
+                    },
+                    "uuid": "ec8dacad-c78b-47c8-846f-1760bf9ba3f7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 13.4620 mm",
+                    "pos": {
+                        "x": 124.079,
+                        "y": 233.172
+                    },
+                    "uuid": "edb80f76-62bf-4023-bc0c-96d584191d15"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4445 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 234.188
+                    },
+                    "uuid": "13fd6a68-0a57-4386-a25f-76bd3f2826b0"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 3.6830 mm",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 77.724
+                    },
+                    "uuid": "f0ba1699-f360-4fa7-abc0-65e8be56ec64"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 123.19,
+                        "y": 48.768
+                    },
+                    "uuid": "badd048a-f846-4029-8bed-0fbb373c0514"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 1.7961 mm",
+                    "pos": {
+                        "x": 296.418,
+                        "y": 49.784
+                    },
+                    "uuid": "f3772de9-ebe9-4b4b-9e9a-3ffdeabe9830"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 234.188
+                    },
+                    "uuid": "8fa256b2-cc61-432b-83d4-cfd2aef8b699"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 116.7130 mm",
+                    "pos": {
+                        "x": 322.961,
+                        "y": 233.299
+                    },
+                    "uuid": "f42aafff-f4fc-437c-8df1-39efad30e919"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Margin",
+                    "pos": {
+                        "x": 323.85,
+                        "y": 48.768
+                    },
+                    "uuid": "a1962214-db05-48b6-92b6-f6df920faec8"
+                },
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 6.7310 mm",
+                    "pos": {
+                        "x": 316.23,
+                        "y": 226.568
+                    },
+                    "uuid": "fe7526a6-1e3c-47c6-b82a-d6709dabfdd2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J74",
+                    "pos": {
+                        "x": 178.562,
+                        "y": 180.081
+                    },
+                    "uuid": "066127ef-c9f4-4790-842c-176a3ba6e825"
+                },
+                {
+                    "description": "Footprint J75",
+                    "pos": {
+                        "x": 181.102,
+                        "y": 180.081
+                    },
+                    "uuid": "95e9d9f2-cf6b-4693-aee5-d4ad8b3e2903"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J74",
+                    "pos": {
+                        "x": 178.562,
+                        "y": 180.081
+                    },
+                    "uuid": "066127ef-c9f4-4790-842c-176a3ba6e825"
+                },
+                {
+                    "description": "Footprint J72",
+                    "pos": {
+                        "x": 176.022,
+                        "y": 180.081
+                    },
+                    "uuid": "a65790b9-16e4-49ae-8d42-7dba31513488"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J64",
+                    "pos": {
+                        "x": 160.782,
+                        "y": 175.001
+                    },
+                    "uuid": "17726b6a-2e8d-4903-8f1c-a3fcb45262e0"
+                },
+                {
+                    "description": "Footprint J65",
+                    "pos": {
+                        "x": 160.782,
+                        "y": 205.481
+                    },
+                    "uuid": "61ad56f0-f96e-4605-a4f6-c014afc2c6a4"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J70",
+                    "pos": {
+                        "x": 192.532,
+                        "y": 205.481
+                    },
+                    "uuid": "2c37c0d2-f84b-4663-8948-6fe80cf7a2be"
+                },
+                {
+                    "description": "Footprint J69",
+                    "pos": {
+                        "x": 192.532,
+                        "y": 175.001
+                    },
+                    "uuid": "8e67ce66-03f7-4106-90bd-03731f258ff0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J73",
+                    "pos": {
+                        "x": 198.628,
+                        "y": 175.001
+                    },
+                    "uuid": "53854d7d-d72d-4a54-b473-327d0031076e"
+                },
+                {
+                    "description": "Footprint J71",
+                    "pos": {
+                        "x": 198.628,
+                        "y": 205.481
+                    },
+                    "uuid": "ec6b4733-cf30-4c4c-b3a3-592d6b6f32e6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J85",
+                    "pos": {
+                        "x": 143.764,
+                        "y": 145.288
+                    },
+                    "uuid": "68dcd9ff-b324-4759-85c8-5f26cbd17daa"
+                },
+                {
+                    "description": "Footprint J81",
+                    "pos": {
+                        "x": 141.224,
+                        "y": 145.288
+                    },
+                    "uuid": "cd9fa345-7113-4013-ac9e-a8aa2cad8671"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J63",
+                    "pos": {
+                        "x": 154.432,
+                        "y": 175.001
+                    },
+                    "uuid": "6e25ab62-3174-4b29-a401-b52c45f450cd"
+                },
+                {
+                    "description": "Footprint J62",
+                    "pos": {
+                        "x": 154.432,
+                        "y": 205.481
+                    },
+                    "uuid": "96f1bd00-84c0-4586-887a-f13bcee4eec2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J80",
+                    "pos": {
+                        "x": 144.272,
+                        "y": 87.884
+                    },
+                    "uuid": "9973a610-4670-450b-94ae-04a887309982"
+                },
+                {
+                    "description": "Footprint J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 87.884
+                    },
+                    "uuid": "b94294c6-91be-4bf4-a50e-8a7f6973f71d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J68",
+                    "pos": {
+                        "x": 148.082,
+                        "y": 205.481
+                    },
+                    "uuid": "a73e8fa4-9767-402c-86fa-308332b37789"
+                },
+                {
+                    "description": "Footprint J61",
+                    "pos": {
+                        "x": 148.082,
+                        "y": 175.001
+                    },
+                    "uuid": "d627ebd1-c720-4792-8056-6d290035fb1d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J67",
+                    "pos": {
+                        "x": 186.182,
+                        "y": 205.481
+                    },
+                    "uuid": "cc708758-cd3d-4528-a6be-614b519234a8"
+                },
+                {
+                    "description": "Footprint J66",
+                    "pos": {
+                        "x": 186.182,
+                        "y": 175.001
+                    },
+                    "uuid": "fbd1c03e-6d48-45cc-b3a0-59bf685828ee"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 16.0020 mm",
+                    "pos": {
+                        "x": 183.134,
+                        "y": 49.657
+                    },
+                    "uuid": "41794a70-8d68-4753-aa7c-b8acfad54acf"
+                },
+                {
+                    "description": "NPTH pad of J39",
+                    "pos": {
+                        "x": 186.69,
+                        "y": 50.164
+                    },
+                    "uuid": "6d6f11d2-78df-49ef-a299-06a280e2ef1e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [GNDREF] on F.Cu, length 14.8590 mm",
+                    "pos": {
+                        "x": 199.136,
+                        "y": 49.657
+                    },
+                    "uuid": "5fbb2af9-1ad8-4511-98d9-4bd00dd40f67"
+                },
+                {
+                    "description": "NPTH pad of J40",
+                    "pos": {
+                        "x": 202.946,
+                        "y": 50.164
+                    },
+                    "uuid": "9c193593-6fb1-4e00-83e2-1da9e55543d9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 98.044
+                    },
+                    "uuid": "0646f569-632f-4076-a64f-4a90142ec507"
+                },
+                {
+                    "description": "PTH pad 6 [Net-(J77-Pin_6)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 100.584
+                    },
+                    "uuid": "70173c96-fed6-4884-9b8a-ccf0ad0920f2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 128.524
+                    },
+                    "uuid": "13c09f89-be9b-4abb-accd-7ca9337a97b8"
+                },
+                {
+                    "description": "PTH pad 33 [Net-(J77-Pin_17)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 128.524
+                    },
+                    "uuid": "658a7438-cf25-4231-9fc2-c254f04b5d65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 4.8260 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 103.124
+                    },
+                    "uuid": "1b2bdf43-ee03-4e0c-8844-6c3b1938b1af"
+                },
+                {
+                    "description": "PTH pad 11 [Net-(J77-Pin_6)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 100.584
+                    },
+                    "uuid": "ce0b6b0d-ff0d-4f95-8c82-5c78168c81af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 123.444
+                    },
+                    "uuid": "23064c0c-566f-4e92-80b4-f18c517e3ab4"
+                },
+                {
+                    "description": "PTH pad 29 [Net-(J77-Pin_15)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 123.444
+                    },
+                    "uuid": "bc8ba509-4af5-4980-96eb-60fbec17e858"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 6.8580 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 128.524
+                    },
+                    "uuid": "31ac5240-5d42-4b4f-a794-fa36d32dd7fb"
+                },
+                {
+                    "description": "PTH pad 18 [Net-(J77-Pin_18)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 131.064
+                    },
+                    "uuid": "9c2530f8-8fb8-4ce1-bc86-d228b061c6b6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 128.524
+                    },
+                    "uuid": "4f77a9c2-701b-4950-9b34-a290b51ef8e7"
+                },
+                {
+                    "description": "PTH pad 29 [Net-(J77-Pin_15)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 123.444
+                    },
+                    "uuid": "bc8ba509-4af5-4980-96eb-60fbec17e858"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 103.124
+                    },
+                    "uuid": "51a7cb2e-7dd1-4e1c-8a46-ee24e8554e12"
+                },
+                {
+                    "description": "PTH pad 13 [Net-(J77-Pin_7)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 103.124
+                    },
+                    "uuid": "d2b1c1ba-b6da-4a1a-8fe2-0fb50a3dfda0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 6.4017 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 134.9257
+                    },
+                    "uuid": "546db3c6-fbbb-405b-900e-2225defdef23"
+                },
+                {
+                    "description": "PTH pad 33 [Net-(J77-Pin_17)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 128.524
+                    },
+                    "uuid": "658a7438-cf25-4231-9fc2-c254f04b5d65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 110.744
+                    },
+                    "uuid": "54fa83c9-c2a7-4cb4-b945-cdb692b81aae"
+                },
+                {
+                    "description": "PTH pad 19 [Net-(J77-Pin_10)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 110.744
+                    },
+                    "uuid": "fe0109d5-6018-4201-b1d5-19181dec4038"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 14 [Net-(J77-Pin_14)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 120.904
+                    },
+                    "uuid": "352a0092-3799-48a2-b143-c20c45662a27"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 118.364
+                    },
+                    "uuid": "5ef4c951-96e4-4a36-93b3-0ccef4983a59"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 10 [Net-(J77-Pin_10)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 110.744
+                    },
+                    "uuid": "4046b86e-6c4f-449d-b55d-24dfbd5d75b3"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 7.6200 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 110.744
+                    },
+                    "uuid": "66101a66-21fc-41de-935c-d057f7714ff7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 7.6200 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 118.364
+                    },
+                    "uuid": "7ab52c39-75fe-4ddb-a422-8b6132d7995e"
+                },
+                {
+                    "description": "PTH pad 19 [Net-(J77-Pin_10)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 110.744
+                    },
+                    "uuid": "fe0109d5-6018-4201-b1d5-19181dec4038"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 7 [Net-(J77-Pin_7)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 103.124
+                    },
+                    "uuid": "77376f1d-f1b7-44b1-81ea-1e8164f9b9b8"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 144.272,
+                        "y": 103.124
+                    },
+                    "uuid": "7ab62c49-a3cc-4c73-970e-5b40dcc2e659"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 7.6200 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 103.124
+                    },
+                    "uuid": "7d1acec2-b716-4be2-8607-b3af4cc2a5b1"
+                },
+                {
+                    "description": "PTH pad 9 [Net-(J76-Pin_2)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 108.204
+                    },
+                    "uuid": "b94aeb8c-5ef5-4cd8-a1fe-a24464e96dc4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(J76-Pin_2)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 87.884
+                    },
+                    "uuid": "45b81ead-b101-4798-8bc1-4d71c6fb8bd5"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 8.6877 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 92.964
+                    },
+                    "uuid": "89cda811-4222-4c34-983d-e6a5932c747b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 15 [Net-(J77-Pin_15)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 123.444
+                    },
+                    "uuid": "6a61d8f2-cad8-4b2d-84c9-0dceecaa3ce3"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 144.272,
+                        "y": 123.444
+                    },
+                    "uuid": "9e3e787a-9c8b-4b80-a971-e9b87c57af7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 7 [Net-(J77-Pin_4)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 95.504
+                    },
+                    "uuid": "1c21648c-4173-49cc-bc11-946fe689203b"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 4.3697 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 98.298
+                    },
+                    "uuid": "a83df2f0-f0fd-4c1b-a24d-5934bc72b946"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [Net-(J77-Pin_3)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 92.964
+                    },
+                    "uuid": "211f6d92-1c5a-4c61-a684-bb10779d5acb"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 0.9643 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 93.9283
+                    },
+                    "uuid": "b5a6310d-f2d5-4534-8fc6-04bc3fdced28"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 10 [Net-(J77-Pin_10)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 110.744
+                    },
+                    "uuid": "4046b86e-6c4f-449d-b55d-24dfbd5d75b3"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 144.272,
+                        "y": 110.744
+                    },
+                    "uuid": "c9c432fa-bfde-463a-b5be-1bd4d6dbba4c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 7.6200 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 110.744
+                    },
+                    "uuid": "d1c9e41f-78a2-4a2d-9d30-b07447aacacb"
+                },
+                {
+                    "description": "PTH pad 13 [Net-(J77-Pin_7)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 103.124
+                    },
+                    "uuid": "d2b1c1ba-b6da-4a1a-8fe2-0fb50a3dfda0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 17 [Net-(J77-Pin_17)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 128.524
+                    },
+                    "uuid": "cb95ad12-bb2c-4f53-add7-7802dd4f50d6"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 144.272,
+                        "y": 128.524
+                    },
+                    "uuid": "d3db2f66-3905-40c0-9986-c1afec299f7e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [Net-(J77-Pin_4)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 95.504
+                    },
+                    "uuid": "7f68ecd8-05bc-482c-bb95-01d0e551d534"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 3.7583 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 94.2857
+                    },
+                    "uuid": "d40bb441-f6de-44e6-bfdb-056913fde007"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 15 [Net-(J77-Pin_15)] of J77",
+                    "pos": {
+                        "x": 141.732,
+                        "y": 123.444
+                    },
+                    "uuid": "6a61d8f2-cad8-4b2d-84c9-0dceecaa3ce3"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 142.9503,
+                        "y": 123.444
+                    },
+                    "uuid": "e2a6346d-9a6c-4923-8738-4b56798dc6fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 27 [Net-(J77-Pin_14)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 120.904
+                    },
+                    "uuid": "e787ddb6-8a17-453b-a127-e88d90c06d7e"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 123.444
+                    },
+                    "uuid": "e82c2917-138e-45de-a729-22eb22f8a111"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [Net-(J77-Pin_3)] of J78",
+                    "pos": {
+                        "x": 127.762,
+                        "y": 92.964
+                    },
+                    "uuid": "211f6d92-1c5a-4c61-a684-bb10779d5acb"
+                },
+                {
+                    "description": "Track [Net-(J76-Pin_1)] on F.Cu, length 1.3217 mm",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 92.964
+                    },
+                    "uuid": "ed8d478d-2ad0-4053-b5b5-0e3b423cf2ab"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [/JTAG/TMS] on B.Cu, length 11.0254 mm",
+                    "pos": {
+                        "x": 128.9803,
+                        "y": 151.6897
+                    },
+                    "uuid": "acf9d209-ef3e-43c2-8647-46a794a3ab7d"
+                },
+                {
+                    "description": "PTH pad 8 [/JTAG/JTAG_GND] of J6",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 152.908
+                    },
+                    "uuid": "d1a1b174-7ce8-456f-8a34-e4834a7b5fd4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1778 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(J22-Pin_2)] on F.Cu, length 3.3912 mm",
+                    "pos": {
+                        "x": 158.892029,
+                        "y": 53.848
+                    },
+                    "uuid": "05e770ca-54f8-4baf-a04d-c2cfe52270ea"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(J24-Pin_2)] of J23",
+                    "pos": {
+                        "x": 159.99,
+                        "y": 56.688
+                    },
+                    "uuid": "ff3487ad-9999-4dcc-8dce-a02536b1d312"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

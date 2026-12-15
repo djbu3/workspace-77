@@ -1,0 +1,382 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:15+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 146.8,
+                        "y": 99.6
+                    },
+                    "uuid": "37832322-18d7-435d-8373-4a9021e01c8f"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of C13 on F.Cu",
+                    "pos": {
+                        "x": 146.2,
+                        "y": 98.975
+                    },
+                    "uuid": "303e7cb5-3760-4a39-bdab-d0ed4c8544d0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Pad 2 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 145.9375,
+                        "y": 89.8
+                    },
+                    "uuid": "db32b2df-8b75-461f-9aa4-b962c097653a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.55,
+                        "y": 125.05
+                    },
+                    "uuid": "de90565c-62c4-4dc3-b693-eb771b583206"
+                },
+                {
+                    "description": "Pad 2 [GND] of C9 on F.Cu",
+                    "pos": {
+                        "x": 132.6,
+                        "y": 110.175
+                    },
+                    "uuid": "4ad54eeb-08a6-4cdc-b827-65a5195e64b8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.55,
+                        "y": 125.05
+                    },
+                    "uuid": "de90565c-62c4-4dc3-b693-eb771b583206"
+                },
+                {
+                    "description": "Pad 2 [GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 146.2,
+                        "y": 109.375
+                    },
+                    "uuid": "3928aa73-252c-442b-874f-fa0f82f5d3db"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.55,
+                        "y": 125.05
+                    },
+                    "uuid": "de90565c-62c4-4dc3-b693-eb771b583206"
+                },
+                {
+                    "description": "Pad 2 [GND] of C12 on F.Cu",
+                    "pos": {
+                        "x": 146.2,
+                        "y": 100.625
+                    },
+                    "uuid": "58be3b99-7ee2-4519-a069-e2ada8242dce"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Pad A1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 138.15,
+                        "y": 80.185
+                    },
+                    "uuid": "6f291d3c-2356-4026-aff4-87775cc020e7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Pad A12 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 131.45,
+                        "y": 80.185
+                    },
+                    "uuid": "ab78815f-6be0-47ea-86bd-d0e7e5b03341"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Pad B1 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 80.185
+                    },
+                    "uuid": "944d8d4a-cb83-429e-b511-37d18c001dec"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Pad B12 [GND] of J2 on F.Cu",
+                    "pos": {
+                        "x": 137.85,
+                        "y": 80.185
+                    },
+                    "uuid": "042dbee5-df8a-4cf3-b473-33ae1c0d5920"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 139.12,
+                        "y": 79.62
+                    },
+                    "uuid": "ea0b6990-09cf-461d-a0ad-a5385a9c237a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3650 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 151.329999,
+                        "y": 73.600001
+                    },
+                    "uuid": "bc3b3d99-6fc2-452b-b25c-7a4e2b666c15"
+                },
+                {
+                    "description": "Pad 6 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 145.585,
+                        "y": 75.215
+                    },
+                    "uuid": "94606ae9-635d-4e0c-b40b-61ecf8d3e8a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3650 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 151.329999,
+                        "y": 73.600001
+                    },
+                    "uuid": "bc3b3d99-6fc2-452b-b25c-7a4e2b666c15"
+                },
+                {
+                    "description": "Pad 6 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 143.665,
+                        "y": 75.215
+                    },
+                    "uuid": "39bcdbbf-49b5-475e-9f57-58bf50abfe5e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1605 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J2",
+                    "pos": {
+                        "x": 137.69,
+                        "y": 79.12
+                    },
+                    "uuid": "a927d633-28b1-4f6a-98a4-a255e3115c08"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 125.0
+                    },
+                    "uuid": "a80e5c14-ccdd-48b4-8e3c-61e1b798f1fe"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1605 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J2",
+                    "pos": {
+                        "x": 131.91,
+                        "y": 79.12
+                    },
+                    "uuid": "18bbb6a4-3bc5-4c54-9641-36363ab6e072"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1605 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of J2",
+                    "pos": {
+                        "x": 131.91,
+                        "y": 79.12
+                    },
+                    "uuid": "18bbb6a4-3bc5-4c54-9641-36363ab6e072"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 125.0
+                    },
+                    "uuid": "a80e5c14-ccdd-48b4-8e3c-61e1b798f1fe"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 98.1
+                    },
+                    "uuid": "5e25911e-4353-4a1a-9d25-2b487f63cf1e"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 153.55,
+                        "y": 125.05
+                    },
+                    "uuid": "de90565c-62c4-4dc3-b693-eb771b583206"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        }
+    ]
+}

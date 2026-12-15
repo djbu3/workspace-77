@@ -1,0 +1,175 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:55+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3168 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 151.656,
+                        "y": 45.4339
+                    },
+                    "uuid": "9b901fb8-d708-4430-84c9-e6c26f93fe6c"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on F.Cu",
+                    "pos": {
+                        "x": 151.582311,
+                        "y": 48.200475
+                    },
+                    "uuid": "9c6fa502-307d-4a5d-8dea-5624e6066df9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3168 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 151.656011,
+                        "y": 47.433708
+                    },
+                    "uuid": "c32b9d0c-1cce-46cb-8842-15cda2caa775"
+                },
+                {
+                    "description": "Pad [<no net>] of T1 on F.Cu",
+                    "pos": {
+                        "x": 158.982311,
+                        "y": 48.200475
+                    },
+                    "uuid": "7ae591ec-763a-4b5a-bebe-6ee005ac5b8e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 306.482311,
+                        "y": 49.671611
+                    },
+                    "uuid": "bb1352e3-1c1c-480e-9d81-ed8790f0c509"
+                },
+                {
+                    "description": "Pad 2 [mirror_pinky_home] of S21 on B.Cu",
+                    "pos": {
+                        "x": 304.757311,
+                        "y": 86.281611
+                    },
+                    "uuid": "dd31c0ec-da2e-42d6-b70e-08e97c37c578"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3906 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 282.138402,
+                        "y": 35.659887
+                    },
+                    "uuid": "189ef499-10d7-4c73-98cf-8079bdd22574"
+                },
+                {
+                    "description": "Pad 2 [mirror_ring_num] of S27 on B.Cu",
+                    "pos": {
+                        "x": 281.427877,
+                        "y": 39.021268
+                    },
+                    "uuid": "07004bfe-bb29-4cac-81d6-f615bee62ea6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 306.482311,
+                        "y": 49.671611
+                    },
+                    "uuid": "bb1352e3-1c1c-480e-9d81-ed8790f0c509"
+                },
+                {
+                    "description": "Pad 2 [mirror_pinky_num] of S23 on B.Cu",
+                    "pos": {
+                        "x": 304.757311,
+                        "y": 52.281611
+                    },
+                    "uuid": "4000a5f2-61a9-45e3-bdec-b24b2e35a652"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 306.482311,
+                        "y": 49.671611
+                    },
+                    "uuid": "bb1352e3-1c1c-480e-9d81-ed8790f0c509"
+                },
+                {
+                    "description": "Pad 2 [mirror_pinky_top] of S22 on B.Cu",
+                    "pos": {
+                        "x": 304.757311,
+                        "y": 69.281611
+                    },
+                    "uuid": "8d1696f5-4b2f-4cf6-a781-0c9d86bc3d9a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2335 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of S19",
+                    "pos": {
+                        "x": 135.521583,
+                        "y": 107.330527
+                    },
+                    "uuid": "cf7f118a-0106-4839-b021-6a73d82c0d21"
+                },
+                {
+                    "description": "Teardrop [P16] on B.Cu",
+                    "pos": {
+                        "x": 136.045923,
+                        "y": 104.912164
+                    },
+                    "uuid": "5c779fae-70c5-459c-a5eb-2e3d8af34672"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

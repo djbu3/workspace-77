@@ -1,0 +1,314 @@
+{
+ "fallback": {},
+ "id": "PlummersSoftwareLLC__PongPCB__Pong",
+ "index": 0,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer B.Cu; 2 spokes connected to isolated island)",
+  "items": [
+   {
+    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+    "pos": {
+     "x": 38.1,
+     "y": 50.8
+    },
+    "uuid": "ddab37f1-4a42-45a0-9195-5e5efecee28a"
+   },
+   {
+    "description": "PTH pad 8 [GND] of U1",
+    "pos": {
+     "x": 81.275,
+     "y": 77.455
+    },
+    "uuid": "8101b626-3ad4-4941-89ce-ab9bca37f2cd"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "64df51ed-946c-44f4-9463-f03d9079899a": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        98.07,
+        58.08
+       ],
+       [
+        98.07,
+        94.32
+       ],
+       [
+        79.73,
+        94.32
+       ],
+       [
+        79.73,
+        58.08
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "DIP-28_W15.24mm_Socket_LongPads",
+   "locked": false,
+   "pads": [
+    "01dcbe49-ea37-4845-96e4-1de1ca0fa4cf",
+    "3782cecb-f46b-4f1f-b3c3-87b178d154bf",
+    "a25df213-987b-4dbf-b6f5-558e687fc5b9",
+    "73ef5b4b-9b1f-4c07-b7b4-503796977e06",
+    "622d77d5-a0f9-4259-8389-b967697f4432",
+    "10a2f345-ea59-4eec-bdf6-79a8b1a55997",
+    "9c88326b-5657-47ac-bd2b-33cfadc6b893",
+    "8101b626-3ad4-4941-89ce-ab9bca37f2cd",
+    "02cfdccf-7b32-4184-b0c2-0882b55ecefc",
+    "05332486-9440-48d9-9304-5b3151d5c139",
+    "52898427-3c80-4f64-9774-04c59ebfad3f",
+    "e5f67f4a-c01b-4124-8ea1-0f52059211bb",
+    "823ffed3-309a-458e-9952-42aaab096a32",
+    "382c7ed3-7e72-40e2-b95f-3f1832047138",
+    "9a181be9-1244-44c1-ba3c-930181fcfabd",
+    "c5121667-e296-4702-978c-96e30487f4ab",
+    "ab73c0ff-3710-48c0-9a61-18f94af2f19a",
+    "b5c32b6f-dabb-4ea7-9938-148d549f5320",
+    "ed17fac9-f596-4f2b-99aa-67870d3ae0fb",
+    "8237d246-c8b5-4187-8c6f-abbd6438db4c",
+    "2118abec-cb36-4b29-b837-ecb86244a6cc",
+    "be14d49a-5b3f-4af5-baa1-a691f8f2ebc6",
+    "a1ae500c-31c6-4fbd-a9cf-b4d3e313d92e",
+    "284b21c7-27da-4e9c-8bac-e09e0e8b0a6f",
+    "748c7d77-dd7b-4649-b23b-3e2c7442399f",
+    "de8b9dc6-61bb-4d01-9204-7b68a5b454ea",
+    "dac8d683-05e6-4b61-bddf-8d4495f1af51",
+    "2b6ec0e6-c650-4915-adc3-e01c30fce4f0"
+   ],
+   "pos": [
+    81.275,
+    59.675
+   ],
+   "ref": "U1",
+   "value": "AY-3-8500"
+  },
+  "8101b626-3ad4-4941-89ce-ab9bca37f2cd": {
+   "box": [
+    80.075,
+    76.655,
+    82.475,
+    78.255
+   ],
+   "drill": [
+    0.8,
+    0.8
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "8",
+   "net": "GND",
+   "parent": "64df51ed-946c-44f4-9463-f03d9079899a",
+   "polygon": [
+    [
+     [
+      [
+       81.753793,
+       76.655
+      ],
+      [
+       81.908351,
+       76.685743
+      ],
+      [
+       82.053942,
+       76.746049
+      ],
+      [
+       82.18497,
+       76.833599
+      ],
+      [
+       82.296401,
+       76.94503
+      ],
+      [
+       82.383951,
+       77.076058
+      ],
+      [
+       82.444257,
+       77.221649
+      ],
+      [
+       82.475,
+       77.376207
+      ],
+      [
+       82.475,
+       77.533793
+      ],
+      [
+       82.444257,
+       77.688351
+      ],
+      [
+       82.383951,
+       77.833942
+      ],
+      [
+       82.296401,
+       77.96497
+      ],
+      [
+       82.18497,
+       78.076401
+      ],
+      [
+       82.053942,
+       78.163951
+      ],
+      [
+       81.908351,
+       78.224257
+      ],
+      [
+       81.753793,
+       78.255
+      ],
+      [
+       80.796207,
+       78.255
+      ],
+      [
+       80.641649,
+       78.224257
+      ],
+      [
+       80.496058,
+       78.163951
+      ],
+      [
+       80.36503,
+       78.076401
+      ],
+      [
+       80.253599,
+       77.96497
+      ],
+      [
+       80.166049,
+       77.833942
+      ],
+      [
+       80.105743,
+       77.688351
+      ],
+      [
+       80.075,
+       77.533793
+      ],
+      [
+       80.075,
+       77.376207
+      ],
+      [
+       80.105743,
+       77.221649
+      ],
+      [
+       80.166049,
+       77.076058
+      ],
+      [
+       80.253599,
+       76.94503
+      ],
+      [
+       80.36503,
+       76.833599
+      ],
+      [
+       80.496058,
+       76.746049
+      ],
+      [
+       80.641649,
+       76.685743
+      ],
+      [
+       80.796207,
+       76.655
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    81.275,
+    77.455
+   ],
+   "ref": "U1",
+   "smd": false
+  },
+  "ddab37f1-4a42-45a0-9195-5e5efecee28a": {
+   "box": [
+    38.1,
+    50.8,
+    152.4,
+    116.84
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       38.1,
+       50.8
+      ],
+      [
+       152.4,
+       50.8
+      ],
+      [
+       152.4,
+       116.84
+      ],
+      [
+       38.1,
+       116.84
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/PlummersSoftwareLLC/PongPCB/blob/fcaeeb53f58a966881ab961926cd0ed7229238d3/Pong.kicad_pcb"
+}

@@ -1,0 +1,100 @@
+A|high|GND via ring is too narrow. Translating it preserves both diameters. Check the drill and annulus specification.
+A|high|GNDREF via has half the required ring. The board-wide minimum may be incompatible with the via stack.
+A|high|The LM2576 supply pin is short of annular copper inside U15. Review the land pattern before moving the regulator.
+A|high|The ground pin on this related regulator uses the same ring as case 003 under a different floor. A common footprint could explain both.
+I|medium|The two unnumbered no-net pads belong to ProMicro_jumpers. Their overlap recurs on another keyboard in case 017. Likely composite copper, with no explicit waiver established.
+G|medium|A dimension on back copper touches the GPIO16 header. Review the drawing layer and offset before touching the header.
+A|high|Both pads are within JMP_2_1. Translation leaves the gap fixed. Confirm the intended jumper gap against fabrication limits.
+G|high|Two routed nets pass too close on the back. A local trace detour is plausible if both terminal connections are retained.
+G|high|The curved column run and a different column via are distinct conductors. Test a curve adjustment with fixed endpoints.
+G|high|The long column trace passes a row pad. A track adjustment could leave the jumper stationary.
+G|medium|The short RF run approaches the module ground pad. Any detour needs impedance and return-path review.
+A|high|The VBUS and ground pads are part of the same CP2102N land pattern. A component shift cannot change this gap.
+A|medium|The switch pad has an unconnected net name and approaches a ground pour. Refill and check switch mechanics before moving anything.
+A|high|The locked shield pad almost meets an inner-layer power pour. Investigate the fill and stackup with J6 fixed.
+C|medium|The copper text names Roboto Mono. The run substituted DejaVu Sans Bold. Compare the isolated font replay for this exact text and ground zone.
+A|high|R9 misses its pour clearance by less than a micrometre. Check refill and rounding before inferring any physical displacement.
+I|medium|The same ProMicro_jumpers no-net pattern as case 005 appears here at a different position. Inspect intended solder options before alteration.
+G|medium|R15 is unlocked and its back pad is close to the edge. Check inward motion and track attachment against the complete outline.
+I|high|The saved edge-clearance waiver names this exact edge and SW27 pad. Its current marker still fires. The waiver location may differ.
+I|medium|J3 is a TP_Edge_3 UART test contact. Edge access appears deliberate. Confirm the intended fabrication process.
+A|high|A PCIe footprint contributes the outline beside the connector pad. Mating geometry constrains motion and the edge definition needs review.
+A|medium|A supply test pad meets an outline arc. It could be an intentional contact or a cut into live copper. Check the mechanical drawing.
+G|high|C46 and C47 are separate small bypass capacitors. Check the courtyard gap without disturbing either supply connection.
+A|medium|The red LED sits near the connector. Optical alignment and the other connector clearances are unknown.
+G|medium|The zero-ohm link and R2 are independent parts. The crowded prototype board also needs neighboring pad and trace checks.
+G|high|The bypass capacitor adjoins the RP2350A courtyard. A small displacement may preserve the original copper contact.
+I|high|The project lists the exact U1 and J15 courtyard pair as excluded. The upstream baseboard history includes explicit exclusion edits.
+G|medium|An inductor and regulator have overlapping courtyards. A geometrically valid change would still need switching-loop review.
+A|medium|Two long sockets form a repeating header pattern. The mechanical pitch may be required even if the courtyard drawing intrudes.
+G|high|R6 and C9 are separate chip parts. Check all neighboring courtyards because the closest escape can create another conflict.
+A|medium|The diode is under a Cherry ULP switch courtyard. Switch travel and keyboard height are missing from a planar check.
+G|medium|R44 is next to a power transistor. A short displacement is plausible, subject to the original gate connection and clearance.
+A|high|J4 is locked and represents a Raspberry Pi module. Related exclusions exist, but none identifies this exact pair. Component height matters.
+A|medium|The through-hole crystal approaches the Amiga socket. A footprint move would relocate drilled holes and may obstruct mating.
+G|medium|R24 and C23 could separate in the plane. The clearance to other copper and the existing pad contacts are competing constraints.
+I|high|The saved courtyard exclusion names C14 and D1 in reversed object order. The project still emits the active marker.
+G|high|A capacitor and resistor share the region. Neither item is a mounting interface. Check the smallest legal shift first.
+A|high|Both radial capacitor bodies have fixed lead spacing. Inspect actual can diameter, pitch and assembly tolerances.
+I|medium|U7_SOCKET1 carries socket pins for U7. The shared DIP pattern suggests a stacked assembly. Verify the assembly drawing.
+I|high|The exclusion explicitly names the shunt resistor and net tie. Do not infer permission to relocate a current-sense connection.
+G|medium|The mounting hole is locked. Only the resistor can move in this trial. Screw-head clearance requires mechanical confirmation.
+A|high|USB data via drill is below the board floor. Moving it cannot increase drill size. Check via technology and signal integrity.
+A|high|Ground via drill is undersized. Enlarging the hole could also reduce annular copper. No placement-only fix follows.
+A|medium|The ground pad drill is reported with a rule area. Review the exposed-pad via process and local area constraints.
+C|medium|D3 pad construction disagrees with the surface-mount attribute. Inspect the footprint metadata and drill definitions.
+C|medium|The Micro USB footprint mixes mounting and signal contacts. Review the type attribute against the connector drawing.
+C|medium|P1 declares through-hole while the checker infers surface mount. The custom Saturn footprint needs a library audit.
+A|high|The switch contact meets another switch hole. A mask waiver exists for the pair, which does not establish a hole-clearance exception.
+G|medium|A supply via lies close to a camera data pad. Test via movement with both connected tracks preserved.
+A|medium|The XLR shell hole has no assigned net beside ground copper. Check chassis bonding intent and the pour.
+A|high|Both holes are built into locked KEY20. Translating the key cannot change the internal ligament.
+A|medium|The conflicting feature is a generated teardrop beside a switch hole. Check regeneration before choosing a movable object.
+A|high|J6 contains both the unassigned plated feature and locating hole. The CompactFlash drawing controls their separation.
+A|high|J1 uses the same CompactFlash library pattern as case 053. The repeated shortfall is internal to the connector.
+I|medium|The same two VBUS vias have a saved hole_near_hole entry. Its name differs from the current hole_to_hole code. Confirm waiver applicability.
+A|high|Hot-swap switch mounting and signal holes are in one component. Check the library hole sizes and switch body limits.
+A|medium|Overlapping unplated holes within SW6 suggest an alternative switch pattern or a slot. Fabrication intent is unresolved.
+A|medium|SW5 repeats the within-switch collision on a related variant. Check the routed slot representation before merging holes.
+A|high|The outline contains a submicrometre segment. The boundary cannot be silently simplified under the frozen contract.
+A|high|The zero-length outline segment is inside SW1. Correcting a footprint cutout needs explicit mechanical approval.
+A|high|An SW12 mounting hole is inside a keepout. Both the keepout purpose and key alignment constrain the available correction.
+C|high|The library identifier resistor_SMD for R4 is missing from the evaluation environment. This diagnostic depends on library availability.
+C|high|R11 independently requests the same unresolved resistor library. It shares an environmental cause with case 062.
+A|high|The reversible LED outline intersects itself. Translation preserves that self-intersection. Review the supplied courtyard geometry.
+A|medium|A generated KiBuzzard marking has no courtyard. Confirm whether the project intended the rule to cover graphic footprints.
+A|high|The custom PGND shape does not form a single polygon. Review the power pad construction and thermal requirements.
+E|high|A routed switch net reaches a separately named unconnected pin on the locked controller. Resolve the pin assignment against a schematic.
+I|medium|Locked LOGO1 combines unassigned copper artwork and a plated element. The two net names are empty. Intentional artwork is plausible.
+E|high|A jumper trace contacts a differently named transistor pad. Resolve the intended net tie or connection before rerouting.
+A|high|The same contact number appears twice on K5 with different net assignment. Resolve the duplicate pad mapping.
+A|medium|The artwork and ground via have a saved clearance waiver. A short is a different rule. Verify whether the graphic should be grounded.
+A|medium|A converter polygon overlaps its own ground pad. Their prior clearance waiver does not determine whether the polygon should be assigned to ground.
+I|high|The VCCIO footprint explicitly declares Bridged12 and the copper contacts pad 2. Removing the bridge could change the selected voltage.
+E|medium|An unassigned CD4069 pin contacts the pad-2 net. Check pin mapping and schematic intent before changing the conductor.
+I|high|JP5 is identified as a solder jumper with pads 1 and 2 bridged. The VCC contact at pad 1 is consistent with its name.
+G|medium|The clipped feature is the back marking of C3. Adjust graphic geometry with the copper and paste frozen.
+G|medium|The front line belongs to the SMA connector. Preserve its mounting interface and review the ink extent.
+G|high|The capacitor reference meets a USB outline. Offset the label subject to other ink and mask openings.
+G|high|The jumper outline meets generated KiBuzzard artwork. A graphic offset can be tested without changing connectivity.
+A|high|Both the Mini-DIN connector and switch are locked. Check the shield aperture and mechanical drill before treating this as movable.
+A|medium|An unassigned track and encoder mounting pad share a rear aperture. Establish the chassis connection intent.
+A|high|Adjacent MCU leads have distinct net names. The marker concerns mask webbing. Inspect the mask expansion and fabrication process.
+A|medium|Both the locating feature and NC contact belong to K1. Check the switch mask pattern and assembly process.
+I|medium|The paired unassigned ProMicro pads resemble a deliberate dual-sided contact pattern. Confirm intended module orientation.
+A|medium|The level-shifter footprint and the contacting track are unassigned. Trace the missing net information and mask intent.
+I|high|The identical TREBLE text is intentionally registered on the copper and mask layers at the same coordinates. Confirm artwork clearance separately.
+A|high|Locked Q301 has adjacent through-hole pins on distinct nets. Check solder mask sliver tolerances inside the transistor footprint.
+A|high|The G2 ground spoke ends on an isolated island. A nominally connected net does not settle local thermal quality.
+A|high|ICSP ground has one effective spoke. Verify fill and connector solderability before deciding on movement.
+A|high|The ground relief at the DIP socket reaches an island. Inspect the copper return and zone geometry.
+A|medium|The MCU ground pad lacks a required second relief. Confirm the current fill and thermal policy.
+A|medium|This relief serves a transistor-related signal on a module pad. Check the net-specific pour and available thermal paths.
+A|medium|The resistor-array ground pad has one spoke. Consider nearby copper restrictions and soldering requirements.
+A|high|The EC_BOOT neck is narrower than the active floor. Widening may break spacing and translation alone preserves width.
+A|high|The eUSB_OE neck repeats the narrow-track issue on another signal. Check the permitted escape strategy.
+A|high|The configuration trace is below the project width floor. Review its escape constraints and current requirement.
+C|medium|Two same-net power zones share the same unusual priority. Resolve zone ordering or duplication with the designer.
+C|medium|Both front ground zones share the same name and priority. Examine whether the duplicated pour should be unified.
+C|medium|Both GNDPWR zones share priority across multiple layers. Determine intended zone precedence before any movement.
+C|medium|Two ground zones have overlapping layer sets and equal priority. Resolve the fill order and validate the resulting plane.

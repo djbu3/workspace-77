@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:47:33+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 145.0,
+                        "y": -139.8
+                    },
+                    "uuid": "9af44f83-d68c-4be3-9bac-1d49e66293ff"
+                },
+                {
+                    "description": "Pad A12 [GND] of J11 on B.Cu",
+                    "pos": {
+                        "x": 181.865,
+                        "y": -53.4
+                    },
+                    "uuid": "ca801770-7d07-4297-ae27-6ccf824e4e30"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 145.0,
+                        "y": -139.8
+                    },
+                    "uuid": "9af44f83-d68c-4be3-9bac-1d49e66293ff"
+                },
+                {
+                    "description": "Pad 1 [GND] of C3 on B.Cu",
+                    "pos": {
+                        "x": 218.830434,
+                        "y": -102.72022
+                    },
+                    "uuid": "f1ced767-1056-4a09-8650-5009d7e569a0"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation",
+            "items": [
+                {
+                    "description": "Segment of J10 on Edge.Cuts",
+                    "pos": {
+                        "x": 177.465,
+                        "y": -56.55
+                    },
+                    "uuid": "d155590e-1077-40a8-8dad-3e6cd582c13e"
+                },
+                {
+                    "description": "Pad S1 [GND] of J10 on B.Cu",
+                    "pos": {
+                        "x": 176.565,
+                        "y": -57.75
+                    },
+                    "uuid": "855d79f7-7314-48a2-a3df-34a32436d681"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation",
+            "items": [
+                {
+                    "description": "Segment of J10 on Edge.Cuts",
+                    "pos": {
+                        "x": 177.465,
+                        "y": -56.55
+                    },
+                    "uuid": "d155590e-1077-40a8-8dad-3e6cd582c13e"
+                },
+                {
+                    "description": "Pad S1 [GND] of J10 on B.Cu",
+                    "pos": {
+                        "x": 176.565,
+                        "y": -61.75
+                    },
+                    "uuid": "506b01a9-5283-46a0-8dfa-eb2eb6764259"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1061 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+12V] of JP1 on B.Cu",
+                    "pos": {
+                        "x": 208.3,
+                        "y": -90.4
+                    },
+                    "uuid": "045b93c5-dcc9-4f27-b9a5-011cd3020857"
+                },
+                {
+                    "description": "Pad 2 [Net-(J8-Pin_2)] of JP1 on B.Cu",
+                    "pos": {
+                        "x": 207.8,
+                        "y": -92.15
+                    },
+                    "uuid": "5210ab76-8ddf-4db0-8d2f-30f586b44c1f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1061 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J8-Pin_2)] of JP1 on B.Cu",
+                    "pos": {
+                        "x": 207.8,
+                        "y": -92.15
+                    },
+                    "uuid": "5210ab76-8ddf-4db0-8d2f-30f586b44c1f"
+                },
+                {
+                    "description": "Pad 3 [VBUS] of JP1 on B.Cu",
+                    "pos": {
+                        "x": 207.3,
+                        "y": -90.4
+                    },
+                    "uuid": "88bb54e9-8421-4887-bfcc-38dc34d639d2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

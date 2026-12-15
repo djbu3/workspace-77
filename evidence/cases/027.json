@@ -1,0 +1,150 @@
+{
+ "fallback": {},
+ "id": "OpenLightingProject__rp2040-dmxsun__baseboard_4slots",
+ "index": 2,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint U1",
+    "pos": {
+     "x": 172.574,
+     "y": 41.764
+    },
+    "uuid": "00000000-0000-0000-0000-000060554eda"
+   },
+   {
+    "description": "Footprint J15",
+    "pos": {
+     "x": 149.8,
+     "y": 35.3
+    },
+    "uuid": "30c7e0e5-d2ad-404c-a4aa-22e75535eede"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-000060554eda": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        174.319,
+        28.269
+       ],
+       [
+        174.319,
+        44.009
+       ],
+       [
+        144.829,
+        44.009
+       ],
+       [
+        144.829,
+        28.269
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "nRF24L01_Breakout",
+   "locked": false,
+   "pads": [
+    "92343ae6-e907-4834-9860-2ff687532c4e",
+    "83bc23f4-3031-470a-a385-cfdf2a593e2a",
+    "6e55154d-f880-4260-ab7c-b330781f7631",
+    "3f32070d-6302-41bf-b4fb-fdb44977e163",
+    "ee93929c-2163-4644-a518-88ad03f53f74",
+    "db3ed9bb-daf8-4e94-81af-079b132ea26c",
+    "ab95756f-0cd4-47f2-b314-da51b9e7afac",
+    "8ceadabf-edb5-430e-a06f-51d4b29b03fb"
+   ],
+   "pos": [
+    172.574,
+    41.764
+   ],
+   "ref": "U1",
+   "value": "NRF24L01_Breakout"
+  },
+  "30c7e0e5-d2ad-404c-a4aa-22e75535eede": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        151.555,
+        33.505
+       ],
+       [
+        151.555,
+        39.595
+       ],
+       [
+        145.465,
+        39.595
+       ],
+       [
+        145.465,
+        33.505
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "PinSocket_2x02_P2.54mm_Vertical",
+   "locked": false,
+   "pads": [
+    "493b25c3-d54d-4632-a432-18c01ebd4bd6",
+    "6c8628c1-4293-4325-899a-89442c0e5fe6",
+    "2641edac-a843-4a19-80eb-c2e753a7b68c",
+    "214d8db5-1e75-4bae-bb20-6e2870d937a4"
+   ],
+   "pos": [
+    149.8,
+    35.3
+   ],
+   "ref": "J15",
+   "value": "Conn_02x02_Odd_Even"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "courtyards_overlap|145460001|33500001|00000000-0000-0000-0000-000060554eda|30c7e0e5-d2ad-404c-a4aa-22e75535eede"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.05,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.4,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/OpenLightingProject/rp2040-dmxsun/blob/f3b1749c982da85770dc9a11eada035404edc25d/hardware/baseboard_4slots/baseboard_4slots.kicad_pcb"
+}

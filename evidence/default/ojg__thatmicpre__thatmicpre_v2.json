@@ -1,0 +1,290 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:46+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3517 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 184.6,
+                        "y": 115.184
+                    },
+                    "uuid": "841939ca-c201-4372-8ec8-30bbac8e81d0"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 195.8,
+                        "y": 114.784
+                    },
+                    "uuid": "193d5041-d3eb-47f3-a04e-6e11cc40ad08"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 127.468
+                    },
+                    "uuid": "829406e4-3616-4604-bf2d-369617366911"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.7,
+                        "y": 113.584
+                    },
+                    "uuid": "1d7360a3-74e1-4a98-b4f7-414d8da36810"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 67.584
+                    },
+                    "uuid": "209ba814-42e7-43db-8152-7881b53a5652"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.7,
+                        "y": 67.184
+                    },
+                    "uuid": "53a97b93-e8ae-428d-9569-3ebe5142c22c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 67.584
+                    },
+                    "uuid": "209ba814-42e7-43db-8152-7881b53a5652"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.7,
+                        "y": 65.984
+                    },
+                    "uuid": "5da09312-6ecd-4b20-bca8-533785c5b635"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 67.6
+                    },
+                    "uuid": "1012b5c7-4231-443b-a319-1be52e8ef648"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 195.8,
+                        "y": 67.184
+                    },
+                    "uuid": "62f8a617-7201-4e9e-9781-60403041148b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 200.5,
+                        "y": 127.468
+                    },
+                    "uuid": "829406e4-3616-4604-bf2d-369617366911"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.7,
+                        "y": 114.784
+                    },
+                    "uuid": "7ed340e9-b60e-43aa-9353-5be1f2289d14"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3374 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 184.6,
+                        "y": 65.6
+                    },
+                    "uuid": "976121f4-3915-46af-99f4-f3a7d1b90589"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 195.8,
+                        "y": 65.984
+                    },
+                    "uuid": "837d3b24-edb6-48ed-94a1-7ec08132c56c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3374 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 195.0,
+                        "y": 113.2
+                    },
+                    "uuid": "fdf6744b-a7f3-40f6-a638-e9ce9582e437"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 195.8,
+                        "y": 113.584
+                    },
+                    "uuid": "b0a87dd0-bead-495d-8460-cbd8788664f5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 97.75,
+                        "y": 91.22
+                    },
+                    "uuid": "1bc9fd4d-8768-4600-bf4c-4b0fb29d5791"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 98.6,
+                        "y": 79.3
+                    },
+                    "uuid": "d0137afe-fc58-40f6-a415-ba8cd77eda5a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 185.6,
+                        "y": 63.05
+                    },
+                    "uuid": "4cfa7001-77d4-439c-ad60-48610cb0cee1"
+                },
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 177.632,
+                        "y": 67.17
+                    },
+                    "uuid": "76df74a4-ce02-4d2b-8f35-f57d1eabc019"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 98.9
+                    },
+                    "uuid": "624e2f68-940f-4d4b-b5ed-91b57281df1c"
+                },
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 181.2,
+                        "y": 98.9
+                    },
+                    "uuid": "809bc1b2-81d0-4f75-aeed-8d9c10d7762e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 181.3,
+                        "y": 74.3
+                    },
+                    "uuid": "8fd54cb7-908f-4093-9226-66227c3fc1e8"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 74.3
+                    },
+                    "uuid": "d3a9c96e-dbfc-46de-9088-9f00f2d58f5c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

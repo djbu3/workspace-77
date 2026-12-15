@@ -1,0 +1,359 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:59+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 70.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbe8331"
+                },
+                {
+                    "description": "Pad 2 [GND] of U6 on F.Cu",
+                    "pos": {
+                        "x": 116.95,
+                        "y": 100.9875
+                    },
+                    "uuid": "460bd80e-10a5-4d75-a9b6-1b860578ebfe"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 160.425,
+                        "y": 86.825
+                    },
+                    "uuid": "c03b92d6-91a6-45b4-9e4f-e5ee1915e242"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 160.425,
+                        "y": 85.825
+                    },
+                    "uuid": "7814a3ab-46d9-461d-8e42-6897829af388"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 160.425,
+                        "y": 84.825
+                    },
+                    "uuid": "f03eb185-f375-49fd-a00a-5dbf704b8858"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 159.425,
+                        "y": 86.825
+                    },
+                    "uuid": "0e8f7806-65b4-4c68-b18e-66adca53f391"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 159.425,
+                        "y": 85.825
+                    },
+                    "uuid": "73063e9c-a1ea-4be4-90cd-98474878b927"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 159.425,
+                        "y": 84.825
+                    },
+                    "uuid": "111aab2c-b5f1-4292-ace8-0fb2351484f2"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 158.425,
+                        "y": 86.825
+                    },
+                    "uuid": "e4b734b3-7de5-494e-b8fa-f7afc06e3c72"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 158.425,
+                        "y": 85.825
+                    },
+                    "uuid": "1d06f334-f9ed-4ece-be74-b7d36dbf7ee3"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 33 [GND] of U2",
+                    "pos": {
+                        "x": 158.425,
+                        "y": 84.825
+                    },
+                    "uuid": "c4034c24-8e55-4079-95b8-1088e6434558"
+                },
+                {
+                    "description": "Rule Area on F.Cu",
+                    "pos": {
+                        "x": 115.4,
+                        "y": 69.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-000000000000"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2413 mm)",
+            "items": [
+                {
+                    "description": "Track [/VBUS_C_F] on F.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 116.8,
+                        "y": 110.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbcbe64"
+                },
+                {
+                    "description": "NPTH pad of J3",
+                    "pos": {
+                        "x": 115.86,
+                        "y": 110.2
+                    },
+                    "uuid": "a02d734b-1bb6-4706-bde0-bf350c6c3d7d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1740 mm)",
+            "items": [
+                {
+                    "description": "Track [/VBUS_C_F] on F.Cu, length 0.8700 mm",
+                    "pos": {
+                        "x": 121.2,
+                        "y": 108.755
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbcbe6d"
+                },
+                {
+                    "description": "NPTH pad of J3",
+                    "pos": {
+                        "x": 121.64,
+                        "y": 110.2
+                    },
+                    "uuid": "207c7051-8130-4e50-879c-681f130e2efa"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1677 mm)",
+            "items": [
+                {
+                    "description": "Track [/VBUS_C_F] on F.Cu, length 0.8132 mm",
+                    "pos": {
+                        "x": 121.2,
+                        "y": 109.625
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbcbe70"
+                },
+                {
+                    "description": "NPTH pad of J3",
+                    "pos": {
+                        "x": 121.64,
+                        "y": 110.2
+                    },
+                    "uuid": "207c7051-8130-4e50-879c-681f130e2efa"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1543 mm)",
+            "items": [
+                {
+                    "description": "Track [/VBUS_C_F] on F.Cu, length 0.8950 mm",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 108.755
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbcbe73"
+                },
+                {
+                    "description": "NPTH pad of J3",
+                    "pos": {
+                        "x": 115.86,
+                        "y": 110.2
+                    },
+                    "uuid": "a02d734b-1bb6-4706-bde0-bf350c6c3d7d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [/VBUS_C_F] on F.Cu, length 0.7071 mm",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 109.65
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fbcbe76"
+                },
+                {
+                    "description": "NPTH pad of J3",
+                    "pos": {
+                        "x": 115.86,
+                        "y": 110.2
+                    },
+                    "uuid": "a02d734b-1bb6-4706-bde0-bf350c6c3d7d"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

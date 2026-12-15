@@ -1,0 +1,246 @@
+{
+ "fallback": {},
+ "id": "diminDDL__PiUPS__PiUPS",
+ "index": 49,
+ "marker": {
+  "description": "Items shorting two nets (nets  and GND)",
+  "items": [
+   {
+    "description": "Polygon [<no net>] of U5 on F.Cu",
+    "pos": {
+     "x": 118.0259,
+     "y": 108.9212
+    },
+    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+   },
+   {
+    "description": "PTH pad 25 [GND] of U5",
+    "pos": {
+     "x": 117.0259,
+     "y": 110.0712
+    },
+    "uuid": "dc93214e-3e27-41c3-baf1-349b76c54ac1"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "0e3c9c66-afec-4dd9-bd93-a5214286b0f6": {
+   "box": [
+    114.0459,
+    108.2662,
+    118.9559,
+    110.3262
+   ],
+   "kind": "graphic",
+   "layer": "F.Cu",
+   "parent": "c477bd89-c5cf-45a5-bad0-aa9992e513c3"
+  },
+  "c477bd89-c5cf-45a5-bad0-aa9992e513c3": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        119.1959,
+        107.1012
+       ],
+       [
+        119.1959,
+        111.4912
+       ],
+       [
+        113.8059,
+        111.4912
+       ],
+       [
+        113.8059,
+        107.1012
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "IC_TPS61088RHLR",
+   "locked": false,
+   "pads": [
+    "0a18554e-0a1b-4d37-9058-bde9163376fa",
+    "5241bb53-925d-42be-9971-36ecffc6bd80",
+    "908f3c37-b5ef-46d2-b4ea-70a149aedf0f",
+    "91bfe3fd-d346-4974-9300-6641d430ee08",
+    "904520e8-6d74-4435-8ff5-f07401c50bc0",
+    "f76e18a6-3311-47a4-a500-af83ec1acc1f",
+    "1b441ffc-885b-4dce-b46e-39685035394a",
+    "3ab24a56-4e9c-4a92-a446-94f60edf5aa8",
+    "6ffedf75-f760-4e72-8cc6-705ff2d80bb4",
+    "20b05436-5c19-4891-91f2-fab9f38e14ec",
+    "4401453d-9a04-4f9f-93d6-3471a6273b0e",
+    "84ccfcf1-b398-4b61-90a4-f388c64c2d1f",
+    "ac9f0243-13cd-4711-9f7a-9dcbb6363bc1",
+    "39704ed7-9bbe-4b0b-b956-2fe0a3bd7ddb",
+    "b83b48c8-7c55-4e47-aeaa-fe6b3be82e7f",
+    "7e93895c-f5f9-4dd5-81e0-b8d0e724dfe2",
+    "ca306786-b2c5-49f8-86be-19761267265e",
+    "a611b048-3de2-46d8-970a-e8a57e3089d6",
+    "4178e207-1476-4b91-9526-2b553791f86e",
+    "94ce56d3-6d5b-40f7-8797-8220d234c6ed",
+    "28359520-0576-44c3-b5e1-d2af43ecf963",
+    "f3cf8e9c-1029-4c32-825c-02379d8539a9",
+    "a0c1535e-8083-4525-9daf-e992644eefd7",
+    "e289b562-3d32-4e77-a8c2-5382d1b45af6",
+    "dc93214e-3e27-41c3-baf1-349b76c54ac1",
+    "dca3d6b8-2624-4d99-85f6-296580468341",
+    "7fb783ec-4b48-4612-b53d-ef72c1c72a76",
+    "8370826e-3d3d-47e8-bb33-5d54f302997d",
+    "6b10e2c9-6d17-4a75-9fa8-e128bf76665b"
+   ],
+   "pos": [
+    116.5009,
+    109.2962
+   ],
+   "ref": "U5",
+   "value": "TPS61088RHLR"
+  },
+  "dc93214e-3e27-41c3-baf1-349b76c54ac1": {
+   "box": [
+    116.8759,
+    109.9212,
+    117.1759,
+    110.2212
+   ],
+   "drill": [
+    0.2,
+    0.2
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "25",
+   "net": "GND",
+   "parent": "c477bd89-c5cf-45a5-bad0-aa9992e513c3",
+   "polygon": [
+    [
+     [
+      [
+       117.1759,
+       110.041363
+      ],
+      [
+       117.153064,
+       109.986232
+      ],
+      [
+       117.110868,
+       109.944036
+      ],
+      [
+       117.055737,
+       109.9212
+      ],
+      [
+       116.996063,
+       109.9212
+      ],
+      [
+       116.940932,
+       109.944036
+      ],
+      [
+       116.898736,
+       109.986232
+      ],
+      [
+       116.8759,
+       110.041363
+      ],
+      [
+       116.8759,
+       110.101037
+      ],
+      [
+       116.898736,
+       110.156168
+      ],
+      [
+       116.940932,
+       110.198364
+      ],
+      [
+       116.996063,
+       110.2212
+      ],
+      [
+       117.055737,
+       110.2212
+      ],
+      [
+       117.110868,
+       110.198364
+      ],
+      [
+       117.153064,
+       110.156168
+      ],
+      [
+       117.1759,
+       110.101037
+      ],
+      [
+       117.1759,
+       110.041363
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    117.0259,
+    110.0712
+   ],
+   "ref": "U5",
+   "smd": false
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "clearance|115225900|109296200|6b10e2c9-6d17-4a75-9fa8-e128bf76665b|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|115975900|108521200|dca3d6b8-2624-4d99-85f6-296580468341|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|115975900|109296200|7fb783ec-4b48-4612-b53d-ef72c1c72a76|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|115975900|110071200|8370826e-3d3d-47e8-bb33-5d54f302997d|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|116500900|109296200|28359520-0576-44c3-b5e1-d2af43ecf963|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|117025900|108521200|a0c1535e-8083-4525-9daf-e992644eefd7|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|117025900|109296200|e289b562-3d32-4e77-a8c2-5382d1b45af6|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|117025900|110071200|dc93214e-3e27-41c3-baf1-349b76c54ac1|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|117050900|110046200|231d883a-6407-4c8f-98ef-bcee40492849|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|117775900|109296200|f3cf8e9c-1029-4c32-825c-02379d8539a9|0e3c9c66-afec-4dd9-bd93-a5214286b0f6",
+  "clearance|118025900|110046200|5d13f500-4707-4b8f-b3af-1b119f9ff216|0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.2,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.254,
+  "min_microvia_diameter": 0.6,
+  "min_microvia_drill": 0.3,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.6,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/diminDDL/PiUPS/blob/423f9aa1606c04cad0df986af8045d4db65deac5/PiUPS/PiUPS.kicad_pcb"
+}

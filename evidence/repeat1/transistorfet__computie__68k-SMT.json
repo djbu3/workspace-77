@@ -1,0 +1,520 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:42:56+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 210.82,
+                        "y": 162.306
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fc6d332"
+                },
+                {
+                    "description": "PTH pad 16 [GND] of U2",
+                    "pos": {
+                        "x": 160.02,
+                        "y": 51.308
+                    },
+                    "uuid": "2623af08-c656-4ff0-840a-b67c42f3d820"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [BERR] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.62,
+                        "y": 142.748
+                    },
+                    "uuid": "1eee16ec-62f2-433b-96ab-b5b462fb83bf"
+                },
+                {
+                    "description": "Via [RESET] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.239,
+                        "y": 142.113
+                    },
+                    "uuid": "554e44cd-f353-4585-a07c-1cfa8ed4e2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [RESET] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.779,
+                        "y": 69.469
+                    },
+                    "uuid": "84370646-39f0-479e-940c-bd80891c9f29"
+                },
+                {
+                    "description": "Via [BERR] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 137.414,
+                        "y": 69.85
+                    },
+                    "uuid": "cd3dbad0-68e0-4602-bd70-baae85ceece5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [HALT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.954,
+                        "y": 71.374
+                    },
+                    "uuid": "156c4330-fee2-496a-a65b-b27c5697c6c1"
+                },
+                {
+                    "description": "Via [FC2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.589,
+                        "y": 71.755
+                    },
+                    "uuid": "41ea4a10-1a2d-45c7-8fdf-ec62fac4e45f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D4-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.144,
+                        "y": 69.088
+                    },
+                    "uuid": "5baf99e0-9c3c-4281-915d-754c3c2867b3"
+                },
+                {
+                    "description": "Via [RESET] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.779,
+                        "y": 69.469
+                    },
+                    "uuid": "84370646-39f0-479e-940c-bd80891c9f29"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [D7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.239,
+                        "y": 104.14
+                    },
+                    "uuid": "d893b0d1-44c4-4fdf-8557-31d2190b67be"
+                },
+                {
+                    "description": "Via [D6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.858,
+                        "y": 104.775
+                    },
+                    "uuid": "edbff144-4f5c-4e2b-ae79-3046073ef775"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [R~{W}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.691,
+                        "y": 121.031
+                    },
+                    "uuid": "92d8aba8-c2bd-4d05-83ed-7515d51d76e8"
+                },
+                {
+                    "description": "Via [LDS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.056,
+                        "y": 120.65
+                    },
+                    "uuid": "d00dc17c-55b3-4ea7-bcf6-826dc7e919e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [HALT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.954,
+                        "y": 71.374
+                    },
+                    "uuid": "156c4330-fee2-496a-a65b-b27c5697c6c1"
+                },
+                {
+                    "description": "Via [IPL0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.319,
+                        "y": 70.993
+                    },
+                    "uuid": "4b0bc4eb-5e17-49be-b42a-8b2a6239dfa7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [RD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 195.326,
+                        "y": 121.412
+                    },
+                    "uuid": "8378a1c3-503c-40aa-b2cb-5c9224b3ebd1"
+                },
+                {
+                    "description": "Via [R~{W}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.691,
+                        "y": 121.031
+                    },
+                    "uuid": "92d8aba8-c2bd-4d05-83ed-7515d51d76e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [SIRQ] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.874,
+                        "y": 68.326
+                    },
+                    "uuid": "0a10a29b-e194-4c5b-be38-2cf1f4a55e85"
+                },
+                {
+                    "description": "Via [Net-(D2-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.509,
+                        "y": 68.707
+                    },
+                    "uuid": "e3017a3b-35f5-4b6e-a337-9dde24b8cd4b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(D4-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 136.144,
+                        "y": 69.088
+                    },
+                    "uuid": "5baf99e0-9c3c-4281-915d-754c3c2867b3"
+                },
+                {
+                    "description": "Via [Net-(D2-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.509,
+                        "y": 68.707
+                    },
+                    "uuid": "e3017a3b-35f5-4b6e-a337-9dde24b8cd4b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [LDS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.056,
+                        "y": 120.65
+                    },
+                    "uuid": "d00dc17c-55b3-4ea7-bcf6-826dc7e919e8"
+                },
+                {
+                    "description": "Via [UDS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 193.421,
+                        "y": 120.269
+                    },
+                    "uuid": "f4279716-68d5-42d0-9e75-d9bc19d46c76"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [BERR] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.62,
+                        "y": 142.748
+                    },
+                    "uuid": "1eee16ec-62f2-433b-96ab-b5b462fb83bf"
+                },
+                {
+                    "description": "Via [IPL2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.001,
+                        "y": 143.383
+                    },
+                    "uuid": "23cd9df5-c630-445b-a4b5-3d85714f6ec8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [IPL2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.049,
+                        "y": 70.231
+                    },
+                    "uuid": "0c7e4df1-3b76-45a6-b20f-64fb6fcc1542"
+                },
+                {
+                    "description": "Via [BERR] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 137.414,
+                        "y": 69.85
+                    },
+                    "uuid": "cd3dbad0-68e0-4602-bd70-baae85ceece5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [FC2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.589,
+                        "y": 71.755
+                    },
+                    "uuid": "41ea4a10-1a2d-45c7-8fdf-ec62fac4e45f"
+                },
+                {
+                    "description": "Via [FC1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.224,
+                        "y": 72.136
+                    },
+                    "uuid": "e37247d4-fe59-4555-a958-35fc23249d01"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [FC0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.859,
+                        "y": 72.517
+                    },
+                    "uuid": "8341b265-e7a3-4b08-a983-0e26c0541357"
+                },
+                {
+                    "description": "Via [FC1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.224,
+                        "y": 72.136
+                    },
+                    "uuid": "e37247d4-fe59-4555-a958-35fc23249d01"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [SIRQ] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.874,
+                        "y": 68.326
+                    },
+                    "uuid": "0a10a29b-e194-4c5b-be38-2cf1f4a55e85"
+                },
+                {
+                    "description": "Via [SIACK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 134.239,
+                        "y": 67.945
+                    },
+                    "uuid": "ecc21692-bdbe-4b9f-b532-8a63c8b20321"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [IPL2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.049,
+                        "y": 70.231
+                    },
+                    "uuid": "0c7e4df1-3b76-45a6-b20f-64fb6fcc1542"
+                },
+                {
+                    "description": "Via [IPL1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.684,
+                        "y": 70.612
+                    },
+                    "uuid": "3e3fb20f-ec66-40c3-8e07-c75abf5a5d1a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [IPL1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.382,
+                        "y": 144.018
+                    },
+                    "uuid": "086572c2-6138-4fc2-aa1e-dbdf23c57e74"
+                },
+                {
+                    "description": "Via [IPL2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.001,
+                        "y": 143.383
+                    },
+                    "uuid": "23cd9df5-c630-445b-a4b5-3d85714f6ec8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [IPL1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.382,
+                        "y": 144.018
+                    },
+                    "uuid": "086572c2-6138-4fc2-aa1e-dbdf23c57e74"
+                },
+                {
+                    "description": "Via [IPL0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.763,
+                        "y": 144.653
+                    },
+                    "uuid": "bb97fa50-dd57-41b7-a14e-6a6551d5f2c0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1405 mm)",
+            "items": [
+                {
+                    "description": "Via [IPL1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 138.684,
+                        "y": 70.612
+                    },
+                    "uuid": "3e3fb20f-ec66-40c3-8e07-c75abf5a5d1a"
+                },
+                {
+                    "description": "Via [IPL0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 139.319,
+                        "y": 70.993
+                    },
+                    "uuid": "4b0bc4eb-5e17-49be-b42a-8b2a6239dfa7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1550 mm)",
+            "items": [
+                {
+                    "description": "PTH pad [<no net>] of J6",
+                    "pos": {
+                        "x": 126.338,
+                        "y": 114.493
+                    },
+                    "uuid": "99b011f4-18a5-4677-b3e0-65c029b96add"
+                },
+                {
+                    "description": "NPTH pad of J6",
+                    "pos": {
+                        "x": 123.338,
+                        "y": 114.493
+                    },
+                    "uuid": "f6cc7e3b-7e89-4e33-a561-577e036db364"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

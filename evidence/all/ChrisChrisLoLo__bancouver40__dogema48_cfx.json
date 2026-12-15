@@ -1,0 +1,328 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:59+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW47",
+                    "pos": {
+                        "x": 171.154917,
+                        "y": 78.574965
+                    },
+                    "uuid": "1d4ec9d6-b4f1-4935-a655-c469bc01feb9"
+                },
+                {
+                    "description": "Pad 1 [Net-(D36-Pad2)] of SW36 on B.Cu",
+                    "pos": {
+                        "x": 171.149921,
+                        "y": 80.324965
+                    },
+                    "uuid": "92180a56-bc8d-4a49-8fe4-c3dc9309f11b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW51",
+                    "pos": {
+                        "x": 188.154909,
+                        "y": 78.574965
+                    },
+                    "uuid": "8332abe0-513c-4c6f-9236-05683cae4596"
+                },
+                {
+                    "description": "Pad 1 [Net-(D37-Pad2)] of SW37 on B.Cu",
+                    "pos": {
+                        "x": 188.149913,
+                        "y": 80.324965
+                    },
+                    "uuid": "6a6680b2-f403-4965-a8f2-3fc7424b1c95"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW50",
+                    "pos": {
+                        "x": 154.154925,
+                        "y": 78.574965
+                    },
+                    "uuid": "7f9079fb-4bb5-49c4-a614-f2b01b46359a"
+                },
+                {
+                    "description": "Pad 1 [Net-(D35-Pad2)] of SW35 on B.Cu",
+                    "pos": {
+                        "x": 154.149929,
+                        "y": 80.324965
+                    },
+                    "uuid": "f5c2b239-25c2-4a77-b83f-96c3fdbe7817"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 156.094929,
+                        "y": 70.174965
+                    },
+                    "uuid": "d536cd9e-0aa3-438a-8c06-02dfd3b98a18"
+                },
+                {
+                    "description": "Pad 1 [Net-(D37-Pad2)] of SW50 on B.Cu",
+                    "pos": {
+                        "x": 156.099925,
+                        "y": 68.424965
+                    },
+                    "uuid": "5a58d39a-2ec3-4ef0-abec-6ec66d1cf4f2"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 173.094921,
+                        "y": 70.174965
+                    },
+                    "uuid": "cd7f2d4b-e6d5-40ed-b030-1bb6d0276c1c"
+                },
+                {
+                    "description": "Pad 1 [Net-(D37-Pad2)] of SW47 on B.Cu",
+                    "pos": {
+                        "x": 173.099917,
+                        "y": 68.424965
+                    },
+                    "uuid": "64272f01-95d4-4c13-ba7c-3f30a36f0035"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of SW37",
+                    "pos": {
+                        "x": 190.094913,
+                        "y": 70.174965
+                    },
+                    "uuid": "d2e1e048-68cd-41a0-92d9-94131aa4f3b4"
+                },
+                {
+                    "description": "Pad 1 [Net-(D38-Pad2)] of SW51 on B.Cu",
+                    "pos": {
+                        "x": 190.099909,
+                        "y": 68.424965
+                    },
+                    "uuid": "d7278cec-9bf5-40d0-a7e9-73a064c77d8d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 117.63557,
+                        "y": 30.776988
+                    },
+                    "uuid": "1982303c-25e2-4669-a328-3c1df7f31c17"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on B.Cu",
+                    "pos": {
+                        "x": 117.339411,
+                        "y": 35.860589
+                    },
+                    "uuid": "0359c70a-e44f-4e0f-8034-bf0207c3516a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 24.75
+                    },
+                    "uuid": "fb7146ec-c46c-4b63-8f0f-c9e03c933a22"
+                },
+                {
+                    "description": "Pad A1 [GND] of J1 on B.Cu",
+                    "pos": {
+                        "x": 107.858281,
+                        "y": 20.669992
+                    },
+                    "uuid": "f9f877f5-e37d-4fad-9a70-155a8edfd097"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 24.75
+                    },
+                    "uuid": "fb7146ec-c46c-4b63-8f0f-c9e03c933a22"
+                },
+                {
+                    "description": "Pad B1 [GND] of J1 on B.Cu",
+                    "pos": {
+                        "x": 114.258281,
+                        "y": 20.669992
+                    },
+                    "uuid": "43134f5d-4c40-477a-8e85-588eb26aefad"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 24.75
+                    },
+                    "uuid": "fb7146ec-c46c-4b63-8f0f-c9e03c933a22"
+                },
+                {
+                    "description": "Pad B12 [GND] of J1 on B.Cu",
+                    "pos": {
+                        "x": 108.158281,
+                        "y": 20.669992
+                    },
+                    "uuid": "9a39ef3d-fcf8-43ac-a04c-cf9550dc358c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 111.208281,
+                        "y": 16.999992
+                    },
+                    "uuid": "d5147934-3ea4-40d7-bac9-cba7f2662280"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D37-Pad2)] of SW47 on B.Cu",
+                    "pos": {
+                        "x": 173.099917,
+                        "y": 68.424965
+                    },
+                    "uuid": "64272f01-95d4-4c13-ba7c-3f30a36f0035"
+                },
+                {
+                    "description": "NPTH pad of SW36",
+                    "pos": {
+                        "x": 173.094921,
+                        "y": 70.174965
+                    },
+                    "uuid": "cd7f2d4b-e6d5-40ed-b030-1bb6d0276c1c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D38-Pad2)] of SW51 on B.Cu",
+                    "pos": {
+                        "x": 190.099909,
+                        "y": 68.424965
+                    },
+                    "uuid": "d7278cec-9bf5-40d0-a7e9-73a064c77d8d"
+                },
+                {
+                    "description": "NPTH pad of SW37",
+                    "pos": {
+                        "x": 190.094913,
+                        "y": 70.174965
+                    },
+                    "uuid": "d2e1e048-68cd-41a0-92d9-94131aa4f3b4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D37-Pad2)] of SW50 on B.Cu",
+                    "pos": {
+                        "x": 156.099925,
+                        "y": 68.424965
+                    },
+                    "uuid": "5a58d39a-2ec3-4ef0-abec-6ec66d1cf4f2"
+                },
+                {
+                    "description": "NPTH pad of SW35",
+                    "pos": {
+                        "x": 156.094929,
+                        "y": 70.174965
+                    },
+                    "uuid": "d536cd9e-0aa3-438a-8c06-02dfd3b98a18"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

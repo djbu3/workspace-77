@@ -1,0 +1,294 @@
+{
+ "fallback": {},
+ "id": "Gekkio__gb-hardware__GB-CARTPP-DIY",
+ "index": 1,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+  "items": [
+   {
+    "description": "Zone [GND] on B.Cu, priority 0",
+    "pos": {
+     "x": 150.0,
+     "y": 150.0
+    },
+    "uuid": "00000000-0000-0000-0000-00005f7a5616"
+   },
+   {
+    "description": "PTH pad 3 [GND] of J2",
+    "pos": {
+     "x": 141.54,
+     "y": 133.0
+    },
+    "uuid": "ff7ca595-ebaa-468d-9fce-df9da3a1c254"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00005f12c8a3": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        145.845,
+        128.655
+       ],
+       [
+        145.845,
+        134.795
+       ],
+       [
+        137.205,
+        134.795
+       ],
+       [
+        137.205,
+        128.655
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "PinHeader_2x03_P2.54mm_Vertical",
+   "locked": false,
+   "pads": [
+    "a4a1a6a6-492d-4377-af79-f0c237e66e7e",
+    "a76f475b-d634-43ac-8ebc-0dcee2f2d5f2",
+    "ff7ca595-ebaa-468d-9fce-df9da3a1c254",
+    "2f076ca0-85f5-493a-8ad1-fb93380e12a2",
+    "db50187e-a8cf-4558-90f3-9f556a4e6ef9",
+    "e0e7295e-b18e-4f27-9ebe-042bd122e2e3"
+   ],
+   "pos": [
+    139.0,
+    133.0
+   ],
+   "ref": "J2",
+   "value": "ICSP"
+  },
+  "00000000-0000-0000-0000-00005f7a5616": {
+   "box": [
+    50.0,
+    50.0,
+    150.0,
+    150.0
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       150.0,
+       150.0
+      ],
+      [
+       50.0,
+       150.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       150.0,
+       50.0
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "ff7ca595-ebaa-468d-9fce-df9da3a1c254": {
+   "box": [
+    140.69,
+    132.15,
+    142.39,
+    133.85
+   ],
+   "drill": [
+    1.0,
+    1.0
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "3",
+   "net": "GND",
+   "parent": "00000000-0000-0000-0000-00005f12c8a3",
+   "polygon": [
+    [
+     [
+      [
+       142.39,
+       132.916282
+      ],
+      [
+       142.357335,
+       132.752064
+      ],
+      [
+       142.29326,
+       132.597374
+      ],
+      [
+       142.200238,
+       132.458156
+      ],
+      [
+       142.081844,
+       132.339762
+      ],
+      [
+       141.942626,
+       132.24674
+      ],
+      [
+       141.787936,
+       132.182665
+      ],
+      [
+       141.623718,
+       132.15
+      ],
+      [
+       141.456282,
+       132.15
+      ],
+      [
+       141.292064,
+       132.182665
+      ],
+      [
+       141.137374,
+       132.24674
+      ],
+      [
+       140.998156,
+       132.339762
+      ],
+      [
+       140.879762,
+       132.458156
+      ],
+      [
+       140.78674,
+       132.597374
+      ],
+      [
+       140.722665,
+       132.752064
+      ],
+      [
+       140.69,
+       132.916282
+      ],
+      [
+       140.69,
+       133.083718
+      ],
+      [
+       140.722665,
+       133.247936
+      ],
+      [
+       140.78674,
+       133.402626
+      ],
+      [
+       140.879762,
+       133.541844
+      ],
+      [
+       140.998156,
+       133.660238
+      ],
+      [
+       141.137374,
+       133.75326
+      ],
+      [
+       141.292064,
+       133.817335
+      ],
+      [
+       141.456282,
+       133.85
+      ],
+      [
+       141.623718,
+       133.85
+      ],
+      [
+       141.787936,
+       133.817335
+      ],
+      [
+       141.942626,
+       133.75326
+      ],
+      [
+       142.081844,
+       133.660238
+      ],
+      [
+       142.200238,
+       133.541844
+      ],
+      [
+       142.29326,
+       133.402626
+      ],
+      [
+       142.357335,
+       133.247936
+      ],
+      [
+       142.39,
+       133.083718
+      ],
+      [
+       142.39,
+       132.916282
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    141.54,
+    133.0
+   ],
+   "ref": "J2",
+   "smd": false
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.024999999999999998,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/Gekkio/gb-hardware/blob/b5ade559bd988fd6c4f5941615d4d6d79dec9098/GB-CARTPP-DIY/GB-CARTPP-DIY.kicad_pcb"
+}

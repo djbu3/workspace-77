@@ -1,0 +1,405 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:17+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 119.126,
+                        "y": 107.696
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006122d888"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 117.475,
+                        "y": 109.0
+                    },
+                    "uuid": "57b1b158-1bcd-47ae-8a2a-10d62dc760b6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 119.126,
+                        "y": 107.696
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006122d888"
+                },
+                {
+                    "description": "Pad 2 [GND] of C6 on F.Cu",
+                    "pos": {
+                        "x": 115.824,
+                        "y": 105.471
+                    },
+                    "uuid": "813b8e38-f235-4b5a-8f54-f50139b59ad3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 119.253,
+                        "y": 110.871
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006122d88b"
+                },
+                {
+                    "description": "Pad 1 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 91.313,
+                        "y": 86.741
+                    },
+                    "uuid": "4b6b212d-d4e9-4f0d-9753-c5c1b617f73b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 119.253,
+                        "y": 110.871
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006122d88b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 117.475,
+                        "y": 83.5
+                    },
+                    "uuid": "e24642fc-65e8-4a95-81cb-9da4045eda64"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 119.253,
+                        "y": 110.871
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006122d88b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J5",
+                    "pos": {
+                        "x": 110.998,
+                        "y": 83.439
+                    },
+                    "uuid": "be9138c4-3891-463c-a6ca-482960eea999"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4120 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 81.661
+                    },
+                    "uuid": "5f301ad2-710d-4ffc-b024-373f876e1c0a"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.618,
+                        "y": 101.854
+                    },
+                    "uuid": "3554a679-2452-4d9e-81f4-caab73715d91"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 110.871
+                    },
+                    "uuid": "fc505134-63a9-423c-b62f-16d3ec596b12"
+                },
+                {
+                    "description": "Track [/C3] on F.Cu, length 1.6617 mm",
+                    "pos": {
+                        "x": 90.678,
+                        "y": 109.093
+                    },
+                    "uuid": "c4083218-913e-43dd-bee4-fe5eddab8caa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 110.871
+                    },
+                    "uuid": "fc505134-63a9-423c-b62f-16d3ec596b12"
+                },
+                {
+                    "description": "Track [/C3] on F.Cu, length 0.8641 mm",
+                    "pos": {
+                        "x": 103.942001,
+                        "y": 110.268001
+                    },
+                    "uuid": "ce23650b-66bc-42fb-b396-fba970d34780"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 110.871
+                    },
+                    "uuid": "fc505134-63a9-423c-b62f-16d3ec596b12"
+                },
+                {
+                    "description": "Track [/C3] on F.Cu, length 12.0890 mm",
+                    "pos": {
+                        "x": 91.853001,
+                        "y": 110.268001
+                    },
+                    "uuid": "fec54bc1-6a06-43b1-827f-76186b5b3726"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 67.691,
+                        "y": 81.661
+                    },
+                    "uuid": "aae1e24f-96e1-4d44-bb04-9091e7e8b541"
+                },
+                {
+                    "description": "Track [/CF1] on F.Cu, length 1.6617 mm",
+                    "pos": {
+                        "x": 105.918,
+                        "y": 83.439
+                    },
+                    "uuid": "293bf068-8fe0-44a6-9c0d-1171d1a133d4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 67.691,
+                        "y": 81.661
+                    },
+                    "uuid": "aae1e24f-96e1-4d44-bb04-9091e7e8b541"
+                },
+                {
+                    "description": "Track [/CF1] on F.Cu, length 4.5007 mm",
+                    "pos": {
+                        "x": 112.870999,
+                        "y": 82.263999
+                    },
+                    "uuid": "69464e4d-499f-417c-b976-9c1bb24b2d51"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4780 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 67.691,
+                        "y": 81.661
+                    },
+                    "uuid": "aae1e24f-96e1-4d44-bb04-9091e7e8b541"
+                },
+                {
+                    "description": "Track [/CF1] on F.Cu, length 5.7780 mm",
+                    "pos": {
+                        "x": 107.093001,
+                        "y": 82.263999
+                    },
+                    "uuid": "e43a8625-7369-4601-b418-e2b7ea8a1415"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3770 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 81.661
+                    },
+                    "uuid": "5f301ad2-710d-4ffc-b024-373f876e1c0a"
+                },
+                {
+                    "description": "Via [/CF1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 118.703,
+                        "y": 87.503
+                    },
+                    "uuid": "466aac97-9db0-4b7b-be9a-8f687e04343f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1550 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 81.661
+                    },
+                    "uuid": "5f301ad2-710d-4ffc-b024-373f876e1c0a"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 117.475,
+                        "y": 83.5
+                    },
+                    "uuid": "e24642fc-65e8-4a95-81cb-9da4045eda64"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1550 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 81.661
+                    },
+                    "uuid": "5f301ad2-710d-4ffc-b024-373f876e1c0a"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 117.475,
+                        "y": 109.0
+                    },
+                    "uuid": "57b1b158-1bcd-47ae-8a2a-10d62dc760b6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1550 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 67.691,
+                        "y": 110.871
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061224ad8"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 69.596,
+                        "y": 109.0
+                    },
+                    "uuid": "1841be1c-6fe9-4e84-bcbb-6e9cb0a21961"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0590 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 67.691,
+                        "y": 110.871
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061224ad8"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of REF**",
+                    "pos": {
+                        "x": 69.5,
+                        "y": 83.5
+                    },
+                    "uuid": "b55577f2-59ea-49c4-b525-cd4bc865f86e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

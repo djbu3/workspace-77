@@ -1,0 +1,76 @@
+{
+ "fallback": {},
+ "id": "jeffqchen__Saturn8DINMod__Saturn_8pin_mini_DIN_mod",
+ "index": 0,
+ "marker": {
+  "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+  "items": [
+   {
+    "description": "Footprint P1",
+    "pos": {
+     "x": 148.0,
+     "y": 100.0
+    },
+    "uuid": "2938bf2d-2d32-4cb0-9d4d-563ea28ffffa"
+   }
+  ],
+  "severity": "error",
+  "type": "footprint_type_mismatch"
+ },
+ "objects": {
+  "2938bf2d-2d32-4cb0-9d4d-563ea28ffffa": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Saturn 10 pin",
+   "locked": false,
+   "pads": [
+    "fc76504f-76b4-4aff-b79f-f35cd462e99c",
+    "98180561-2449-4976-969b-52755a989ac4",
+    "f9efdad0-9d25-4ec0-a7f1-3934016e274e",
+    "9b0c1ddd-fa94-4a38-8132-07864f3c8f63",
+    "315348d7-dc78-4792-b8fb-01b178ededfa",
+    "2eb05e7c-f810-43e8-86f8-82279882d4a8",
+    "1559fcdf-2609-4899-b549-fce5da783422",
+    "ac8454db-6b85-488c-ad4c-f6bb485920f4",
+    "caed159a-d8a6-432f-8272-c73bd5f2e507",
+    "6a2b6959-22b1-4dd7-8eee-9a07cdbf0a8c",
+    "3815046d-27f5-4ccb-94bf-edfbe0a80d74",
+    "4d501b96-6f34-40b9-81e7-350833820913"
+   ],
+   "pos": [
+    148.0,
+    100.0
+   ],
+   "ref": "P1",
+   "value": "Saturn_10_pin_Footprint"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/jeffqchen/Saturn8DINMod/blob/454e52fb6719a514f154a3c5246c0c5bedd16639/KiCAD/Saturn 8pin mini DIN mod.kicad_pcb"
+}

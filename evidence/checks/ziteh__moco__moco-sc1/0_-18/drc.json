@@ -1,0 +1,4350 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:43:16+0900",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 48.75
+                    },
+                    "uuid": "0c28d29e-4d03-4ff2-a5a0-b1c43d0a44fb"
+                },
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 46.0
+                    },
+                    "uuid": "b8f084ae-f53f-45ac-a632-b7e11a49560b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 48.75
+                    },
+                    "uuid": "0c28d29e-4d03-4ff2-a5a0-b1c43d0a44fb"
+                },
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 50.25
+                    },
+                    "uuid": "e49e1364-73b7-4a70-9537-190bf75b284b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 45.275
+                    },
+                    "uuid": "165ba23a-6a5d-4f9c-9707-49d5383077d3"
+                },
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 43.5
+                    },
+                    "uuid": "f9978574-6407-4c14-bd22-dec91a6e439d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 71.75
+                    },
+                    "uuid": "24cba3e9-a8f3-4be1-a207-4ed7ecd9e5ac"
+                },
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 70.25
+                    },
+                    "uuid": "26109b74-747b-48c3-9e92-1f3966ce662d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 70.25
+                    },
+                    "uuid": "26109b74-747b-48c3-9e92-1f3966ce662d"
+                },
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 68.75
+                    },
+                    "uuid": "67ada4d5-eaa9-4354-9271-6db66ec9e1dd"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 58.75
+                    },
+                    "uuid": "3e0c9c30-8340-47a8-8b93-de03fb027b42"
+                },
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 60.25
+                    },
+                    "uuid": "92c7b724-d335-4958-a2dc-6f0c80b5cf9f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 58.75
+                    },
+                    "uuid": "3e0c9c30-8340-47a8-8b93-de03fb027b42"
+                },
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "d894d681-609f-4862-8124-fe278e5fa830"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 97.5,
+                        "y": 57.5125
+                    },
+                    "uuid": "4e0b68d0-a481-4ad3-b45b-1f6f30a7c65b"
+                },
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 57.5125
+                    },
+                    "uuid": "b6d146dc-2fe9-437d-bc92-588795ead905"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 58.75
+                    },
+                    "uuid": "4fd856c7-ae9a-45d6-958f-aa7409b7af51"
+                },
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "d894d681-609f-4862-8124-fe278e5fa830"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 58.75
+                    },
+                    "uuid": "4fd856c7-ae9a-45d6-958f-aa7409b7af51"
+                },
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 60.25
+                    },
+                    "uuid": "f4daacc5-9d09-4b0d-a19d-f75efbc7532e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 61.75
+                    },
+                    "uuid": "53e6767d-1295-4b91-a7ce-6511a2bac4a0"
+                },
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 60.25
+                    },
+                    "uuid": "92c7b724-d335-4958-a2dc-6f0c80b5cf9f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 76.5
+                    },
+                    "uuid": "5bbfad35-bba0-4a8a-8e90-619cb9c6e76b"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 77.5
+                    },
+                    "uuid": "8dab149f-fed7-4c85-af37-270511f759c8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 51.75
+                    },
+                    "uuid": "5bc84d9a-f19e-4222-b2e0-884be73052ba"
+                },
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 50.25
+                    },
+                    "uuid": "6313a286-2d81-44c5-a0c6-d02bc6b4c87c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 50.25
+                    },
+                    "uuid": "6313a286-2d81-44c5-a0c6-d02bc6b4c87c"
+                },
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 48.75
+                    },
+                    "uuid": "6e591413-a5eb-4726-b9a3-7b5b34e31553"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 68.75
+                    },
+                    "uuid": "67ada4d5-eaa9-4354-9271-6db66ec9e1dd"
+                },
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 66.0
+                    },
+                    "uuid": "a6ad8659-cd5d-4a18-bb78-618e91b37c92"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 48.75
+                    },
+                    "uuid": "6e591413-a5eb-4726-b9a3-7b5b34e31553"
+                },
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 46.0
+                    },
+                    "uuid": "b8f084ae-f53f-45ac-a632-b7e11a49560b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 68.75
+                    },
+                    "uuid": "73b7db66-cec1-4cc2-886a-e10c93768254"
+                },
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 66.0
+                    },
+                    "uuid": "a6ad8659-cd5d-4a18-bb78-618e91b37c92"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 68.75
+                    },
+                    "uuid": "73b7db66-cec1-4cc2-886a-e10c93768254"
+                },
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 70.25
+                    },
+                    "uuid": "ac0a6682-845c-4ba3-9d02-0e6f7fb6e8c9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 51.75
+                    },
+                    "uuid": "8cd8d1bf-42b9-47d2-8ae8-e6e7775a0467"
+                },
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 50.25
+                    },
+                    "uuid": "e49e1364-73b7-4a70-9537-190bf75b284b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 47.75
+                    },
+                    "uuid": "8eab21aa-df6b-4f49-90a5-6c3104594b86"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 50.75
+                    },
+                    "uuid": "bbb4c63e-0dbd-45cd-9395-9bec041855a9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 71.75
+                    },
+                    "uuid": "9ef163b9-b2ba-454b-ad9b-ec438ee4f377"
+                },
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 70.25
+                    },
+                    "uuid": "ac0a6682-845c-4ba3-9d02-0e6f7fb6e8c9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 53.75
+                    },
+                    "uuid": "a63a9ca7-4d67-466f-8ded-65f1a3796252"
+                },
+                {
+                    "description": "Footprint SB1",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 52.25
+                    },
+                    "uuid": "b86ceb6f-4595-41ee-bd6a-112f5dbfebaf"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 53.75
+                    },
+                    "uuid": "a63a9ca7-4d67-466f-8ded-65f1a3796252"
+                },
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 50.75
+                    },
+                    "uuid": "bbb4c63e-0dbd-45cd-9395-9bec041855a9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 61.75
+                    },
+                    "uuid": "a6bae21a-0546-4e94-a1dc-a907947ecebf"
+                },
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 60.25
+                    },
+                    "uuid": "f4daacc5-9d09-4b0d-a19d-f75efbc7532e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 57.75
+                    },
+                    "uuid": "f000a0c3-b72a-4781-8c0f-0d1eea639044"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 1",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 40.0
+                    },
+                    "uuid": "7f49e9c6-b8b5-4f9e-8e81-562ad5bc4b40"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 1",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 40.0
+                    },
+                    "uuid": "7f49e9c6-b8b5-4f9e-8e81-562ad5bc4b40"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu and In1.Cu, priority 1",
+                    "pos": {
+                        "x": 102.75,
+                        "y": 62.75
+                    },
+                    "uuid": "d266f6bf-ed43-426f-94e2-af00c050c0be"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 1",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 40.0
+                    },
+                    "uuid": "7f49e9c6-b8b5-4f9e-8e81-562ad5bc4b40"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu and In1.Cu, priority 1",
+                    "pos": {
+                        "x": 102.75,
+                        "y": 62.75
+                    },
+                    "uuid": "d266f6bf-ed43-426f-94e2-af00c050c0be"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of LD1 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.515,
+                        "y": 40.265
+                    },
+                    "uuid": "1d1aa2b6-10d1-488e-a45a-53b433f74376"
+                },
+                {
+                    "description": "Segment of LD2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.485,
+                        "y": 40.265
+                    },
+                    "uuid": "c58cfd04-7879-4d1d-994e-9717ced6f370"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of LD1 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.985,
+                        "y": 40.265
+                    },
+                    "uuid": "0c420e40-04a2-42c9-b85b-0080f387721f"
+                },
+                {
+                    "description": "Segment of LD2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.485,
+                        "y": 40.265
+                    },
+                    "uuid": "c58cfd04-7879-4d1d-994e-9717ced6f370"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of LD1 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.515,
+                        "y": 40.265
+                    },
+                    "uuid": "1d1aa2b6-10d1-488e-a45a-53b433f74376"
+                },
+                {
+                    "description": "Segment of LD2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.485,
+                        "y": 42.55
+                    },
+                    "uuid": "e146a53d-120c-4257-8c84-66239d036f2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of LD1 on F.Silkscreen",
+                    "pos": {
+                        "x": 110.985,
+                        "y": 40.265
+                    },
+                    "uuid": "0c420e40-04a2-42c9-b85b-0080f387721f"
+                },
+                {
+                    "description": "Segment of LD2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.485,
+                        "y": 42.55
+                    },
+                    "uuid": "e146a53d-120c-4257-8c84-66239d036f2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C32 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 69.515
+                    },
+                    "uuid": "e54197ea-6df7-4cb6-8d56-811003b35ed1"
+                },
+                {
+                    "description": "Segment of C33 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 69.485
+                    },
+                    "uuid": "ffe25083-4190-428c-809a-35232894b47b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C29 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 69.515
+                    },
+                    "uuid": "79ea4481-e889-4102-b8f1-ddc9371a18e1"
+                },
+                {
+                    "description": "Segment of C30 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 69.485
+                    },
+                    "uuid": "fd834a81-9078-4a35-b6a2-9247ae3e0189"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C28 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 71.015
+                    },
+                    "uuid": "6f42393f-33b6-4974-adb3-8fb8fdfec2ad"
+                },
+                {
+                    "description": "Segment of C29 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 70.985
+                    },
+                    "uuid": "fd68bf94-effa-4dd6-a9a8-18a6073e5df4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C45 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 49.485
+                    },
+                    "uuid": "02d6b1aa-a49f-48dd-a10a-3cf1960a075b"
+                },
+                {
+                    "description": "Segment of C44 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 49.515
+                    },
+                    "uuid": "4eb4092d-7146-4b0e-8a78-1ffd7862d87e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C44 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 50.985
+                    },
+                    "uuid": "9826fb55-f917-416b-ad28-f5567ee5a05c"
+                },
+                {
+                    "description": "Segment of C43 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 51.015
+                    },
+                    "uuid": "a0d5b873-ea4d-4d31-95a1-4b8242485b82"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C41 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 49.515
+                    },
+                    "uuid": "67b85ddc-eb4c-4c85-8764-49ab4a240f74"
+                },
+                {
+                    "description": "Segment of C42 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 49.485
+                    },
+                    "uuid": "79fb3055-129d-499b-a832-28cea596f376"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C40 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 51.015
+                    },
+                    "uuid": "62ed4fab-724c-4ac7-a2db-d33ae232dc0c"
+                },
+                {
+                    "description": "Segment of C41 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 50.985
+                    },
+                    "uuid": "7c5fe428-5610-476a-92a0-1b95f8c56ce4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C35 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 59.515
+                    },
+                    "uuid": "8ca0ef28-ea42-4567-a201-54f72716cb8c"
+                },
+                {
+                    "description": "Segment of C36 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 59.485
+                    },
+                    "uuid": "ca8cc9d8-7d54-4169-87dc-61ed52209da4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C38 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 59.515
+                    },
+                    "uuid": "91013bb3-7f68-43fc-ade1-802ec102e3b7"
+                },
+                {
+                    "description": "Segment of C39 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 59.485
+                    },
+                    "uuid": "fea42746-f770-4810-9e1d-261eafbb9e3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C37 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 61.015
+                    },
+                    "uuid": "7716a8a6-2069-4fce-8313-08b0c8865c7c"
+                },
+                {
+                    "description": "Segment of C38 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 60.985
+                    },
+                    "uuid": "b9ddb103-eb69-4a87-9dfe-c793a691f89b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C35 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 60.985
+                    },
+                    "uuid": "4a5c513c-6c5f-4a3e-869e-ea92cff28272"
+                },
+                {
+                    "description": "Segment of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 61.015
+                    },
+                    "uuid": "ba448004-757a-4fb7-bbd6-987a2371a618"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of C31 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 71.015
+                    },
+                    "uuid": "33f6f12b-99a7-4c78-ad3d-14c1dfb15770"
+                },
+                {
+                    "description": "Segment of C32 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 70.985
+                    },
+                    "uuid": "b8c0592e-efe3-4b45-9bde-815071ca3cfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 45.825
+                    },
+                    "uuid": "bfb5469e-c4ea-419e-a501-4f1d1e7d0d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 45.825
+                    },
+                    "uuid": "bfb5469e-c4ea-419e-a501-4f1d1e7d0d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB text '3.3V' on B.Silkscreen",
+                    "pos": {
+                        "x": 109.31104,
+                        "y": 47.360638
+                    },
+                    "uuid": "33610d63-109e-4a1e-8cfd-9870cb94a6ad"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 45.825
+                    },
+                    "uuid": "bfb5469e-c4ea-419e-a501-4f1d1e7d0d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 52.175
+                    },
+                    "uuid": "b59d9fc7-a926-458b-ac8b-6a9565dcba92"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 45.825
+                    },
+                    "uuid": "bfb5469e-c4ea-419e-a501-4f1d1e7d0d66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 45.825
+                    },
+                    "uuid": "bfb5469e-c4ea-419e-a501-4f1d1e7d0d66"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "PCB Text Box 'SWC' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 49.0
+                    },
+                    "uuid": "97acb884-f270-4a1f-a569-300782c7a5e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "PCB Text Box 'RX' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 52.175
+                    },
+                    "uuid": "becd1160-8ea0-4187-a6d8-71b7fb32b998"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWD' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 49.0
+                    },
+                    "uuid": "1412bacb-32f1-45c8-ba85-c9983e391a50"
+                },
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 52.175
+                    },
+                    "uuid": "b59d9fc7-a926-458b-ac8b-6a9565dcba92"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWC' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 49.0
+                    },
+                    "uuid": "97acb884-f270-4a1f-a569-300782c7a5e2"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'RX' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 52.175
+                    },
+                    "uuid": "becd1160-8ea0-4187-a6d8-71b7fb32b998"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 52.175
+                    },
+                    "uuid": "b59d9fc7-a926-458b-ac8b-6a9565dcba92"
+                },
+                {
+                    "description": "PCB Text Box 'TX' on B.Silkscreen",
+                    "pos": {
+                        "x": 105.46,
+                        "y": 52.175
+                    },
+                    "uuid": "e3bad848-7bbf-471f-8ecf-de5fa29144da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                },
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 52.175
+                    },
+                    "uuid": "b59d9fc7-a926-458b-ac8b-6a9565dcba92"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWC' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 49.0
+                    },
+                    "uuid": "97acb884-f270-4a1f-a569-300782c7a5e2"
+                },
+                {
+                    "description": "PCB Text Box 'SWO' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 49.0
+                    },
+                    "uuid": "e33e2c25-475c-494a-87f0-2f86afd74f98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'RX' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 52.175
+                    },
+                    "uuid": "becd1160-8ea0-4187-a6d8-71b7fb32b998"
+                },
+                {
+                    "description": "PCB Text Box 'SWO' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 49.0
+                    },
+                    "uuid": "e33e2c25-475c-494a-87f0-2f86afd74f98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 52.175
+                    },
+                    "uuid": "dc3065c9-ca26-45fa-a6fd-bf69393bcd53"
+                },
+                {
+                    "description": "PCB Text Box 'SWO' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 49.0
+                    },
+                    "uuid": "e33e2c25-475c-494a-87f0-2f86afd74f98"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWC' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 49.0
+                    },
+                    "uuid": "97acb884-f270-4a1f-a569-300782c7a5e2"
+                },
+                {
+                    "description": "PCB Text Box 'RX' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 52.175
+                    },
+                    "uuid": "becd1160-8ea0-4187-a6d8-71b7fb32b998"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'SWC' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 49.0
+                    },
+                    "uuid": "97acb884-f270-4a1f-a569-300782c7a5e2"
+                },
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 52.175
+                    },
+                    "uuid": "dc3065c9-ca26-45fa-a6fd-bf69393bcd53"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'RX' on B.Silkscreen",
+                    "pos": {
+                        "x": 102.92,
+                        "y": 52.175
+                    },
+                    "uuid": "becd1160-8ea0-4187-a6d8-71b7fb32b998"
+                },
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 52.175
+                    },
+                    "uuid": "dc3065c9-ca26-45fa-a6fd-bf69393bcd53"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 109.905,
+                        "y": 45.825
+                    },
+                    "uuid": "c997709c-926f-4d9d-9f7c-f0e31208ea86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB text '3.3V' on B.Silkscreen",
+                    "pos": {
+                        "x": 109.31104,
+                        "y": 47.360638
+                    },
+                    "uuid": "33610d63-109e-4a1e-8cfd-9870cb94a6ad"
+                },
+                {
+                    "description": "PCB Text Box '' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9d310bbb-49bd-4422-82a4-4b4d1f96eb5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB Text Box 'GND' on B.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 52.175
+                    },
+                    "uuid": "b59d9fc7-a926-458b-ac8b-6a9565dcba92"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 109.905,
+                        "y": 45.825
+                    },
+                    "uuid": "c997709c-926f-4d9d-9f7c-f0e31208ea86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "PCB text '3.3V' on B.Silkscreen",
+                    "pos": {
+                        "x": 109.31104,
+                        "y": 47.360638
+                    },
+                    "uuid": "33610d63-109e-4a1e-8cfd-9870cb94a6ad"
+                },
+                {
+                    "description": "Rectangle on B.Silkscreen",
+                    "pos": {
+                        "x": 109.905,
+                        "y": 45.825
+                    },
+                    "uuid": "c997709c-926f-4d9d-9f7c-f0e31208ea86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of J4 (+)",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 77.5
+                    },
+                    "uuid": "381bcab5-9b29-4c25-82af-39cb8eecf295"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C15",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 43.75
+                    },
+                    "uuid": "3f95e631-f6fd-4a57-b211-dc5194e2687e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C45 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 48.015
+                    },
+                    "uuid": "109c1568-ac6f-4e57-bf71-3f9d616ec71e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C45 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 49.485
+                    },
+                    "uuid": "02d6b1aa-a49f-48dd-a10a-3cf1960a075b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C31 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 71.015
+                    },
+                    "uuid": "33f6f12b-99a7-4c78-ad3d-14c1dfb15770"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C31 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 72.485
+                    },
+                    "uuid": "8207840b-0039-4641-8733-e4c62fb1ebfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C32 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 69.515
+                    },
+                    "uuid": "e54197ea-6df7-4cb6-8d56-811003b35ed1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C32 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 70.985
+                    },
+                    "uuid": "b8c0592e-efe3-4b45-9bde-815071ca3cfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C36 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 58.015
+                    },
+                    "uuid": "996fb790-6341-40bf-8484-aa323fc34eb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C36 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 59.485
+                    },
+                    "uuid": "ca8cc9d8-7d54-4169-87dc-61ed52209da4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C39 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 58.015
+                    },
+                    "uuid": "60beac58-68fd-43fc-a032-807fbba8afd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C39 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 59.485
+                    },
+                    "uuid": "fea42746-f770-4810-9e1d-261eafbb9e3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 61.015
+                    },
+                    "uuid": "ba448004-757a-4fb7-bbd6-987a2371a618"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C34 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 62.485
+                    },
+                    "uuid": "4757b042-6d87-4238-83cb-5376d920407c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C40 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 51.015
+                    },
+                    "uuid": "62ed4fab-724c-4ac7-a2db-d33ae232dc0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C40 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 52.485
+                    },
+                    "uuid": "7044ff36-f70a-45f9-8faa-158ffb864068"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C41 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 49.515
+                    },
+                    "uuid": "67b85ddc-eb4c-4c85-8764-49ab4a240f74"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C41 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 50.985
+                    },
+                    "uuid": "7c5fe428-5610-476a-92a0-1b95f8c56ce4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C33 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 68.015
+                    },
+                    "uuid": "27069cad-f275-4275-8661-74505a9bd28c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C33 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 69.485
+                    },
+                    "uuid": "ffe25083-4190-428c-809a-35232894b47b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C42 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 48.015
+                    },
+                    "uuid": "74877168-3f97-4a40-8b78-984f5b3fb986"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C42 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 49.485
+                    },
+                    "uuid": "79fb3055-129d-499b-a832-28cea596f376"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C30 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 68.015
+                    },
+                    "uuid": "3e106971-af25-4d86-80c7-7907f1e778e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C30 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 69.485
+                    },
+                    "uuid": "fd834a81-9078-4a35-b6a2-9247ae3e0189"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C43 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 51.015
+                    },
+                    "uuid": "a0d5b873-ea4d-4d31-95a1-4b8242485b82"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C43 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 52.485
+                    },
+                    "uuid": "ea7e66e2-2efd-4b70-93a6-865b60595af3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C35 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 59.515
+                    },
+                    "uuid": "8ca0ef28-ea42-4567-a201-54f72716cb8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C35 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 60.985
+                    },
+                    "uuid": "4a5c513c-6c5f-4a3e-869e-ea92cff28272"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C28 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 71.015
+                    },
+                    "uuid": "6f42393f-33b6-4974-adb3-8fb8fdfec2ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C28 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 72.485
+                    },
+                    "uuid": "782ae8d9-2ec7-458c-93dc-afee07138672"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C37 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 61.015
+                    },
+                    "uuid": "7716a8a6-2069-4fce-8313-08b0c8865c7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C37 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 62.485
+                    },
+                    "uuid": "5b77d766-6936-4c43-858a-f933eee1d1ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C29 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 69.515
+                    },
+                    "uuid": "79ea4481-e889-4102-b8f1-ddc9371a18e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C29 on B.Silkscreen",
+                    "pos": {
+                        "x": 121.788748,
+                        "y": 70.985
+                    },
+                    "uuid": "fd68bf94-effa-4dd6-a9a8-18a6073e5df4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C44 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 49.515
+                    },
+                    "uuid": "4eb4092d-7146-4b0e-8a78-1ffd7862d87e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C44 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 50.985
+                    },
+                    "uuid": "9826fb55-f917-416b-ad28-f5567ee5a05c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C38 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 59.515
+                    },
+                    "uuid": "91013bb3-7f68-43fc-ade1-802ec102e3b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C38 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.761252,
+                        "y": 60.985
+                    },
+                    "uuid": "b9ddb103-eb69-4a87-9dfe-c793a691f89b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'L' on F.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 49.5
+                    },
+                    "uuid": "becb751e-628d-4356-93f5-d93024bb7346"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'G' on F.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 50.75
+                    },
+                    "uuid": "bf73f224-4f7b-47ee-872c-87637b78d319"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'H' on F.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 52.0
+                    },
+                    "uuid": "c319b97f-cec2-4164-8ba5-c0a49db812f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'H' on B.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 49.5
+                    },
+                    "uuid": "ea887bda-d7cb-435b-bac4-777d704b71ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'G' on B.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 50.75
+                    },
+                    "uuid": "a88082a2-d4e5-4fac-8a2d-c695e4304e8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'L' on B.Silkscreen",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 52.0
+                    },
+                    "uuid": "a5c0599d-61ee-4858-9525-b4d0ee983044"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 116.75,
+                        "y": 77.5
+                    },
+                    "uuid": "06200cef-9a01-4bdd-99d9-5e4d35e80129"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 97.385,
+                        "y": 68.87
+                    },
+                    "uuid": "07c51b75-c44f-4ce7-bdcc-225a224fd524"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 49.25
+                    },
+                    "uuid": "0d9316ec-049a-4ad2-a25d-e11def745a8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint LD2",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 41.75
+                    },
+                    "uuid": "15044025-5655-4083-b8fd-80f4510f8e64"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 45.275
+                    },
+                    "uuid": "165ba23a-6a5d-4f9c-9707-49d5383077d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 98.385,
+                        "y": 70.88
+                    },
+                    "uuid": "1a4097ec-dbaa-43fe-88fa-a8627e829510"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 99.9275,
+                        "y": 71.75
+                    },
+                    "uuid": "1bbc7c8f-c299-4013-bfa7-736d9980118b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 76.5
+                    },
+                    "uuid": "1c3586ec-12b6-46ee-8491-822dfb55e80b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 69.25
+                    },
+                    "uuid": "1c85a845-a0c9-441c-a048-3e6c2c3bc17b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 104.5075,
+                        "y": 74.25
+                    },
+                    "uuid": "1ec96c3d-bc1f-4b16-ba37-9eeb2a9c695d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 57.0
+                    },
+                    "uuid": "1f871a05-b638-4652-8d2b-c1355bf198ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 106.05,
+                        "y": 41.975
+                    },
+                    "uuid": "2003291d-15b7-445c-b8ca-6df3dfaef6cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 57.0
+                    },
+                    "uuid": "25c879b4-d09a-4936-952e-c2be44b22194"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 109.2475,
+                        "y": 73.75
+                    },
+                    "uuid": "291108cc-33eb-4b7a-9ed4-bbb381a5da46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 97.385,
+                        "y": 70.88
+                    },
+                    "uuid": "2c7e8f0b-bac1-4691-8f1b-630a49fd0b99"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 43.5
+                    },
+                    "uuid": "315c51f1-31c9-413b-88fb-d0f96ce52fb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 56.99
+                    },
+                    "uuid": "3305d566-1f4f-414a-91fe-d304a4ff8b24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 111.3394,
+                        "y": 69.0
+                    },
+                    "uuid": "3725b99c-50be-4d3f-a50b-6e6bb864063f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 107.7675,
+                        "y": 72.35
+                    },
+                    "uuid": "3d3f4149-189f-4151-8d4a-b48fb0be826b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R30",
+                    "pos": {
+                        "x": 103.9975,
+                        "y": 72.75
+                    },
+                    "uuid": "46200d77-6caa-47ad-a3f9-06f701fbb7cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 97.5,
+                        "y": 57.5125
+                    },
+                    "uuid": "4e0b68d0-a481-4ad3-b45b-1f6f30a7c65b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 44.25
+                    },
+                    "uuid": "4e48a7d7-a9fa-45d9-ada4-aa27e89a6fb3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 64.75
+                    },
+                    "uuid": "4f683000-3121-4ab3-b1dd-7a385c67f5e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 72.25
+                    },
+                    "uuid": "4ff1dcd2-0153-4b22-83a7-961dbd0604a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 51.5
+                    },
+                    "uuid": "52f6d3ef-df6f-48a2-946b-f4661a39f119"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Button_Switch_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 91.75,
+                        "y": 57.75
+                    },
+                    "uuid": "5347d6ec-a984-4b9b-b2dd-bdbcb349b394"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 96.75,
+                        "y": 50.75
+                    },
+                    "uuid": "5468e101-b8c1-482f-99d5-90abec09e342"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 55.0
+                    },
+                    "uuid": "55635a17-773f-4ce7-a0bb-ef83b4a1453d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 126.75,
+                        "y": 63.0
+                    },
+                    "uuid": "575e6915-b027-4bc9-a484-9bd5cb56478c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 76.5
+                    },
+                    "uuid": "5bbfad35-bba0-4a8a-8e90-619cb9c6e76b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 95.885,
+                        "y": 70.38
+                    },
+                    "uuid": "5bc87621-ec99-4beb-9d47-3a7900ca86df"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 101.8275,
+                        "y": 71.75
+                    },
+                    "uuid": "5d826bc7-0fde-47ec-9f35-056269bdce1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 105.5075,
+                        "y": 74.25
+                    },
+                    "uuid": "6007e8c6-fb4d-49ed-be61-efd935b52729"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 101.3275,
+                        "y": 74.25
+                    },
+                    "uuid": "63a28657-0198-4050-b5a2-45866cdc1196"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 62.25
+                    },
+                    "uuid": "64b6d9f1-dd71-486e-9541-d857eb37ab7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 106.0075,
+                        "y": 72.75
+                    },
+                    "uuid": "6768f588-e148-42c5-907e-e96088ac7e80"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R29",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 71.5
+                    },
+                    "uuid": "68556b6a-197e-4b6f-92e7-2e74cc54b391"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 49.75
+                    },
+                    "uuid": "6896b6fb-53a6-4819-a5f2-f07f819f669a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 59.75
+                    },
+                    "uuid": "6972f314-bbe0-4674-9c02-f15fd6e7c7aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 73.25
+                    },
+                    "uuid": "6b57de36-6088-41ea-bc77-89b0626eb091"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 117.25,
+                        "y": 43.0
+                    },
+                    "uuid": "6c29e597-a842-4b18-96f0-4f7c341a3f65"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 97.27,
+                        "y": 61.7625
+                    },
+                    "uuid": "7652bda1-cfa1-4836-9711-93b0a8e09124"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 107.2875,
+                        "y": 73.75
+                    },
+                    "uuid": "7f1befca-e93d-44c9-8c6b-38b7c95b21ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 50.0
+                    },
+                    "uuid": "8372ce65-a3a1-4a0b-b524-976d87513a4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 100.3275,
+                        "y": 74.25
+                    },
+                    "uuid": "837b2fa4-d6c8-4a7b-9883-d57a3fd95a4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 127.5,
+                        "y": 59.25
+                    },
+                    "uuid": "84b75b91-f507-4c90-87c0-d2f849f28269"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 62.27
+                    },
+                    "uuid": "88deb355-8632-4f32-941d-f9e2385e5d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 65.275
+                    },
+                    "uuid": "8b2ba4fc-4a3c-4b27-93f3-f592d876842a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 77.5
+                    },
+                    "uuid": "8dab149f-fed7-4c85-af37-270511f759c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 63.9125
+                    },
+                    "uuid": "9136a461-b485-4d54-a09e-cc63f0c33e75"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 69.75
+                    },
+                    "uuid": "9cc6b528-2e50-464b-9c09-925c3ccf806f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 44.25
+                    },
+                    "uuid": "a4dc6487-c1b3-4ad9-a9c5-4cf86271f096"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 62.5
+                    },
+                    "uuid": "a55e8a55-8f17-4d1b-b8ec-c92043e60ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 72.5
+                    },
+                    "uuid": "a5aac197-0223-490d-ae13-050fc00cd79d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 73.25
+                    },
+                    "uuid": "a6067f77-2e8e-488d-acad-335a808bfea6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 108.7675,
+                        "y": 72.35
+                    },
+                    "uuid": "a6ff0318-8fdf-4abc-9a30-90e12274b9ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 61.5
+                    },
+                    "uuid": "b1184aef-dc28-4cb1-b4cb-fb9081cb4f01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 57.5125
+                    },
+                    "uuid": "b6d146dc-2fe9-437d-bc92-588795ead905"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Crystal'.",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 63.25
+                    },
+                    "uuid": "b7481143-22d6-4ccf-a240-3f5c4b11e17a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 50.0
+                    },
+                    "uuid": "bc0bd4d1-0133-4fd9-a801-618914530aad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 111.48,
+                        "y": 66.2625
+                    },
+                    "uuid": "befec4e8-e4c3-492b-a9e0-93ea0e91a19d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 97.27,
+                        "y": 60.7625
+                    },
+                    "uuid": "c4f3ed01-f997-4156-80b4-f224df8c0799"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 97.27,
+                        "y": 59.7625
+                    },
+                    "uuid": "d308ea00-d8d8-4c37-afe7-2dd727e4bc83"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 99.5,
+                        "y": 54.5
+                    },
+                    "uuid": "d7484096-2ea1-46b2-af36-a00d3f534e43"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 106.0075,
+                        "y": 71.75
+                    },
+                    "uuid": "de9eb1da-c93c-4ddb-b764-624a871daf36"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 126.75,
+                        "y": 72.55
+                    },
+                    "uuid": "df5b4db3-5f6f-4326-af3b-375a7ec3eb81"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'moco'.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 64.75
+                    },
+                    "uuid": "dfeca2a6-eab6-4640-8bfc-cef2bd2c8e8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_JST'.",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 50.75
+                    },
+                    "uuid": "e0ddf461-6454-45dd-a701-57f3e678a115"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 103.9975,
+                        "y": 71.75
+                    },
+                    "uuid": "e0e0b2bb-cd77-4f5d-8669-a2eb4f35ff7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 65.75
+                    },
+                    "uuid": "e106df3f-8a8f-4865-a097-a0f53bcfe1cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 99.9275,
+                        "y": 72.75
+                    },
+                    "uuid": "e3c4fc41-3ed0-4fad-9763-d7b4a7adf635"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 101.8275,
+                        "y": 72.75
+                    },
+                    "uuid": "e43147a4-27cd-4563-8da1-1136e8ccbb92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 55.275
+                    },
+                    "uuid": "e75886bb-19e6-4619-a9c0-d0600cca1b1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 52.5
+                    },
+                    "uuid": "ee0f577b-8ce7-4c17-9113-1b0e6d4d3cdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 95.885,
+                        "y": 69.38
+                    },
+                    "uuid": "f01b6b9c-4dd9-47a2-821d-f6e6ff402316"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 64.25
+                    },
+                    "uuid": "f8a7f516-6b64-44cc-b676-7ccc97c2c254"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 43.5
+                    },
+                    "uuid": "f9978574-6407-4c14-bd22-dec91a6e439d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 98.385,
+                        "y": 68.87
+                    },
+                    "uuid": "fb337ad6-f78d-4df3-af80-7282a74165f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 126.75,
+                        "y": 53.0
+                    },
+                    "uuid": "fd491fbb-5697-4485-99ea-3567737522f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint LD1",
+                    "pos": {
+                        "x": 110.25,
+                        "y": 41.75
+                    },
+                    "uuid": "fe9d8bdb-88b8-4c34-9c97-71a596ef74dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 52.25
+                    },
+                    "uuid": "ffb3aa74-1eb4-4ede-8188-63e913a92453"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 48.75
+                    },
+                    "uuid": "0c28d29e-4d03-4ff2-a5a0-b1c43d0a44fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 71.75
+                    },
+                    "uuid": "24cba3e9-a8f3-4be1-a207-4ed7ecd9e5ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 70.25
+                    },
+                    "uuid": "26109b74-747b-48c3-9e92-1f3966ce662d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'.",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 98.5,
+                        "y": 58.0
+                    },
+                    "uuid": "2737244b-101d-407d-85e1-f9d81f228617"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'.",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 61.75
+                    },
+                    "uuid": "3982a245-d8c6-4be5-ab21-70f361c25bca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 58.75
+                    },
+                    "uuid": "3e0c9c30-8340-47a8-8b93-de03fb027b42"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 60.0
+                    },
+                    "uuid": "4cf4b233-d401-4e12-b16f-56d73620c757"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 58.75
+                    },
+                    "uuid": "4fd856c7-ae9a-45d6-958f-aa7409b7af51"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT1",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 46.0
+                    },
+                    "uuid": "505ef1b2-6693-4459-8165-317036cabf22"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 61.75
+                    },
+                    "uuid": "53e6767d-1295-4b91-a7ce-6511a2bac4a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 51.75
+                    },
+                    "uuid": "5bc84d9a-f19e-4222-b2e0-884be73052ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT4",
+                    "pos": {
+                        "x": 122.1375,
+                        "y": 56.0
+                    },
+                    "uuid": "62250080-1a44-4d0d-9691-922fc9669e41"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 50.25
+                    },
+                    "uuid": "6313a286-2d81-44c5-a0c6-d02bc6b4c87c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 68.75
+                    },
+                    "uuid": "67ada4d5-eaa9-4354-9271-6db66ec9e1dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 48.75
+                    },
+                    "uuid": "6e591413-a5eb-4726-b9a3-7b5b34e31553"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 68.75
+                    },
+                    "uuid": "73b7db66-cec1-4cc2-886a-e10c93768254"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT2",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 46.0
+                    },
+                    "uuid": "8ba49c32-27e7-48e1-8731-02d273af3c18"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 51.75
+                    },
+                    "uuid": "8cd8d1bf-42b9-47d2-8ae8-e6e7775a0467"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'.",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 47.75
+                    },
+                    "uuid": "8eab21aa-df6b-4f49-90a5-6c3104594b86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 60.25
+                    },
+                    "uuid": "92c7b724-d335-4958-a2dc-6f0c80b5cf9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 71.75
+                    },
+                    "uuid": "9ef163b9-b2ba-454b-ad9b-ec438ee4f377"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 112.1,
+                        "y": 62.1
+                    },
+                    "uuid": "a3012520-3ceb-4e2e-aa69-e48637111e04"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT3",
+                    "pos": {
+                        "x": 117.8875,
+                        "y": 56.0
+                    },
+                    "uuid": "a61b80c5-4a5a-42c4-8c26-8386e764807e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'.",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 53.75
+                    },
+                    "uuid": "a63a9ca7-4d67-466f-8ded-65f1a3796252"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 66.0
+                    },
+                    "uuid": "a6ad8659-cd5d-4a18-bb78-618e91b37c92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 61.75
+                    },
+                    "uuid": "a6bae21a-0546-4e94-a1dc-a907947ecebf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 70.25
+                    },
+                    "uuid": "ac0a6682-845c-4ba3-9d02-0e6f7fb6e8c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Jumper'.",
+            "items": [
+                {
+                    "description": "Footprint SB1",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 52.25
+                    },
+                    "uuid": "b86ceb6f-4595-41ee-bd6a-112f5dbfebaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 46.0
+                    },
+                    "uuid": "b8f084ae-f53f-45ac-a632-b7e11a49560b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_JST'.",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 50.75
+                    },
+                    "uuid": "bbb4c63e-0dbd-45cd-9395-9bec041855a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "d894d681-609f-4862-8124-fe278e5fa830"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 50.25
+                    },
+                    "uuid": "e49e1364-73b7-4a70-9537-190bf75b284b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT5",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 66.0
+                    },
+                    "uuid": "f1faf775-c287-4d09-b040-6ee6984bf336"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 60.25
+                    },
+                    "uuid": "f4daacc5-9d09-4b0d-a19d-f75efbc7532e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint'.",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 92.25,
+                        "y": 71.5
+                    },
+                    "uuid": "f605f537-5e84-4568-b153-ed85cffc28b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'NetTie'.",
+            "items": [
+                {
+                    "description": "Footprint NT6",
+                    "pos": {
+                        "x": 122.0375,
+                        "y": 66.0
+                    },
+                    "uuid": "f89b6203-47d2-4c99-bcf2-a517ab7f7b00"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 103.212501,
+                        "y": 63.212501
+                    },
+                    "uuid": "8a6dee73-926b-47cf-bcab-ed6bfb5ff680"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 103.212501,
+                        "y": 64.237501
+                    },
+                    "uuid": "002d9f02-c169-4157-bce1-97d660ba6384"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 103.212501,
+                        "y": 65.262499
+                    },
+                    "uuid": "e7b2a387-dba0-4dc3-98eb-ef5aec111555"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 103.212501,
+                        "y": 66.287499
+                    },
+                    "uuid": "6b4003ef-bc27-4c3a-b5af-e6f77e8f569c"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 104.237501,
+                        "y": 63.212501
+                    },
+                    "uuid": "fc7fd152-b26c-4019-8d7d-2d3b9d32a807"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 104.237501,
+                        "y": 64.237501
+                    },
+                    "uuid": "52155684-b1c6-4df9-9947-0c34c5c7bcd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 104.237501,
+                        "y": 65.262499
+                    },
+                    "uuid": "f3d9af54-c23e-44a3-af60-ae848f79dc00"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 104.237501,
+                        "y": 66.287499
+                    },
+                    "uuid": "03370cb3-2462-456a-a9d3-10a9e46e6e39"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 105.262499,
+                        "y": 63.212501
+                    },
+                    "uuid": "ea363065-8fb8-40a0-9025-2a8c9cc8d8c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 105.262499,
+                        "y": 64.237501
+                    },
+                    "uuid": "5e5baa67-a25a-47f6-8339-c9ab1becc82c"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 105.262499,
+                        "y": 65.262499
+                    },
+                    "uuid": "37a6a24a-fd72-4f75-9556-57297bb1ced1"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 105.262499,
+                        "y": 66.287499
+                    },
+                    "uuid": "0cb8cbbf-da93-46e1-9152-3d301bef33d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 106.287499,
+                        "y": 63.212501
+                    },
+                    "uuid": "3526dc7b-9e97-4543-b152-a1d92f4b0ff3"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 106.287499,
+                        "y": 64.237501
+                    },
+                    "uuid": "892a1e0b-ceab-4967-80d4-6eedfd9103d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 106.287499,
+                        "y": 65.262499
+                    },
+                    "uuid": "c431d6cd-59d1-480e-8eb4-7bccda2bf074"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of U1 on F.Paste",
+                    "pos": {
+                        "x": 106.287499,
+                        "y": 66.287499
+                    },
+                    "uuid": "4f84d8bb-a38f-46e2-ba02-1b097684952a"
+                }
+            ],
+            "severity": "warning",
+            "type": "padstack"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 43.5
+                    },
+                    "uuid": "e50aa337-ebbf-4739-8c48-b5b2e589dab8"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 124.75,
+                        "y": 46.25
+                    },
+                    "uuid": "50061837-de89-4746-87f2-c31f26bf3d36"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 43.5
+                    },
+                    "uuid": "e50aa337-ebbf-4739-8c48-b5b2e589dab8"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 124.75,
+                        "y": 72.25
+                    },
+                    "uuid": "325f5724-c574-47da-b5f8-76841c3c48ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 76.5
+                    },
+                    "uuid": "b7266c8d-a20f-4ff3-8b01-88fc60a4c8f3"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 89.55,
+                        "y": 56.8
+                    },
+                    "uuid": "a4f803ed-ef14-44ea-8da0-f12798e4b198"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 76.5
+                    },
+                    "uuid": "b7266c8d-a20f-4ff3-8b01-88fc60a4c8f3"
+                },
+                {
+                    "description": "Segment of SW1 on F.Silkscreen",
+                    "pos": {
+                        "x": 90.2,
+                        "y": 58.7
+                    },
+                    "uuid": "7f1546fa-6642-4b4b-81f1-68fda08a68f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.0473 mm) (F.Cu)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of C11 on F.Cu",
+                    "pos": {
+                        "x": 107.7675,
+                        "y": 73.75
+                    },
+                    "uuid": "e79e3e8c-b21b-433c-a58b-e08d4daaa4d4"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5940 mm",
+                    "pos": {
+                        "x": 107.768,
+                        "y": 72.83
+                    },
+                    "uuid": "67f397dd-f7b4-4aeb-a35b-eb73de54804e"
+                }
+            ],
+            "severity": "warning",
+            "type": "connection_width"
+        }
+    ]
+}

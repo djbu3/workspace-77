@@ -1,0 +1,146 @@
+{
+ "fallback": {},
+ "id": "JaninaWibker__jdkbd__jade",
+ "index": 34,
+ "marker": {
+  "description": "Board has malformed outline (segment has null or very small length: 600 nm)",
+  "items": [
+   {
+    "description": "Segment on Edge.Cuts",
+    "pos": {
+     "x": 241.2745,
+     "y": 18.4329
+    },
+    "uuid": "00000000-0000-0000-0000-00005f185e79"
+   },
+   {
+    "description": "Footprint <no reference designator>",
+    "pos": {
+     "x": 142.748,
+     "y": 185.166
+    },
+    "uuid": "00000000-0000-0000-0000-000000000000"
+   }
+  ],
+  "severity": "error",
+  "type": "invalid_outline"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-000000000000": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "",
+   "locked": false,
+   "pads": [],
+   "pos": [
+    142.748,
+    185.166
+   ],
+   "ref": "",
+   "value": ""
+  },
+  "00000000-0000-0000-0000-00005f185e79": {
+   "box": [
+    241.1745,
+    18.3323,
+    241.3745,
+    18.5329
+   ],
+   "kind": "drawing",
+   "layer": "Edge.Cuts",
+   "polygon": [
+    [
+     [
+      [
+       241.1745,
+       18.412409
+      ],
+      [
+       241.189724,
+       18.375655
+      ],
+      [
+       241.217855,
+       18.347524
+      ],
+      [
+       241.254609,
+       18.3323
+      ],
+      [
+       241.294391,
+       18.3323
+      ],
+      [
+       241.331145,
+       18.347524
+      ],
+      [
+       241.359276,
+       18.375655
+      ],
+      [
+       241.3745,
+       18.412409
+      ],
+      [
+       241.3745,
+       18.452791
+      ],
+      [
+       241.359276,
+       18.489545
+      ],
+      [
+       241.331145,
+       18.517676
+      ],
+      [
+       241.294391,
+       18.5329
+      ],
+      [
+       241.254609,
+       18.5329
+      ],
+      [
+       241.217855,
+       18.517676
+      ],
+      [
+       241.189724,
+       18.489545
+      ],
+      [
+       241.1745,
+       18.452791
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "outline_valid": false,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.2,
+  "min_via_diameter": 0.4,
+  "solder_mask_clearance": 0.2,
+  "solder_mask_min_width": 0.0,
+  "solder_paste_clearance": 0.0,
+  "solder_paste_margin_ratio": -0.0
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/JaninaWibker/jdkbd/blob/3145d737d7a7636b7109cef00afed19d83b5464a/jade/jade.kicad_pcb"
+}

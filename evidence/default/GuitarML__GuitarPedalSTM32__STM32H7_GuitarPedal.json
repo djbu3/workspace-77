@@ -1,0 +1,440 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:37+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 112.05,
+                        "y": 40.8
+                    },
+                    "uuid": "2c85a669-5212-42e4-b830-b487f3b52789"
+                },
+                {
+                    "description": "Pad 2 [GND] of C16 on F.Cu",
+                    "pos": {
+                        "x": 163.212488,
+                        "y": 95.68751
+                    },
+                    "uuid": "010fa8e5-729d-4198-8d39-7864a5cb15c4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 112.05,
+                        "y": 40.8
+                    },
+                    "uuid": "2c85a669-5212-42e4-b830-b487f3b52789"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 125.875
+                    },
+                    "uuid": "2ad2b2c5-87e7-4811-9f27-71cedd4ed90f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.78,
+                        "y": 53.9
+                    },
+                    "uuid": "08825952-78f4-4e3e-b8cb-00ad4aa6af5b"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 131.45,
+                        "y": 53.9
+                    },
+                    "uuid": "10a49005-edc4-4425-8468-c8206af9b4d4"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 132.52,
+                        "y": 54.67
+                    },
+                    "uuid": "40cb0583-63a9-4db5-a499-af3021360c45"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 131.45,
+                        "y": 54.81
+                    },
+                    "uuid": "4347a832-0fbe-40cb-a92b-4e1c7b3e8475"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 129.8,
+                        "y": 54.81
+                    },
+                    "uuid": "6bbd4422-cff1-45fa-9391-c019d699fa7c"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 53.85
+                    },
+                    "uuid": "7f2f5a00-3bdc-4d22-8953-3400ba621dbd"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 47.0
+                    },
+                    "uuid": "82233abb-0cb7-45f9-aa2f-7be68435ddb5"
+                },
+                {
+                    "description": "Track [+9V] on F.Cu, length 0.8910 mm",
+                    "pos": {
+                        "x": 148.58,
+                        "y": 41.82
+                    },
+                    "uuid": "17217382-05f5-4714-96c4-1462c7bd0ddc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 47.0
+                    },
+                    "uuid": "82233abb-0cb7-45f9-aa2f-7be68435ddb5"
+                },
+                {
+                    "description": "Track [+9V] on F.Cu, length 5.4820 mm",
+                    "pos": {
+                        "x": 143.098,
+                        "y": 41.82
+                    },
+                    "uuid": "6f16fa51-cda5-4051-810d-f71bb3080dbd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 47.0
+                    },
+                    "uuid": "82233abb-0cb7-45f9-aa2f-7be68435ddb5"
+                },
+                {
+                    "description": "Track [+9V] on F.Cu, length 1.5387 mm",
+                    "pos": {
+                        "x": 142.01,
+                        "y": 42.908
+                    },
+                    "uuid": "720fabc0-a834-4e82-91a5-e6b5a726d0f9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint FS2",
+                    "pos": {
+                        "x": 146.825,
+                        "y": 133.57
+                    },
+                    "uuid": "5ede4a69-90fa-4c1b-8edf-9e4c3d0ff37d"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 158.6,
+                        "y": 125.973
+                    },
+                    "uuid": "bb8afde8-83e7-4791-b791-6afa83c65199"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 126.875
+                    },
+                    "uuid": "7e32253d-b69f-4ac3-be17-25c46440c92f"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 158.6,
+                        "y": 125.973
+                    },
+                    "uuid": "bb8afde8-83e7-4791-b791-6afa83c65199"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 126.875
+                    },
+                    "uuid": "7e32253d-b69f-4ac3-be17-25c46440c92f"
+                },
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 125.4,
+                        "y": 125.925
+                    },
+                    "uuid": "fa2dc0c5-daa5-4fc0-a333-ebedd462bd06"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint LED2",
+                    "pos": {
+                        "x": 162.735,
+                        "y": 125.01
+                    },
+                    "uuid": "8543283b-e5f4-4c98-a8b1-769e1d98fed2"
+                },
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 158.6,
+                        "y": 125.973
+                    },
+                    "uuid": "bb8afde8-83e7-4791-b791-6afa83c65199"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 144.04,
+                        "y": 46.89
+                    },
+                    "uuid": "946274c4-f00b-476c-971e-6beeb47f83d9"
+                },
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 158.65,
+                        "y": 56.53
+                    },
+                    "uuid": "c8fd90d8-71c4-4c32-bf63-3a7d6bd867ec"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U9",
+                    "pos": {
+                        "x": 131.225,
+                        "y": 89.375
+                    },
+                    "uuid": "d7605ce0-94ab-4498-bb7d-c7b34daa84ee"
+                },
+                {
+                    "description": "Footprint C48",
+                    "pos": {
+                        "x": 137.19995,
+                        "y": 98.774999
+                    },
+                    "uuid": "ffff8f6a-23ff-454a-8e41-a5e771ca5c0e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 125.4,
+                        "y": 125.925
+                    },
+                    "uuid": "fa2dc0c5-daa5-4fc0-a333-ebedd462bd06"
+                },
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 123.735,
+                        "y": 125.01
+                    },
+                    "uuid": "ffd068c6-0ebb-4c01-a883-8c22f186d8e5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 125.875
+                    },
+                    "uuid": "2ad2b2c5-87e7-4811-9f27-71cedd4ed90f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-RK)] of D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 127.675
+                    },
+                    "uuid": "e96765bc-e8b5-4c21-b5c0-c95334d4c5a7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [LED_G_ALT] of D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 124.075
+                    },
+                    "uuid": "a8e3d87f-3764-4ff2-8cb0-6c1a5b5d6938"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [LED_B_ALT] of D3",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 122.275
+                    },
+                    "uuid": "bd865149-ec76-428c-a449-68b08a2fd865"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

@@ -1,0 +1,172 @@
+{
+ "fallback": {},
+ "id": "overset__trackball__trackball",
+ "index": 0,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+  "items": [
+   {
+    "description": "Zone [Net-(Q1-Pad2)] on F.Cu and B.Cu, priority 0",
+    "pos": {
+     "x": 170.5,
+     "y": 168.4
+    },
+    "uuid": "9e93cc1f-5bc3-4044-868b-53777420f75b"
+   },
+   {
+    "description": "Pad 9 [Net-(Q1-Pad2)] of U1 on F.Cu",
+    "pos": {
+     "x": 153.95,
+     "y": 126.72
+    },
+    "uuid": "ad861157-3241-4143-a92c-f608857c44d6"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "11f341b7-1b26-4a61-9902-cc3cddad1eeb": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "Adafruit_QT_PY_M0",
+   "locked": false,
+   "pads": [
+    "7b74d7fa-bbf3-41f9-85d1-0ddcba3a937f",
+    "0e24ede9-0ddb-4557-b8de-fb2c5fdbc91b",
+    "3541feeb-7b67-4225-89c7-04076d80df22",
+    "ba2a1666-a6a0-44d0-8d98-2946a6fb3615",
+    "c8c7a47c-0e9e-4970-9186-fa232a201ac9",
+    "ae67d748-8d91-43fb-add5-a3474e6cfb98",
+    "1109d693-d4c8-445f-a72a-38a7e0b5fd9e",
+    "0854b9b5-99f9-4477-99a9-6560646c15cc",
+    "ad861157-3241-4143-a92c-f608857c44d6",
+    "3cf314af-dc9b-4004-8f73-91d50f7cb272",
+    "9e085053-789c-4d6b-92cd-d6c84dddc31f",
+    "fb107807-c4bc-4769-bfe2-bcb73575d7e4",
+    "767738cd-f2b8-48d5-82ad-61be80e850bd",
+    "89428b8e-8dd3-4274-b3e5-1fe33174497b"
+   ],
+   "pos": [
+    144.5,
+    131.8
+   ],
+   "ref": "U1",
+   "value": "Adafruit_QT_Py_M0"
+  },
+  "9e93cc1f-5bc3-4044-868b-53777420f75b": {
+   "box": [
+    118.0,
+    118.5,
+    170.5,
+    168.4
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "Net-(Q1-Pad2)",
+   "polygon": [
+    [
+     [
+      [
+       170.5,
+       168.4
+      ],
+      [
+       118.0,
+       168.4
+      ],
+      [
+       118.0,
+       118.5
+      ],
+      [
+       170.5,
+       118.5
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "ad861157-3241-4143-a92c-f608857c44d6": {
+   "box": [
+    152.45,
+    125.97,
+    155.45,
+    127.47
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "9",
+   "net": "Net-(Q1-Pad2)",
+   "parent": "11f341b7-1b26-4a61-9902-cc3cddad1eeb",
+   "polygon": [
+    [
+     [
+      [
+       155.45,
+       125.97
+      ],
+      [
+       155.45,
+       127.47
+      ],
+      [
+       152.45,
+       127.47
+      ],
+      [
+       152.45,
+       125.97
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    153.95,
+    126.72
+   ],
+   "ref": "U1",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.508,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/overset/trackball/blob/3f891175c79be83c40a5d55cc34265002f43ee25/PCB-dual/trackball.kicad_pcb"
+}

@@ -1,0 +1,4292 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:53+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3503 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 131.192,
+                        "y": 147.284
+                    },
+                    "uuid": "7ed8f871-b9e3-4348-be06-1d6abf7c38f5"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 4.5172 mm",
+                    "pos": {
+                        "x": 91.714101,
+                        "y": 146.806701
+                    },
+                    "uuid": "0daaeb8e-aa5f-4438-bde2-4e33912c4e5d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3503 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 131.192,
+                        "y": 147.284
+                    },
+                    "uuid": "7ed8f871-b9e3-4348-be06-1d6abf7c38f5"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 1.2138 mm",
+                    "pos": {
+                        "x": 90.8558,
+                        "y": 145.9484
+                    },
+                    "uuid": "845ea47c-004c-416c-8fb4-cecc44558421"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3503 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 131.192,
+                        "y": 147.284
+                    },
+                    "uuid": "7ed8f871-b9e3-4348-be06-1d6abf7c38f5"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 1.4279 mm",
+                    "pos": {
+                        "x": 96.231299,
+                        "y": 146.806701
+                    },
+                    "uuid": "88f9d1db-4a24-49a3-b8d2-f4fdcda9f49e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4970 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 133.732,
+                        "y": 50.062
+                    },
+                    "uuid": "b7cd0853-84f6-4e51-a471-df946303665a"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of H7",
+                    "pos": {
+                        "x": 130.23501,
+                        "y": 51.12099
+                    },
+                    "uuid": "d87450bb-23e8-4109-8a21-b2c18ba763cd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4300 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 133.732,
+                        "y": 50.062
+                    },
+                    "uuid": "b7cd0853-84f6-4e51-a471-df946303665a"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of H9",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 143.728
+                    },
+                    "uuid": "21941731-dd04-4e89-b691-c6584458281f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4530 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 131.192,
+                        "y": 147.284
+                    },
+                    "uuid": "7ed8f871-b9e3-4348-be06-1d6abf7c38f5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of H10",
+                    "pos": {
+                        "x": 80.70501,
+                        "y": 143.83099
+                    },
+                    "uuid": "19b3917b-4b64-499f-add4-2aefb93a3f81"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/PIN_MODE] on B.Cu, length 4.6373 mm",
+                    "pos": {
+                        "x": 97.250272,
+                        "y": 117.818
+                    },
+                    "uuid": "d4fe4af7-5b9e-4428-af90-d5fb63b53414"
+                },
+                {
+                    "description": "Track [/BM1366/INV_CLKO] on B.Cu, length 2.0899 mm",
+                    "pos": {
+                        "x": 97.175536,
+                        "y": 117.318
+                    },
+                    "uuid": "e43a1ab6-dad9-4b40-b944-6fbe21696ddd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/INV_CLKO] on B.Cu, length 2.0899 mm",
+                    "pos": {
+                        "x": 97.175536,
+                        "y": 117.318
+                    },
+                    "uuid": "e43a1ab6-dad9-4b40-b944-6fbe21696ddd"
+                },
+                {
+                    "description": "Track [/BM1366/PIN_MODE] on B.Cu, length 5.4457 mm",
+                    "pos": {
+                        "x": 102.696,
+                        "y": 117.818
+                    },
+                    "uuid": "f0ea038f-750c-4ced-8aea-0c23231bbfc2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/PIN_MODE] on B.Cu, length 4.6373 mm",
+                    "pos": {
+                        "x": 97.250272,
+                        "y": 117.818
+                    },
+                    "uuid": "d4fe4af7-5b9e-4428-af90-d5fb63b53414"
+                },
+                {
+                    "description": "Track [/BM1366/INV_CLKO] on B.Cu, length 3.2671 mm",
+                    "pos": {
+                        "x": 95.697736,
+                        "y": 118.7958
+                    },
+                    "uuid": "e68ce35a-ebf6-49ab-ac53-6b04616ba8b8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.6750 mm",
+                    "pos": {
+                        "x": 90.89,
+                        "y": 100.515
+                    },
+                    "uuid": "1b847ff9-d13e-4b8f-94a8-162e4d046f7b"
+                },
+                {
+                    "description": "Pad 3 [unconnected-(U10-FS1-Pad3)] of U10 on F.Cu",
+                    "pos": {
+                        "x": 90.89,
+                        "y": 99.865
+                    },
+                    "uuid": "a5e0a576-c9c5-4f73-bf91-8442c22d5fa6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1924 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 3.6200 mm",
+                    "pos": {
+                        "x": 95.64,
+                        "y": 138.48
+                    },
+                    "uuid": "14b3812e-cf41-43f6-98f1-dd85cf62c35d"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 138.646336
+                    },
+                    "uuid": "db341e73-9c38-4527-8c0d-4d29ea7daa61"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/VDD] on F.Cu, length 1.8730 mm",
+                    "pos": {
+                        "x": 112.12,
+                        "y": 75.247
+                    },
+                    "uuid": "1fad38b2-9674-4a78-ade0-1265a51ff3ce"
+                },
+                {
+                    "description": "Track [/ESP32/PWR_EN] on F.Cu, length 1.3120 mm",
+                    "pos": {
+                        "x": 111.132264,
+                        "y": 75.66
+                    },
+                    "uuid": "bfc8c160-77c9-4d8a-803e-f59ffc6d1db9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.9006 mm",
+                    "pos": {
+                        "x": 112.9225,
+                        "y": 101.108938
+                    },
+                    "uuid": "1c6c795c-0438-4247-a829-a6a2b9db1b09"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 3.1731 mm",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 101.508702
+                    },
+                    "uuid": "ebd9a652-057a-47dc-b73a-caf2b0be5d15"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 9.3256 mm",
+                    "pos": {
+                        "x": 88.2036,
+                        "y": 125.9692
+                    },
+                    "uuid": "29ae5c4c-6f95-41f4-9e24-998fe829b052"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.8772 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 131.617753
+                    },
+                    "uuid": "e98b10df-d487-4515-ac78-6cfd73ae536e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1969 mm)",
+            "items": [
+                {
+                    "description": "Track [/VDD] on F.Cu, length 1.3859 mm",
+                    "pos": {
+                        "x": 112.12,
+                        "y": 77.12
+                    },
+                    "uuid": "4d925e0b-a263-4d5e-99e3-05f98288f971"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 14.0403 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 75.370836
+                    },
+                    "uuid": "8310235d-1798-49b2-a067-cacb72f393f1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 17.6420 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 125.7406
+                    },
+                    "uuid": "0d26e6de-ce4d-4acf-9eed-28720d2b7206"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 6.0022 mm",
+                    "pos": {
+                        "x": 94.7978,
+                        "y": 119.375
+                    },
+                    "uuid": "2e72ff6c-47da-4fb4-8cf2-76ac094947a5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 3.7276 mm",
+                    "pos": {
+                        "x": 115.206736,
+                        "y": 72.735
+                    },
+                    "uuid": "030832d3-e0d7-4674-8e4b-499e6a4ad03d"
+                },
+                {
+                    "description": "Track [/VDD] on F.Cu, length 4.7770 mm",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 67.97
+                    },
+                    "uuid": "54b24658-fe43-4280-a17d-12c5fd856fa5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9281 mm",
+                    "pos": {
+                        "x": 112.9225,
+                        "y": 102.037
+                    },
+                    "uuid": "7db57692-efc5-4f1e-b00d-6a567271264f"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 3.1731 mm",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 101.508702
+                    },
+                    "uuid": "ebd9a652-057a-47dc-b73a-caf2b0be5d15"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1734 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 0.0269 mm",
+                    "pos": {
+                        "x": 92.02,
+                        "y": 138.48
+                    },
+                    "uuid": "567badd1-4ae0-4c2f-8c3d-951f15c7cd88"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 138.646336
+                    },
+                    "uuid": "db341e73-9c38-4527-8c0d-4d29ea7daa61"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/VDD] on F.Cu, length 12.1720 mm",
+                    "pos": {
+                        "x": 104.111383,
+                        "y": 61.7906
+                    },
+                    "uuid": "6afca391-0900-48dc-ba85-cfddca071c33"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.89,
+                        "y": 62.47
+                    },
+                    "uuid": "6cbed93f-82ba-4d69-93b4-44ab6353a36a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.3406 mm",
+                    "pos": {
+                        "x": 91.98,
+                        "y": 135.225817
+                    },
+                    "uuid": "7f21c2a3-3684-490f-816a-c0b49aee4ee5"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.8772 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 131.617753
+                    },
+                    "uuid": "e98b10df-d487-4515-ac78-6cfd73ae536e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Pad 10 [/3V3] of U8 on F.Cu",
+                    "pos": {
+                        "x": 85.5025,
+                        "y": 83.395
+                    },
+                    "uuid": "a2199361-8d82-4cea-b7dd-3d14c7116a2e"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8037 mm",
+                    "pos": {
+                        "x": 86.306158,
+                        "y": 82.745
+                    },
+                    "uuid": "ce42a436-b00e-4d84-a38f-c3554518b973"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/VDD] on F.Cu, length 3.5355 mm",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 72.747
+                    },
+                    "uuid": "b3987f59-a03a-439d-9b73-4ba36d2a202d"
+                },
+                {
+                    "description": "Track [/ESP32/PWR_EN] on F.Cu, length 1.3120 mm",
+                    "pos": {
+                        "x": 111.132264,
+                        "y": 75.66
+                    },
+                    "uuid": "bfc8c160-77c9-4d8a-803e-f59ffc6d1db9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.3406 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 135.394153
+                    },
+                    "uuid": "7f043c2d-d604-4a00-8617-cd68c11fb20a"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.98,
+                        "y": 138.478
+                    },
+                    "uuid": "97062051-d915-4a28-8d6a-3ffd586b581d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Pad 12 [/Power/VIN] of U8 on F.Cu",
+                    "pos": {
+                        "x": 85.5025,
+                        "y": 82.095
+                    },
+                    "uuid": "35588d06-16b1-4746-8898-3e2e92ddaebf"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.5678 mm",
+                    "pos": {
+                        "x": 87.414791,
+                        "y": 81.636367
+                    },
+                    "uuid": "d7c90e29-eca6-4fa4-950a-9e7739e7c3ef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 138.646336
+                    },
+                    "uuid": "db341e73-9c38-4527-8c0d-4d29ea7daa61"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 0.0297 mm",
+                    "pos": {
+                        "x": 92.001,
+                        "y": 138.499
+                    },
+                    "uuid": "e45cb2f3-5f69-4773-ab53-49ba398fe50a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4706 mm",
+                    "pos": {
+                        "x": 114.266438,
+                        "y": 99.765
+                    },
+                    "uuid": "db5f8dbe-1f9e-45b6-88b4-3325a09ce329"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 3.1731 mm",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 101.508702
+                    },
+                    "uuid": "ebd9a652-057a-47dc-b73a-caf2b0be5d15"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1811 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.774,
+                        "y": 114.9096
+                    },
+                    "uuid": "4a28c9d5-2ae8-4499-9ca0-5e8eac0c8eef"
+                },
+                {
+                    "description": "Track [/BM1366/BO] on F.Cu, length 0.5631 mm",
+                    "pos": {
+                        "x": 96.995638,
+                        "y": 113.825659
+                    },
+                    "uuid": "9958234f-fb0c-4b0c-826e-740e412321b0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.4802 mm",
+                    "pos": {
+                        "x": 88.2036,
+                        "y": 131.449417
+                    },
+                    "uuid": "e7630de0-8075-48eb-8f04-13932788d971"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.8772 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 131.617753
+                    },
+                    "uuid": "e98b10df-d487-4515-ac78-6cfd73ae536e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 0.1406 mm",
+                    "pos": {
+                        "x": 110.6594,
+                        "y": 82.3894
+                    },
+                    "uuid": "30cf0a24-ebee-43e7-9777-fd25daf52d02"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 7.7700 mm",
+                    "pos": {
+                        "x": 117.3658,
+                        "y": 82.7958
+                    },
+                    "uuid": "42a674a9-fc8f-49d2-add0-3d93440c5ec4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1734 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 138.646336
+                    },
+                    "uuid": "db341e73-9c38-4527-8c0d-4d29ea7daa61"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 1.3718 mm",
+                    "pos": {
+                        "x": 92.971,
+                        "y": 139.469
+                    },
+                    "uuid": "ed74fb10-06d9-4163-8091-eb96752f5bc9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 5.5130 mm",
+                    "pos": {
+                        "x": 120.4802,
+                        "y": 91.423175
+                    },
+                    "uuid": "08c3ec8b-07b5-4d4b-99bc-1b24c6a56e97"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 5.6182 mm",
+                    "pos": {
+                        "x": 120.8866,
+                        "y": 91.254839
+                    },
+                    "uuid": "55c52597-641d-4657-b2aa-a0d31b492962"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.109,
+                        "y": 112.124
+                    },
+                    "uuid": "3e1ca6e9-7a76-4c5a-96cb-9cd3702a6e05"
+                },
+                {
+                    "description": "Track [/BM1366/NRSTO] on F.Cu, length 1.3005 mm",
+                    "pos": {
+                        "x": 96.967045,
+                        "y": 112.836955
+                    },
+                    "uuid": "4f75da1f-dce4-490b-acbb-bf32ad442e18"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 5.0194 mm",
+                    "pos": {
+                        "x": 126.3626,
+                        "y": 91.7114
+                    },
+                    "uuid": "5c02e96d-f756-47f8-b8ab-31efb53e4e76"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 1.1071 mm",
+                    "pos": {
+                        "x": 121.263025,
+                        "y": 92.206
+                    },
+                    "uuid": "a5e9d7e3-4609-4a9a-abf0-8252c05f38ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.765794,
+                        "y": 86.853684
+                    },
+                    "uuid": "6343cdfa-2ee1-487e-b48b-a84e864b58fc"
+                },
+                {
+                    "description": "Track [/SCL] on F.Cu, length 1.2326 mm",
+                    "pos": {
+                        "x": 84.630946,
+                        "y": 87.948642
+                    },
+                    "uuid": "9209d62a-e96d-48a2-b191-3cb1d94451d7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 7.7700 mm",
+                    "pos": {
+                        "x": 117.3658,
+                        "y": 82.7958
+                    },
+                    "uuid": "42a674a9-fc8f-49d2-add0-3d93440c5ec4"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 6.9800 mm",
+                    "pos": {
+                        "x": 117.6394,
+                        "y": 82.3894
+                    },
+                    "uuid": "6b2fc36c-b6a2-47e9-924a-ef9150d565a9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1976 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/0V8] on B.Cu, length 5.2612 mm",
+                    "pos": {
+                        "x": 110.1374,
+                        "y": 119.2554
+                    },
+                    "uuid": "4e854442-08ca-4547-8aaa-88ef4fa0cc38"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.862,
+                        "y": 121.832
+                    },
+                    "uuid": "517e278b-7c81-4be9-8ef8-8e2b50734f0d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 5.5130 mm",
+                    "pos": {
+                        "x": 120.4802,
+                        "y": 91.423175
+                    },
+                    "uuid": "08c3ec8b-07b5-4d4b-99bc-1b24c6a56e97"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 0.6457 mm",
+                    "pos": {
+                        "x": 121.343161,
+                        "y": 91.7114
+                    },
+                    "uuid": "aa16a7e8-fadf-4e05-9bd7-890cdc9afd5f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.630946,
+                        "y": 87.948642
+                    },
+                    "uuid": "14d51602-c97f-4560-9574-f91e050071fd"
+                },
+                {
+                    "description": "Via [/3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.7,
+                        "y": 87.75
+                    },
+                    "uuid": "807dff0b-87cc-423c-b528-77036ed90870"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [unconnected-(U12-GPIO7/TOUCH7/ADC1_CH6-Pad7)] of U12 on B.Cu",
+                    "pos": {
+                        "x": 118.07,
+                        "y": 81.36
+                    },
+                    "uuid": "00b5338b-d6ad-4efb-b3eb-6ab5b3b1ebd0"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 4.5922 mm",
+                    "pos": {
+                        "x": 120.8866,
+                        "y": 85.6366
+                    },
+                    "uuid": "ec8647af-412c-45aa-aa45-c8f8e53a2528"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 5.6182 mm",
+                    "pos": {
+                        "x": 120.8866,
+                        "y": 91.254839
+                    },
+                    "uuid": "55c52597-641d-4657-b2aa-a0d31b492962"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 1.1071 mm",
+                    "pos": {
+                        "x": 121.263025,
+                        "y": 92.206
+                    },
+                    "uuid": "a5e9d7e3-4609-4a9a-abf0-8252c05f38ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1580 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCL] on B.Cu, length 24.5440 mm",
+                    "pos": {
+                        "x": 88.664,
+                        "y": 96.346
+                    },
+                    "uuid": "01dc9700-1ca4-40d3-8356-c3c9bf250da1"
+                },
+                {
+                    "description": "Track [/SDA] on B.Cu, length 1.0946 mm",
+                    "pos": {
+                        "x": 89.85,
+                        "y": 97.94
+                    },
+                    "uuid": "f34f0d6e-f9e6-48b5-ad60-94c21993c4d8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCL] on B.Cu, length 1.1586 mm",
+                    "pos": {
+                        "x": 86.97,
+                        "y": 57.860132
+                    },
+                    "uuid": "2612aa33-75d7-4a46-ba81-79274e7d3a3a"
+                },
+                {
+                    "description": "Pad 4 [/SDA] of J9 on B.Cu",
+                    "pos": {
+                        "x": 88.855,
+                        "y": 57.9
+                    },
+                    "uuid": "cdca2923-c4d8-4b06-a2cf-0574d264fb72"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 5.1787 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 73.971136
+                    },
+                    "uuid": "4ed26052-aced-4bbb-a7e9-cb962752d8fd"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 5.1850 mm",
+                    "pos": {
+                        "x": 92.3132,
+                        "y": 73.8028
+                    },
+                    "uuid": "72d8e9a3-7140-4297-95df-04164f75b963"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1568 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 12.5758 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 68.7924
+                    },
+                    "uuid": "3753554a-3299-4f1e-b2d7-8a8dc1f402c1"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 3.6812 mm",
+                    "pos": {
+                        "x": 99.068,
+                        "y": 61.863
+                    },
+                    "uuid": "7e889ec3-3bff-46e3-9aa3-38397b879387"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.9805 mm",
+                    "pos": {
+                        "x": 91.183,
+                        "y": 122.651
+                    },
+                    "uuid": "18623d41-ca3d-444e-9552-86c09a9c4605"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 3.4006 mm",
+                    "pos": {
+                        "x": 95.3092,
+                        "y": 123.08
+                    },
+                    "uuid": "7f91b379-7516-4920-aebd-05cc1360fc8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCL] on B.Cu, length 5.3401 mm",
+                    "pos": {
+                        "x": 87.789268,
+                        "y": 58.6794
+                    },
+                    "uuid": "a4289c7f-dd0b-444f-ae31-d4be4208f87c"
+                },
+                {
+                    "description": "Pad 4 [/SDA] of J9 on B.Cu",
+                    "pos": {
+                        "x": 88.855,
+                        "y": 57.9
+                    },
+                    "uuid": "cdca2923-c4d8-4b06-a2cf-0574d264fb72"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1568 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 12.5758 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 68.7924
+                    },
+                    "uuid": "3753554a-3299-4f1e-b2d7-8a8dc1f402c1"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 2.7550 mm",
+                    "pos": {
+                        "x": 96.313,
+                        "y": 61.863
+                    },
+                    "uuid": "a48245eb-9690-4024-b8f1-ef71aca0b24a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.9805 mm",
+                    "pos": {
+                        "x": 91.183,
+                        "y": 122.651
+                    },
+                    "uuid": "18623d41-ca3d-444e-9552-86c09a9c4605"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 4.4552 mm",
+                    "pos": {
+                        "x": 90.854,
+                        "y": 123.08
+                    },
+                    "uuid": "b375ec36-52ae-4aaf-802f-544088bbd60b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 86.31429
+                    },
+                    "uuid": "01cbbd94-be1f-4bfc-bfb4-ef9b90694c62"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 12.0112 mm",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 82.296
+                    },
+                    "uuid": "cd956745-c372-4df3-838e-95abced6b7ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/VDD] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.1499,
+                        "y": 66.17
+                    },
+                    "uuid": "0d18bcaa-8f15-4b77-8f48-760b97cc7f83"
+                },
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 9.2748 mm",
+                    "pos": {
+                        "x": 121.8288,
+                        "y": 67.53
+                    },
+                    "uuid": "903a2950-62c5-4839-8a18-03c12054fe7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1815 mm)",
+            "items": [
+                {
+                    "description": "Via [/3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.7,
+                        "y": 87.75
+                    },
+                    "uuid": "807dff0b-87cc-423c-b528-77036ed90870"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 1.1469 mm",
+                    "pos": {
+                        "x": 84.630946,
+                        "y": 87.678946
+                    },
+                    "uuid": "deb8c795-9820-4c3b-a9bf-f60129d33357"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 86.31429
+                    },
+                    "uuid": "01cbbd94-be1f-4bfc-bfb4-ef9b90694c62"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 4.5720 mm",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 86.868
+                    },
+                    "uuid": "e104fbc2-9f0b-4c73-9f2d-b8827ac6a110"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1568 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 5.1787 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 73.971136
+                    },
+                    "uuid": "4ed26052-aced-4bbb-a7e9-cb962752d8fd"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 9.5527 mm",
+                    "pos": {
+                        "x": 92.3132,
+                        "y": 68.6178
+                    },
+                    "uuid": "e8732ede-25b6-4466-995e-a8ee786e049b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1950 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 17.6420 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 125.7406
+                    },
+                    "uuid": "0d26e6de-ce4d-4acf-9eed-28720d2b7206"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.4802 mm",
+                    "pos": {
+                        "x": 88.2036,
+                        "y": 131.449417
+                    },
+                    "uuid": "e7630de0-8075-48eb-8f04-13932788d971"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.3406 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 135.394153
+                    },
+                    "uuid": "7f043c2d-d604-4a00-8617-cd68c11fb20a"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.4802 mm",
+                    "pos": {
+                        "x": 88.2036,
+                        "y": 131.449417
+                    },
+                    "uuid": "e7630de0-8075-48eb-8f04-13932788d971"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.4918 mm",
+                    "pos": {
+                        "x": 114.739272,
+                        "y": 73.7772
+                    },
+                    "uuid": "50ec4ab4-6f0d-4258-ba3b-112accee161c"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 3.1288 mm",
+                    "pos": {
+                        "x": 114.907608,
+                        "y": 74.1836
+                    },
+                    "uuid": "55eae63c-03b4-44b8-8437-9cc8e930f727"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1981 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 0.6780 mm",
+                    "pos": {
+                        "x": 91.0942,
+                        "y": 139.125736
+                    },
+                    "uuid": "82265854-5547-4ef4-bf8f-fac51812e756"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 1.3718 mm",
+                    "pos": {
+                        "x": 92.971,
+                        "y": 139.469
+                    },
+                    "uuid": "ed74fb10-06d9-4163-8091-eb96752f5bc9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.4918 mm",
+                    "pos": {
+                        "x": 114.739272,
+                        "y": 73.7772
+                    },
+                    "uuid": "50ec4ab4-6f0d-4258-ba3b-112accee161c"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 5.6182 mm",
+                    "pos": {
+                        "x": 120.8866,
+                        "y": 91.254839
+                    },
+                    "uuid": "55c52597-641d-4657-b2aa-a0d31b492962"
+                },
+                {
+                    "description": "Track [Net-(U12-GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+)] on B.Cu, length 4.4044 mm",
+                    "pos": {
+                        "x": 120.4802,
+                        "y": 85.9102
+                    },
+                    "uuid": "c17aeaa1-38b9-4c22-a85b-f04d09746bd0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.3406 mm",
+                    "pos": {
+                        "x": 91.98,
+                        "y": 135.225817
+                    },
+                    "uuid": "7f21c2a3-3684-490f-816a-c0b49aee4ee5"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 3.2522 mm",
+                    "pos": {
+                        "x": 91.5736,
+                        "y": 138.646336
+                    },
+                    "uuid": "db341e73-9c38-4527-8c0d-4d29ea7daa61"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/CLKI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.844,
+                        "y": 116.4959
+                    },
+                    "uuid": "11b43322-f8c9-4532-95f5-289a211d545c"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 1.8896 mm",
+                    "pos": {
+                        "x": 116.334852,
+                        "y": 117.1753
+                    },
+                    "uuid": "46b0495a-c794-44aa-81b2-4b339b86c825"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1746 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 102.053
+                    },
+                    "uuid": "8fbeafff-90b5-4736-b62e-31db487f3c5e"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 112.9225,
+                        "y": 102.037
+                    },
+                    "uuid": "b4a36c23-9a87-4fe5-a6fe-87a8008c580f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [/5V] of J4",
+                    "pos": {
+                        "x": 92.161,
+                        "y": 143.622
+                    },
+                    "uuid": "c309a4bf-907a-4b8f-824d-5940b1524b83"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 5.2401 mm",
+                    "pos": {
+                        "x": 91.0942,
+                        "y": 144.3658
+                    },
+                    "uuid": "e0b1ec7d-9a1b-4930-96ba-a76c2e82e2e5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1891 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/BO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.995638,
+                        "y": 113.825659
+                    },
+                    "uuid": "40ab71f3-613a-4b06-89c4-76131cab0174"
+                },
+                {
+                    "description": "Via [/BM1366/NRSTO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.967045,
+                        "y": 112.836955
+                    },
+                    "uuid": "7d17784a-5a7f-4c6e-90dd-e601e004e7da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 3.0929 mm",
+                    "pos": {
+                        "x": 99.4012,
+                        "y": 114.311
+                    },
+                    "uuid": "3cc2267c-c71c-466e-a9aa-5596ecd61d5a"
+                },
+                {
+                    "description": "Via [/BM1366/NRSTO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.967045,
+                        "y": 112.836955
+                    },
+                    "uuid": "7d17784a-5a7f-4c6e-90dd-e601e004e7da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)",
+            "items": [
+                {
+                    "description": "Track [/Power/OUT0] on F.Cu, length 4.1510 mm",
+                    "pos": {
+                        "x": 93.399,
+                        "y": 72.582
+                    },
+                    "uuid": "8bef5d89-4322-4846-a1f8-efc37a1434ce"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 105.549,
+                        "y": 72.315
+                    },
+                    "uuid": "0118ce11-be30-4cc6-9c75-bc9c30392647"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 5.2745 mm",
+                    "pos": {
+                        "x": 121.4224,
+                        "y": 70.0476
+                    },
+                    "uuid": "d63182f8-9425-4950-95b2-bab9bb03510a"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 119.454234,
+                        "y": 70.914234
+                    },
+                    "uuid": "d6ab79b1-e015-495e-990d-b9470862a7b5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/BO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.995638,
+                        "y": 113.825659
+                    },
+                    "uuid": "40ab71f3-613a-4b06-89c4-76131cab0174"
+                },
+                {
+                    "description": "Track [/BM1366/NRSTO] on B.Cu, length 2.7945 mm",
+                    "pos": {
+                        "x": 96.967045,
+                        "y": 112.836955
+                    },
+                    "uuid": "690c191e-e0f5-4e3b-87a3-f1b8eddfbb64"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 5.1787 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 73.971136
+                    },
+                    "uuid": "4ed26052-aced-4bbb-a7e9-cb962752d8fd"
+                },
+                {
+                    "description": "Via [/Power/OUT0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.399,
+                        "y": 72.582
+                    },
+                    "uuid": "c4439bcb-5b14-4506-a5e0-d988c21b3d56"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1811 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.774,
+                        "y": 114.9096
+                    },
+                    "uuid": "4a28c9d5-2ae8-4499-9ca0-5e8eac0c8eef"
+                },
+                {
+                    "description": "Track [/BM1366/BO] on F.Cu, length 6.8339 mm",
+                    "pos": {
+                        "x": 96.597497,
+                        "y": 114.2238
+                    },
+                    "uuid": "c95b50ae-df19-4076-a4b6-ebdaea039715"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 86.31429
+                    },
+                    "uuid": "01cbbd94-be1f-4bfc-bfb4-ef9b90694c62"
+                },
+                {
+                    "description": "Track [/Power/OUT0] on B.Cu, length 6.2893 mm",
+                    "pos": {
+                        "x": 89.08,
+                        "y": 90.096
+                    },
+                    "uuid": "b914aa21-0021-4ca7-8cd3-c51faa7c604b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 86.31429
+                    },
+                    "uuid": "01cbbd94-be1f-4bfc-bfb4-ef9b90694c62"
+                },
+                {
+                    "description": "Track [/Power/OUT0] on B.Cu, length 12.3973 mm",
+                    "pos": {
+                        "x": 84.6328,
+                        "y": 82.632672
+                    },
+                    "uuid": "d02adec6-f225-4910-97bc-377f0474cb97"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1919 mm)",
+            "items": [
+                {
+                    "description": "Via [/3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.092,
+                        "y": 109.0168
+                    },
+                    "uuid": "cbe027d3-d71b-40eb-9bde-a10784e6155c"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0826,
+                        "y": 109.0676
+                    },
+                    "uuid": "f3071ead-083c-4c5d-b336-df29306abc5c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 3.8500 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 86.31429
+                    },
+                    "uuid": "01cbbd94-be1f-4bfc-bfb4-ef9b90694c62"
+                },
+                {
+                    "description": "Track [/Power/OUT0] on B.Cu, length 3.0161 mm",
+                    "pos": {
+                        "x": 84.6328,
+                        "y": 85.6488
+                    },
+                    "uuid": "d25bd4e8-85e9-48e0-8f1c-c8c41b5d24b6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1842 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/CO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.996,
+                        "y": 117.5512
+                    },
+                    "uuid": "06ebefd4-2193-4515-b8f8-01462836c62d"
+                },
+                {
+                    "description": "Track [/BM1366/CLKO] on F.Cu, length 5.8928 mm",
+                    "pos": {
+                        "x": 95.5802,
+                        "y": 116.84
+                    },
+                    "uuid": "3fff12e2-66a1-4eb4-88a2-2af248d3695c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/1V8] on F.Cu, length 6.4630 mm",
+                    "pos": {
+                        "x": 113.63,
+                        "y": 115.16
+                    },
+                    "uuid": "969ee463-c184-4cb9-8f7d-b8d34ec61a43"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.099642,
+                        "y": 112.550642
+                    },
+                    "uuid": "ff3fcebc-b9a8-4194-875e-218ffc16a865"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/0V8] on B.Cu, length 5.2612 mm",
+                    "pos": {
+                        "x": 110.1374,
+                        "y": 119.2554
+                    },
+                    "uuid": "4e854442-08ca-4547-8aaa-88ef4fa0cc38"
+                },
+                {
+                    "description": "Via [/BM1366/1V8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 109.458,
+                        "y": 122.723
+                    },
+                    "uuid": "a87565f1-6abf-487c-b4e6-844600686708"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD1_1] on B.Cu, length 2.2731 mm",
+                    "pos": {
+                        "x": 98.1456,
+                        "y": 111.210664
+                    },
+                    "uuid": "36ded4c4-b599-438d-b84a-9d9fe518ad62"
+                },
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 3.1936 mm",
+                    "pos": {
+                        "x": 97.409,
+                        "y": 111.0488
+                    },
+                    "uuid": "ca9e8ff0-79ed-41bc-9133-d886d6d25657"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD1_1] on B.Cu, length 2.9431 mm",
+                    "pos": {
+                        "x": 99.752936,
+                        "y": 112.818
+                    },
+                    "uuid": "8e8351c6-bc32-4223-91eb-9c715fe982de"
+                },
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 3.1936 mm",
+                    "pos": {
+                        "x": 97.409,
+                        "y": 111.0488
+                    },
+                    "uuid": "ca9e8ff0-79ed-41bc-9133-d886d6d25657"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD1_1] on B.Cu, length 3.5401 mm",
+                    "pos": {
+                        "x": 98.1456,
+                        "y": 107.6706
+                    },
+                    "uuid": "bf735571-665e-4100-9083-4c60ca8b59d9"
+                },
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 3.1936 mm",
+                    "pos": {
+                        "x": 97.409,
+                        "y": 111.0488
+                    },
+                    "uuid": "ca9e8ff0-79ed-41bc-9133-d886d6d25657"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 3.0288 mm",
+                    "pos": {
+                        "x": 99.6672,
+                        "y": 113.307
+                    },
+                    "uuid": "4b35f76d-a94b-41b5-9279-af1708cfc7c6"
+                },
+                {
+                    "description": "Track [/BM1366/VDD3_1] on B.Cu, length 4.0984 mm",
+                    "pos": {
+                        "x": 99.603464,
+                        "y": 113.818
+                    },
+                    "uuid": "c201d9b9-1274-40a9-857a-2fe255b2387e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 2.0828 mm",
+                    "pos": {
+                        "x": 97.409,
+                        "y": 108.966
+                    },
+                    "uuid": "4e216e42-4272-427b-a053-e61464cb78c7"
+                },
+                {
+                    "description": "Track [/BM1366/VDD3_1] on B.Cu, length 4.0984 mm",
+                    "pos": {
+                        "x": 99.603464,
+                        "y": 113.818
+                    },
+                    "uuid": "c201d9b9-1274-40a9-857a-2fe255b2387e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD3_1] on B.Cu, length 4.0984 mm",
+                    "pos": {
+                        "x": 99.603464,
+                        "y": 113.818
+                    },
+                    "uuid": "c201d9b9-1274-40a9-857a-2fe255b2387e"
+                },
+                {
+                    "description": "Track [/BM1366/VDD2_1] on B.Cu, length 3.1936 mm",
+                    "pos": {
+                        "x": 97.409,
+                        "y": 111.0488
+                    },
+                    "uuid": "ca9e8ff0-79ed-41bc-9133-d886d6d25657"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U9-BOOT)] on F.Cu, length 2.6440 mm",
+                    "pos": {
+                        "x": 94.282,
+                        "y": 71.499
+                    },
+                    "uuid": "2863565f-bd20-473d-b01a-4abdaa468b25"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 105.549,
+                        "y": 72.315
+                    },
+                    "uuid": "0118ce11-be30-4cc6-9c75-bc9c30392647"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 4.3012 mm",
+                    "pos": {
+                        "x": 119.377117,
+                        "y": 74.59
+                    },
+                    "uuid": "a413405c-1ba7-4b99-8655-01ef427c7953"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 4.6366 mm",
+                    "pos": {
+                        "x": 118.0364,
+                        "y": 74.1836
+                    },
+                    "uuid": "c5def2fa-3475-4dc2-afc9-cd05d5fa23d9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(U9-BOOT)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.155,
+                        "y": 71.626
+                    },
+                    "uuid": "631872d7-f935-4f3b-8425-29ca18049204"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 105.549,
+                        "y": 72.315
+                    },
+                    "uuid": "0118ce11-be30-4cc6-9c75-bc9c30392647"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 13.4744 mm",
+                    "pos": {
+                        "x": 113.801868,
+                        "y": 88.834132
+                    },
+                    "uuid": "267cf7f7-b02a-40e4-9c72-601aa8b4e859"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 16.9370 mm",
+                    "pos": {
+                        "x": 125.36,
+                        "y": 100.967
+                    },
+                    "uuid": "ece66748-012a-4ed3-a4c9-1aaba9df08ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.4918 mm",
+                    "pos": {
+                        "x": 114.739272,
+                        "y": 73.7772
+                    },
+                    "uuid": "50ec4ab4-6f0d-4258-ba3b-112accee161c"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 13.2832 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 88.9907
+                    },
+                    "uuid": "f60731f9-0561-4f1c-8333-3d191cbd60a7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/NRSTO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.967045,
+                        "y": 112.836955
+                    },
+                    "uuid": "7d17784a-5a7f-4c6e-90dd-e601e004e7da"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.1052 mm",
+                    "pos": {
+                        "x": 97.2142,
+                        "y": 112.124
+                    },
+                    "uuid": "dd14b035-6b49-4b8d-825c-1444dd920b7f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 1.2818 mm",
+                    "pos": {
+                        "x": 106.453336,
+                        "y": 72.6664
+                    },
+                    "uuid": "09947317-2c51-46d8-9b9d-8895a71fb349"
+                },
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 2.1072 mm",
+                    "pos": {
+                        "x": 106.285,
+                        "y": 72.26
+                    },
+                    "uuid": "193015f3-6b97-4e33-a994-bf18ad9ab845"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 1.2818 mm",
+                    "pos": {
+                        "x": 106.453336,
+                        "y": 72.6664
+                    },
+                    "uuid": "09947317-2c51-46d8-9b9d-8895a71fb349"
+                },
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 6.0398 mm",
+                    "pos": {
+                        "x": 100.2452,
+                        "y": 72.26
+                    },
+                    "uuid": "aacbd41f-a8ba-461e-99d4-8929c7f38d42"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 2.7045 mm",
+                    "pos": {
+                        "x": 122.7807,
+                        "y": 68.4819
+                    },
+                    "uuid": "62696ea0-b092-474b-9296-1c94d6190ff6"
+                },
+                {
+                    "description": "Via [/ESP32/EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.1013,
+                        "y": 70.905
+                    },
+                    "uuid": "a69fe581-df9f-4222-9d63-03abd907885a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 6.0398 mm",
+                    "pos": {
+                        "x": 100.2452,
+                        "y": 72.26
+                    },
+                    "uuid": "aacbd41f-a8ba-461e-99d4-8929c7f38d42"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 105.549,
+                        "y": 72.315
+                    },
+                    "uuid": "0118ce11-be30-4cc6-9c75-bc9c30392647"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Pad 40 [GND] of U12 on B.Cu",
+                    "pos": {
+                        "x": 125.69,
+                        "y": 63.86
+                    },
+                    "uuid": "6aef4af5-cf1c-4a55-bce5-9f62cae93800"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on B.Cu, length 4.7400 mm",
+                    "pos": {
+                        "x": 126.4194,
+                        "y": 67.4806
+                    },
+                    "uuid": "6b5b9fc1-35f8-4c4d-baa8-2eb3e161cceb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 2.5352 mm",
+                    "pos": {
+                        "x": 106.453336,
+                        "y": 72.6664
+                    },
+                    "uuid": "0966bd8c-c95e-4583-8590-12283d669752"
+                },
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 1.2980 mm",
+                    "pos": {
+                        "x": 107.775,
+                        "y": 70.77
+                    },
+                    "uuid": "ac6a3b72-89a3-4a1d-9b5b-23cd9ebc22b0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/EN] on B.Cu, length 9.5800 mm",
+                    "pos": {
+                        "x": 123.3494,
+                        "y": 70.0606
+                    },
+                    "uuid": "92006791-b9e2-4146-a57e-5d370bcceece"
+                },
+                {
+                    "description": "Via [/ESP32/XIN32] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.67,
+                        "y": 78.4
+                    },
+                    "uuid": "a70ef883-f8d4-4bb5-a796-caf2e4df37d5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 1.4757 mm",
+                    "pos": {
+                        "x": 99.201691,
+                        "y": 71.216491
+                    },
+                    "uuid": "f68e7d22-1904-4624-bbd1-ebd2b0c88ed6"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 105.549,
+                        "y": 72.315
+                    },
+                    "uuid": "0118ce11-be30-4cc6-9c75-bc9c30392647"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 2.7687 mm",
+                    "pos": {
+                        "x": 119.103564,
+                        "y": 117.1753
+                    },
+                    "uuid": "04c4eff5-6436-4d72-bab2-4ea20db03f43"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 6.5110 mm",
+                    "pos": {
+                        "x": 118.32,
+                        "y": 115.817
+                    },
+                    "uuid": "b76dd6cb-9b7c-4c55-b755-666f6457474e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 2.7293 mm",
+                    "pos": {
+                        "x": 113.24,
+                        "y": 137.41
+                    },
+                    "uuid": "3df5d5c3-ed60-414f-96a5-a3f260d6eda2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1735 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/CO] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.996,
+                        "y": 117.5512
+                    },
+                    "uuid": "06ebefd4-2193-4515-b8f8-01462836c62d"
+                },
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 17.6420 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 125.7406
+                    },
+                    "uuid": "0d26e6de-ce4d-4acf-9eed-28720d2b7206"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CO] on B.Cu, length 1.0327 mm",
+                    "pos": {
+                        "x": 97.0978,
+                        "y": 116.821
+                    },
+                    "uuid": "1416ea50-7543-49b6-8b79-a68ef0362d7d"
+                },
+                {
+                    "description": "Track [/BM1366/INV_CLKO] on B.Cu, length 5.5205 mm",
+                    "pos": {
+                        "x": 102.696,
+                        "y": 117.318
+                    },
+                    "uuid": "9d7e1d63-7ed7-4d6d-8e12-5838de289e27"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 9.2607 mm",
+                    "pos": {
+                        "x": 115.969322,
+                        "y": 137.41
+                    },
+                    "uuid": "9fc12602-86a2-4887-94bb-1f32f08de4af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CO] on B.Cu, length 1.3716 mm",
+                    "pos": {
+                        "x": 96.3676,
+                        "y": 117.5512
+                    },
+                    "uuid": "df224837-52e4-4194-8ef2-acb38e35b3b1"
+                },
+                {
+                    "description": "Track [/BM1366/INV_CLKO] on B.Cu, length 2.0899 mm",
+                    "pos": {
+                        "x": 97.175536,
+                        "y": 117.318
+                    },
+                    "uuid": "e43a1ab6-dad9-4b40-b944-6fbe21696ddd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 10.6091 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 120.421
+                    },
+                    "uuid": "1e943a84-4edf-4498-b147-c42755cda984"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 4.8282 mm",
+                    "pos": {
+                        "x": 122.5176,
+                        "y": 120.589336
+                    },
+                    "uuid": "e52ed31e-feae-4331-b2d5-deff034047cf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 10.2724 mm",
+                    "pos": {
+                        "x": 122.5176,
+                        "y": 130.861722
+                    },
+                    "uuid": "ecc9e59d-5e04-4796-9962-dd8edfcd5a26"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1642 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 13.4744 mm",
+                    "pos": {
+                        "x": 113.801868,
+                        "y": 88.834132
+                    },
+                    "uuid": "267cf7f7-b02a-40e4-9c72-601aa8b4e859"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 13.2832 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 88.9907
+                    },
+                    "uuid": "f60731f9-0561-4f1c-8333-3d191cbd60a7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 1.1550 mm",
+                    "pos": {
+                        "x": 113.582,
+                        "y": 98.265
+                    },
+                    "uuid": "0d3384d8-cd7a-4fca-8dbf-e5b8b774ff71"
+                },
+                {
+                    "description": "Via [/BM1366/CI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.272599,
+                        "y": 98.869299
+                    },
+                    "uuid": "e606848f-569e-45b8-be8d-3c217b37cabd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 4.8134 mm",
+                    "pos": {
+                        "x": 122.7807,
+                        "y": 71.186417
+                    },
+                    "uuid": "3b6864a8-53cd-4ed5-aed4-87bd600966b7"
+                },
+                {
+                    "description": "Via [/ESP32/EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 122.1013,
+                        "y": 70.905
+                    },
+                    "uuid": "a69fe581-df9f-4222-9d63-03abd907885a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 1.3314 mm",
+                    "pos": {
+                        "x": 112.593199,
+                        "y": 99.345199
+                    },
+                    "uuid": "6e1ea9ee-aaa1-476e-8a97-8140ea8806f4"
+                },
+                {
+                    "description": "Via [/BM1366/CI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.272599,
+                        "y": 98.869299
+                    },
+                    "uuid": "e606848f-569e-45b8-be8d-3c217b37cabd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 0.5011 mm",
+                    "pos": {
+                        "x": 114.4453,
+                        "y": 117.1753
+                    },
+                    "uuid": "182e55c0-4d47-4b21-8e1a-d89a154d6b60"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 1.3251 mm",
+                    "pos": {
+                        "x": 114.018264,
+                        "y": 117.323
+                    },
+                    "uuid": "7e34bb32-c479-4463-afbc-1a6f39766343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 1.8018 mm",
+                    "pos": {
+                        "x": 115.075944,
+                        "y": 74.59
+                    },
+                    "uuid": "3b84f3a7-97a2-4463-8dc2-0e018bdb7e71"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 6.5270 mm",
+                    "pos": {
+                        "x": 114.082,
+                        "y": 99.340264
+                    },
+                    "uuid": "27f79080-4b00-4c22-8e4c-3904972bc2fb"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 5.6080 mm",
+                    "pos": {
+                        "x": 113.6756,
+                        "y": 106.0356
+                    },
+                    "uuid": "7f6a1f63-e838-461c-bfd8-7bc28ffe8d6c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 1.8896 mm",
+                    "pos": {
+                        "x": 116.334852,
+                        "y": 117.1753
+                    },
+                    "uuid": "46b0495a-c794-44aa-81b2-4b339b86c825"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 1.3251 mm",
+                    "pos": {
+                        "x": 114.018264,
+                        "y": 117.323
+                    },
+                    "uuid": "7e34bb32-c479-4463-afbc-1a6f39766343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 12.9701 mm",
+                    "pos": {
+                        "x": 113.801868,
+                        "y": 75.864076
+                    },
+                    "uuid": "69ae5218-53d3-44a6-96fd-2a563c36d12a"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 5.9793 mm",
+                    "pos": {
+                        "x": 114.082,
+                        "y": 105.867264
+                    },
+                    "uuid": "4f5fc174-c9a1-478c-b345-ce3b49addc0c"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 5.6080 mm",
+                    "pos": {
+                        "x": 113.6756,
+                        "y": 106.0356
+                    },
+                    "uuid": "7f6a1f63-e838-461c-bfd8-7bc28ffe8d6c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 4.0778 mm",
+                    "pos": {
+                        "x": 117.9036,
+                        "y": 114.3414
+                    },
+                    "uuid": "4b4a13de-1dd3-4f03-96bb-76363557404d"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 5.1049 mm",
+                    "pos": {
+                        "x": 118.31,
+                        "y": 110.095264
+                    },
+                    "uuid": "ad8aefd0-7355-4b94-9899-3995e742a40d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 10.6091 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 120.421
+                    },
+                    "uuid": "1e943a84-4edf-4498-b147-c42755cda984"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 9.2607 mm",
+                    "pos": {
+                        "x": 115.969322,
+                        "y": 137.41
+                    },
+                    "uuid": "9fc12602-86a2-4887-94bb-1f32f08de4af"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 1.8920 mm",
+                    "pos": {
+                        "x": 116.428,
+                        "y": 115.817
+                    },
+                    "uuid": "2e4702b3-92bf-42c0-a938-41e1332c7843"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 8.7420 mm",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "e82bd23c-a4b0-4c5d-851b-810f6e873ecc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 10.9457 mm",
+                    "pos": {
+                        "x": 123.3304,
+                        "y": 120.252664
+                    },
+                    "uuid": "9f4fb819-edf3-4b0f-bea3-34e8f6a4d2f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 6.5110 mm",
+                    "pos": {
+                        "x": 118.32,
+                        "y": 115.817
+                    },
+                    "uuid": "b76dd6cb-9b7c-4c55-b755-666f6457474e"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on F.Cu, length 10.2724 mm",
+                    "pos": {
+                        "x": 122.5176,
+                        "y": 130.861722
+                    },
+                    "uuid": "ecc9e59d-5e04-4796-9962-dd8edfcd5a26"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 0.8768 mm",
+                    "pos": {
+                        "x": 112.962,
+                        "y": 97.645
+                    },
+                    "uuid": "e27e46a0-bec7-46c3-8701-e837f512bf74"
+                },
+                {
+                    "description": "Via [/BM1366/CI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 113.272599,
+                        "y": 98.869299
+                    },
+                    "uuid": "e606848f-569e-45b8-be8d-3c217b37cabd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 4.0778 mm",
+                    "pos": {
+                        "x": 117.9036,
+                        "y": 114.3414
+                    },
+                    "uuid": "4b4a13de-1dd3-4f03-96bb-76363557404d"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 5.9793 mm",
+                    "pos": {
+                        "x": 114.082,
+                        "y": 105.867264
+                    },
+                    "uuid": "4f5fc174-c9a1-478c-b345-ce3b49addc0c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 2.0868 mm",
+                    "pos": {
+                        "x": 116.428,
+                        "y": 115.817
+                    },
+                    "uuid": "5ee6896b-562a-4c77-9a75-6f4774e723f0"
+                },
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 5.1049 mm",
+                    "pos": {
+                        "x": 118.31,
+                        "y": 110.095264
+                    },
+                    "uuid": "ad8aefd0-7355-4b94-9899-3995e742a40d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 6.5270 mm",
+                    "pos": {
+                        "x": 114.082,
+                        "y": 99.340264
+                    },
+                    "uuid": "27f79080-4b00-4c22-8e4c-3904972bc2fb"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 1.5307 mm",
+                    "pos": {
+                        "x": 113.6756,
+                        "y": 100.4276
+                    },
+                    "uuid": "74a7e9f4-4c72-4c5d-921b-a03b449bba6b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Via [/5V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.883,
+                        "y": 131.168
+                    },
+                    "uuid": "09246f57-1b12-44a3-a974-0ba246cdab5f"
+                },
+                {
+                    "description": "Track [/Fan/FAN_TACH] on F.Cu, length 5.4802 mm",
+                    "pos": {
+                        "x": 88.2036,
+                        "y": 131.449417
+                    },
+                    "uuid": "e7630de0-8075-48eb-8f04-13932788d971"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/CLKI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 114.844,
+                        "y": 116.4959
+                    },
+                    "uuid": "11b43322-f8c9-4532-95f5-289a211d545c"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 7.9000 mm",
+                    "pos": {
+                        "x": 108.528,
+                        "y": 115.817
+                    },
+                    "uuid": "74dbadf1-22af-42e0-8d69-391deccc8e3f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 5.9793 mm",
+                    "pos": {
+                        "x": 114.082,
+                        "y": 105.867264
+                    },
+                    "uuid": "4f5fc174-c9a1-478c-b345-ce3b49addc0c"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 5.9793 mm",
+                    "pos": {
+                        "x": 117.9036,
+                        "y": 110.2636
+                    },
+                    "uuid": "cbe9cbb9-ad49-4a2e-afd9-4c8441e09061"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 2.7012 mm",
+                    "pos": {
+                        "x": 117.04,
+                        "y": 137.488794
+                    },
+                    "uuid": "20e9f532-652a-43d7-a0fd-8659ea7c9034"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 10.6091 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 120.421
+                    },
+                    "uuid": "1e943a84-4edf-4498-b147-c42755cda984"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 10.9457 mm",
+                    "pos": {
+                        "x": 123.3304,
+                        "y": 120.252664
+                    },
+                    "uuid": "9f4fb819-edf3-4b0f-bea3-34e8f6a4d2f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.662,
+                        "y": 137.9141
+                    },
+                    "uuid": "5b4f6a29-dfbe-4d88-81b2-06a87ceb3c82"
+                },
+                {
+                    "description": "Track [/5V] on B.Cu, length 7.2000 mm",
+                    "pos": {
+                        "x": 103.49,
+                        "y": 138.72
+                    },
+                    "uuid": "98eddb86-2ab1-427d-acec-4a8a51019d67"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 12.0406 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 131.030058
+                    },
+                    "uuid": "2f2dec92-7dd3-4716-a46d-a9bf09d10bfc"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 8.8960 mm",
+                    "pos": {
+                        "x": 123.3304,
+                        "y": 131.198394
+                    },
+                    "uuid": "e5c13398-6018-4e47-87ca-170f0791afb8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 0.3893 mm",
+                    "pos": {
+                        "x": 123.329736,
+                        "y": 98.362
+                    },
+                    "uuid": "734d0a7d-eb1d-4dde-bedc-83e357c552b2"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 16.9370 mm",
+                    "pos": {
+                        "x": 125.36,
+                        "y": 100.967
+                    },
+                    "uuid": "ece66748-012a-4ed3-a4c9-1aaba9df08ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RO] on F.Cu, length 10.6091 mm",
+                    "pos": {
+                        "x": 122.924,
+                        "y": 120.421
+                    },
+                    "uuid": "1e943a84-4edf-4498-b147-c42755cda984"
+                },
+                {
+                    "description": "Track [/BM1366/RST_N] on F.Cu, length 8.7420 mm",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "e82bd23c-a4b0-4c5d-851b-810f6e873ecc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/IO0] on F.Cu, length 4.3012 mm",
+                    "pos": {
+                        "x": 119.377117,
+                        "y": 74.59
+                    },
+                    "uuid": "a413405c-1ba7-4b99-8655-01ef427c7953"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1841 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/BI] on F.Cu, length 3.1688 mm",
+                    "pos": {
+                        "x": 116.899183,
+                        "y": 113.36
+                    },
+                    "uuid": "411cc2c1-69cc-4791-916b-cc0ef4001ed8"
+                },
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "59a550c2-5f58-4d79-a4d1-47d7c913a202"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1978 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "59a550c2-5f58-4d79-a4d1-47d7c913a202"
+                },
+                {
+                    "description": "Track [/BM1366/RO] on B.Cu, length 2.0868 mm",
+                    "pos": {
+                        "x": 116.428,
+                        "y": 115.817
+                    },
+                    "uuid": "5ee6896b-562a-4c77-9a75-6f4774e723f0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1547 mm)",
+            "items": [
+                {
+                    "description": "Via [/ESP32/IO0] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.719,
+                        "y": 98.362
+                    },
+                    "uuid": "bf97166f-de6c-4531-b05d-7ad2fd163a98"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 16.9370 mm",
+                    "pos": {
+                        "x": 125.36,
+                        "y": 100.967
+                    },
+                    "uuid": "ece66748-012a-4ed3-a4c9-1aaba9df08ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 102.053
+                    },
+                    "uuid": "8fbeafff-90b5-4736-b62e-31db487f3c5e"
+                },
+                {
+                    "description": "Track [/BM1366/VDD2_0] on F.Cu, length 3.2050 mm",
+                    "pos": {
+                        "x": 111.225,
+                        "y": 99.15
+                    },
+                    "uuid": "e2fe9aeb-307d-4e01-b790-1304d8a65534"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1819 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/RST_N] on B.Cu, length 2.7800 mm",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "97cbe6ee-a487-4d2f-8a89-214373d688d5"
+                },
+                {
+                    "description": "Via [/BM1366/BI] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 115.54,
+                        "y": 114.78
+                    },
+                    "uuid": "985d8002-4660-47fa-ad21-7e0af55eadc4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/ADDR1] on B.Cu, length 5.4175 mm",
+                    "pos": {
+                        "x": 108.528,
+                        "y": 117.825
+                    },
+                    "uuid": "79699795-0422-49f4-b6ef-095f6c69ed71"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 1.3251 mm",
+                    "pos": {
+                        "x": 114.018264,
+                        "y": 117.323
+                    },
+                    "uuid": "7e34bb32-c479-4463-afbc-1a6f39766343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Track [/3V3] on F.Cu, length 1.0050 mm",
+                    "pos": {
+                        "x": 95.19,
+                        "y": 98.565
+                    },
+                    "uuid": "36ad28bd-48a4-4801-af9c-80de8db06fd5"
+                },
+                {
+                    "description": "Pad 7 [/Power/OUT1] of U10 on F.Cu",
+                    "pos": {
+                        "x": 95.19,
+                        "y": 99.215
+                    },
+                    "uuid": "3c0206e2-4843-4f54-a353-c08555833f38"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1979 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/CI] on B.Cu, length 1.8896 mm",
+                    "pos": {
+                        "x": 116.334852,
+                        "y": 117.1753
+                    },
+                    "uuid": "46b0495a-c794-44aa-81b2-4b339b86c825"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 5.4903 mm",
+                    "pos": {
+                        "x": 108.528,
+                        "y": 117.323
+                    },
+                    "uuid": "d39fd5b8-88cf-43c7-babb-70ef531c94a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/ADDR1] on B.Cu, length 2.3810 mm",
+                    "pos": {
+                        "x": 118.2764,
+                        "y": 118.6664
+                    },
+                    "uuid": "377dfa97-e7ec-4df1-97f6-2ce3782465e6"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 4.1547 mm",
+                    "pos": {
+                        "x": 114.955264,
+                        "y": 118.26
+                    },
+                    "uuid": "ff1d7885-9efd-4ce9-96ea-eda28b88ec74"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8037 mm",
+                    "pos": {
+                        "x": 86.306158,
+                        "y": 82.745
+                    },
+                    "uuid": "ce42a436-b00e-4d84-a38f-c3554518b973"
+                },
+                {
+                    "description": "Track [/3V3] on F.Cu, length 0.9825 mm",
+                    "pos": {
+                        "x": 84.52,
+                        "y": 83.395
+                    },
+                    "uuid": "d10a646d-a5ad-4470-a97a-50bc1b51b179"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 2.5352 mm",
+                    "pos": {
+                        "x": 106.453336,
+                        "y": 72.6664
+                    },
+                    "uuid": "0966bd8c-c95e-4583-8590-12283d669752"
+                },
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 2.1072 mm",
+                    "pos": {
+                        "x": 106.285,
+                        "y": 72.26
+                    },
+                    "uuid": "193015f3-6b97-4e33-a994-bf18ad9ab845"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 2.1072 mm",
+                    "pos": {
+                        "x": 106.285,
+                        "y": 72.26
+                    },
+                    "uuid": "193015f3-6b97-4e33-a994-bf18ad9ab845"
+                },
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 2.0853 mm",
+                    "pos": {
+                        "x": 107.359736,
+                        "y": 71.76
+                    },
+                    "uuid": "9fa5499f-214f-4f09-a135-7ba1ca3f61f3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of U12 on B.Cu",
+                    "pos": {
+                        "x": 125.69,
+                        "y": 81.36
+                    },
+                    "uuid": "826b71a7-604f-4597-8b98-6e6b879a55f0"
+                },
+                {
+                    "description": "Track [/3V3] on B.Cu, length 0.9216 mm",
+                    "pos": {
+                        "x": 125.071664,
+                        "y": 82.5164
+                    },
+                    "uuid": "c0c20e5e-b501-404d-88db-0fb6f60d1ac7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1859 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of U12 on B.Cu",
+                    "pos": {
+                        "x": 125.69,
+                        "y": 81.36
+                    },
+                    "uuid": "826b71a7-604f-4597-8b98-6e6b879a55f0"
+                },
+                {
+                    "description": "Track [/3V3] on B.Cu, length 1.0553 mm",
+                    "pos": {
+                        "x": 125.071664,
+                        "y": 83.571664
+                    },
+                    "uuid": "d7cee452-ab73-4b40-92c1-521b39f56d65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1859 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U9-BP)] on F.Cu, length 2.1072 mm",
+                    "pos": {
+                        "x": 106.285,
+                        "y": 72.26
+                    },
+                    "uuid": "193015f3-6b97-4e33-a994-bf18ad9ab845"
+                },
+                {
+                    "description": "Track [/Power/PGOOD] on F.Cu, length 1.2355 mm",
+                    "pos": {
+                        "x": 105.579736,
+                        "y": 73.54
+                    },
+                    "uuid": "dc244e26-5d8e-45ab-9aaa-49a67a265c5a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 3.7276 mm",
+                    "pos": {
+                        "x": 115.206736,
+                        "y": 72.735
+                    },
+                    "uuid": "030832d3-e0d7-4674-8e4b-499e6a4ad03d"
+                },
+                {
+                    "description": "Track [/VDD] on F.Cu, length 3.5355 mm",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 72.747
+                    },
+                    "uuid": "b3987f59-a03a-439d-9b73-4ba36d2a202d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/PWR_EN] on F.Cu, length 4.0323 mm",
+                    "pos": {
+                        "x": 112.06,
+                        "y": 74.732264
+                    },
+                    "uuid": "4e834600-4f7f-47ef-98a2-0a19609527d4"
+                },
+                {
+                    "description": "Track [/VDD] on F.Cu, length 3.5355 mm",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 72.747
+                    },
+                    "uuid": "b3987f59-a03a-439d-9b73-4ba36d2a202d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.1645,
+                        "y": 89.5795
+                    },
+                    "uuid": "56bf6544-75df-4379-b6af-2645546685ae"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 14.0403 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 75.370836
+                    },
+                    "uuid": "8310235d-1798-49b2-a067-cacb72f393f1"
+                },
+                {
+                    "description": "Track [/VDD] on F.Cu, length 3.5355 mm",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 72.747
+                    },
+                    "uuid": "b3987f59-a03a-439d-9b73-4ba36d2a202d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Via [/SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.765794,
+                        "y": 86.853684
+                    },
+                    "uuid": "6343cdfa-2ee1-487e-b48b-a84e864b58fc"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 1.1469 mm",
+                    "pos": {
+                        "x": 84.630946,
+                        "y": 87.678946
+                    },
+                    "uuid": "deb8c795-9820-4c3b-a9bf-f60129d33357"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.1645,
+                        "y": 89.5795
+                    },
+                    "uuid": "56bf6544-75df-4379-b6af-2645546685ae"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 1.8083 mm",
+                    "pos": {
+                        "x": 119.4942,
+                        "y": 96.334464
+                    },
+                    "uuid": "b0bcb8b7-6d02-4a24-a901-a42b89db04fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 0.7628 mm",
+                    "pos": {
+                        "x": 84.765794,
+                        "y": 86.853684
+                    },
+                    "uuid": "078f7637-82c9-488d-a311-90862589e17b"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 4.5720 mm",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 86.868
+                    },
+                    "uuid": "e104fbc2-9f0b-4c73-9f2d-b8827ac6a110"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.3228 mm",
+                    "pos": {
+                        "x": 119.9006,
+                        "y": 96.1536
+                    },
+                    "uuid": "b576a2ff-a863-4d9a-a8b6-3ce19e78b8e8"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 0.8799 mm",
+                    "pos": {
+                        "x": 119.4942,
+                        "y": 98.1428
+                    },
+                    "uuid": "cf04d1b0-381b-4639-85e6-a184acc9d867"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 2.1108 mm",
+                    "pos": {
+                        "x": 95.163464,
+                        "y": 122.651
+                    },
+                    "uuid": "17a66842-7bea-4145-8f02-1fe422b7e971"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 4.4552 mm",
+                    "pos": {
+                        "x": 90.854,
+                        "y": 123.08
+                    },
+                    "uuid": "b375ec36-52ae-4aaf-802f-544088bbd60b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 0.4995 mm",
+                    "pos": {
+                        "x": 96.656,
+                        "y": 121.158464
+                    },
+                    "uuid": "2fad4a34-010b-4b19-8d2d-a87a22b4961f"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 3.4006 mm",
+                    "pos": {
+                        "x": 95.3092,
+                        "y": 123.08
+                    },
+                    "uuid": "7f91b379-7516-4920-aebd-05cc1360fc8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 12.5758 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 68.7924
+                    },
+                    "uuid": "3753554a-3299-4f1e-b2d7-8a8dc1f402c1"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 5.1850 mm",
+                    "pos": {
+                        "x": 92.3132,
+                        "y": 73.8028
+                    },
+                    "uuid": "72d8e9a3-7140-4297-95df-04164f75b963"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX] on F.Cu, length 0.6446 mm",
+                    "pos": {
+                        "x": 119.0878,
+                        "y": 97.8092
+                    },
+                    "uuid": "3d308a51-3ad6-4e6a-a0f0-557f44ba55ae"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 1.8083 mm",
+                    "pos": {
+                        "x": 119.4942,
+                        "y": 96.334464
+                    },
+                    "uuid": "b0bcb8b7-6d02-4a24-a901-a42b89db04fa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1580 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCL] on B.Cu, length 24.5440 mm",
+                    "pos": {
+                        "x": 88.664,
+                        "y": 96.346
+                    },
+                    "uuid": "01dc9700-1ca4-40d3-8356-c3c9bf250da1"
+                },
+                {
+                    "description": "Track [/SDA] on B.Cu, length 2.9797 mm",
+                    "pos": {
+                        "x": 89.076,
+                        "y": 120.544
+                    },
+                    "uuid": "4a137dd8-c713-4fa8-9369-be7bebb69495"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX] on F.Cu, length 0.3854 mm",
+                    "pos": {
+                        "x": 111.892,
+                        "y": 79.19
+                    },
+                    "uuid": "44b47508-fbfa-437c-bd18-079c2c5b8bf0"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 14.0403 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 75.370836
+                    },
+                    "uuid": "8310235d-1798-49b2-a067-cacb72f393f1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1568 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 101.612,
+                        "y": 59.9
+                    },
+                    "uuid": "4b3dc97e-8d3f-4fd9-8227-9fcacb387abe"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 3.6812 mm",
+                    "pos": {
+                        "x": 99.068,
+                        "y": 61.863
+                    },
+                    "uuid": "7e889ec3-3bff-46e3-9aa3-38397b879387"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 5.1787 mm",
+                    "pos": {
+                        "x": 92.7196,
+                        "y": 73.971136
+                    },
+                    "uuid": "4ed26052-aced-4bbb-a7e9-cb962752d8fd"
+                },
+                {
+                    "description": "Track [/Power/OUT0] on B.Cu, length 12.3973 mm",
+                    "pos": {
+                        "x": 84.6328,
+                        "y": 82.632672
+                    },
+                    "uuid": "d02adec6-f225-4910-97bc-377f0474cb97"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.1645,
+                        "y": 89.5795
+                    },
+                    "uuid": "56bf6544-75df-4379-b6af-2645546685ae"
+                },
+                {
+                    "description": "Track [/TX] on F.Cu, length 14.0403 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 75.370836
+                    },
+                    "uuid": "8310235d-1798-49b2-a067-cacb72f393f1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RX] on F.Cu, length 10.1170 mm",
+                    "pos": {
+                        "x": 112.1645,
+                        "y": 79.4625
+                    },
+                    "uuid": "9353d701-14bd-42a1-8a45-00f5eda786e3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RX] on F.Cu, length 1.3064 mm",
+                    "pos": {
+                        "x": 119.0878,
+                        "y": 96.5028
+                    },
+                    "uuid": "d0c5aa70-9d8c-4e64-9317-e013e730277c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 14.0403 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 75.370836
+                    },
+                    "uuid": "8310235d-1798-49b2-a067-cacb72f393f1"
+                },
+                {
+                    "description": "Via [/RX] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.892,
+                        "y": 79.19
+                    },
+                    "uuid": "f8ba87fd-250e-481f-b360-c6c510f983dd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1978 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/VDD2_0] on F.Cu, length 0.7142 mm",
+                    "pos": {
+                        "x": 111.225,
+                        "y": 102.355
+                    },
+                    "uuid": "4aa3835b-9933-4342-be67-6a3874fea8fe"
+                },
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.948,
+                        "y": 102.053
+                    },
+                    "uuid": "8fbeafff-90b5-4736-b62e-31db487f3c5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 13.7037 mm",
+                    "pos": {
+                        "x": 112.9773,
+                        "y": 75.539172
+                    },
+                    "uuid": "0e121e74-3607-4aec-b21a-270669d24a82"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.9535 mm",
+                    "pos": {
+                        "x": 117.6928,
+                        "y": 73.7772
+                    },
+                    "uuid": "19f48c14-68a1-4617-8d3c-aa607c6870a2"
+                },
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 2.1551 mm",
+                    "pos": {
+                        "x": 113.3837,
+                        "y": 75.707508
+                    },
+                    "uuid": "baeaa3ba-668d-4645-b54d-61ff637822ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1580 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCL] on B.Cu, length 24.5440 mm",
+                    "pos": {
+                        "x": 88.664,
+                        "y": 96.346
+                    },
+                    "uuid": "01dc9700-1ca4-40d3-8356-c3c9bf250da1"
+                },
+                {
+                    "description": "Track [/SDA] on B.Cu, length 21.8300 mm",
+                    "pos": {
+                        "x": 89.076,
+                        "y": 98.714
+                    },
+                    "uuid": "8a105c5b-184b-4860-8e97-d62b82e59b1f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 3.7276 mm",
+                    "pos": {
+                        "x": 115.206736,
+                        "y": 72.735
+                    },
+                    "uuid": "030832d3-e0d7-4674-8e4b-499e6a4ad03d"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.4918 mm",
+                    "pos": {
+                        "x": 114.739272,
+                        "y": 73.7772
+                    },
+                    "uuid": "50ec4ab4-6f0d-4258-ba3b-112accee161c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SDA] on B.Cu, length 12.0112 mm",
+                    "pos": {
+                        "x": 84.2264,
+                        "y": 82.464336
+                    },
+                    "uuid": "a42924eb-387d-4387-8385-9811c00a5d26"
+                },
+                {
+                    "description": "Track [/SCL] on B.Cu, length 4.5720 mm",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 86.868
+                    },
+                    "uuid": "e104fbc2-9f0b-4c73-9f2d-b8827ac6a110"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 2.3228 mm",
+                    "pos": {
+                        "x": 119.9006,
+                        "y": 96.1536
+                    },
+                    "uuid": "b576a2ff-a863-4d9a-a8b6-3ce19e78b8e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Via [/BM1366/RST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 117.148868,
+                        "y": 114.071132
+                    },
+                    "uuid": "59a550c2-5f58-4d79-a4d1-47d7c913a202"
+                },
+                {
+                    "description": "Track [/BM1366/BI] on F.Cu, length 1.9222 mm",
+                    "pos": {
+                        "x": 115.54,
+                        "y": 114.719183
+                    },
+                    "uuid": "a6531ad7-3f0b-423d-8ec6-931e2f4bfb1a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 0.0125 mm",
+                    "pos": {
+                        "x": 117.713272,
+                        "y": 93.9788
+                    },
+                    "uuid": "bd3d1764-13ec-4827-8b05-d256ff05905e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 6.6977 mm",
+                    "pos": {
+                        "x": 112.9773,
+                        "y": 89.242828
+                    },
+                    "uuid": "bd64c20f-a96e-4c4e-8149-01ce07ad1ae5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/ADDR1] on B.Cu, length 3.4895 mm",
+                    "pos": {
+                        "x": 114.786928,
+                        "y": 118.6664
+                    },
+                    "uuid": "1547dbec-82f7-439f-a628-910b691d9432"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 1.3251 mm",
+                    "pos": {
+                        "x": 114.018264,
+                        "y": 117.323
+                    },
+                    "uuid": "7e34bb32-c479-4463-afbc-1a6f39766343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/BM1366/ADDR1] on B.Cu, length 1.1899 mm",
+                    "pos": {
+                        "x": 113.945528,
+                        "y": 117.825
+                    },
+                    "uuid": "1c2e9909-7e1f-4e61-a1cd-703328ed8997"
+                },
+                {
+                    "description": "Track [/BM1366/ADDR0] on B.Cu, length 1.3251 mm",
+                    "pos": {
+                        "x": 114.018264,
+                        "y": 117.323
+                    },
+                    "uuid": "7e34bb32-c479-4463-afbc-1a6f39766343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1613 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX] on F.Cu, length 9.7910 mm",
+                    "pos": {
+                        "x": 112.5709,
+                        "y": 89.411164
+                    },
+                    "uuid": "0489df95-cef0-4945-b5dd-024ac8812f3a"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 3.0756 mm",
+                    "pos": {
+                        "x": 117.7258,
+                        "y": 93.9788
+                    },
+                    "uuid": "c230f8de-bef7-4dbf-bb12-d9cc541970da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U12-GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-)] on B.Cu, length 5.6182 mm",
+                    "pos": {
+                        "x": 120.8866,
+                        "y": 91.254839
+                    },
+                    "uuid": "55c52597-641d-4657-b2aa-a0d31b492962"
+                },
+                {
+                    "description": "Via [Net-(D1-Pad2)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 121.666,
+                        "y": 90.932
+                    },
+                    "uuid": "5f5be2b9-b2c8-49ae-859e-58f1dd863454"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/ESP32/EN] on F.Cu, length 3.1288 mm",
+                    "pos": {
+                        "x": 114.907608,
+                        "y": 74.1836
+                    },
+                    "uuid": "55eae63c-03b4-44b8-8437-9cc8e930f727"
+                },
+                {
+                    "description": "Track [/RST] on F.Cu, length 5.2745 mm",
+                    "pos": {
+                        "x": 121.4224,
+                        "y": 70.0476
+                    },
+                    "uuid": "d63182f8-9425-4950-95b2-bab9bb03510a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1519 mm)",
+            "items": [
+                {
+                    "description": "Track [/Fan/FAN_PWM] on F.Cu, length 17.6420 mm",
+                    "pos": {
+                        "x": 87.7972,
+                        "y": 125.7406
+                    },
+                    "uuid": "0d26e6de-ce4d-4acf-9eed-28720d2b7206"
+                },
+                {
+                    "description": "Via [/BM1366/PIN_MODE] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.480645,
+                        "y": 121.097045
+                    },
+                    "uuid": "ed6028cd-cc9c-41aa-9ec5-315b0565bd7d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

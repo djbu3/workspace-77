@@ -1,0 +1,166 @@
+{
+ "fallback": {},
+ "id": "PTALTS-LK__RKD-OLD__RKD_943d37",
+ "index": 1,
+ "marker": {
+  "description": "Rear solder mask aperture bridges items with different nets",
+  "items": [
+   {
+    "description": "Track [<no net>] on B.Cu, length 10.0647 mm",
+    "pos": {
+     "x": 169.724874,
+     "y": 104.335
+    },
+    "uuid": "56068111-983f-4937-ba73-1589201ba97c"
+   },
+   {
+    "description": "PTH pad MP [<no net>] of SW8",
+    "pos": {
+     "x": 169.699748,
+     "y": 114.424874
+    },
+    "uuid": "129c1fea-c024-4925-a01d-b60c87e93c1d"
+   }
+  ],
+  "severity": "error",
+  "type": "solder_mask_bridge"
+ },
+ "objects": {
+  "129c1fea-c024-4925-a01d-b60c87e93c1d": {
+   "box": [
+    168.099748,
+    113.424874,
+    171.299748,
+    115.424874
+   ],
+   "drill": [
+    2.8,
+    1.5
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "MP",
+   "net": "",
+   "parent": "5356bc86-6442-4f99-813b-27df69c640bf",
+   "polygon": [
+    [
+     [
+      [
+       171.299748,
+       115.424874
+      ],
+      [
+       168.099748,
+       115.424874
+      ],
+      [
+       168.099748,
+       113.424874
+      ],
+      [
+       171.299748,
+       113.424874
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    169.699748,
+    114.424874
+   ],
+   "ref": "SW8",
+   "smd": false
+  },
+  "5356bc86-6442-4f99-813b-27df69c640bf": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        178.694748,
+        112.929874
+       ],
+       [
+        178.694748,
+        127.119874
+       ],
+       [
+        161.204748,
+        127.119874
+       ],
+       [
+        161.204748,
+        112.929874
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+   "locked": false,
+   "pads": [
+    "fff68f2e-7382-429b-b6e3-31f4d854803c",
+    "b37dcf11-5dcf-465c-82b1-d8bb46992798",
+    "c2735130-791d-4a91-9862-8d94aa3373d7",
+    "24ae2d65-9190-49de-92eb-abfe6e346e34",
+    "129c1fea-c024-4925-a01d-b60c87e93c1d",
+    "5c78d4d5-464e-49ae-a723-ff4765e879c3",
+    "f58c2575-8251-461c-b749-cb2f456dc1ba"
+   ],
+   "pos": [
+    177.199748,
+    122.524874
+   ],
+   "ref": "SW8",
+   "value": "RotaryEncoder_Switch"
+  },
+  "56068111-983f-4937-ba73-1589201ba97c": {
+   "end": [
+    169.724874,
+    114.399748
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "B.Cu",
+   "locked": false,
+   "net": "",
+   "start": [
+    169.724874,
+    104.335
+   ],
+   "width": 0.15
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.09999999999999999,
+  "min_hole_clearance": 0.127,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.19999999999999998,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/PTALTS-LK/RKD-OLD/blob/6de58651df272a850bf6061d888790c9b974a8fd/PCB/stand+sdvx/MicroUSB/RKD.kicad_pcb"
+}

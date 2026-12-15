@@ -1,0 +1,48 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:36:31+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1250 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text '12V\n3V3\nLOCK\nTXD\nSDA\nGPIO14\nGPIO0\nRESET' on B.Silkscreen",
+                    "pos": {
+                        "x": 77.2,
+                        "y": 70.85
+                    },
+                    "uuid": "20e404f7-bbe2-443f-a9e6-c25977310fc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "comment": "",
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1250 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "PCB text 'GND\nGND\nID\nRXD\nSCL\nGPIO15\nGPIO1\nBOOT' on B.Silkscreen",
+                    "pos": {
+                        "x": 78.7,
+                        "y": 72.35
+                    },
+                    "uuid": "ea882a1b-8b5b-467d-8550-8e901526709b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        }
+    ]
+}

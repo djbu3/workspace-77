@@ -1,0 +1,175 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:46:30+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 1",
+                    "pos": {
+                        "x": 75.25,
+                        "y": 77.5
+                    },
+                    "uuid": "ea87c4b6-79f1-4d57-aec1-8dc758e8a5af"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J5",
+                    "pos": {
+                        "x": 110.37,
+                        "y": 99.97
+                    },
+                    "uuid": "10bcf069-9c92-41c9-b78f-61695de0043b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.184,
+                        "y": 77.47
+                    },
+                    "uuid": "6a638a0c-22c1-4f38-a339-3a93d9884465"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 200.66,
+                        "y": 81.28
+                    },
+                    "uuid": "a9ed742e-e341-4ae5-a23e-3c181cd3c9c9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.184,
+                        "y": 77.47
+                    },
+                    "uuid": "6a638a0c-22c1-4f38-a339-3a93d9884465"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 200.66,
+                        "y": 81.28
+                    },
+                    "uuid": "d9a57d58-0e8d-4b0a-bae3-5b7649510f2c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.184,
+                        "y": 77.47
+                    },
+                    "uuid": "6a638a0c-22c1-4f38-a339-3a93d9884465"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 80.01,
+                        "y": 81.28
+                    },
+                    "uuid": "2c09d6e4-447f-4ad1-aa0c-e076d86abcc6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3100 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 75.184,
+                        "y": 77.47
+                    },
+                    "uuid": "6a638a0c-22c1-4f38-a339-3a93d9884465"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of REF**",
+                    "pos": {
+                        "x": 80.01,
+                        "y": 81.28
+                    },
+                    "uuid": "2e79b941-c653-4e7c-a1f0-fb8116c9d1e9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 173.482,
+                        "y": 128.214
+                    },
+                    "uuid": "1aa528ef-8e4a-4541-8460-ccc7454d7526"
+                },
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 173.482,
+                        "y": 129.928
+                    },
+                    "uuid": "5d7f8417-1a28-48de-9e66-7266263ba31d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 155.702,
+                        "y": 128.214
+                    },
+                    "uuid": "43cd1b80-4167-4b06-8a3f-4cc49364d958"
+                },
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 155.956,
+                        "y": 129.928
+                    },
+                    "uuid": "6f73e4c3-a231-442b-bb2f-a794580ee22d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

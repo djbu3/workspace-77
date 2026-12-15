@@ -1,0 +1,428 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:40:41+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 112.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005c2eca38"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 100.45
+                    },
+                    "uuid": "57feafd1-afd5-4eee-be7e-35ff1b5acf9b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 112.5
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005c2eca38"
+                },
+                {
+                    "description": "Pad 6 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 149.2,
+                        "y": 106.4
+                    },
+                    "uuid": "aaa2375a-9287-4a9e-943b-a0c7ee87d8fc"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 155.7,
+                        "y": 87.0
+                    },
+                    "uuid": "cb35ec6a-a888-4de3-82ea-f7b1a9ddd4ac"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.85,
+                        "y": 88.55
+                    },
+                    "uuid": "196c88bd-1981-401c-a9c5-97dbd22fecc6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 90.5
+                    },
+                    "uuid": "22fb9792-34a3-4e2e-bca3-40201186163c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 99.3
+                    },
+                    "uuid": "3024ef8e-c550-464a-b5a2-e21f94928179"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 92.1
+                    },
+                    "uuid": "3e0d38c9-4024-48a7-a7a9-7268f86bf5dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 98.5
+                    },
+                    "uuid": "46b6aaad-2183-40e8-a85b-0bb6ecb4bc94"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.85,
+                        "y": 100.45
+                    },
+                    "uuid": "4e25e0d4-a62c-4b62-a2ba-75d17a0dbea5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 93.7
+                    },
+                    "uuid": "859ca3f5-4530-432a-8c83-1c07f0f79597"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 96.1
+                    },
+                    "uuid": "984c9932-4190-427a-8a2c-76fe9b9ff114"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 89.7
+                    },
+                    "uuid": "a684ea49-294d-4f47-98bd-bfcbfc333d83"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 97.7
+                    },
+                    "uuid": "be052d95-450a-4b8d-b9c3-9b9ef574ebe2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 92.9
+                    },
+                    "uuid": "d27d82e2-6b93-4ec0-9ef4-63dab18fa63b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 91.3
+                    },
+                    "uuid": "d52c1941-ed9a-42ac-871c-c10c2db40542"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 96.9
+                    },
+                    "uuid": "e7256a40-0ece-454a-b29a-c72ab1dd7a5b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 94.5
+                    },
+                    "uuid": "fa6ec2e4-26d5-4fff-abaa-66c941b7ee44"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 156.5,
+                        "y": 111.5
+                    },
+                    "uuid": "6a4b6d77-41fa-455e-86cd-a259d9da4e98"
+                },
+                {
+                    "description": "Pad 36 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 155.8,
+                        "y": 95.3
+                    },
+                    "uuid": "fed89b38-5a4d-4d85-b472-afc81696ad89"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

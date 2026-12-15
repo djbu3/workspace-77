@@ -1,0 +1,244 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:51:44+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 0",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 100.0
+                    },
+                    "uuid": "8b8ad577-dfc1-44e6-bba8-1091a97314f4"
+                },
+                {
+                    "description": "Pad 44 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 72.319999
+                    },
+                    "uuid": "831f2c0b-8743-4c0d-bfe5-394f41961802"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 0",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 100.0
+                    },
+                    "uuid": "8b8ad577-dfc1-44e6-bba8-1091a97314f4"
+                },
+                {
+                    "description": "Pad 2 [GND] of C17 on F.Cu",
+                    "pos": {
+                        "x": 127.975,
+                        "y": 66.069999
+                    },
+                    "uuid": "417f55c5-6582-499f-ade0-a47275a30d68"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, B.Cu and In1.Cu, priority 0",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 100.0
+                    },
+                    "uuid": "8b8ad577-dfc1-44e6-bba8-1091a97314f4"
+                },
+                {
+                    "description": "Pad 47 [GND] of U3 on F.Cu",
+                    "pos": {
+                        "x": 117.197658,
+                        "y": 96.034322
+                    },
+                    "uuid": "db3c9397-d545-484a-b602-5dab4ba0381e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 132.4,
+                        "y": 80.1
+                    },
+                    "uuid": "142c628f-d9fa-414d-83f9-585225df4d97"
+                },
+                {
+                    "description": "Footprint NT2",
+                    "pos": {
+                        "x": 130.05,
+                        "y": 80.1
+                    },
+                    "uuid": "58158596-14da-4a52-91ea-934474a63772"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 132.4,
+                        "y": 80.1
+                    },
+                    "uuid": "142c628f-d9fa-414d-83f9-585225df4d97"
+                },
+                {
+                    "description": "Footprint NT1",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 80.1
+                    },
+                    "uuid": "6c63c51f-6b68-4e1b-ab8f-dca8777a84c6"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 103.2,
+                        "y": 63.15
+                    },
+                    "uuid": "66305c58-b571-4b07-90e3-e3f0c513f225"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 53.2
+                    },
+                    "uuid": "74bbb91c-1fc8-4143-9527-6e40803803a2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 139.75,
+                        "y": 91.75
+                    },
+                    "uuid": "a343f046-6cc7-4336-8864-b3f1980fb8a8"
+                },
+                {
+                    "description": "Footprint NT4",
+                    "pos": {
+                        "x": 137.4,
+                        "y": 91.75
+                    },
+                    "uuid": "b0ac19fc-3bc8-447f-9aee-dd7af4984db4"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 139.75,
+                        "y": 91.75
+                    },
+                    "uuid": "a343f046-6cc7-4336-8864-b3f1980fb8a8"
+                },
+                {
+                    "description": "Footprint NT3",
+                    "pos": {
+                        "x": 142.1,
+                        "y": 91.75
+                    },
+                    "uuid": "f6ed2e6d-2134-4a17-8a67-607739812312"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2539 mm)",
+            "items": [
+                {
+                    "description": "Zone [Vdrive] on F.Cu and B.Cu, priority 2",
+                    "pos": {
+                        "x": 144.25,
+                        "y": 56.9
+                    },
+                    "uuid": "1b54b38d-4de0-467d-bfe9-500985ab9a4b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 1",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 61.0
+                    },
+                    "uuid": "1e59c5dc-c4a0-4f4e-b231-304f08ad6fdf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.2539 mm)",
+            "items": [
+                {
+                    "description": "Zone [Vdrive] on F.Cu and B.Cu, priority 2",
+                    "pos": {
+                        "x": 144.25,
+                        "y": 56.9
+                    },
+                    "uuid": "1b54b38d-4de0-467d-bfe9-500985ab9a4b"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 1",
+                    "pos": {
+                        "x": 136.2,
+                        "y": 61.0
+                    },
+                    "uuid": "1e59c5dc-c4a0-4f4e-b231-304f08ad6fdf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

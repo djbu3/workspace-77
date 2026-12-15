@@ -1,0 +1,1233 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:36+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J1",
+                    "pos": {
+                        "x": 182.245,
+                        "y": 29.21
+                    },
+                    "uuid": "4bd08dc4-d7d6-477f-9ccc-fe4ecb7fa543"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 90.424
+                    },
+                    "uuid": "2cfb31be-2110-4521-b5a6-398cc7ae3b07"
+                },
+                {
+                    "description": "Pad T [GND] of TRRS2 on F.Cu",
+                    "pos": {
+                        "x": 190.952,
+                        "y": 73.626
+                    },
+                    "uuid": "6d1b32f9-6bf3-4988-bd31-f2495a8e9755"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4740 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 25.4
+                    },
+                    "uuid": "ae9b888d-423e-464b-930c-a859c9554ea1"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 2.1001 mm",
+                    "pos": {
+                        "x": 198.97,
+                        "y": 35.765
+                    },
+                    "uuid": "6fc6fe59-357d-4ea2-b905-4093c7368eab"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4740 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 25.4
+                    },
+                    "uuid": "ae9b888d-423e-464b-930c-a859c9554ea1"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 28.0930 mm",
+                    "pos": {
+                        "x": 198.97,
+                        "y": 63.858
+                    },
+                    "uuid": "f0223076-8d08-4af3-8402-dff889a34e3a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4740 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 199.644,
+                        "y": 25.4
+                    },
+                    "uuid": "ae9b888d-423e-464b-930c-a859c9554ea1"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0255 mm",
+                    "pos": {
+                        "x": 198.952,
+                        "y": 63.876
+                    },
+                    "uuid": "f42323ee-be3e-4ff4-a393-1b0636c778c0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 159.722829,
+                        "y": 131.50682
+                    },
+                    "uuid": "4ff412d7-36c6-4442-a93b-abb45e792e93"
+                },
+                {
+                    "description": "Track [COL_5] on B.Cu, length 1.7961 mm",
+                    "pos": {
+                        "x": 163.580372,
+                        "y": 128.381359
+                    },
+                    "uuid": "1a958353-8fb6-4975-9563-2cf44bab3119"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 159.729831,
+                        "y": 122.858692
+                    },
+                    "uuid": "86d9f31e-d291-419a-b4f0-fd5773ea7231"
+                },
+                {
+                    "description": "Track [COL_5] on B.Cu, length 1.8859 mm",
+                    "pos": {
+                        "x": 158.52789,
+                        "y": 123.924515
+                    },
+                    "uuid": "1f558725-8050-469d-8cb3-d4b46b2c7ea2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 161.5996,
+                        "y": 123.9382
+                    },
+                    "uuid": "3d2180ea-8b5e-451e-8d02-8aff3063941a"
+                },
+                {
+                    "description": "Track [COL_5] on B.Cu, length 4.1910 mm",
+                    "pos": {
+                        "x": 160.62339,
+                        "y": 120.295002
+                    },
+                    "uuid": "62284d0e-e91d-4586-8895-73c408084c2b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 161.5996,
+                        "y": 123.9382
+                    },
+                    "uuid": "3d2180ea-8b5e-451e-8d02-8aff3063941a"
+                },
+                {
+                    "description": "Track [COL_5] on B.Cu, length 4.2545 mm",
+                    "pos": {
+                        "x": 163.11552,
+                        "y": 126.646507
+                    },
+                    "uuid": "94945063-4a17-4965-8cef-d67b800df6b7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.428831,
+                        "y": 114.719785
+                    },
+                    "uuid": "b28ead06-12ab-4ac0-980f-f7b4569edce3"
+                },
+                {
+                    "description": "Track [COL_6] on B.Cu, length 4.3180 mm",
+                    "pos": {
+                        "x": 164.81439,
+                        "y": 113.035977
+                    },
+                    "uuid": "3b8e6cea-edd4-4603-bb19-f0cb282d5397"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 164.428831,
+                        "y": 114.719785
+                    },
+                    "uuid": "b28ead06-12ab-4ac0-980f-f7b4569edce3"
+                },
+                {
+                    "description": "Track [COL_6] on B.Cu, length 1.8859 mm",
+                    "pos": {
+                        "x": 164.326296,
+                        "y": 111.214382
+                    },
+                    "uuid": "6224200e-9caa-40cd-ac72-b5e87f3b5274"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 166.2986,
+                        "y": 115.7993
+                    },
+                    "uuid": "b7417577-c39d-4c5f-bff3-12df540ea050"
+                },
+                {
+                    "description": "Track [COL_6] on B.Cu, length 4.2545 mm",
+                    "pos": {
+                        "x": 167.33827,
+                        "y": 119.33249
+                    },
+                    "uuid": "a5cdc957-aaee-4b29-addf-acb04a186635"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3830 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 168.168329,
+                        "y": 116.878785
+                    },
+                    "uuid": "ec2d085b-0e05-476a-b170-4d19754629f1"
+                },
+                {
+                    "description": "Track [COL_6] on B.Cu, length 1.7961 mm",
+                    "pos": {
+                        "x": 169.46552,
+                        "y": 115.647985
+                    },
+                    "uuid": "d36a344f-6cce-45f7-8d6f-c96cff73039f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on F.Cu, length 1.4821 mm",
+                    "pos": {
+                        "x": 176.752,
+                        "y": 25.432
+                    },
+                    "uuid": "46e72fe3-ff6e-40d3-bde9-97e72037594a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on F.Cu, length 6.8109 mm",
+                    "pos": {
+                        "x": 192.669,
+                        "y": 24.384
+                    },
+                    "uuid": "4d2c4eb7-964b-4625-a2ed-05400d80828b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on F.Cu, length 14.8690 mm",
+                    "pos": {
+                        "x": 177.8,
+                        "y": 24.384
+                    },
+                    "uuid": "e22f175f-57c6-4ead-bcb2-c6f855cf55e8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on B.Cu, length 6.8109 mm",
+                    "pos": {
+                        "x": 192.669,
+                        "y": 24.384
+                    },
+                    "uuid": "2fe73eb2-d7be-44be-ab64-9064b81d67e7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on B.Cu, length 1.4750 mm",
+                    "pos": {
+                        "x": 172.752,
+                        "y": 25.427
+                    },
+                    "uuid": "73f70bfa-ec45-469b-a266-c055dfa12cb1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3080 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.922,
+                        "y": 23.876
+                    },
+                    "uuid": "20a307d9-a4ac-41c5-aa1c-6a7934c6b221"
+                },
+                {
+                    "description": "Track [+BATT] on B.Cu, length 18.8740 mm",
+                    "pos": {
+                        "x": 173.795,
+                        "y": 24.384
+                    },
+                    "uuid": "e02dcd92-d0f9-40f6-b878-80a4dfd86f92"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY35",
+                    "pos": {
+                        "x": 193.627488,
+                        "y": 137.296997
+                    },
+                    "uuid": "0538d589-0c6c-4280-8ddf-7ea21c6cde6a"
+                },
+                {
+                    "description": "Footprint D35",
+                    "pos": {
+                        "x": 191.763323,
+                        "y": 147.035807
+                    },
+                    "uuid": "72c26530-63a2-42f3-9f0d-5d20644bab64"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY35",
+                    "pos": {
+                        "x": 193.627488,
+                        "y": 137.296997
+                    },
+                    "uuid": "0538d589-0c6c-4280-8ddf-7ea21c6cde6a"
+                },
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 206.639469,
+                        "y": 133.810817
+                    },
+                    "uuid": "76aebf9d-ce4e-4283-b648-155d519cebd9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY35",
+                    "pos": {
+                        "x": 193.627488,
+                        "y": 137.296997
+                    },
+                    "uuid": "0538d589-0c6c-4280-8ddf-7ea21c6cde6a"
+                },
+                {
+                    "description": "Footprint H13",
+                    "pos": {
+                        "x": 180.616685,
+                        "y": 140.783601
+                    },
+                    "uuid": "7d895b43-1272-44e5-bad8-1bf8e7158c04"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY20",
+                    "pos": {
+                        "x": 127.761925,
+                        "y": 109.53135
+                    },
+                    "uuid": "05b86f7d-bf06-49da-a1b5-b8fcc8a704d4"
+                },
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 118.237,
+                        "y": 101.149
+                    },
+                    "uuid": "850f3163-bc16-453d-8b93-6ec6f03abe8b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D30",
+                    "pos": {
+                        "x": 208.261107,
+                        "y": 156.560807
+                    },
+                    "uuid": "11c50ad4-5dba-45c3-9394-20080f4abb0c"
+                },
+                {
+                    "description": "Footprint KEY30",
+                    "pos": {
+                        "x": 210.125549,
+                        "y": 146.822031
+                    },
+                    "uuid": "3f843de2-3839-4aa6-9c0f-6766d12ffad9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY13",
+                    "pos": {
+                        "x": 108.711925,
+                        "y": 73.9077
+                    },
+                    "uuid": "188a1cad-01f3-426e-a47b-f410b688340b"
+                },
+                {
+                    "description": "Footprint H12",
+                    "pos": {
+                        "x": 99.187,
+                        "y": 66.7574
+                    },
+                    "uuid": "c45b7d58-3fc6-412a-a6e1-aae7e8c7c1ec"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY1",
+                    "pos": {
+                        "x": 70.61198,
+                        "y": 40.57
+                    },
+                    "uuid": "1be71076-e977-4060-aba0-55d2ea4481a0"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 50.095
+                    },
+                    "uuid": "ab60c46e-f4b0-4a04-ab3b-930d9055b1f0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 107.245
+                    },
+                    "uuid": "30c6f175-4d2b-4637-acaf-1c7c50c4c8c6"
+                },
+                {
+                    "description": "Footprint KEY9",
+                    "pos": {
+                        "x": 89.661975,
+                        "y": 97.7202
+                    },
+                    "uuid": "4db09d0a-1ebb-4601-835e-968219c5b4cb"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 107.245
+                    },
+                    "uuid": "30c6f175-4d2b-4637-acaf-1c7c50c4c8c6"
+                },
+                {
+                    "description": "Footprint KEY4",
+                    "pos": {
+                        "x": 70.61198,
+                        "y": 97.7202
+                    },
+                    "uuid": "cc0d7354-e4e9-4cde-8df8-d62933bdd04e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 107.245
+                    },
+                    "uuid": "30c6f175-4d2b-4637-acaf-1c7c50c4c8c6"
+                },
+                {
+                    "description": "Footprint KEY10",
+                    "pos": {
+                        "x": 89.661975,
+                        "y": 116.7702
+                    },
+                    "uuid": "ceb2be78-e645-48c5-8e3f-f5dff4cb2651"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 107.245
+                    },
+                    "uuid": "30c6f175-4d2b-4637-acaf-1c7c50c4c8c6"
+                },
+                {
+                    "description": "Footprint KEY5",
+                    "pos": {
+                        "x": 70.61198,
+                        "y": 116.7702
+                    },
+                    "uuid": "d213152a-a71e-44e0-9fdf-597810ccd1a0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY30",
+                    "pos": {
+                        "x": 210.125549,
+                        "y": 146.822031
+                    },
+                    "uuid": "3f843de2-3839-4aa6-9c0f-6766d12ffad9"
+                },
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 206.639469,
+                        "y": 133.810817
+                    },
+                    "uuid": "76aebf9d-ce4e-4283-b648-155d519cebd9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY32",
+                    "pos": {
+                        "x": 203.152141,
+                        "y": 120.799199
+                    },
+                    "uuid": "421b7165-e850-478e-9414-c95df2a2104c"
+                },
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 206.639469,
+                        "y": 133.810817
+                    },
+                    "uuid": "76aebf9d-ce4e-4283-b648-155d519cebd9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY32",
+                    "pos": {
+                        "x": 203.152141,
+                        "y": 120.799199
+                    },
+                    "uuid": "421b7165-e850-478e-9414-c95df2a2104c"
+                },
+                {
+                    "description": "Footprint D32",
+                    "pos": {
+                        "x": 201.288323,
+                        "y": 130.538023
+                    },
+                    "uuid": "9c0b0a0f-a1a9-4614-8d66-087bd05ac5f8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY32",
+                    "pos": {
+                        "x": 203.152141,
+                        "y": 120.799199
+                    },
+                    "uuid": "421b7165-e850-478e-9414-c95df2a2104c"
+                },
+                {
+                    "description": "Footprint H11",
+                    "pos": {
+                        "x": 199.666685,
+                        "y": 107.788033
+                    },
+                    "uuid": "b0a2d9cb-7366-4124-8d9c-62239c86af66"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY26",
+                    "pos": {
+                        "x": 165.862025,
+                        "y": 38.094
+                    },
+                    "uuid": "45ca3e9a-caac-41df-af44-18cd9a120f72"
+                },
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 156.337,
+                        "y": 46.4628
+                    },
+                    "uuid": "48dee45a-8d35-4d7a-80da-5750bbe58fff"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY6",
+                    "pos": {
+                        "x": 89.661975,
+                        "y": 40.57
+                    },
+                    "uuid": "4734c94e-81de-4f5e-bb1e-f880af5024f2"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 50.095
+                    },
+                    "uuid": "ab60c46e-f4b0-4a04-ab3b-930d9055b1f0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 156.337,
+                        "y": 46.4628
+                    },
+                    "uuid": "48dee45a-8d35-4d7a-80da-5750bbe58fff"
+                },
+                {
+                    "description": "Footprint KEY22",
+                    "pos": {
+                        "x": 146.811225,
+                        "y": 54.85775
+                    },
+                    "uuid": "c3b7d144-c66a-4004-85be-ed9195202c89"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D31",
+                    "pos": {
+                        "x": 184.790539,
+                        "y": 121.013023
+                    },
+                    "uuid": "4b272248-123b-41c5-8ee9-b698a09f859b"
+                },
+                {
+                    "description": "Footprint KEY31",
+                    "pos": {
+                        "x": 186.655075,
+                        "y": 111.27445
+                    },
+                    "uuid": "6b87a917-122c-40f2-8a1c-a6972e94d3e4"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D33",
+                    "pos": {
+                        "x": 217.786107,
+                        "y": 140.063023
+                    },
+                    "uuid": "4eb06bed-c7e0-4e53-b9ad-b20549e6f180"
+                },
+                {
+                    "description": "Footprint KEY33",
+                    "pos": {
+                        "x": 219.650163,
+                        "y": 130.324212
+                    },
+                    "uuid": "a38e3097-59d1-44bb-a8ab-20f6f54315d2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY25",
+                    "pos": {
+                        "x": 146.811225,
+                        "y": 112.0077
+                    },
+                    "uuid": "57028326-09a6-494c-8694-a7ce4f3d4233"
+                },
+                {
+                    "description": "Footprint H9",
+                    "pos": {
+                        "x": 156.337,
+                        "y": 103.6128
+                    },
+                    "uuid": "d020e79f-e266-4b3d-9300-34ef7645e02f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY31",
+                    "pos": {
+                        "x": 186.655075,
+                        "y": 111.27445
+                    },
+                    "uuid": "6b87a917-122c-40f2-8a1c-a6972e94d3e4"
+                },
+                {
+                    "description": "Footprint H11",
+                    "pos": {
+                        "x": 199.666685,
+                        "y": 107.788033
+                    },
+                    "uuid": "b0a2d9cb-7366-4124-8d9c-62239c86af66"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY7",
+                    "pos": {
+                        "x": 89.661975,
+                        "y": 59.62
+                    },
+                    "uuid": "6cfd923f-8204-4376-a04f-4cf28ad8eb85"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 50.095
+                    },
+                    "uuid": "ab60c46e-f4b0-4a04-ab3b-930d9055b1f0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY7",
+                    "pos": {
+                        "x": 89.661975,
+                        "y": 59.62
+                    },
+                    "uuid": "6cfd923f-8204-4376-a04f-4cf28ad8eb85"
+                },
+                {
+                    "description": "Footprint H12",
+                    "pos": {
+                        "x": 99.187,
+                        "y": 66.7574
+                    },
+                    "uuid": "c45b7d58-3fc6-412a-a6e1-aae7e8c7c1ec"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 137.287,
+                        "y": 82.2006
+                    },
+                    "uuid": "71ab204a-c552-4397-bdff-bf3577c586c3"
+                },
+                {
+                    "description": "Footprint KEY19",
+                    "pos": {
+                        "x": 127.761925,
+                        "y": 90.48135
+                    },
+                    "uuid": "7aab60e2-8a1b-4490-9a11-0b1a57c322e8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H8",
+                    "pos": {
+                        "x": 137.287,
+                        "y": 82.2006
+                    },
+                    "uuid": "71ab204a-c552-4397-bdff-bf3577c586c3"
+                },
+                {
+                    "description": "Footprint KEY23",
+                    "pos": {
+                        "x": 146.811225,
+                        "y": 73.9077
+                    },
+                    "uuid": "d5c53eea-523f-4cd8-9cf3-3247e00ac666"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 118.237,
+                        "y": 43.999
+                    },
+                    "uuid": "73da9ad5-da20-492a-bbc4-37178c27477a"
+                },
+                {
+                    "description": "Footprint KEY11",
+                    "pos": {
+                        "x": 108.711925,
+                        "y": 35.808
+                    },
+                    "uuid": "78a8f037-051a-4b52-a850-7a99c547578b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 118.237,
+                        "y": 43.999
+                    },
+                    "uuid": "73da9ad5-da20-492a-bbc4-37178c27477a"
+                },
+                {
+                    "description": "Footprint KEY17",
+                    "pos": {
+                        "x": 127.761925,
+                        "y": 52.3815
+                    },
+                    "uuid": "e7b687e2-83e3-4477-8543-f50ce3a7a78d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY29",
+                    "pos": {
+                        "x": 165.862025,
+                        "y": 95.24385
+                    },
+                    "uuid": "74ba8d99-e020-443a-a692-f2abce072674"
+                },
+                {
+                    "description": "Footprint H9",
+                    "pos": {
+                        "x": 156.337,
+                        "y": 103.6128
+                    },
+                    "uuid": "d020e79f-e266-4b3d-9300-34ef7645e02f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 206.639469,
+                        "y": 133.810817
+                    },
+                    "uuid": "76aebf9d-ce4e-4283-b648-155d519cebd9"
+                },
+                {
+                    "description": "Footprint KEY33",
+                    "pos": {
+                        "x": 219.650163,
+                        "y": 130.324212
+                    },
+                    "uuid": "a38e3097-59d1-44bb-a8ab-20f6f54315d2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H13",
+                    "pos": {
+                        "x": 180.616685,
+                        "y": 140.783601
+                    },
+                    "uuid": "7d895b43-1272-44e5-bad8-1bf8e7158c04"
+                },
+                {
+                    "description": "Footprint KEY34",
+                    "pos": {
+                        "x": 177.130069,
+                        "y": 127.771994
+                    },
+                    "uuid": "e48c9bde-a7fd-4a1b-ab78-5ec84abcb0ab"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H5",
+                    "pos": {
+                        "x": 118.237,
+                        "y": 101.149
+                    },
+                    "uuid": "850f3163-bc16-453d-8b93-6ec6f03abe8b"
+                },
+                {
+                    "description": "Footprint KEY14",
+                    "pos": {
+                        "x": 108.711925,
+                        "y": 92.9577
+                    },
+                    "uuid": "ff8a1a5f-111e-4fb5-be5d-a3bab75a2c2f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint KEY2",
+                    "pos": {
+                        "x": 70.61198,
+                        "y": 59.62
+                    },
+                    "uuid": "99f0991d-532c-4e0e-bcc0-c66863bf92a6"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 80.137,
+                        "y": 50.095
+                    },
+                    "uuid": "ab60c46e-f4b0-4a04-ab3b-930d9055b1f0"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D34",
+                    "pos": {
+                        "x": 175.265539,
+                        "y": 137.510807
+                    },
+                    "uuid": "a4ab9c22-6b00-424d-ac36-af71cec2b46c"
+                },
+                {
+                    "description": "Footprint KEY34",
+                    "pos": {
+                        "x": 177.130069,
+                        "y": 127.771994
+                    },
+                    "uuid": "e48c9bde-a7fd-4a1b-ab78-5ec84abcb0ab"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

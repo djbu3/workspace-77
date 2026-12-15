@@ -1,0 +1,154 @@
+{
+ "fallback": {},
+ "id": "k0swe__mountaineer__mountaineer",
+ "index": 8,
+ "marker": {
+  "description": "Items shorting two nets (nets  and /VCCIO)",
+  "items": [
+   {
+    "description": "Polygon [<no net>] of JP1 on F.Cu",
+    "pos": {
+     "x": 146.9,
+     "y": 89.3
+    },
+    "uuid": "22ff7ba1-8a66-4945-b9b7-685705621910"
+   },
+   {
+    "description": "Pad 2 [/VCCIO] of JP1 on F.Cu",
+    "pos": {
+     "x": 146.0,
+     "y": 89.0
+    },
+    "uuid": "e24e8c35-3f2c-4228-af83-4772e19e8eac"
+   }
+  ],
+  "severity": "error",
+  "type": "shorting_items"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-000060ae158e": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        148.295,
+        87.755
+       ],
+       [
+        148.295,
+        90.245
+       ],
+       [
+        143.705,
+        90.245
+       ],
+       [
+        143.705,
+        87.755
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm",
+   "locked": false,
+   "pads": [
+    "3b6844c5-1e8e-4b87-928c-1cd118537005",
+    "e24e8c35-3f2c-4228-af83-4772e19e8eac",
+    "267512ce-b34c-4ce1-b6bf-6d8cd0c866c1"
+   ],
+   "pos": [
+    146.0,
+    89.0
+   ],
+   "ref": "JP1",
+   "value": "VCCIO"
+  },
+  "22ff7ba1-8a66-4945-b9b7-685705621910": {
+   "box": [
+    146.4,
+    88.7,
+    146.9,
+    89.3
+   ],
+   "kind": "graphic",
+   "layer": "F.Cu",
+   "parent": "00000000-0000-0000-0000-000060ae158e"
+  },
+  "e24e8c35-3f2c-4228-af83-4772e19e8eac": {
+   "box": [
+    145.5,
+    88.25,
+    146.5,
+    89.75
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "2",
+   "net": "/VCCIO",
+   "parent": "00000000-0000-0000-0000-000060ae158e",
+   "polygon": [
+    [
+     [
+      [
+       146.5,
+       89.75
+      ],
+      [
+       145.5,
+       89.75
+      ],
+      [
+       145.5,
+       88.25
+      ],
+      [
+       146.5,
+       88.25
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    146.0,
+    89.0
+   ],
+   "ref": "JP1",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.024999999999999998,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.16,
+  "min_via_annular_width": 0.09999999999999999,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/k0swe/mountaineer/blob/0555552a2d3ea741fc4acc02a837dffa03b8e9bb/mountaineer.kicad_pcb"
+}

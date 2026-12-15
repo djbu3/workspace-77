@@ -1,0 +1,175 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:30:05+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of U2 on F.Cu",
+                    "pos": {
+                        "x": 105.1,
+                        "y": 127.85
+                    },
+                    "uuid": "dd5a8748-d5c2-4046-a411-4b20599434d3"
+                },
+                {
+                    "description": "Pad 2 [+12V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 127.9375
+                    },
+                    "uuid": "907a37b2-d05b-4db3-842f-69d46969facf"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [+12V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 127.9375
+                    },
+                    "uuid": "907a37b2-d05b-4db3-842f-69d46969facf"
+                },
+                {
+                    "description": "Pad 3 [+5V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 102.1,
+                        "y": 127.85
+                    },
+                    "uuid": "d8dcb987-f5b9-478d-acfa-a851d3fefb7d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 104.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fcfdc55"
+                },
+                {
+                    "description": "PTH pad 6 [GND] of J3",
+                    "pos": {
+                        "x": 114.72,
+                        "y": 115.74
+                    },
+                    "uuid": "b794d099-f823-4d35-9755-ca1c45247ee9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4085 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+24V] of J1",
+                    "pos": {
+                        "x": 121.6,
+                        "y": 126.8
+                    },
+                    "uuid": "3fd54105-4b7e-4004-9801-76ec66108a22"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 104.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fcfdc58"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4085 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [+24V] of J1",
+                    "pos": {
+                        "x": 121.6,
+                        "y": 126.8
+                    },
+                    "uuid": "3fd54105-4b7e-4004-9801-76ec66108a22"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 104.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fcfdc55"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4086 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [LINBUS] of J1",
+                    "pos": {
+                        "x": 116.52,
+                        "y": 126.8
+                    },
+                    "uuid": "5cf2db29-f7ab-499a-9907-cdeba64bf0f3"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 104.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fcfdc58"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4274 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [LINBUS] of J1",
+                    "pos": {
+                        "x": 116.52,
+                        "y": 126.8
+                    },
+                    "uuid": "5cf2db29-f7ab-499a-9907-cdeba64bf0f3"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 104.6
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005fcfdc55"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

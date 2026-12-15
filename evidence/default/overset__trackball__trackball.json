@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:48+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [Net-(Q1-Pad2)] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 170.5,
+                        "y": 168.4
+                    },
+                    "uuid": "9e93cc1f-5bc3-4044-868b-53777420f75b"
+                },
+                {
+                    "description": "Pad 9 [Net-(Q1-Pad2)] of U1 on F.Cu",
+                    "pos": {
+                        "x": 153.95,
+                        "y": 126.72
+                    },
+                    "uuid": "ad861157-3241-4143-a92c-f608857c44d6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2738 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 144.5,
+                        "y": 152.45
+                    },
+                    "uuid": "b457c9e6-3bb8-47e6-a67f-d361efc6f677"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(Q1-Pad2)] of H1",
+                    "pos": {
+                        "x": 162.6,
+                        "y": 141.75
+                    },
+                    "uuid": "f8045c92-9fbe-465a-8df4-c9d999aa7ab4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

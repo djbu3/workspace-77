@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+K="$(cd "$(dirname "$0")/../work/kicad/usr"; pwd)"
+export LD_LIBRARY_PATH="$K/lib/x86_64-linux-gnu:$K/lib/x86_64-linux-gnu/pulseaudio:$K/lib/kicad" KICAD_STOCK_DATA_HOME="$K/share/kicad"
+export LC_ALL=C.UTF-8 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export HOME="${K9_HOME:-$(pwd)/work/kh}" 
+export XDG_CONFIG_HOME="$HOME/.config" XDG_CACHE_HOME="$HOME/.cache" XDG_DATA_HOME="$HOME/.local/share"
+export PYTHONPATH="$K/lib/python3/dist-packages"
+unset DISPLAY WAYLAND_DISPLAY
+mkdir -p "$HOME"
+if [[ "$1" == py ]]; then shift; exec /usr/bin/python3 "$@"; fi
+exec "$K/bin/kicad-cli" "$@"

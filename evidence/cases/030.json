@@ -1,0 +1,136 @@
+{
+ "fallback": {},
+ "id": "YC-Lam__IP5328P-powerbank_design__usbpd_powerbank",
+ "index": 10,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint R6",
+    "pos": {
+     "x": 115.32,
+     "y": 75.55
+    },
+    "uuid": "0b57315f-6307-4fe1-ab4f-9d4e11fb3435"
+   },
+   {
+    "description": "Footprint C9",
+    "pos": {
+     "x": 118.26,
+     "y": 75.39
+    },
+    "uuid": "0beebc9b-d08b-4f89-8b17-9ea89216580f"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "0b57315f-6307-4fe1-ab4f-9d4e11fb3435": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        116.875634,
+        76.08033
+       ],
+       [
+        115.85033,
+        77.105634
+       ],
+       [
+        113.764366,
+        75.01967
+       ],
+       [
+        114.78967,
+        73.994366
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "6c5d9f79-7d53-471f-ad03-7108d9370890",
+    "dcfca962-43be-4396-9e5e-f01c5a3f2e86"
+   ],
+   "pos": [
+    115.32,
+    75.55
+   ],
+   "ref": "R6",
+   "value": "114k"
+  },
+  "0beebc9b-d08b-4f89-8b17-9ea89216580f": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        119.735,
+        74.665
+       ],
+       [
+        119.735,
+        76.115
+       ],
+       [
+        116.785,
+        76.115
+       ],
+       [
+        116.785,
+        74.665
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "C_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "a58ebe4d-2c83-415b-999f-4ee29d183c38",
+    "7f325550-9f62-4922-ac35-8195eeda25ff"
+   ],
+   "pos": [
+    118.26,
+    75.39
+   ],
+   "ref": "C9",
+   "value": "100nf 25v"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.0,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0
+ },
+ "setting": "error",
+ "source": "https://github.com/YC-Lam/IP5328P-powerbank_design/blob/5ee7f8beab0850d2a474630bbdaf65c30a711808/usbpd_powerbank.kicad_pcb"
+}

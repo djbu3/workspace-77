@@ -1,0 +1,159 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:48:34+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board has malformed outline (not a closed shape)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 82.6504,
+                        "y": 47.7804
+                    },
+                    "uuid": "5bb28ac8-938b-47e6-ba8c-d6127480f7f9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (self-intersecting)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 82.650399,
+                        "y": 45.78
+                    },
+                    "uuid": "f345e52a-8e0a-425a-b438-90809dd3b799"
+                },
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 82.6504,
+                        "y": 47.7804
+                    },
+                    "uuid": "5bb28ac8-938b-47e6-ba8c-d6127480f7f9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (self-intersecting)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 80.65,
+                        "y": 130.79
+                    },
+                    "uuid": "b854a395-bfc6-4140-9640-75d4f9296771"
+                },
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 82.6504,
+                        "y": 130.79
+                    },
+                    "uuid": "6d1a7362-c18f-4b28-af6a-b6ff936fffad"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint S1",
+                    "pos": {
+                        "x": 112.54,
+                        "y": 48.75
+                    },
+                    "uuid": "b428ab52-f3f6-4dfb-ae66-fd5aa68235e5"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.1085 mm)",
+            "items": [
+                {
+                    "description": "Pad A1 [unconnected-(S1-PadA1)] of S1 on B.Cu",
+                    "pos": {
+                        "x": 110.24,
+                        "y": 50.95
+                    },
+                    "uuid": "54621e63-ac77-44ef-a8a2-e8e8959c6555"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.15,
+                        "y": 136.45
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061eb5a5f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4852 mm)",
+            "items": [
+                {
+                    "description": "Pad B1 [BAT+] of S1 on B.Cu",
+                    "pos": {
+                        "x": 113.24,
+                        "y": 50.95
+                    },
+                    "uuid": "8e2e0e42-b476-4bf6-a7cb-46d904abfd6e"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.15,
+                        "y": 136.45
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061eb5a5f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.5080 mm; actual 0.4510 mm)",
+            "items": [
+                {
+                    "description": "Pad C1 [/BAT++] of S1 on B.Cu",
+                    "pos": {
+                        "x": 114.74,
+                        "y": 50.95
+                    },
+                    "uuid": "f086c4f0-4b04-4297-af1a-cf16870004b1"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 156.15,
+                        "y": 136.45
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061eb5a5f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

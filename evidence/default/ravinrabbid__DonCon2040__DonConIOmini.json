@@ -1,0 +1,198 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:45:01+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "Pad 19 [SPI nCS] of U3 on F.Cu",
+                    "pos": {
+                        "x": 81.0955,
+                        "y": 68.49
+                    },
+                    "uuid": "7a5f4cdd-5b70-4290-ba58-4c351fab4f6a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "PTH pad 20 [SPI MISO] of U3",
+                    "pos": {
+                        "x": 81.9955,
+                        "y": 71.03
+                    },
+                    "uuid": "6f942b75-a304-4c64-91a8-f08c66b571a0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "Pad 20 [SPI MISO] of U3 on F.Cu",
+                    "pos": {
+                        "x": 81.1455,
+                        "y": 71.03
+                    },
+                    "uuid": "2ea65407-9593-4763-8025-3bbf65874bbc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "PTH pad 21 [SPI MOSI] of U3",
+                    "pos": {
+                        "x": 81.9955,
+                        "y": 73.57
+                    },
+                    "uuid": "5d847a6e-4634-49c5-9243-e8481558cd0a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "Pad 21 [SPI MOSI] of U3 on F.Cu",
+                    "pos": {
+                        "x": 81.1455,
+                        "y": 73.57
+                    },
+                    "uuid": "9e9704fc-6ee6-4397-a663-0e092702bde0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4200 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "PTH pad 22 [SPI SCLK] of U3",
+                    "pos": {
+                        "x": 81.9955,
+                        "y": 76.11
+                    },
+                    "uuid": "a49144c4-7d01-4df9-9eb3-547e60abc1a9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.2655,
+                        "y": 69.252
+                    },
+                    "uuid": "06de628e-7392-4fc5-8ec9-955486653ab3"
+                },
+                {
+                    "description": "Pad 22 [SPI SCLK] of U3 on F.Cu",
+                    "pos": {
+                        "x": 81.1455,
+                        "y": 76.11
+                    },
+                    "uuid": "6b7e559c-4bce-4112-9b8d-f320a620c254"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3700 mm)",
+            "items": [
+                {
+                    "description": "Arc of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 84.2815,
+                        "y": 77.888
+                    },
+                    "uuid": "1ae0dde7-8547-4d61-8a51-c4a8581326ef"
+                },
+                {
+                    "description": "Pad 23 [SPI OE] of U3 on F.Cu",
+                    "pos": {
+                        "x": 81.1455,
+                        "y": 78.65
+                    },
+                    "uuid": "7d6d408d-b827-4df6-b554-d0ae2433ae84"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

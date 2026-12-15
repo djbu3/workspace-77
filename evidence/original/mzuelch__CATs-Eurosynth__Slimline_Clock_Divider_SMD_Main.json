@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:30:13+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [Net-(IC3-Pad2)] on F.Cu, length 1.2700 mm",
+                    "pos": {
+                        "x": 22.925,
+                        "y": 24.765
+                    },
+                    "uuid": "3843b0fe-0527-4128-8f26-3759f682d208"
+                },
+                {
+                    "description": "Pad 3 [<no net>] of IC3 on F.Cu",
+                    "pos": {
+                        "x": 22.925,
+                        "y": 26.035
+                    },
+                    "uuid": "0bc4a849-5f93-40a7-8f00-efd98ea94086"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "a1dc82c7-483b-405f-bfaa-f81bfff53176"
+                },
+                {
+                    "description": "Pad 2 [GND] of R16 on F.Cu",
+                    "pos": {
+                        "x": 12.065,
+                        "y": 64.325
+                    },
+                    "uuid": "f6b448ec-7e9c-4fb5-9eb1-d09ac2555d03"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "a1dc82c7-483b-405f-bfaa-f81bfff53176"
+                },
+                {
+                    "description": "Pad 2 [GND] of R18 on F.Cu",
+                    "pos": {
+                        "x": 12.065,
+                        "y": 82.105
+                    },
+                    "uuid": "2828bb95-2c57-4ce6-be05-bac48793fd6e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "a1dc82c7-483b-405f-bfaa-f81bfff53176"
+                },
+                {
+                    "description": "Pad 2 [GND] of R8 on F.Cu",
+                    "pos": {
+                        "x": 12.065,
+                        "y": 46.545
+                    },
+                    "uuid": "8a6d2598-977b-4468-8d33-c8140cfa76cd"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 38.1,
+                        "y": 72.39
+                    },
+                    "uuid": "a1dc82c7-483b-405f-bfaa-f81bfff53176"
+                },
+                {
+                    "description": "Pad 2 [GND] of R20 on F.Cu",
+                    "pos": {
+                        "x": 12.065,
+                        "y": 99.885
+                    },
+                    "uuid": "6f0ca75f-e4f2-4175-867c-18e0bb0c3050"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Items shorting two nets (nets  and Net-(IC3-Pad2))",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of IC3 on F.Cu",
+                    "pos": {
+                        "x": 22.925,
+                        "y": 26.035
+                    },
+                    "uuid": "0bc4a849-5f93-40a7-8f00-efd98ea94086"
+                },
+                {
+                    "description": "Track [Net-(IC3-Pad2)] on F.Cu, length 1.2700 mm",
+                    "pos": {
+                        "x": 22.925,
+                        "y": 24.765
+                    },
+                    "uuid": "3843b0fe-0527-4128-8f26-3759f682d208"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

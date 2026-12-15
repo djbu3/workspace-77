@@ -1,0 +1,107 @@
+{
+ "fallback": {},
+ "id": "Pippadi__combadge__Combadge",
+ "index": 0,
+ "marker": {
+  "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+  "items": [
+   {
+    "description": "Footprint J1",
+    "pos": {
+     "x": 174.8744,
+     "y": 95.7624
+    },
+    "uuid": "c0ece2ae-b69e-4a3d-a5cd-51d479fd1905"
+   }
+  ],
+  "severity": "error",
+  "type": "footprint_type_mismatch"
+ },
+ "objects": {
+  "c0ece2ae-b69e-4a3d-a5cd-51d479fd1905": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        178.8194,
+        91.3174
+       ],
+       [
+        178.8194,
+        100.2074
+       ],
+       [
+        172.2994,
+        100.2074
+       ],
+       [
+        172.2994,
+        91.3174
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "USB_Micro-B_Amphenol_10118194_Horizontal",
+   "locked": false,
+   "pads": [
+    "d7ff9e9d-9ec7-4c0b-811f-a2ff9e0da1e7",
+    "2d2f4e14-d1a1-4623-b6e5-b88d870ccecc",
+    "845614f2-c236-4d64-8f9b-49fe16349bdd",
+    "e2932afa-d7b7-4309-8973-635258b4ede2",
+    "0cee105a-0fea-4e04-bb2f-55202c8afa29",
+    "2da5fe13-922f-4f50-b9af-6dd9a3920b39",
+    "ee2e863b-8229-433a-a196-3b674911c831",
+    "9c76ae0a-dab1-4daf-bf92-991c61c0febf",
+    "9aadf7e4-888d-49a8-8003-125adfbf2f08",
+    "2224cc4a-6449-493f-9ffa-804227fecc33",
+    "7ddd0c6b-1351-48d7-8275-67ebe8fd26ef",
+    "489d07be-12da-419d-a944-76b1c3c15162",
+    "bdf9422e-be20-4cb9-824e-9ea52d3c7560",
+    "2b272c41-b8a0-453e-8a59-a184c09c5897",
+    "9d7f0c45-2363-4057-a572-a091a9390fab",
+    "fe514162-7c51-4ddd-a2c6-526d5d11000c",
+    "3d5998f0-c8fc-449b-8ae9-93767c6d622e"
+   ],
+   "pos": [
+    174.8744,
+    95.7624
+   ],
+   "ref": "J1",
+   "value": "USB_B_Micro"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.01,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Pippadi/combadge/blob/1bcbc107b933cac1ac5d8c57c548683c93237cda/hardware/pcb/Combadge.kicad_pcb"
+}

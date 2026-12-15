@@ -1,0 +1,280 @@
+{
+ "fallback": {},
+ "id": "CIRCUITSTATE__Mitayi-Pico-D1__Mitayi-Pico-RP2040-r0.4",
+ "index": 56,
+ "marker": {
+  "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+  "items": [
+   {
+    "description": "Zone [+3V3] on F.Cu, priority 16962",
+    "pos": {
+     "x": 147.03,
+     "y": 84.9875
+    },
+    "uuid": "c19382a4-812a-4a26-b636-fd87fdea12c1"
+   },
+   {
+    "description": "Zone [+3V3] on F.Cu, priority 16962",
+    "pos": {
+     "x": 145.81,
+     "y": 85.2875
+    },
+    "uuid": "c49ce893-06da-47f2-976f-8f61862b29ee"
+   }
+  ],
+  "severity": "error",
+  "type": "zones_intersect"
+ },
+ "objects": {
+  "c19382a4-812a-4a26-b636-fd87fdea12c1": {
+   "box": [
+    146.265,
+    84.8585,
+    147.03,
+    85.4165
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "+3V3",
+   "polygon": [
+    [
+     [
+      [
+       147.03,
+       84.9875
+      ],
+      [
+       146.961735,
+       84.986222
+      ],
+      [
+       146.903272,
+       84.982384
+      ],
+      [
+       146.852665,
+       84.975978
+      ],
+      [
+       146.807971,
+       84.966994
+      ],
+      [
+       146.767247,
+       84.955425
+      ],
+      [
+       146.728547,
+       84.941262
+      ],
+      [
+       146.689929,
+       84.924496
+      ],
+      [
+       146.649449,
+       84.905119
+      ],
+      [
+       146.605162,
+       84.883123
+      ],
+      [
+       146.555125,
+       84.8585
+      ],
+      [
+       146.265,
+       85.1375
+      ],
+      [
+       146.555125,
+       85.4165
+      ],
+      [
+       146.605162,
+       85.391876
+      ],
+      [
+       146.649449,
+       85.36988
+      ],
+      [
+       146.689929,
+       85.350503
+      ],
+      [
+       146.728547,
+       85.333737
+      ],
+      [
+       146.767247,
+       85.319574
+      ],
+      [
+       146.807971,
+       85.308005
+      ],
+      [
+       146.852665,
+       85.299021
+      ],
+      [
+       146.903272,
+       85.292615
+      ],
+      [
+       146.961735,
+       85.288777
+      ],
+      [
+       147.03,
+       85.2875
+      ]
+     ]
+    ]
+   ],
+   "priority": 16962
+  },
+  "c49ce893-06da-47f2-976f-8f61862b29ee": {
+   "box": [
+    145.81,
+    84.8585,
+    146.575,
+    85.4165
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "+3V3",
+   "polygon": [
+    [
+     [
+      [
+       145.81,
+       85.2875
+      ],
+      [
+       145.878264,
+       85.288777
+      ],
+      [
+       145.936727,
+       85.292615
+      ],
+      [
+       145.987334,
+       85.299021
+      ],
+      [
+       146.032028,
+       85.308005
+      ],
+      [
+       146.072752,
+       85.319574
+      ],
+      [
+       146.111452,
+       85.333737
+      ],
+      [
+       146.15007,
+       85.350503
+      ],
+      [
+       146.19055,
+       85.36988
+      ],
+      [
+       146.234837,
+       85.391876
+      ],
+      [
+       146.284875,
+       85.4165
+      ],
+      [
+       146.575,
+       85.1375
+      ],
+      [
+       146.284875,
+       84.8585
+      ],
+      [
+       146.234837,
+       84.883123
+      ],
+      [
+       146.19055,
+       84.905119
+      ],
+      [
+       146.15007,
+       84.924496
+      ],
+      [
+       146.111452,
+       84.941262
+      ],
+      [
+       146.072752,
+       84.955425
+      ],
+      [
+       146.032028,
+       84.966994
+      ],
+      [
+       145.987334,
+       84.975978
+      ],
+      [
+       145.936727,
+       84.982384
+      ],
+      [
+       145.878264,
+       84.986222
+      ],
+      [
+       145.81,
+       84.9875
+      ]
+     ]
+    ]
+   ],
+   "priority": 16962
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.15,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.15,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.12,
+  "min_through_hole_diameter": 0.19999999999999998,
+  "min_track_width": 0.15,
+  "min_via_annular_width": 0.09999999999999999,
+  "min_via_diameter": 0.39999999999999997,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/CIRCUITSTATE/Mitayi-Pico-D1/blob/8411224b5795dd74843ff87e8ead096f1e13e11d/Revisions/Mitayi-Pico-RP2040-r0.4/Mitayi-Pico-RP2040-r0.4.kicad_pcb"
+}

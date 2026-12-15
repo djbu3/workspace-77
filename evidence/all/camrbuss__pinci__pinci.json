@@ -1,0 +1,3689 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:49:02+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of SW15",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 65.9
+                    },
+                    "uuid": "79d9685d-6e69-47e6-a555-1118191b8dcf"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW15",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 65.9
+                    },
+                    "uuid": "3ad63cc1-e5e9-4624-b3dd-0e296536bfb4"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of SW1",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 20.9
+                    },
+                    "uuid": "a2f7bc36-796f-4203-bf90-818ed7f5935e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW1",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 20.9
+                    },
+                    "uuid": "a89e9b47-7d2b-4979-89d4-c38e65080baa"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW7",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 35.4
+                    },
+                    "uuid": "5eed83eb-5834-42b7-b0e8-128e4f19ffb2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 90.0
+                    },
+                    "uuid": "9c2503fa-f34d-4f97-bde9-ca0f06c95b9e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of SW6",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 37.9
+                    },
+                    "uuid": "bdd687e6-33ec-41e7-9313-eacc34a53844"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 34.598709
+                    },
+                    "uuid": "1b8b5c0a-9fc3-4adc-906d-8001e5502f44"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.049993,
+                        "y": 35.498709
+                    },
+                    "uuid": "1fd4d7ff-8ea1-407e-97b7-c402ef899615"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.686393,
+                        "y": 35.235107
+                    },
+                    "uuid": "28a55087-0332-4b4a-9b26-e060b887d784"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 34.598709
+                    },
+                    "uuid": "42eb63bb-b0b2-4d91-a389-0126daa0fe74"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713751,
+                        "y": 28.18746
+                    },
+                    "uuid": "46b7d622-4e4a-4161-a714-605e6625d616"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713749,
+                        "y": 34.809955
+                    },
+                    "uuid": "5891a018-9d34-46c1-8dab-9e8d00e791b2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.28625,
+                        "y": 28.187462
+                    },
+                    "uuid": "633a9e90-7c4c-409d-a1ae-3d4667fad320"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.313607,
+                        "y": 35.235108
+                    },
+                    "uuid": "68d5d2b1-92d5-4783-a39e-8f71e4a29ab2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 34.448708
+                    },
+                    "uuid": "80151015-fedd-41b7-bf51-1d176a4535f6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.723329,
+                        "y": 34.44871
+                    },
+                    "uuid": "841d8b3a-a667-4f8b-a013-61e833f5113c"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.95001,
+                        "y": 35.498709
+                    },
+                    "uuid": "981d4059-bb71-4fcc-b5ee-a6f0c0c9198e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276668,
+                        "y": 34.448708
+                    },
+                    "uuid": "9f0fc9ab-6bff-4855-89eb-25bf8863aff9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 33.948708
+                    },
+                    "uuid": "bb224853-db86-4a2b-8d35-0a91a6405f8c"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276671,
+                        "y": 28.548707
+                    },
+                    "uuid": "c01751bb-fd6a-4834-ace0-d6de2f13b018"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 29.048709
+                    },
+                    "uuid": "d1ecde88-d390-431a-817b-3ce6d3f6356f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 29.048709
+                    },
+                    "uuid": "eea4534c-ef5e-4d4a-84b2-7ea17ad863cd"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.286248,
+                        "y": 34.809957
+                    },
+                    "uuid": "f3c85cdd-8b9c-435e-bcb5-89ba3f0c1635"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 33.948708
+                    },
+                    "uuid": "fc8b6653-e534-460d-ba61-5397ddbf7ffb"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW9 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 34.448708
+                    },
+                    "uuid": "fe2dacd9-7a07-41e1-90ef-27a2574d37b2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.95,
+                        "y": 46.448708
+                    },
+                    "uuid": "0bddd4bd-1afc-47a6-a9d2-06e2162caa09"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.713749,
+                        "y": 46.809955
+                    },
+                    "uuid": "18029ac1-b520-405c-9db3-0121968469f3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.925,
+                        "y": 41.048709
+                    },
+                    "uuid": "186a7dc4-57b9-4f6f-804d-1288b53089b5"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.286248,
+                        "y": 46.809957
+                    },
+                    "uuid": "25022c69-d856-4c17-bfaf-d1eb785da295"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 110.276671,
+                        "y": 40.548707
+                    },
+                    "uuid": "4adb4475-75f0-4eeb-9b95-5b791a9544ad"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.28625,
+                        "y": 40.187462
+                    },
+                    "uuid": "671a3690-58e6-499c-acca-4c4a020da5f2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 101.723329,
+                        "y": 46.44871
+                    },
+                    "uuid": "77a86a42-a5fd-4187-8fef-89e1b7f660b0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.95,
+                        "y": 46.598709
+                    },
+                    "uuid": "8156af85-5cc6-4600-a8f3-25f4c1e41394"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.95001,
+                        "y": 47.498709
+                    },
+                    "uuid": "8c2a665a-1c39-40a3-9e1e-424cdf8ed5d0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.686393,
+                        "y": 47.235107
+                    },
+                    "uuid": "8dfa234f-e361-419c-84e5-ae05220a9a4f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.05,
+                        "y": 46.448708
+                    },
+                    "uuid": "9f0555cc-3ba0-42ee-9f05-7f321787b0ef"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.075,
+                        "y": 41.048709
+                    },
+                    "uuid": "b0c320cc-b2f2-4317-8e18-8ce159faaaba"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.713751,
+                        "y": 40.18746
+                    },
+                    "uuid": "d5abfcd3-1d17-4579-9fe0-854f6fb91980"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.05,
+                        "y": 46.598709
+                    },
+                    "uuid": "e8cf2615-651f-4e00-990f-6bbedb3c78ee"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.925,
+                        "y": 45.948708
+                    },
+                    "uuid": "e9b06969-00f0-41e5-aae5-823533edeec5"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.049993,
+                        "y": 47.498709
+                    },
+                    "uuid": "f76b8717-b635-4a4d-9295-6ccb936928ce"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.313607,
+                        "y": 47.235108
+                    },
+                    "uuid": "fd4521f2-4c8c-45f0-a32a-58ff2ef0a7df"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.075,
+                        "y": 45.948708
+                    },
+                    "uuid": "ff1b5e0d-46a6-447b-94a4-03c081b620b6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW10 on Edge.Cuts",
+                    "pos": {
+                        "x": 110.276668,
+                        "y": 46.448708
+                    },
+                    "uuid": "ffe665f3-e0d2-44e9-ae01-6bcd3e1fef7f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.05,
+                        "y": 10.448708
+                    },
+                    "uuid": "1f3f95ec-0f56-4a87-b857-07d68f1d46af"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.925,
+                        "y": 9.948708
+                    },
+                    "uuid": "45107915-152f-47ad-9ef6-af74ac00972f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 74.276668,
+                        "y": 10.448708
+                    },
+                    "uuid": "4fed61bc-c5b8-42df-93de-4bad281f7296"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 74.276671,
+                        "y": 4.548707
+                    },
+                    "uuid": "509dff6e-311b-466e-8e1d-6a0599967a86"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.075,
+                        "y": 9.948708
+                    },
+                    "uuid": "56a3ea54-948f-4c0d-b9d0-f35a8e792170"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.28625,
+                        "y": 4.187462
+                    },
+                    "uuid": "5f4ce6b0-6976-4826-8a03-f5e6b67cca95"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.313607,
+                        "y": 11.235108
+                    },
+                    "uuid": "6603e71f-f989-4316-801e-57f0e9b6add2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.286248,
+                        "y": 10.809957
+                    },
+                    "uuid": "815ab000-05c5-4611-9ee3-28f63349b807"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.05,
+                        "y": 10.598709
+                    },
+                    "uuid": "a1cf1d05-d955-44f6-b28f-e057739eabab"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.95001,
+                        "y": 11.498709
+                    },
+                    "uuid": "a47993cf-516e-46ad-9612-eefa4969862b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.686393,
+                        "y": 11.235107
+                    },
+                    "uuid": "a8d35995-db30-496d-9aab-046d853d4573"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.95,
+                        "y": 10.598709
+                    },
+                    "uuid": "b53a580e-d0f3-4c7e-bdec-2835203291b0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.049993,
+                        "y": 11.498709
+                    },
+                    "uuid": "ba965460-6225-4a73-8859-0bc16bcdabab"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.925,
+                        "y": 5.048709
+                    },
+                    "uuid": "c2ad26bb-42fb-4f74-9ee8-495c83d587f3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.075,
+                        "y": 5.048709
+                    },
+                    "uuid": "c4fee8c7-11ae-4480-a031-c344caf43871"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 65.723329,
+                        "y": 10.44871
+                    },
+                    "uuid": "cf85c916-3fbd-4378-967a-2261f1de5ff3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.95,
+                        "y": 10.448708
+                    },
+                    "uuid": "d3591359-2459-4d29-89c1-1c43bc927700"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.713751,
+                        "y": 4.18746
+                    },
+                    "uuid": "ea96ec6e-9ee3-4bf8-ab19-d45b97c97495"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW3 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.713749,
+                        "y": 10.809955
+                    },
+                    "uuid": "efc32921-b792-48a6-90c4-42c6cd0f1d54"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.313607,
+                        "y": 50.735108
+                    },
+                    "uuid": "127754af-6931-4e5b-afc0-5127ed6651fc"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.28625,
+                        "y": 43.687462
+                    },
+                    "uuid": "245fc993-7c9d-4740-ad8b-aab8de69da7b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.049993,
+                        "y": 50.998709
+                    },
+                    "uuid": "4953f6e3-65b3-4405-9f1e-074632e96c8d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 49.448708
+                    },
+                    "uuid": "4b192554-d41f-418f-87d7-698edcd524be"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713749,
+                        "y": 50.309955
+                    },
+                    "uuid": "61e8f175-43a7-43cd-8b1e-adb6298977c8"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713751,
+                        "y": 43.68746
+                    },
+                    "uuid": "7b9a8b37-a0ef-4dce-bbaa-92f2f9ff87a4"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 49.448708
+                    },
+                    "uuid": "7d3eae37-5d5a-42d5-8d0c-dc567abc916b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.686393,
+                        "y": 50.735107
+                    },
+                    "uuid": "7e2a2359-6bdd-410c-a848-854350c32168"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.95001,
+                        "y": 50.998709
+                    },
+                    "uuid": "80356129-3eff-4285-b625-ef192c00a559"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 49.948708
+                    },
+                    "uuid": "9a4819ab-8d86-4972-ad19-5c56243a8fea"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.286248,
+                        "y": 50.309957
+                    },
+                    "uuid": "b0afb01a-d093-4ff5-8835-cd331d7c4553"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276668,
+                        "y": 49.948708
+                    },
+                    "uuid": "c19a3224-a5bd-4e9b-9792-9e33b81e6eb1"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276671,
+                        "y": 44.048707
+                    },
+                    "uuid": "c5e42d1c-fa2f-4bfb-80c8-ee701adc7595"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 50.098709
+                    },
+                    "uuid": "c934e93a-f6b6-46bc-b1fd-9dd13d421c91"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 44.548709
+                    },
+                    "uuid": "da57ef93-6207-43ca-91cd-9cd1751d1718"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 50.098709
+                    },
+                    "uuid": "efb8391a-47f8-432d-8854-16b8b9eaefd5"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 47.723329,
+                        "y": 49.94871
+                    },
+                    "uuid": "f743dce8-ada8-490d-ac27-1df00d53adb1"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 44.548709
+                    },
+                    "uuid": "fb9d5601-1765-4f86-b01d-09b54150567c"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW12 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 49.948708
+                    },
+                    "uuid": "ff91cdae-629b-4ffe-830e-4bf34d294db3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713749,
+                        "y": 51.809955
+                    },
+                    "uuid": "0ead338f-c178-4b36-8332-cbc9958b22a0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.313607,
+                        "y": 52.235108
+                    },
+                    "uuid": "1bd02908-0d4d-4a80-b46b-1413078c0ffc"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.286248,
+                        "y": 51.809957
+                    },
+                    "uuid": "1c9588bc-1e7a-4d1c-8fdf-afdd632f98d3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 46.048709
+                    },
+                    "uuid": "1e15a45d-9dc5-41df-9cfc-2bccf18a2278"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276668,
+                        "y": 51.448708
+                    },
+                    "uuid": "39b6b7fe-062d-4fc8-abac-4235f2530366"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.049993,
+                        "y": 52.498709
+                    },
+                    "uuid": "442f0250-4f50-46f8-8e9c-0b0a1e3f5013"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 50.948708
+                    },
+                    "uuid": "4f505a9c-57ee-4e81-a75d-9214f2ab14c5"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713751,
+                        "y": 45.18746
+                    },
+                    "uuid": "6a2e91e2-70d1-4d5f-89ad-620676534030"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 51.598709
+                    },
+                    "uuid": "6d1761f5-ac39-4d61-88e0-24e61652f9d1"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 51.598709
+                    },
+                    "uuid": "7cd7ad41-8865-4e06-8b1e-903a346bc3dd"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.723329,
+                        "y": 51.44871
+                    },
+                    "uuid": "7efdf05d-f8a2-4181-abd4-e0406853e9ad"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 50.948708
+                    },
+                    "uuid": "93233ae6-20c3-4b0a-9b47-e96d29dcdc2b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 46.048709
+                    },
+                    "uuid": "a085e760-5f9a-47d8-8889-f6b23f3289f4"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 51.448708
+                    },
+                    "uuid": "a297a5a6-74c9-4864-b302-bb7ebe68789d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.95001,
+                        "y": 52.498709
+                    },
+                    "uuid": "b9e17204-3cdb-4edb-bf1c-94e9a432f6ab"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.28625,
+                        "y": 45.187462
+                    },
+                    "uuid": "be6791b8-891d-4af9-b00d-8e14467c9db0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276671,
+                        "y": 45.548707
+                    },
+                    "uuid": "c54076e8-5349-4c0e-8567-5da939061f51"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.686393,
+                        "y": 52.235107
+                    },
+                    "uuid": "c7de411a-acb5-4faf-9ab0-43016081ba03"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW14 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 51.448708
+                    },
+                    "uuid": "c8705f8b-bb25-497f-8c10-1b451c64ab44"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.075,
+                        "y": 58.048709
+                    },
+                    "uuid": "0629bc08-d052-478b-bef9-f3bbc4f571cc"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.286248,
+                        "y": 63.809957
+                    },
+                    "uuid": "07f87416-29a9-4455-a95a-a1a24b06a786"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 110.276671,
+                        "y": 57.548707
+                    },
+                    "uuid": "1a7858d9-ab1e-424f-ad35-538f83c24818"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.075,
+                        "y": 62.948708
+                    },
+                    "uuid": "2a2677d1-7a24-49b7-8166-78aa8f74b6f0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.313607,
+                        "y": 64.235108
+                    },
+                    "uuid": "2b4defa0-fee2-43f0-931c-aeac6670780b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.049993,
+                        "y": 64.498709
+                    },
+                    "uuid": "49c97d85-9035-4a5f-bb53-28786ba9e089"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.686393,
+                        "y": 64.235107
+                    },
+                    "uuid": "57acd388-4d76-40a1-8e08-48688fa473d9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.713749,
+                        "y": 63.809955
+                    },
+                    "uuid": "5eb1a318-f43e-415b-aed8-739c4c01e69f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.95,
+                        "y": 63.448708
+                    },
+                    "uuid": "77adcb4d-2289-4c27-bf74-933bdee16548"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 100.713751,
+                        "y": 57.18746
+                    },
+                    "uuid": "8f7cd593-e95b-420f-b7c0-ebc562dc9a56"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.925,
+                        "y": 62.948708
+                    },
+                    "uuid": "9520f689-607a-449e-8fd2-1c91727da2cf"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.95001,
+                        "y": 64.498709
+                    },
+                    "uuid": "aa6405cb-368f-409a-a9cb-3a504c6e1c68"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.05,
+                        "y": 63.598709
+                    },
+                    "uuid": "af82e309-7360-4e89-83ce-9b9a470fbedc"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 110.276668,
+                        "y": 63.448708
+                    },
+                    "uuid": "b3f22f7a-223a-4bb9-a27f-fa2059278299"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 103.05,
+                        "y": 63.448708
+                    },
+                    "uuid": "bc1d774d-cd10-468f-bfb7-fa9f43e2bb7b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.28625,
+                        "y": 57.187462
+                    },
+                    "uuid": "bff2ba0a-1be0-4063-aca5-ce5ebc5746e6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 111.925,
+                        "y": 58.048709
+                    },
+                    "uuid": "c4ce15b4-0361-4145-9d9c-2df380ae3ae2"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 108.95,
+                        "y": 63.598709
+                    },
+                    "uuid": "d42ebb79-fe01-4893-9dfc-1eeb80e1895e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW15 on Edge.Cuts",
+                    "pos": {
+                        "x": 101.723329,
+                        "y": 63.44871
+                    },
+                    "uuid": "e2581b75-ef94-4eac-b16b-8f95159eebd4"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.28625,
+                        "y": 12.187462
+                    },
+                    "uuid": "1c2a9d56-db26-4da4-b6fe-245c447ab0ae"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 31.95001,
+                        "y": 19.498709
+                    },
+                    "uuid": "1f1e1aba-3ac9-4163-9322-8c14a8867f42"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 28.713751,
+                        "y": 12.18746
+                    },
+                    "uuid": "1fca596c-da03-4165-b6f0-718bd8e39210"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 18.448708
+                    },
+                    "uuid": "34b0f6ed-ca97-465a-9b93-7df37bd0735d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 29.723329,
+                        "y": 18.44871
+                    },
+                    "uuid": "401957d4-8400-479e-bf2e-440528af208e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 28.075,
+                        "y": 13.048709
+                    },
+                    "uuid": "6c2a4a38-15ed-4d21-881a-a4f880ab5e81"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 28.713749,
+                        "y": 18.809955
+                    },
+                    "uuid": "71609801-7515-44b9-906f-da8b2020482b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.286248,
+                        "y": 18.809957
+                    },
+                    "uuid": "8857a9aa-f97e-4137-8e60-fcfe87e83d42"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 38.276668,
+                        "y": 18.448708
+                    },
+                    "uuid": "8b04acf0-cf73-4e7d-abe6-55dfdc7727fc"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 36.049993,
+                        "y": 19.498709
+                    },
+                    "uuid": "99128fcd-98ce-4ccb-bab5-f2087ebbb2d4"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 31.313607,
+                        "y": 19.235108
+                    },
+                    "uuid": "a6cf31d2-e6f0-4d89-9887-5d7cdffa3631"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 36.95,
+                        "y": 18.448708
+                    },
+                    "uuid": "a7066e8e-c26d-45a1-88c1-185e42233af3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.925,
+                        "y": 13.048709
+                    },
+                    "uuid": "a81ec2a8-b73f-4339-bd64-7ec4c6db836e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 39.925,
+                        "y": 17.948708
+                    },
+                    "uuid": "bc87c7ba-71fd-4524-bc98-c16f849a1707"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 28.075,
+                        "y": 17.948708
+                    },
+                    "uuid": "bdf75600-5ef4-41a4-ac1a-5b0bb9010aaa"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 31.05,
+                        "y": 18.598709
+                    },
+                    "uuid": "c0e752f8-a5dd-4604-8aa9-2f8aece30e2f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 36.95,
+                        "y": 18.598709
+                    },
+                    "uuid": "c2aeb1f6-10c1-43aa-830e-bdd9c7c149f8"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 38.276671,
+                        "y": 12.548707
+                    },
+                    "uuid": "cf40fe8a-99f6-465d-bd42-793ac935edac"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW1 on Edge.Cuts",
+                    "pos": {
+                        "x": 36.686393,
+                        "y": 19.235107
+                    },
+                    "uuid": "f5cf023a-6f03-422c-99cb-0253c44865b6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.049993,
+                        "y": 16.998709
+                    },
+                    "uuid": "255b5315-82e9-4af2-8f3d-274c1f077041"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 15.948708
+                    },
+                    "uuid": "2a1df0e3-e12b-488c-82bf-48d1f79477d6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 15.948708
+                    },
+                    "uuid": "303f59ec-1088-4937-8e88-a76880603296"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.95001,
+                        "y": 16.998709
+                    },
+                    "uuid": "3667f276-3522-4c14-8eb5-a2905718a553"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 15.448708
+                    },
+                    "uuid": "3c405182-dac0-43a2-8593-f897d064af38"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 16.098709
+                    },
+                    "uuid": "4114d98e-5795-4d52-95d3-cd1b5dca7ab0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.28625,
+                        "y": 9.687462
+                    },
+                    "uuid": "4834708a-1bf2-47ce-a1bf-9b1ca7b542ed"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.313607,
+                        "y": 16.735108
+                    },
+                    "uuid": "49ef854b-000f-4a07-99b9-aca5f647d4a7"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 10.548709
+                    },
+                    "uuid": "699d941c-3746-43d7-87fd-d1e7c400864a"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 15.448708
+                    },
+                    "uuid": "7499cc30-a75c-4ed5-b799-2b82a8f83e85"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.286248,
+                        "y": 16.309957
+                    },
+                    "uuid": "9455d0c9-4698-468f-a3a7-549970cbc52a"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276671,
+                        "y": 10.048707
+                    },
+                    "uuid": "b9279632-83b0-47b6-8c93-ae0aa5125819"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276668,
+                        "y": 15.948708
+                    },
+                    "uuid": "bed1a460-1a7c-4b91-ab45-4a891cae36f1"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 16.098709
+                    },
+                    "uuid": "c3103729-5413-437f-a253-e4b1fcdea813"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713751,
+                        "y": 9.68746
+                    },
+                    "uuid": "cae96af1-205c-464d-ac99-25fe5773ec35"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 10.548709
+                    },
+                    "uuid": "cfbaba7d-266e-4f54-9d3b-3b692712ec63"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713749,
+                        "y": 16.309955
+                    },
+                    "uuid": "d67bb931-1479-4646-839d-af385d070813"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.686393,
+                        "y": 16.735107
+                    },
+                    "uuid": "efc4e1f6-8e7e-4f78-ac80-9f9c21560e46"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW2 on Edge.Cuts",
+                    "pos": {
+                        "x": 47.723329,
+                        "y": 15.94871
+                    },
+                    "uuid": "f4ae5813-d191-45cb-86e3-32d96c6779d4"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 17.448708
+                    },
+                    "uuid": "0f0b0fcc-7c13-4c45-b98b-0ea7823b0860"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.05,
+                        "y": 17.598709
+                    },
+                    "uuid": "1ca58317-7037-4048-9fe8-65434ba8a127"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.28625,
+                        "y": 11.187462
+                    },
+                    "uuid": "2ffe7598-b0cc-49a5-9d35-22988e500bbd"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 16.948708
+                    },
+                    "uuid": "3128f925-8e90-49e0-9e6c-be80823a2510"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 17.598709
+                    },
+                    "uuid": "498854c3-3533-4dcc-a77d-59bff596f7ed"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.95001,
+                        "y": 18.498709
+                    },
+                    "uuid": "554eb621-a848-481c-baaf-055cc3428fe3"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.075,
+                        "y": 12.048709
+                    },
+                    "uuid": "5f56d0b7-700c-4261-8881-c59b8767168e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.286248,
+                        "y": 17.809957
+                    },
+                    "uuid": "5f8eb625-aa81-4869-a879-0d49b4128bca"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713749,
+                        "y": 17.809955
+                    },
+                    "uuid": "67d65c5b-4050-410c-bf5c-b795ac5e0ded"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276668,
+                        "y": 17.448708
+                    },
+                    "uuid": "6c9d230b-792c-478c-a61b-0c9df033ec5f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 12.048709
+                    },
+                    "uuid": "8a5b7534-5ba2-4492-bef6-3dad8f21cb14"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 17.448708
+                    },
+                    "uuid": "8bbf9de3-ed52-44ca-9b99-63c8389160b6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.686393,
+                        "y": 18.235107
+                    },
+                    "uuid": "9bf802fe-419e-409b-a398-979694f96fe7"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 82.713751,
+                        "y": 11.18746
+                    },
+                    "uuid": "9dfd13b1-aae0-4b1f-b271-5e85f9df867b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 90.049993,
+                        "y": 18.498709
+                    },
+                    "uuid": "b06e6aaa-5238-4b98-9524-f90fd9f6502e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 83.723329,
+                        "y": 17.44871
+                    },
+                    "uuid": "d7053f71-77df-4223-b7c3-c3022c021fee"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 92.276671,
+                        "y": 11.548707
+                    },
+                    "uuid": "db2d3f7c-a5af-4249-940d-dd5ad918395b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 85.313607,
+                        "y": 18.235108
+                    },
+                    "uuid": "f24c09e0-5c96-4fe2-b85d-4d2234a3c55d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW4 on Edge.Cuts",
+                    "pos": {
+                        "x": 93.925,
+                        "y": 16.948708
+                    },
+                    "uuid": "ffb61a0e-8cf0-4468-bc37-0cd51f431e25"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 47.723329,
+                        "y": 32.94871
+                    },
+                    "uuid": "0daebea6-908e-41dc-9f21-ef12084e0124"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276668,
+                        "y": 32.948708
+                    },
+                    "uuid": "1272616b-3f82-48fc-9781-b24cebb26dfb"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.28625,
+                        "y": 26.687462
+                    },
+                    "uuid": "1643729b-c898-4f05-902f-1357f3cdb3ac"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 33.098709
+                    },
+                    "uuid": "1f36f571-0f37-4e24-a6da-76665ea6849a"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 27.548709
+                    },
+                    "uuid": "2f9d5880-db68-4b0b-bc37-a6dd738fe6ec"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713749,
+                        "y": 33.309955
+                    },
+                    "uuid": "43a38e4d-d413-4114-b464-40f3f9a76d16"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 56.276671,
+                        "y": 27.048707
+                    },
+                    "uuid": "4e804d7a-ac62-483b-bd86-c19fbdc215a6"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.925,
+                        "y": 32.448708
+                    },
+                    "uuid": "537164e3-7376-482e-9eb7-c262363e654f"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.049993,
+                        "y": 33.998709
+                    },
+                    "uuid": "7151cfeb-5397-4a25-98b0-59e928c59f66"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.686393,
+                        "y": 33.735107
+                    },
+                    "uuid": "730dfa27-0440-4359-a9a0-0f3cb8fbff11"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.95001,
+                        "y": 33.998709
+                    },
+                    "uuid": "8e93714e-9d1b-43ee-93a6-4b6be6d40430"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 27.548709
+                    },
+                    "uuid": "984da50b-975f-4dc7-a6cb-a136a4c7ddd7"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 57.286248,
+                        "y": 33.309957
+                    },
+                    "uuid": "a7c63071-d2cb-44cc-8579-0799178c66e0"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.713751,
+                        "y": 26.68746
+                    },
+                    "uuid": "ab41b160-626d-4f4f-924c-3a072e22238b"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.313607,
+                        "y": 33.735108
+                    },
+                    "uuid": "c45fb482-c79a-440c-b038-aec930413894"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 32.948708
+                    },
+                    "uuid": "c84c86d2-f50f-4051-8f37-2c8ab5c9732e"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 32.948708
+                    },
+                    "uuid": "cb6c1a59-dac8-4532-b79c-0e4b31d6f1e8"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 46.075,
+                        "y": 32.448708
+                    },
+                    "uuid": "d609fd47-a3ce-43a4-96e4-6fee4262b171"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW7 on Edge.Cuts",
+                    "pos": {
+                        "x": 49.05,
+                        "y": 33.098709
+                    },
+                    "uuid": "de598f78-1360-4d3b-a7c3-685b383ceb5d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.925,
+                        "y": 22.048709
+                    },
+                    "uuid": "14dc0bba-b783-439f-820a-357ead8f82db"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.313607,
+                        "y": 28.235108
+                    },
+                    "uuid": "17e1683e-59e3-441c-8dae-68bc2e006a8d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.049993,
+                        "y": 28.498709
+                    },
+                    "uuid": "1a249de4-ccd4-454c-87d7-c58aea199901"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.95,
+                        "y": 27.448708
+                    },
+                    "uuid": "49531e18-547b-4c06-8fb3-c5138c7a75c9"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 64.713751,
+                        "y": 21.18746
+                    },
+                    "uuid": "4d16a585-59bc-452b-91f2-062f829315c7"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 74.276671,
+                        "y": 21.548707
+                    },
+                    "uuid": "4ecc5e5e-7f1e-4aee-a808-f3158f63c18d"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 72.95,
+                        "y": 27.598709
+                    },
+                    "uuid": "547e7dfe-1107-4944-b642-5c8b78083c79"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 75.925,
+                        "y": 26.948708
+                    },
+                    "uuid": "648e217b-463c-4c77-ab25-f71344c9fba1"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (segment has null or very small length: 0 nm)",
+            "items": [
+                {
+                    "description": "Segment of SW8 on Edge.Cuts",
+                    "pos": {
+                        "x": 67.05,
+                        "y": 27.448708
+                    },
+                    "uuid": "86b33cb6-01fd-4727-9a27-c0ff61d60d13"
+                }
+            ],
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD1) and unconnected-(U1-PadD3))",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD1) and unconnected-(U1-PadD3))",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "9757a2d9-06da-42e9-8cb2-0a936f9ebd73"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD1) and unconnected-(U1-PadD3))",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "d566a520-9a05-4d85-b749-f853a328d24b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD1) and unconnected-(U1-PadD3))",
+            "items": [
+                {
+                    "description": "PTH pad D1 [unconnected-(U2-PadD1)] of U2",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 51.0525
+                    },
+                    "uuid": "b26c7c67-290c-4285-af5e-8903477dd7c3"
+                },
+                {
+                    "description": "PTH pad D3 [unconnected-(U1-PadD3)] of U1",
+                    "pos": {
+                        "x": 10.668,
+                        "y": 49.4525
+                    },
+                    "uuid": "ed245fce-647e-47da-9375-c3faab388641"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD3) and unconnected-(U1-PadD1))",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD3) and unconnected-(U1-PadD1))",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "0a6a4306-da61-4fad-8207-5f847f070c0b"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD3) and unconnected-(U1-PadD1))",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 49.4525
+                    },
+                    "uuid": "9097dd13-31f0-44c8-88e7-1537ade2f15a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(U2-PadD3) and unconnected-(U1-PadD1))",
+            "items": [
+                {
+                    "description": "PTH pad D3 [unconnected-(U2-PadD3)] of U2",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "db00d5d6-e7e5-4807-9ab1-f2691ca0d7e3"
+                },
+                {
+                    "description": "PTH pad D1 [unconnected-(U1-PadD1)] of U1",
+                    "pos": {
+                        "x": 15.748,
+                        "y": 51.0525
+                    },
+                    "uuid": "0e7e5faf-d8f5-4991-87b7-5d58591651cd"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

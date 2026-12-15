@@ -1,0 +1,290 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:41:35+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 33.8
+                    },
+                    "uuid": "159ef769-2f47-4d04-a8f0-535c522f2055"
+                },
+                {
+                    "description": "Track [/IRQ_WIZ] on F.Cu, length 1.5000 mm",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 35.4
+                    },
+                    "uuid": "6706b5ec-0bcb-4bee-965c-85cdc5d3980b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 33.8
+                    },
+                    "uuid": "159ef769-2f47-4d04-a8f0-535c522f2055"
+                },
+                {
+                    "description": "Pad 1 [/IRQ_WIZ] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 34.6
+                    },
+                    "uuid": "1fdd6ad5-7638-4b7e-9456-72d74ef667af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 31.4
+                    },
+                    "uuid": "7a588272-a082-4586-8829-7a35d075cfad"
+                },
+                {
+                    "description": "Track [/IRQ_NRF] on F.Cu, length 1.9000 mm",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 31.3
+                    },
+                    "uuid": "59cadd32-46f0-4f72-bdb1-f71fee193ba6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad [<no net>] of JP1 on F.Mask",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 31.4
+                    },
+                    "uuid": "7a588272-a082-4586-8829-7a35d075cfad"
+                },
+                {
+                    "description": "Pad 3 [/IRQ_NRF] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 30.6
+                    },
+                    "uuid": "886b408b-3750-4aaf-a780-147abeab4503"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb3"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J3",
+                    "pos": {
+                        "x": 261.35,
+                        "y": 80.0
+                    },
+                    "uuid": "d4caff3a-9354-409e-9b21-ee90c3c4922b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb3"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of J3",
+                    "pos": {
+                        "x": 253.73,
+                        "y": 80.0
+                    },
+                    "uuid": "54f189fd-71a5-4009-89cd-70c857537358"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C23 on F.Cu",
+                    "pos": {
+                        "x": 33.65,
+                        "y": 83.2
+                    },
+                    "uuid": "4d1b81ec-4ba7-4689-be1b-139db5a3100b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb0"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of J3",
+                    "pos": {
+                        "x": 253.73,
+                        "y": 80.0
+                    },
+                    "uuid": "54f189fd-71a5-4009-89cd-70c857537358"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb0"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J4",
+                    "pos": {
+                        "x": 367.35,
+                        "y": 80.0
+                    },
+                    "uuid": "b1efd3b8-bb07-4aeb-9203-6e907aa720cc"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb0"
+                },
+                {
+                    "description": "PTH pad 10 [GND] of J2",
+                    "pos": {
+                        "x": 145.19,
+                        "y": 80.0
+                    },
+                    "uuid": "2febb582-8a2a-4691-a6c4-eb1efc9c23a9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 378.06,
+                        "y": 83.928
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000605bccb0"
+                },
+                {
+                    "description": "PTH pad 12 [GND] of J2",
+                    "pos": {
+                        "x": 142.65,
+                        "y": 80.0
+                    },
+                    "uuid": "386786d8-c789-4943-ad68-a5ae4419bea7"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 172.574,
+                        "y": 41.764
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060554eda"
+                },
+                {
+                    "description": "Footprint J15",
+                    "pos": {
+                        "x": 149.8,
+                        "y": 35.3
+                    },
+                    "uuid": "30c7e0e5-d2ad-404c-a4aa-22e75535eede"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

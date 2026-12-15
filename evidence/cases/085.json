@@ -1,0 +1,282 @@
+{
+ "fallback": {},
+ "id": "fxkuehl__mantis__mantis_raised_leds",
+ "index": 0,
+ "marker": {
+  "description": "Front solder mask aperture bridges items with different nets",
+  "items": [
+   {
+    "description": "Track [<no net>] on F.Cu, length 2.5400 mm",
+    "pos": {
+     "x": 249.135,
+     "y": 88.27
+    },
+    "uuid": "7a257b03-d345-480f-99d5-8bf13dfdc20a"
+   },
+   {
+    "description": "PTH pad 3 [<no net>] of LED level shifter",
+    "pos": {
+     "x": 249.135,
+     "y": 85.73
+    },
+    "uuid": "3abac4e2-b3ce-4193-858d-ba0c4b81f84b"
+   }
+  ],
+  "severity": "error",
+  "type": "solder_mask_bridge"
+ },
+ "objects": {
+  "3abac4e2-b3ce-4193-858d-ba0c4b81f84b": {
+   "box": [
+    248.335,
+    84.93,
+    249.935,
+    86.53
+   ],
+   "drill": [
+    0.8,
+    0.8
+   ],
+   "kind": "pad",
+   "layer": "*",
+   "locked": false,
+   "name": "3",
+   "net": "",
+   "parent": "ddbdf308-7274-4126-9ece-b0701f6ccece",
+   "polygon": [
+    [
+     [
+      [
+       249.935,
+       85.651207
+      ],
+      [
+       249.904257,
+       85.496649
+      ],
+      [
+       249.843951,
+       85.351058
+      ],
+      [
+       249.756401,
+       85.22003
+      ],
+      [
+       249.64497,
+       85.108599
+      ],
+      [
+       249.513942,
+       85.021049
+      ],
+      [
+       249.368351,
+       84.960743
+      ],
+      [
+       249.213793,
+       84.93
+      ],
+      [
+       249.056207,
+       84.93
+      ],
+      [
+       248.901649,
+       84.960743
+      ],
+      [
+       248.756058,
+       85.021049
+      ],
+      [
+       248.62503,
+       85.108599
+      ],
+      [
+       248.513599,
+       85.22003
+      ],
+      [
+       248.426049,
+       85.351058
+      ],
+      [
+       248.365743,
+       85.496649
+      ],
+      [
+       248.335,
+       85.651207
+      ],
+      [
+       248.335,
+       85.808793
+      ],
+      [
+       248.365743,
+       85.963351
+      ],
+      [
+       248.426049,
+       86.108942
+      ],
+      [
+       248.513599,
+       86.23997
+      ],
+      [
+       248.62503,
+       86.351401
+      ],
+      [
+       248.756058,
+       86.438951
+      ],
+      [
+       248.901649,
+       86.499257
+      ],
+      [
+       249.056207,
+       86.53
+      ],
+      [
+       249.213793,
+       86.53
+      ],
+      [
+       249.368351,
+       86.499257
+      ],
+      [
+       249.513942,
+       86.438951
+      ],
+      [
+       249.64497,
+       86.351401
+      ],
+      [
+       249.756401,
+       86.23997
+      ],
+      [
+       249.843951,
+       86.108942
+      ],
+      [
+       249.904257,
+       85.963351
+      ],
+      [
+       249.935,
+       85.808793
+      ],
+      [
+       249.935,
+       85.651207
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    249.135,
+    85.73
+   ],
+   "ref": "LED level shifter",
+   "smd": false
+  },
+  "7a257b03-d345-480f-99d5-8bf13dfdc20a": {
+   "end": [
+    249.135,
+    85.73
+   ],
+   "kind": "PCB_TRACK",
+   "layer": "F.Cu",
+   "locked": false,
+   "net": "",
+   "start": [
+    249.135,
+    88.27
+   ],
+   "width": 0.25
+  },
+  "ddbdf308-7274-4126-9ece-b0701f6ccece": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        257.83,
+        74.015
+       ],
+       [
+        257.83,
+        92.355
+       ],
+       [
+        248.04,
+        92.355
+       ],
+       [
+        248.04,
+        74.015
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "DIP-14_W7.62mm",
+   "locked": false,
+   "pads": [
+    "a1829870-35f9-42a4-85e5-1fc46eb765ad",
+    "b777f5ff-edd2-4554-b34a-e941a882d0fd",
+    "3abac4e2-b3ce-4193-858d-ba0c4b81f84b",
+    "7264e754-94bf-45f8-8f07-c4ba0c236301",
+    "71ebaa7f-b6f6-4306-8ae2-f18bcc629bcd",
+    "15f78139-6d94-44b2-bfa9-7b1fafdf24a2",
+    "45da367c-fc2c-42ee-903c-c1df37d60691",
+    "f47134a4-be82-4ad4-a1ad-bf72ff4ae546",
+    "66da1b23-6a31-4d09-b903-23246835c884",
+    "cb658bfb-bb44-442b-af68-cdf8168ed728",
+    "e7e6cb6d-7647-4949-b7bd-8bc1e899dd19",
+    "ffcbff8e-ab26-41db-bf1a-b4c132bdb8a6",
+    "32e6d5f9-b73a-409b-a341-b80aa666fbb4",
+    "9d5ddb59-1e9e-4537-9599-057acace239b"
+   ],
+   "pos": [
+    249.135,
+    90.81
+   ],
+   "ref": "LED level shifter",
+   "value": "DIP-14_W7.62mm"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_copper_edge_clearance": 0.075,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.049999999999999996,
+  "min_via_diameter": 0.39999999999999997,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/fxkuehl/mantis/blob/c89ad02468c95bb6960cbd860d6abbe0f809cd01/pcb/mantis_raised_leds.kicad_pcb"
+}

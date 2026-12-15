@@ -1,0 +1,128 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:30:42+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of JP1 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.3,
+                        "y": 96.4875
+                    },
+                    "uuid": "31b765a1-a57a-4d62-91bd-19a3911a28e8"
+                },
+                {
+                    "description": "Polygon of kibuzzard-6762B733 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.686535,
+                        "y": 93.635198
+                    },
+                    "uuid": "99fc1fe6-fb86-4b28-86ff-02520348b88e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Polygon of kibuzzard-6762B733 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.686535,
+                        "y": 93.635198
+                    },
+                    "uuid": "99fc1fe6-fb86-4b28-86ff-02520348b88e"
+                },
+                {
+                    "description": "Segment of JP1 on B.Silkscreen",
+                    "pos": {
+                        "x": 120.3,
+                        "y": 93.6875
+                    },
+                    "uuid": "c259cf57-c57a-41a6-96d5-0006bac1fbda"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Segment of JP1 on B.Silkscreen",
+                    "pos": {
+                        "x": 120.3,
+                        "y": 96.4875
+                    },
+                    "uuid": "507c2f2d-9b60-4eca-9cd2-3980214e0ff1"
+                },
+                {
+                    "description": "Polygon of kibuzzard-6762B733 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.686535,
+                        "y": 93.635198
+                    },
+                    "uuid": "99fc1fe6-fb86-4b28-86ff-02520348b88e"
+                }
+            ],
+            "severity": "error",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint kibuzzard-67EE78A8",
+                    "pos": {
+                        "x": 176.51468,
+                        "y": 84.651695
+                    },
+                    "uuid": "19772d88-ffd7-46c5-bf74-caa1e78f459f"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint kibuzzard-67EE789E",
+                    "pos": {
+                        "x": 176.51468,
+                        "y": 95.451695
+                    },
+                    "uuid": "46f9ac7a-c2e8-4549-8ce6-c6c30f6fd1f3"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "items": [
+                {
+                    "description": "Footprint kibuzzard-67EE78E3",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 97.5
+                    },
+                    "uuid": "763cb250-f7bf-413d-9a7e-54ea4e4739a4"
+                }
+            ],
+            "severity": "error",
+            "type": "missing_courtyard"
+        }
+    ]
+}

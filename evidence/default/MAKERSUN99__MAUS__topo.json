@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:40:44+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2594 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 142.113,
+                        "y": 102.820755
+                    },
+                    "uuid": "6083669f-8fbd-4f63-8c8e-811b11df2ebd"
+                },
+                {
+                    "description": "Track [PB4 D+] on B.Cu, length 6.3240 mm",
+                    "pos": {
+                        "x": 139.0148,
+                        "y": 95.9866
+                    },
+                    "uuid": "37163c3b-8aa1-4384-9474-8e1115391363"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2588 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 142.113,
+                        "y": 102.820755
+                    },
+                    "uuid": "6083669f-8fbd-4f63-8c8e-811b11df2ebd"
+                },
+                {
+                    "description": "Track [PB4 D+] on B.Cu, length 0.0008 mm",
+                    "pos": {
+                        "x": 139.0148,
+                        "y": 102.3106
+                    },
+                    "uuid": "79776d51-7401-4090-8706-2941881312b4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2580 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 142.113,
+                        "y": 102.820755
+                    },
+                    "uuid": "6083669f-8fbd-4f63-8c8e-811b11df2ebd"
+                },
+                {
+                    "description": "Track [PB4 D+] on B.Cu, length 3.6322 mm",
+                    "pos": {
+                        "x": 139.0142,
+                        "y": 102.3112
+                    },
+                    "uuid": "fd43aa8e-fab1-4450-b9f3-f171aa706171"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4636 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 143.9164,
+                        "y": 92.034802
+                    },
+                    "uuid": "3c8b5c24-9779-4510-b074-acebd58b82ed"
+                },
+                {
+                    "description": "Via [Net-(R6-Pad1)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.0528,
+                        "y": 95.123
+                    },
+                    "uuid": "30c6623a-6920-42a7-a957-553bcb5806c0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4959 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 128.4478,
+                        "y": 104.5718
+                    },
+                    "uuid": "140c7b8e-44ee-4c04-bf1a-00b77abf2793"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of J2",
+                    "pos": {
+                        "x": 129.2506,
+                        "y": 103.5558
+                    },
+                    "uuid": "b9a6ab18-92c4-4c2e-9fe1-0bf4dddbd9c3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1136 mm)",
+            "items": [
+                {
+                    "description": "Track [PB2] on B.Cu, length 3.3020 mm",
+                    "pos": {
+                        "x": 134.0358,
+                        "y": 94.8436
+                    },
+                    "uuid": "899ad187-f4e8-4b6d-ae57-1e20f9b547d8"
+                },
+                {
+                    "description": "Track [+5V] on B.Cu, length 0.6831 mm",
+                    "pos": {
+                        "x": 135.3824,
+                        "y": 97.0022
+                    },
+                    "uuid": "93e0e4b6-4583-4a85-a359-10024bdb2f26"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

@@ -1,0 +1,589 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:41:39+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/VBUS] on F.Cu, length 0.9009 mm",
+                    "pos": {
+                        "x": 210.15,
+                        "y": 120.6409
+                    },
+                    "uuid": "2c586aaa-2969-4b99-a7fe-5604a7076501"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/VBUS] on F.Cu, length 5.3251 mm",
+                    "pos": {
+                        "x": 205.35,
+                        "y": 125.0651
+                    },
+                    "uuid": "d8a0a417-e936-4bd2-8703-d0361e83f3ea"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 3.5250 mm",
+                    "pos": {
+                        "x": 204.55,
+                        "y": 119.74
+                    },
+                    "uuid": "3eb48496-97bf-4f15-9d1a-bd15d77af7d6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 3.4286 mm",
+                    "pos": {
+                        "x": 213.3744,
+                        "y": 122.1644
+                    },
+                    "uuid": "6b437345-126f-43f3-ae09-ce3b899908cb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/CC1] on F.Cu, length 0.6352 mm",
+                    "pos": {
+                        "x": 209.0,
+                        "y": 119.74
+                    },
+                    "uuid": "0a1a8a74-372b-4542-bca4-67fe0092a2ef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/DATA+] on F.Cu, length 0.1407 mm",
+                    "pos": {
+                        "x": 208.099511,
+                        "y": 119.839511
+                    },
+                    "uuid": "2606e4ce-4d8f-4797-aefa-f08022a2c731"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/DATA+] on F.Cu, length 0.1407 mm",
+                    "pos": {
+                        "x": 207.0,
+                        "y": 119.74
+                    },
+                    "uuid": "d5927d92-058c-451c-a367-ed11e0a5692e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/DATA-] on F.Cu, length 0.9500 mm",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 119.74
+                    },
+                    "uuid": "5317f1e8-1ad5-423f-9c33-961651039fd0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/DATA-] on F.Cu, length 1.2932 mm",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 121.033231
+                    },
+                    "uuid": "6262e7b2-58e6-49e0-bee6-fb18a58a0511"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4450 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Track [/CC2] on F.Cu, length 1.0105 mm",
+                    "pos": {
+                        "x": 206.0,
+                        "y": 119.74
+                    },
+                    "uuid": "a4f527ad-cc7a-4b33-ac2f-25969aab4491"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0604 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 332.725084,
+                        "y": 141.308445
+                    },
+                    "uuid": "6eb70454-0f12-4736-b502-9a3b83eba7d0"
+                },
+                {
+                    "description": "Pad 1 [Net-(D44-Pad2)] of SW44 on B.Cu",
+                    "pos": {
+                        "x": 334.430471,
+                        "y": 143.296186
+                    },
+                    "uuid": "ba7173ad-9a10-4235-b92a-13a57975dc32"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A1 [GND] of J3 on F.Cu",
+                    "pos": {
+                        "x": 210.95,
+                        "y": 119.74
+                    },
+                    "uuid": "2ad7a9f3-c1ea-4b34-8fe5-4040ea240e1e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A1 [GND] of J3 on F.Cu",
+                    "pos": {
+                        "x": 204.55,
+                        "y": 119.74
+                    },
+                    "uuid": "c1d41740-a2ba-439a-8fc6-5497befb9509"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A4 [/VBUS] of J3 on F.Cu",
+                    "pos": {
+                        "x": 205.35,
+                        "y": 119.74
+                    },
+                    "uuid": "34203121-9f06-4914-ba30-2b5fb64491ad"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A4 [/VBUS] of J3 on F.Cu",
+                    "pos": {
+                        "x": 210.15,
+                        "y": 119.74
+                    },
+                    "uuid": "e75db060-964f-4ebe-a1de-f1e7965ce28a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A5 [/CC1] of J3 on F.Cu",
+                    "pos": {
+                        "x": 209.0,
+                        "y": 119.74
+                    },
+                    "uuid": "d7fcfbae-290b-42e0-9108-631e28c2fa52"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A6 [/DATA+] of J3 on F.Cu",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 119.74
+                    },
+                    "uuid": "be506e9e-a5e6-47c9-a629-effeff8abc86"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A7 [/DATA-] of J3 on F.Cu",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 119.74
+                    },
+                    "uuid": "bb259452-f8e6-4811-b765-7435e53c8b93"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad A8 [unconnected-(J3-PadA8)] of J3 on F.Cu",
+                    "pos": {
+                        "x": 206.5,
+                        "y": 119.74
+                    },
+                    "uuid": "1c8fa02d-ab64-47b6-bbbb-ff117063b5a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad B5 [/CC2] of J3 on F.Cu",
+                    "pos": {
+                        "x": 206.0,
+                        "y": 119.74
+                    },
+                    "uuid": "6675c1ac-38b5-40a2-a025-a0eeabf7db3e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad B6 [/DATA+] of J3 on F.Cu",
+                    "pos": {
+                        "x": 207.0,
+                        "y": 119.74
+                    },
+                    "uuid": "9fce97d1-ce14-49e0-834d-35952f967da5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad B7 [/DATA-] of J3 on F.Cu",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 119.74
+                    },
+                    "uuid": "9595a290-bef0-45d8-9e38-1dd028174978"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0700 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 119.17
+                    },
+                    "uuid": "12b70ea8-134b-41ad-8120-794c8b1166c0"
+                },
+                {
+                    "description": "Pad B8 [unconnected-(J3-PadB8)] of J3 on F.Cu",
+                    "pos": {
+                        "x": 209.508,
+                        "y": 119.74
+                    },
+                    "uuid": "1ef18535-fc99-4579-8385-662f2e8f36e3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0940 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 112.556019
+                    },
+                    "uuid": "ff353dcb-8076-48ae-8e60-5b2d6690dc36"
+                },
+                {
+                    "description": "Pad [<no net>] of SW45 on B.Cu",
+                    "pos": {
+                        "x": 226.58,
+                        "y": 113.05
+                    },
+                    "uuid": "1dc3fdf3-ed42-472d-a458-059f27fb7815"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0940 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.275006,
+                        "y": 112.556019
+                    },
+                    "uuid": "ff353dcb-8076-48ae-8e60-5b2d6690dc36"
+                },
+                {
+                    "description": "Pad [<no net>] of SW45 on B.Cu",
+                    "pos": {
+                        "x": 219.28,
+                        "y": 113.05
+                    },
+                    "uuid": "7f9d5617-638e-4bc1-985e-75c353855717"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

@@ -1,0 +1,1636 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:31:58+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "Pad A12 [GND] of J1 on B.Cu",
+                    "pos": {
+                        "x": 115.9625,
+                        "y": 40.3352
+                    },
+                    "uuid": "64ae76bf-14fe-4764-911a-8962c87c366d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 80.1125,
+                        "y": 87.4707
+                    },
+                    "uuid": "991e876a-40ec-4454-a4b1-ef344898ec16"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "Pad B1 [GND] of J1 on B.Cu",
+                    "pos": {
+                        "x": 115.9625,
+                        "y": 40.3352
+                    },
+                    "uuid": "d9d6cfbc-8a6a-42d8-943b-4be837114b18"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "Pad 2 [GND] of R3 on B.Cu",
+                    "pos": {
+                        "x": 184.8612,
+                        "y": 63.6296
+                    },
+                    "uuid": "5125f4da-c0d6-4f76-a53b-cebdaddb09d9"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 75.9325,
+                        "y": 78.8307
+                    },
+                    "uuid": "8f99545c-a310-4d40-ba58-008baf99f191"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 190.2968,
+                        "y": 33.6804
+                    },
+                    "uuid": "493b72d9-50a5-4072-9072-9ef21f020043"
+                },
+                {
+                    "description": "Pad 1 [GND] of C4 on B.Cu",
+                    "pos": {
+                        "x": 169.83,
+                        "y": 41.2
+                    },
+                    "uuid": "04f9e019-133a-4ede-ae36-4465af4b9c0a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 112.7125,
+                        "y": 36.2902
+                    },
+                    "uuid": "0613a479-24a4-460e-91fc-64c478c7cdb8"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 76.9825,
+                        "y": 83.1507
+                    },
+                    "uuid": "be277fd8-620b-4ce5-a15f-dca2a78ca707"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-Pad2)] of KEY10",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 68.4212
+                    },
+                    "uuid": "87213990-5a8a-4440-a1f2-30c7353b5ecd"
+                },
+                {
+                    "description": "NPTH pad of KEY10",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 65.8812
+                    },
+                    "uuid": "fa08f69b-72b1-4254-bff2-02b95b7491b0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D10-Pad2)] of KEY10",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 68.4212
+                    },
+                    "uuid": "87213990-5a8a-4440-a1f2-30c7353b5ecd"
+                },
+                {
+                    "description": "NPTH pad of KEY10",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 65.8812
+                    },
+                    "uuid": "fa08f69b-72b1-4254-bff2-02b95b7491b0"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-Pad2)] of KEY23",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 108.9025
+                    },
+                    "uuid": "cff7e7a3-fe0f-47db-a7bf-b0b2091017e2"
+                },
+                {
+                    "description": "NPTH pad of KEY23",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 106.3625
+                    },
+                    "uuid": "4b97be9f-ae34-4d71-9867-469882a34af9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D23-Pad2)] of KEY23",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 108.9025
+                    },
+                    "uuid": "cff7e7a3-fe0f-47db-a7bf-b0b2091017e2"
+                },
+                {
+                    "description": "NPTH pad of KEY23",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 106.3625
+                    },
+                    "uuid": "4b97be9f-ae34-4d71-9867-469882a34af9"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-Pad2)] of KEY14",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 94.615
+                    },
+                    "uuid": "4297c478-2f21-4c44-b162-709936960071"
+                },
+                {
+                    "description": "NPTH pad of KEY14",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 92.075
+                    },
+                    "uuid": "426cfd2d-435f-4bdd-a79e-e56b9a5b49c6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D14-Pad2)] of KEY14",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 94.615
+                    },
+                    "uuid": "4297c478-2f21-4c44-b162-709936960071"
+                },
+                {
+                    "description": "NPTH pad of KEY14",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 92.075
+                    },
+                    "uuid": "426cfd2d-435f-4bdd-a79e-e56b9a5b49c6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-Pad2)] of KEY8",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 75.565
+                    },
+                    "uuid": "8aecefaa-6580-43ed-bf32-7bd79fa86ee6"
+                },
+                {
+                    "description": "NPTH pad of KEY8",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 73.025
+                    },
+                    "uuid": "31c375d3-0f7c-4628-bbb1-76de910e4563"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D8-Pad2)] of KEY8",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 75.565
+                    },
+                    "uuid": "8aecefaa-6580-43ed-bf32-7bd79fa86ee6"
+                },
+                {
+                    "description": "NPTH pad of KEY8",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 73.025
+                    },
+                    "uuid": "31c375d3-0f7c-4628-bbb1-76de910e4563"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-Pad2)] of KEY27",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 127.9525
+                    },
+                    "uuid": "f798cff7-a91c-4776-8548-19e960ab1b70"
+                },
+                {
+                    "description": "NPTH pad of KEY27",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 125.4125
+                    },
+                    "uuid": "5545a329-bd84-4a9a-b499-9dea9d28f0e7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D27-Pad2)] of KEY27",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 127.9525
+                    },
+                    "uuid": "f798cff7-a91c-4776-8548-19e960ab1b70"
+                },
+                {
+                    "description": "NPTH pad of KEY27",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 125.4125
+                    },
+                    "uuid": "5545a329-bd84-4a9a-b499-9dea9d28f0e7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-Pad2)] of KEY22",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 106.5212
+                    },
+                    "uuid": "ca04aa8e-1ce5-4720-9e0d-80d26e779492"
+                },
+                {
+                    "description": "NPTH pad of KEY22",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 103.9812
+                    },
+                    "uuid": "2bc1dfa8-478c-478d-896b-f73a90251593"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D22-Pad2)] of KEY22",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 106.5212
+                    },
+                    "uuid": "ca04aa8e-1ce5-4720-9e0d-80d26e779492"
+                },
+                {
+                    "description": "NPTH pad of KEY22",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 103.9812
+                    },
+                    "uuid": "2bc1dfa8-478c-478d-896b-f73a90251593"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-Pad2)] of KEY11",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 70.8025
+                    },
+                    "uuid": "7f2b0a87-b96e-4c1f-8e21-f245ec11bb42"
+                },
+                {
+                    "description": "NPTH pad of KEY11",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 68.2625
+                    },
+                    "uuid": "553ec870-3e6d-49c9-84a0-5fa72e1ffcc8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D11-Pad2)] of KEY11",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 70.8025
+                    },
+                    "uuid": "7f2b0a87-b96e-4c1f-8e21-f245ec11bb42"
+                },
+                {
+                    "description": "NPTH pad of KEY11",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 68.2625
+                    },
+                    "uuid": "553ec870-3e6d-49c9-84a0-5fa72e1ffcc8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-Pad2)] of KEY7",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 75.565
+                    },
+                    "uuid": "a00398e1-f66e-46f7-82b3-cce6295f8753"
+                },
+                {
+                    "description": "NPTH pad of KEY7",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 73.025
+                    },
+                    "uuid": "6df193d3-54b1-4102-9f5d-27e6238bda82"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D7-Pad2)] of KEY7",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 75.565
+                    },
+                    "uuid": "a00398e1-f66e-46f7-82b3-cce6295f8753"
+                },
+                {
+                    "description": "NPTH pad of KEY7",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 73.025
+                    },
+                    "uuid": "6df193d3-54b1-4102-9f5d-27e6238bda82"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-Pad2)] of KEY21",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 108.9025
+                    },
+                    "uuid": "a1255a6e-71e1-45e6-8af6-9098996290a6"
+                },
+                {
+                    "description": "NPTH pad of KEY21",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 106.3625
+                    },
+                    "uuid": "cb7d165e-7d55-4e1d-90b0-32fa5240c80b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D21-Pad2)] of KEY21",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 108.9025
+                    },
+                    "uuid": "a1255a6e-71e1-45e6-8af6-9098996290a6"
+                },
+                {
+                    "description": "NPTH pad of KEY21",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 106.3625
+                    },
+                    "uuid": "cb7d165e-7d55-4e1d-90b0-32fa5240c80b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-Pad2)] of KEY9",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 70.8025
+                    },
+                    "uuid": "81e66b61-6dab-48c8-8d64-3ac9f1801df0"
+                },
+                {
+                    "description": "NPTH pad of KEY9",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 68.2625
+                    },
+                    "uuid": "1f53f500-fadf-48db-a187-d35b68f5bb40"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D9-Pad2)] of KEY9",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 70.8025
+                    },
+                    "uuid": "81e66b61-6dab-48c8-8d64-3ac9f1801df0"
+                },
+                {
+                    "description": "NPTH pad of KEY9",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 68.2625
+                    },
+                    "uuid": "1f53f500-fadf-48db-a187-d35b68f5bb40"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-Pad2)] of KEY20",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 113.665
+                    },
+                    "uuid": "c695a1c8-dd8f-4a66-a15a-5b31295e562b"
+                },
+                {
+                    "description": "NPTH pad of KEY20",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 111.125
+                    },
+                    "uuid": "22bd1f02-ecd6-4406-aaba-93ecf2869bd7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D20-Pad2)] of KEY20",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 113.665
+                    },
+                    "uuid": "c695a1c8-dd8f-4a66-a15a-5b31295e562b"
+                },
+                {
+                    "description": "NPTH pad of KEY20",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 111.125
+                    },
+                    "uuid": "22bd1f02-ecd6-4406-aaba-93ecf2869bd7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-Pad2)] of KEY25",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 132.715
+                    },
+                    "uuid": "fdaa5c61-919c-4070-8658-051a74146f0a"
+                },
+                {
+                    "description": "NPTH pad of KEY25",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 130.175
+                    },
+                    "uuid": "5af84faa-f489-422b-b748-1190dc1db36a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D25-Pad2)] of KEY25",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 132.715
+                    },
+                    "uuid": "fdaa5c61-919c-4070-8658-051a74146f0a"
+                },
+                {
+                    "description": "NPTH pad of KEY25",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 130.175
+                    },
+                    "uuid": "5af84faa-f489-422b-b748-1190dc1db36a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-Pad2)] of KEY3",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 51.7525
+                    },
+                    "uuid": "dc596bfd-0ba2-4b47-a4b3-3ffc5536a287"
+                },
+                {
+                    "description": "NPTH pad of KEY3",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 49.2125
+                    },
+                    "uuid": "b3ab6631-f3ff-4361-a4bb-d49b36095d30"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-Pad2)] of KEY3",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 51.7525
+                    },
+                    "uuid": "dc596bfd-0ba2-4b47-a4b3-3ffc5536a287"
+                },
+                {
+                    "description": "NPTH pad of KEY3",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 49.2125
+                    },
+                    "uuid": "b3ab6631-f3ff-4361-a4bb-d49b36095d30"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-Pad2)] of KEY28",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 125.5712
+                    },
+                    "uuid": "07cfb9c4-abca-4111-bb0c-d6b9dfb60cc9"
+                },
+                {
+                    "description": "NPTH pad of KEY28",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 123.0312
+                    },
+                    "uuid": "ba11d531-0b6f-4746-bb07-e3bb2c2e89c6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D28-Pad2)] of KEY28",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 125.5712
+                    },
+                    "uuid": "07cfb9c4-abca-4111-bb0c-d6b9dfb60cc9"
+                },
+                {
+                    "description": "NPTH pad of KEY28",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 123.0312
+                    },
+                    "uuid": "ba11d531-0b6f-4746-bb07-e3bb2c2e89c6"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D29-Pad2)] of KEY29",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 127.9525
+                    },
+                    "uuid": "dc47f050-2a46-4f50-b7c8-46cf3d6c8242"
+                },
+                {
+                    "description": "NPTH pad of KEY29",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 125.4125
+                    },
+                    "uuid": "96b07cc9-6995-4401-be96-ac80d200a229"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D29-Pad2)] of KEY29",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 127.9525
+                    },
+                    "uuid": "dc47f050-2a46-4f50-b7c8-46cf3d6c8242"
+                },
+                {
+                    "description": "NPTH pad of KEY29",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 125.4125
+                    },
+                    "uuid": "96b07cc9-6995-4401-be96-ac80d200a229"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-Pad2)] of KEY1",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 56.515
+                    },
+                    "uuid": "66463179-57c3-4a47-b252-37c0431495e8"
+                },
+                {
+                    "description": "NPTH pad of KEY1",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 53.975
+                    },
+                    "uuid": "e42d7e5e-5ff0-451e-9190-dc4b9d0f4e0e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-Pad2)] of KEY1",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 56.515
+                    },
+                    "uuid": "66463179-57c3-4a47-b252-37c0431495e8"
+                },
+                {
+                    "description": "NPTH pad of KEY1",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 53.975
+                    },
+                    "uuid": "e42d7e5e-5ff0-451e-9190-dc4b9d0f4e0e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-Pad2)] of KEY16",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 87.4712
+                    },
+                    "uuid": "85d7ffc1-9d73-4856-83e9-1dbb96447629"
+                },
+                {
+                    "description": "NPTH pad of KEY16",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 84.9312
+                    },
+                    "uuid": "fd156c79-3a11-4337-8613-4a1e4ffbe2eb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D16-Pad2)] of KEY16",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 87.4712
+                    },
+                    "uuid": "85d7ffc1-9d73-4856-83e9-1dbb96447629"
+                },
+                {
+                    "description": "NPTH pad of KEY16",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 84.9312
+                    },
+                    "uuid": "fd156c79-3a11-4337-8613-4a1e4ffbe2eb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-Pad2)] of KEY19",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 113.665
+                    },
+                    "uuid": "3d80cda6-89fe-4fa7-ba7b-d4588e16ddc6"
+                },
+                {
+                    "description": "NPTH pad of KEY19",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 111.125
+                    },
+                    "uuid": "2ea0dbf9-c611-49e1-9de4-df4bf22ea4a4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D19-Pad2)] of KEY19",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 113.665
+                    },
+                    "uuid": "3d80cda6-89fe-4fa7-ba7b-d4588e16ddc6"
+                },
+                {
+                    "description": "NPTH pad of KEY19",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 111.125
+                    },
+                    "uuid": "2ea0dbf9-c611-49e1-9de4-df4bf22ea4a4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-Pad2)] of KEY6",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 54.1337
+                    },
+                    "uuid": "d1d3d164-dd23-4245-9f96-ad7b4a2bded4"
+                },
+                {
+                    "description": "NPTH pad of KEY6",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 51.5937
+                    },
+                    "uuid": "925bd4f6-3dcf-4193-a579-3765ab9c69a1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D6-Pad2)] of KEY6",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 54.1337
+                    },
+                    "uuid": "d1d3d164-dd23-4245-9f96-ad7b4a2bded4"
+                },
+                {
+                    "description": "NPTH pad of KEY6",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 51.5937
+                    },
+                    "uuid": "925bd4f6-3dcf-4193-a579-3765ab9c69a1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-Pad2)] of KEY5",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 51.7525
+                    },
+                    "uuid": "2744c61d-339c-43f0-9900-d94cc231cf38"
+                },
+                {
+                    "description": "NPTH pad of KEY5",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 49.2125
+                    },
+                    "uuid": "633b2a67-6eca-48fd-b497-2c7c9dfd4fec"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-Pad2)] of KEY5",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 51.7525
+                    },
+                    "uuid": "2744c61d-339c-43f0-9900-d94cc231cf38"
+                },
+                {
+                    "description": "NPTH pad of KEY5",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 49.2125
+                    },
+                    "uuid": "633b2a67-6eca-48fd-b497-2c7c9dfd4fec"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad2)] of KEY4",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 49.3712
+                    },
+                    "uuid": "ab2b2253-7acc-402b-9150-14b210a7ec8c"
+                },
+                {
+                    "description": "NPTH pad of KEY4",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 46.8312
+                    },
+                    "uuid": "1e363174-16b6-4dd7-b17f-c46a53491ea5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad2)] of KEY4",
+                    "pos": {
+                        "x": 126.6825,
+                        "y": 49.3712
+                    },
+                    "uuid": "ab2b2253-7acc-402b-9150-14b210a7ec8c"
+                },
+                {
+                    "description": "NPTH pad of KEY4",
+                    "pos": {
+                        "x": 127.9525,
+                        "y": 46.8312
+                    },
+                    "uuid": "1e363174-16b6-4dd7-b17f-c46a53491ea5"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-Pad2)] of KEY18",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 92.2337
+                    },
+                    "uuid": "da33036f-4e28-4ec6-9f78-42384553e439"
+                },
+                {
+                    "description": "NPTH pad of KEY18",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 89.6937
+                    },
+                    "uuid": "f24f5f96-4443-4dfc-b191-16fbadbcc8dd"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D18-Pad2)] of KEY18",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 92.2337
+                    },
+                    "uuid": "da33036f-4e28-4ec6-9f78-42384553e439"
+                },
+                {
+                    "description": "NPTH pad of KEY18",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 89.6937
+                    },
+                    "uuid": "f24f5f96-4443-4dfc-b191-16fbadbcc8dd"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-Pad2)] of KEY15",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 89.8525
+                    },
+                    "uuid": "4814d466-e99a-42f6-a3f9-873d310fa330"
+                },
+                {
+                    "description": "NPTH pad of KEY15",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 87.3125
+                    },
+                    "uuid": "d5ceeabf-878a-4486-b5db-3eadb1d95461"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D15-Pad2)] of KEY15",
+                    "pos": {
+                        "x": 145.7325,
+                        "y": 89.8525
+                    },
+                    "uuid": "4814d466-e99a-42f6-a3f9-873d310fa330"
+                },
+                {
+                    "description": "NPTH pad of KEY15",
+                    "pos": {
+                        "x": 147.0025,
+                        "y": 87.3125
+                    },
+                    "uuid": "d5ceeabf-878a-4486-b5db-3eadb1d95461"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad2)] of KEY2",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 56.515
+                    },
+                    "uuid": "ba2e5657-b252-4567-a0a6-1132df778665"
+                },
+                {
+                    "description": "NPTH pad of KEY2",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 53.975
+                    },
+                    "uuid": "ab58c289-eed7-4267-9566-2650804899eb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad2)] of KEY2",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 56.515
+                    },
+                    "uuid": "ba2e5657-b252-4567-a0a6-1132df778665"
+                },
+                {
+                    "description": "NPTH pad of KEY2",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 53.975
+                    },
+                    "uuid": "ab58c289-eed7-4267-9566-2650804899eb"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-Pad2)] of KEY12",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 73.1837
+                    },
+                    "uuid": "0eeebb29-2ea1-4b86-8ab9-dfeff5772ba8"
+                },
+                {
+                    "description": "NPTH pad of KEY12",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 70.6437
+                    },
+                    "uuid": "15a92445-1a23-4a66-920b-d6dafa47b3b2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D12-Pad2)] of KEY12",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 73.1837
+                    },
+                    "uuid": "0eeebb29-2ea1-4b86-8ab9-dfeff5772ba8"
+                },
+                {
+                    "description": "NPTH pad of KEY12",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 70.6437
+                    },
+                    "uuid": "15a92445-1a23-4a66-920b-d6dafa47b3b2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-Pad2)] of KEY17",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 89.8525
+                    },
+                    "uuid": "4b95c7ce-6e47-4c31-b268-8154b48db281"
+                },
+                {
+                    "description": "NPTH pad of KEY17",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 87.3125
+                    },
+                    "uuid": "2422fec0-3944-4a0a-bd9b-410e9f03a8b7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D17-Pad2)] of KEY17",
+                    "pos": {
+                        "x": 107.6325,
+                        "y": 89.8525
+                    },
+                    "uuid": "4b95c7ce-6e47-4c31-b268-8154b48db281"
+                },
+                {
+                    "description": "NPTH pad of KEY17",
+                    "pos": {
+                        "x": 108.9025,
+                        "y": 87.3125
+                    },
+                    "uuid": "2422fec0-3944-4a0a-bd9b-410e9f03a8b7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-Pad2)] of KEY24",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 111.2837
+                    },
+                    "uuid": "673c3ce7-332d-4fdc-a72a-9192de3618c5"
+                },
+                {
+                    "description": "NPTH pad of KEY24",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 108.7437
+                    },
+                    "uuid": "a98fea90-da2d-4331-ba3c-4997a99c2c64"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D24-Pad2)] of KEY24",
+                    "pos": {
+                        "x": 88.5825,
+                        "y": 111.2837
+                    },
+                    "uuid": "673c3ce7-332d-4fdc-a72a-9192de3618c5"
+                },
+                {
+                    "description": "NPTH pad of KEY24",
+                    "pos": {
+                        "x": 89.8525,
+                        "y": 108.7437
+                    },
+                    "uuid": "a98fea90-da2d-4331-ba3c-4997a99c2c64"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-Pad2)] of KEY26",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 132.715
+                    },
+                    "uuid": "2f894303-01f3-46f5-83c0-799b979930f2"
+                },
+                {
+                    "description": "NPTH pad of KEY26",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 130.175
+                    },
+                    "uuid": "6b93ce7c-1568-4fef-bbaf-5b571ccc544c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D26-Pad2)] of KEY26",
+                    "pos": {
+                        "x": 164.7825,
+                        "y": 132.715
+                    },
+                    "uuid": "2f894303-01f3-46f5-83c0-799b979930f2"
+                },
+                {
+                    "description": "NPTH pad of KEY26",
+                    "pos": {
+                        "x": 166.0525,
+                        "y": 130.175
+                    },
+                    "uuid": "6b93ce7c-1568-4fef-bbaf-5b571ccc544c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-Pad2)] of KEY13",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 94.615
+                    },
+                    "uuid": "f8ad4015-7463-483a-9706-5b5576235b11"
+                },
+                {
+                    "description": "NPTH pad of KEY13",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 92.075
+                    },
+                    "uuid": "a5a06fa3-80da-49cb-9cd6-04406ac4f85f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1898 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D13-Pad2)] of KEY13",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 94.615
+                    },
+                    "uuid": "f8ad4015-7463-483a-9706-5b5576235b11"
+                },
+                {
+                    "description": "NPTH pad of KEY13",
+                    "pos": {
+                        "x": 185.1025,
+                        "y": 92.075
+                    },
+                    "uuid": "a5a06fa3-80da-49cb-9cd6-04406ac4f85f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 108.3925,
+                        "y": 35.2402
+                    },
+                    "uuid": "db09f30d-f84e-4006-9d6f-fdb9e2fe2d83"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 108.3925,
+                        "y": 39.4202
+                    },
+                    "uuid": "e56473db-966f-40b0-ab2b-ea1c2dccd6c5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 117.0325,
+                        "y": 35.2402
+                    },
+                    "uuid": "88d45965-c5a6-41eb-856f-153d69147148"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 117.0325,
+                        "y": 39.4202
+                    },
+                    "uuid": "f3a910ca-2969-40e1-8c44-293051fcc3c2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 75.9325,
+                        "y": 87.4707
+                    },
+                    "uuid": "42bf0450-aa3b-4fd4-82bd-184715d3a720"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 80.1125,
+                        "y": 87.4707
+                    },
+                    "uuid": "991e876a-40ec-4454-a4b1-ef344898ec16"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 75.9325,
+                        "y": 78.8307
+                    },
+                    "uuid": "8f99545c-a310-4d40-ba58-008baf99f191"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (rule 'Min annular ring PTH' min annular width 0.2500 mm; actual 0.1957 mm)",
+            "items": [
+                {
+                    "description": "PTH pad S1 [GND] of J2",
+                    "pos": {
+                        "x": 80.1125,
+                        "y": 78.8307
+                    },
+                    "uuid": "a67765f2-2806-420f-a2f9-7d7cbf1f2ee1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

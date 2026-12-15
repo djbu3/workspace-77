@@ -1,0 +1,242 @@
+{
+ "fallback": {},
+ "id": "WibblyGhost__southerly-split-keeb__southerly",
+ "index": 459,
+ "marker": {
+  "description": "Footprint has malformed courtyard (self-intersecting)",
+  "items": [
+   {
+    "description": "Footprint LED3",
+    "pos": {
+     "x": 28.8,
+     "y": 64.1
+    },
+    "uuid": "9f7dda0b-4121-491a-86fb-522fe7deb065"
+   }
+  ],
+  "severity": "error",
+  "type": "malformed_courtyard"
+ },
+ "objects": {
+  "9f7dda0b-4121-491a-86fb-522fe7deb065": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        30.4,
+        63.05
+       ],
+       [
+        31.74,
+        63.05
+       ],
+       [
+        31.74,
+        63.73
+       ],
+       [
+        30.4,
+        63.73
+       ],
+       [
+        30.4,
+        64.45
+       ],
+       [
+        31.74,
+        64.45
+       ],
+       [
+        31.74,
+        65.13
+       ],
+       [
+        30.4,
+        65.13
+       ],
+       [
+        30.4,
+        65.5
+       ],
+       [
+        27.2,
+        65.5
+       ],
+       [
+        27.2,
+        65.13
+       ],
+       [
+        25.86,
+        65.13
+       ],
+       [
+        25.86,
+        64.45
+       ],
+       [
+        27.2,
+        64.45
+       ],
+       [
+        27.2,
+        63.73
+       ],
+       [
+        25.86,
+        63.73
+       ],
+       [
+        25.86,
+        63.05
+       ],
+       [
+        27.2,
+        63.05
+       ],
+       [
+        27.2,
+        62.7
+       ],
+       [
+        30.4,
+        62.7
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        30.4,
+        63.05
+       ],
+       [
+        31.74,
+        63.05
+       ],
+       [
+        31.74,
+        63.73
+       ],
+       [
+        30.4,
+        63.73
+       ],
+       [
+        30.4,
+        64.45
+       ],
+       [
+        31.74,
+        64.45
+       ],
+       [
+        31.74,
+        65.13
+       ],
+       [
+        30.4,
+        65.13
+       ],
+       [
+        30.4,
+        65.5
+       ],
+       [
+        27.2,
+        65.5
+       ],
+       [
+        27.2,
+        65.13
+       ],
+       [
+        25.86,
+        65.13
+       ],
+       [
+        25.86,
+        64.45
+       ],
+       [
+        27.2,
+        64.45
+       ],
+       [
+        27.2,
+        63.73
+       ],
+       [
+        25.86,
+        63.73
+       ],
+       [
+        25.86,
+        63.05
+       ],
+       [
+        27.2,
+        63.05
+       ],
+       [
+        27.2,
+        62.7
+       ],
+       [
+        30.4,
+        62.7
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "led_SK6812mini-e (per-key, reversible)",
+   "locked": false,
+   "pads": [
+    "9f9ed29b-ffe0-4d8d-acff-433b388239c9",
+    "e2fd7a6f-db4f-47f7-9636-ff1d0e55724f",
+    "15e6eddf-cfae-4514-814f-b4c90de8d444",
+    "06cb8876-75e5-4406-a954-7cb5664eeefb",
+    "34bed7ad-dcaa-4269-b9d1-b2ba1e1c0008",
+    "bb6d0836-6411-49a3-9cc4-24377e3fdf0b",
+    "e7a6ab4a-b2d9-4355-84c6-d36fa5e26778",
+    "7f446a47-e860-4a2d-861b-93e8b926dd3a"
+   ],
+   "pos": [
+    28.8,
+    64.1
+   ],
+   "ref": "LED3",
+   "value": ""
+  }
+ },
+ "outline_valid": false,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/WibblyGhost/southerly-split-keeb/blob/c8bf7f883a94113783672b88b8adae0414605e5b/kicad_output_lh/southerly.kicad_pcb"
+}

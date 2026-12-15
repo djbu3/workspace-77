@@ -1,0 +1,727 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:42+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 1 [unconnected-(U3-NC-Pad1)] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 113.139
+                    },
+                    "uuid": "2d25a356-dd5b-40b1-8e31-d448c7159422"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 2 [unconnected-(U3-NC-Pad2)] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 111.359
+                    },
+                    "uuid": "48200a5b-5334-4bbb-bbb2-a11f90e0ae17"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(U3-VDDPIX)] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 109.579
+                    },
+                    "uuid": "9a0d4bbd-8966-49d1-87a6-94eba0bdf922"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 4 [+1V8] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 107.799
+                    },
+                    "uuid": "550fd4ef-9b21-4fd7-88e2-b6e75f783bef"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 5 [+3.3V] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 106.019
+                    },
+                    "uuid": "46075138-cec6-4f42-9273-7ecfb0e4e628"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 6 [unconnected-(U3-NC-Pad6)] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 104.239
+                    },
+                    "uuid": "4fe3238d-e216-4a5e-a55a-51f6d84557d3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 7 [unconnected-(U3-~{RESET}-Pad7)] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 102.459
+                    },
+                    "uuid": "7158c4aa-ae86-47ae-ac57-514f98aa5fad"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 99.059
+                    },
+                    "uuid": "b6b6f015-d4f9-40a3-aa27-0cee5159ecc8"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of U3",
+                    "pos": {
+                        "x": 142.9,
+                        "y": 100.679
+                    },
+                    "uuid": "dd6a78ca-5509-4a6e-bf7e-c239cc5ce0af"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 9 [/MOTION] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 99.789
+                    },
+                    "uuid": "f8b59c0e-49fb-49fa-b74c-3af7449642dc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 10 [/SCLK] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 101.569
+                    },
+                    "uuid": "9c4d789e-75e1-475a-8b8b-b24522e57ec3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 11 [/MOSI] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 103.349
+                    },
+                    "uuid": "d6728873-ccfa-4a2d-befb-f49c481ab3ce"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 12 [/MISO] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 105.129
+                    },
+                    "uuid": "94ced654-211d-43a1-9b87-fc60e15900a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 13 [/NCS] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 106.909
+                    },
+                    "uuid": "7fab2b66-362d-43fa-93e0-9488d5c80282"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 14 [unconnected-(U3-NC-Pad14)] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 108.689
+                    },
+                    "uuid": "015bc47d-6a89-4662-9fd9-a6396b4e3420"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 15 [Net-(U3-LED_P)] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 110.469
+                    },
+                    "uuid": "a43c30cc-90ee-4bfd-8c0c-83355494d868"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment of U3 on Edge.Cuts",
+                    "pos": {
+                        "x": 152.55,
+                        "y": 115.519
+                    },
+                    "uuid": "8d7f7ada-cf25-4d8b-bfb7-db86dac40640"
+                },
+                {
+                    "description": "PTH pad 16 [unconnected-(U3-NC-Pad16)] of U3",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 112.249
+                    },
+                    "uuid": "83731219-6eb4-4945-9552-e8cc2576fa45"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 11.4441 mm",
+                    "pos": {
+                        "x": 140.6325,
+                        "y": 74.673
+                    },
+                    "uuid": "229f4c89-d77a-48c0-bee6-46c602f2da0e"
+                },
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 2.8821 mm",
+                    "pos": {
+                        "x": 152.212013,
+                        "y": 75.0
+                    },
+                    "uuid": "b4fe3926-4183-43ad-b078-a59a6b742c66"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 9.3665 mm",
+                    "pos": {
+                        "x": 142.8455,
+                        "y": 75.0
+                    },
+                    "uuid": "0a0f1294-4a94-4b56-9454-79e1499fd451"
+                },
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 11.4441 mm",
+                    "pos": {
+                        "x": 140.6325,
+                        "y": 74.673
+                    },
+                    "uuid": "229f4c89-d77a-48c0-bee6-46c602f2da0e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 9.3665 mm",
+                    "pos": {
+                        "x": 142.8455,
+                        "y": 75.0
+                    },
+                    "uuid": "0a0f1294-4a94-4b56-9454-79e1499fd451"
+                },
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 2.6113 mm",
+                    "pos": {
+                        "x": 152.076565,
+                        "y": 74.673
+                    },
+                    "uuid": "3c635de8-7846-461a-b786-28dd0e265ec6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 2.8821 mm",
+                    "pos": {
+                        "x": 152.212013,
+                        "y": 75.0
+                    },
+                    "uuid": "b4fe3926-4183-43ad-b078-a59a6b742c66"
+                },
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 3.1336 mm",
+                    "pos": {
+                        "x": 153.923,
+                        "y": 72.826565
+                    },
+                    "uuid": "f365a363-538f-4382-9a31-c584f746440a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 154.25,
+                        "y": 71.816
+                    },
+                    "uuid": "5220d3ab-14a6-429b-8adc-40b269c8e44e"
+                },
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 3.1336 mm",
+                    "pos": {
+                        "x": 153.923,
+                        "y": 72.826565
+                    },
+                    "uuid": "f365a363-538f-4382-9a31-c584f746440a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 11.4441 mm",
+                    "pos": {
+                        "x": 140.6325,
+                        "y": 74.673
+                    },
+                    "uuid": "229f4c89-d77a-48c0-bee6-46c602f2da0e"
+                },
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 3.1297 mm",
+                    "pos": {
+                        "x": 140.6325,
+                        "y": 77.213
+                    },
+                    "uuid": "5fb0bc51-1bb3-4d55-b0ca-915705a3613b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/BTN4] on F.Cu, length 2.6113 mm",
+                    "pos": {
+                        "x": 152.076565,
+                        "y": 74.673
+                    },
+                    "uuid": "3c635de8-7846-461a-b786-28dd0e265ec6"
+                },
+                {
+                    "description": "Track [/BTN5] on F.Cu, length 1.1460 mm",
+                    "pos": {
+                        "x": 154.25,
+                        "y": 72.962013
+                    },
+                    "uuid": "a12c2ce4-e44f-402c-a50b-731e69dd0019"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1595 mm)",
+            "items": [
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 2.8751 mm",
+                    "pos": {
+                        "x": 155.411865,
+                        "y": 78.653
+                    },
+                    "uuid": "0897c560-f3a6-48f0-822e-a7c4983855ed"
+                },
+                {
+                    "description": "Track [/MISO] on F.Cu, length 3.1743 mm",
+                    "pos": {
+                        "x": 157.355448,
+                        "y": 77.213
+                    },
+                    "uuid": "9bc23b84-a0cd-461a-946b-493ccf143b34"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/MISO] on F.Cu, length 24.8424 mm",
+                    "pos": {
+                        "x": 159.6,
+                        "y": 79.457552
+                    },
+                    "uuid": "dad57f98-2bf2-4cb5-9b0d-87c756fc49c6"
+                },
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 1.3944 mm",
+                    "pos": {
+                        "x": 158.287,
+                        "y": 78.653
+                    },
+                    "uuid": "f3dcfe63-8211-46d1-b45d-c592342d4e7a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/SCLK] on F.Cu, length 3.0102 mm",
+                    "pos": {
+                        "x": 156.81745,
+                        "y": 79.753
+                    },
+                    "uuid": "97cdff5b-a99b-43a5-a21e-a6d53c29cf6d"
+                },
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 18.0430 mm",
+                    "pos": {
+                        "x": 159.273,
+                        "y": 79.639
+                    },
+                    "uuid": "b9776b1a-0b43-4a86-84dd-b69bab5e5bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 18.0430 mm",
+                    "pos": {
+                        "x": 159.273,
+                        "y": 79.639
+                    },
+                    "uuid": "b9776b1a-0b43-4a86-84dd-b69bab5e5bb9"
+                },
+                {
+                    "description": "Track [/SCLK] on F.Cu, length 14.3475 mm",
+                    "pos": {
+                        "x": 158.946,
+                        "y": 81.88155
+                    },
+                    "uuid": "bb5cab66-03f5-467b-9fcf-0e1f3785d159"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 18.0430 mm",
+                    "pos": {
+                        "x": 159.273,
+                        "y": 79.639
+                    },
+                    "uuid": "b9776b1a-0b43-4a86-84dd-b69bab5e5bb9"
+                },
+                {
+                    "description": "Track [/SCLK] on F.Cu, length 7.5604 mm",
+                    "pos": {
+                        "x": 158.946,
+                        "y": 96.229
+                    },
+                    "uuid": "d9612f78-007c-4e70-b0bf-57c74ba0f337"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 8.0228 mm",
+                    "pos": {
+                        "x": 159.273,
+                        "y": 97.682
+                    },
+                    "uuid": "7daf8d44-b448-422d-b4cf-950d3f39cf6b"
+                },
+                {
+                    "description": "Track [/MISO] on F.Cu, length 24.8424 mm",
+                    "pos": {
+                        "x": 159.6,
+                        "y": 79.457552
+                    },
+                    "uuid": "dad57f98-2bf2-4cb5-9b0d-87c756fc49c6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1595 mm)",
+            "items": [
+                {
+                    "description": "Track [/MISO] on F.Cu, length 3.1743 mm",
+                    "pos": {
+                        "x": 157.355448,
+                        "y": 77.213
+                    },
+                    "uuid": "9bc23b84-a0cd-461a-946b-493ccf143b34"
+                },
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 18.0430 mm",
+                    "pos": {
+                        "x": 159.273,
+                        "y": 79.639
+                    },
+                    "uuid": "b9776b1a-0b43-4a86-84dd-b69bab5e5bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1595 mm)",
+            "items": [
+                {
+                    "description": "Track [/MISO] on F.Cu, length 3.1743 mm",
+                    "pos": {
+                        "x": 157.355448,
+                        "y": 77.213
+                    },
+                    "uuid": "9bc23b84-a0cd-461a-946b-493ccf143b34"
+                },
+                {
+                    "description": "Track [/MOSI] on F.Cu, length 1.3944 mm",
+                    "pos": {
+                        "x": 158.287,
+                        "y": 78.653
+                    },
+                    "uuid": "f3dcfe63-8211-46d1-b45d-c592342d4e7a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

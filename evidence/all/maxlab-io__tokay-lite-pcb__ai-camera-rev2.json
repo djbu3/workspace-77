@@ -1,0 +1,228 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:49:40+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 97.5,
+                        "y": 84.5
+                    },
+                    "uuid": "c89a9f3a-b4cb-4853-af26-07dc1d6aa68c"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 151.72,
+                        "y": 90.73
+                    },
+                    "uuid": "1952886b-b49a-4cdf-895d-59b74b3d366a"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.0991 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [+2V8] of C57 on F.Cu",
+                    "pos": {
+                        "x": 125.607,
+                        "y": 90.261
+                    },
+                    "uuid": "af96a56c-b780-4bcc-ab51-f8fd6d8e02d9"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.21,
+                        "y": 90.89
+                    },
+                    "uuid": "d2fb3160-f6a6-419f-a29b-348582e8256e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2491 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [+2V8] of C57 on F.Cu",
+                    "pos": {
+                        "x": 125.607,
+                        "y": 90.261
+                    },
+                    "uuid": "af96a56c-b780-4bcc-ab51-f8fd6d8e02d9"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.21,
+                        "y": 90.89
+                    },
+                    "uuid": "d2fb3160-f6a6-419f-a29b-348582e8256e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.0608 mm)",
+            "items": [
+                {
+                    "description": "Track [/CAM.MCLK] on F.Cu, length 16.6877 mm",
+                    "pos": {
+                        "x": 130.25,
+                        "y": 89.25
+                    },
+                    "uuid": "5f3c85a4-f606-40ea-babf-9f4d855ed683"
+                },
+                {
+                    "description": "Via [+3.3VA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 130.4,
+                        "y": 90.0
+                    },
+                    "uuid": "8070c0f0-e063-45a0-abb1-20d81caaa7f8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2108 mm)",
+            "items": [
+                {
+                    "description": "Track [/CAM.MCLK] on F.Cu, length 16.6877 mm",
+                    "pos": {
+                        "x": 130.25,
+                        "y": 89.25
+                    },
+                    "uuid": "5f3c85a4-f606-40ea-babf-9f4d855ed683"
+                },
+                {
+                    "description": "Via [+3.3VA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 130.4,
+                        "y": 90.0
+                    },
+                    "uuid": "8070c0f0-e063-45a0-abb1-20d81caaa7f8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1270 mm; actual 0.0754 mm)",
+            "items": [
+                {
+                    "description": "Via [+1V2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.68,
+                        "y": 89.5
+                    },
+                    "uuid": "4a44bc9f-5dc9-4d3e-b97d-29ee5f38ab7f"
+                },
+                {
+                    "description": "Pad 16 [/CAM.HREF] of J6 on F.Cu",
+                    "pos": {
+                        "x": 128.25,
+                        "y": 88.6
+                    },
+                    "uuid": "76783c15-0c7a-4ece-a052-a867e9b85e0b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2254 mm)",
+            "items": [
+                {
+                    "description": "Pad 16 [/CAM.HREF] of J6 on F.Cu",
+                    "pos": {
+                        "x": 128.25,
+                        "y": 88.6
+                    },
+                    "uuid": "76783c15-0c7a-4ece-a052-a867e9b85e0b"
+                },
+                {
+                    "description": "Via [+1V2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.68,
+                        "y": 89.5
+                    },
+                    "uuid": "4a44bc9f-5dc9-4d3e-b97d-29ee5f38ab7f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2254 mm)",
+            "items": [
+                {
+                    "description": "Pad 16 [/CAM.HREF] of J6 on F.Cu",
+                    "pos": {
+                        "x": 128.25,
+                        "y": 88.6
+                    },
+                    "uuid": "76783c15-0c7a-4ece-a052-a867e9b85e0b"
+                },
+                {
+                    "description": "Via [+1V2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 128.68,
+                        "y": 89.5
+                    },
+                    "uuid": "4a44bc9f-5dc9-4d3e-b97d-29ee5f38ab7f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2491 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [+2V8] of C57 on F.Cu",
+                    "pos": {
+                        "x": 125.607,
+                        "y": 90.261
+                    },
+                    "uuid": "af96a56c-b780-4bcc-ab51-f8fd6d8e02d9"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 125.21,
+                        "y": 90.89
+                    },
+                    "uuid": "d2fb3160-f6a6-419f-a29b-348582e8256e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

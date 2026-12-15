@@ -1,0 +1,980 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:44:26+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 2.1311 mm",
+                    "pos": {
+                        "x": 26.016489,
+                        "y": -26.673511
+                    },
+                    "uuid": "781a95d8-4532-4c23-9495-04870b657852"
+                },
+                {
+                    "description": "PTH pad 2 [/TIMEPULSE] of JP6",
+                    "pos": {
+                        "x": 27.178,
+                        "y": -27.94
+                    },
+                    "uuid": "ef691f36-12d0-4b36-ad7e-20760af16d43"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VBUS] of J2",
+                    "pos": {
+                        "x": 15.494,
+                        "y": -19.05
+                    },
+                    "uuid": "a83698f5-bd3f-4c38-925f-2f63c3b81509"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of J2",
+                    "pos": {
+                        "x": 13.494,
+                        "y": -19.05
+                    },
+                    "uuid": "2a8740a5-38de-430a-a328-eb25089816ae"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VBUS] of J2",
+                    "pos": {
+                        "x": 15.494,
+                        "y": -19.05
+                    },
+                    "uuid": "a83698f5-bd3f-4c38-925f-2f63c3b81509"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of J2",
+                    "pos": {
+                        "x": 13.494,
+                        "y": -19.05
+                    },
+                    "uuid": "2a8740a5-38de-430a-a328-eb25089816ae"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [/D-] of J2",
+                    "pos": {
+                        "x": 15.494,
+                        "y": -21.55
+                    },
+                    "uuid": "fd9bdba1-0025-4ded-b6fa-f775d9f7a0af"
+                },
+                {
+                    "description": "PTH pad 3 [/D+] of J2",
+                    "pos": {
+                        "x": 13.494,
+                        "y": -21.55
+                    },
+                    "uuid": "6c561bb5-b9d2-499a-8a2b-dba2022d0295"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [/D-] of J2",
+                    "pos": {
+                        "x": 15.494,
+                        "y": -21.55
+                    },
+                    "uuid": "fd9bdba1-0025-4ded-b6fa-f775d9f7a0af"
+                },
+                {
+                    "description": "PTH pad 3 [/D+] of J2",
+                    "pos": {
+                        "x": 13.494,
+                        "y": -21.55
+                    },
+                    "uuid": "6c561bb5-b9d2-499a-8a2b-dba2022d0295"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D3",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -33.274
+                    },
+                    "uuid": "be92968b-d173-4fb2-ba8a-46071ecb5c34"
+                },
+                {
+                    "description": "Pad 2 [Net-(D3-Pad2)] of D3 on B.Cu",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -31.274
+                    },
+                    "uuid": "d6296c85-a942-43d4-89f3-cff3bb7cb273"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D3",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -33.274
+                    },
+                    "uuid": "be92968b-d173-4fb2-ba8a-46071ecb5c34"
+                },
+                {
+                    "description": "Pad 1 [Net-(D3-Pad1)] of D3 on B.Cu",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -35.274
+                    },
+                    "uuid": "523526a3-f474-404a-9a08-e38c6f2d8021"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D5",
+                    "pos": {
+                        "x": 16.002,
+                        "y": -33.274
+                    },
+                    "uuid": "4a61b384-0612-4681-8032-eba79fd60136"
+                },
+                {
+                    "description": "Pad 1 [Net-(D5-Pad1)] of D5 on B.Cu",
+                    "pos": {
+                        "x": 16.002,
+                        "y": -35.274
+                    },
+                    "uuid": "0343c09d-2ccf-438c-8020-4037a14b758c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D5",
+                    "pos": {
+                        "x": 16.002,
+                        "y": -33.274
+                    },
+                    "uuid": "4a61b384-0612-4681-8032-eba79fd60136"
+                },
+                {
+                    "description": "Pad 2 [/RTK_STAT] of D5 on B.Cu",
+                    "pos": {
+                        "x": 16.002,
+                        "y": -31.274
+                    },
+                    "uuid": "6e1158b4-e963-4135-8939-5ee47e5f7cc6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D6",
+                    "pos": {
+                        "x": 23.114,
+                        "y": -33.306
+                    },
+                    "uuid": "dc1f4835-efc9-4b15-9404-723e82a49c1d"
+                },
+                {
+                    "description": "Pad 1 [Net-(D6-Pad1)] of D6 on B.Cu",
+                    "pos": {
+                        "x": 23.114,
+                        "y": -35.306
+                    },
+                    "uuid": "88d145cd-5eec-495b-be26-a5a7188723a7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D6",
+                    "pos": {
+                        "x": 23.114,
+                        "y": -33.306
+                    },
+                    "uuid": "dc1f4835-efc9-4b15-9404-723e82a49c1d"
+                },
+                {
+                    "description": "Pad 2 [+3V3] of D6 on B.Cu",
+                    "pos": {
+                        "x": 23.114,
+                        "y": -31.306
+                    },
+                    "uuid": "e04a8af5-a031-4fd0-a4d8-9b28eaa21db1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C7-Pad1)] of L2 on B.Cu",
+                    "pos": {
+                        "x": 49.34,
+                        "y": -25.475
+                    },
+                    "uuid": "0f1643be-1605-4c8e-bac0-e6ced8d2843e"
+                },
+                {
+                    "description": "Pad 2 [Net-(J18-Pad1)] of L2 on B.Cu",
+                    "pos": {
+                        "x": 49.34,
+                        "y": -24.505
+                    },
+                    "uuid": "2d53b5f2-7e63-46db-8f62-0d12ff30d4f8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [/#SAFEB] of U3 on B.Cu",
+                    "pos": {
+                        "x": 32.624,
+                        "y": -27.082
+                    },
+                    "uuid": "c0d7a2e0-2580-4409-9665-4e05cb0ec716"
+                },
+                {
+                    "description": "Pad 2 [/D_SEL] of U3 on B.Cu",
+                    "pos": {
+                        "x": 33.724,
+                        "y": -27.082
+                    },
+                    "uuid": "448eff48-aad9-411e-950b-09bd49e44fbe"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [/D_SEL] of U3 on B.Cu",
+                    "pos": {
+                        "x": 33.724,
+                        "y": -27.082
+                    },
+                    "uuid": "448eff48-aad9-411e-950b-09bd49e44fbe"
+                },
+                {
+                    "description": "Pad 3 [Net-(J16-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 34.824,
+                        "y": -27.082
+                    },
+                    "uuid": "041621f5-c229-499c-a826-788c4875c1df"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 3 [Net-(J16-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 34.824,
+                        "y": -27.082
+                    },
+                    "uuid": "041621f5-c229-499c-a826-788c4875c1df"
+                },
+                {
+                    "description": "Pad 4 [/EXTINT] of U3 on B.Cu",
+                    "pos": {
+                        "x": 35.924,
+                        "y": -27.082
+                    },
+                    "uuid": "3add97ab-b2ec-40f6-81b3-7e1eced72e7a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [/EXTINT] of U3 on B.Cu",
+                    "pos": {
+                        "x": 35.924,
+                        "y": -27.082
+                    },
+                    "uuid": "3add97ab-b2ec-40f6-81b3-7e1eced72e7a"
+                },
+                {
+                    "description": "Pad 5 [Net-(R4-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 37.024,
+                        "y": -27.082
+                    },
+                    "uuid": "89dfa3e0-34a1-4f0f-91c0-fe1e744cf959"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [Net-(R4-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 37.024,
+                        "y": -27.082
+                    },
+                    "uuid": "89dfa3e0-34a1-4f0f-91c0-fe1e744cf959"
+                },
+                {
+                    "description": "Pad 6 [Net-(R5-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 38.124,
+                        "y": -27.082
+                    },
+                    "uuid": "12c91a4e-0cc7-4b3d-b91f-7fc3fbe12727"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [Net-(R5-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 38.124,
+                        "y": -27.082
+                    },
+                    "uuid": "12c91a4e-0cc7-4b3d-b91f-7fc3fbe12727"
+                },
+                {
+                    "description": "Pad 7 [/VDD_USB] of U3 on B.Cu",
+                    "pos": {
+                        "x": 39.224,
+                        "y": -27.082
+                    },
+                    "uuid": "614619e2-0ca6-4e7a-aafc-91bc05ea1876"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 8 [/#RESET] of U3 on B.Cu",
+                    "pos": {
+                        "x": 42.224,
+                        "y": -27.082
+                    },
+                    "uuid": "479f50dc-510f-4561-8755-3e83556d058c"
+                },
+                {
+                    "description": "Pad 9 [Net-(R11-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 43.324,
+                        "y": -27.082
+                    },
+                    "uuid": "7dae3247-a18d-4add-b021-c8787138585d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 9 [Net-(R11-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 43.324,
+                        "y": -27.082
+                    },
+                    "uuid": "7dae3247-a18d-4add-b021-c8787138585d"
+                },
+                {
+                    "description": "Pad 10 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 44.424,
+                        "y": -27.082
+                    },
+                    "uuid": "725c8937-8b2a-4b3e-b2fb-436871f97d4f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 44.424,
+                        "y": -27.082
+                    },
+                    "uuid": "725c8937-8b2a-4b3e-b2fb-436871f97d4f"
+                },
+                {
+                    "description": "Pad 11 [Net-(J18-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 45.524,
+                        "y": -27.082
+                    },
+                    "uuid": "a3f41867-79db-4f0d-9fa4-3564111eba05"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 11 [Net-(J18-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 45.524,
+                        "y": -27.082
+                    },
+                    "uuid": "a3f41867-79db-4f0d-9fa4-3564111eba05"
+                },
+                {
+                    "description": "Pad 12 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 46.624,
+                        "y": -27.082
+                    },
+                    "uuid": "a0948c8c-496f-455c-88e1-83ee2c42925b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 13 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 46.624,
+                        "y": -15.082
+                    },
+                    "uuid": "d3c051dc-d492-4473-b9a0-88db4147eccd"
+                },
+                {
+                    "description": "Pad 14 [/LNEN] of U3 on B.Cu",
+                    "pos": {
+                        "x": 45.524,
+                        "y": -15.082
+                    },
+                    "uuid": "a1f56a39-1317-4c5b-b61c-8cd2395133c5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 14 [/LNEN] of U3 on B.Cu",
+                    "pos": {
+                        "x": 45.524,
+                        "y": -15.082
+                    },
+                    "uuid": "a1f56a39-1317-4c5b-b61c-8cd2395133c5"
+                },
+                {
+                    "description": "Pad 15 [Net-(JP7-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 44.424,
+                        "y": -15.082
+                    },
+                    "uuid": "4e422d54-ba24-4938-91de-75c4d62008a0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 15 [Net-(JP7-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 44.424,
+                        "y": -15.082
+                    },
+                    "uuid": "4e422d54-ba24-4938-91de-75c4d62008a0"
+                },
+                {
+                    "description": "Pad 16 [Net-(JP8-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 43.324,
+                        "y": -15.082
+                    },
+                    "uuid": "2c4dfc4f-975e-41e3-a13f-0cc64138c4af"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 16 [Net-(JP8-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 43.324,
+                        "y": -15.082
+                    },
+                    "uuid": "2c4dfc4f-975e-41e3-a13f-0cc64138c4af"
+                },
+                {
+                    "description": "Pad 17 [unconnected-(U3-Pad17)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 42.224,
+                        "y": -15.082
+                    },
+                    "uuid": "b992d55a-fc1b-4623-a14a-6a5195069f87"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 18 [Net-(R8-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 39.224,
+                        "y": -15.082
+                    },
+                    "uuid": "e8a94007-0d05-4106-91f9-d7e69dffd804"
+                },
+                {
+                    "description": "Pad 19 [Net-(R9-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 38.124,
+                        "y": -15.082
+                    },
+                    "uuid": "1ceb46e1-bece-4060-bda3-563c16628d77"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 19 [Net-(R9-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 38.124,
+                        "y": -15.082
+                    },
+                    "uuid": "1ceb46e1-bece-4060-bda3-563c16628d77"
+                },
+                {
+                    "description": "Pad 20 [Net-(R6-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 37.024,
+                        "y": -15.082
+                    },
+                    "uuid": "e2445d75-c328-4947-8b52-d269e3fcc905"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 20 [Net-(R6-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 37.024,
+                        "y": -15.082
+                    },
+                    "uuid": "e2445d75-c328-4947-8b52-d269e3fcc905"
+                },
+                {
+                    "description": "Pad 21 [Net-(R7-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 35.924,
+                        "y": -15.082
+                    },
+                    "uuid": "b70f0795-87d3-44a3-aa60-0af8c5bed1da"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 21 [Net-(R7-Pad1)] of U3 on B.Cu",
+                    "pos": {
+                        "x": 35.924,
+                        "y": -15.082
+                    },
+                    "uuid": "b70f0795-87d3-44a3-aa60-0af8c5bed1da"
+                },
+                {
+                    "description": "Pad 22 [/VBACKUP] of U3 on B.Cu",
+                    "pos": {
+                        "x": 34.824,
+                        "y": -15.082
+                    },
+                    "uuid": "f9b67140-615c-4dbb-91af-67bc7381b96c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 22 [/VBACKUP] of U3 on B.Cu",
+                    "pos": {
+                        "x": 34.824,
+                        "y": -15.082
+                    },
+                    "uuid": "f9b67140-615c-4dbb-91af-67bc7381b96c"
+                },
+                {
+                    "description": "Pad 23 [+3V3] of U3 on B.Cu",
+                    "pos": {
+                        "x": 33.724,
+                        "y": -15.082
+                    },
+                    "uuid": "9af35c8f-55aa-4d8d-9ce9-0783ec0610ac"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 23 [+3V3] of U3 on B.Cu",
+                    "pos": {
+                        "x": 33.724,
+                        "y": -15.082
+                    },
+                    "uuid": "9af35c8f-55aa-4d8d-9ce9-0783ec0610ac"
+                },
+                {
+                    "description": "Pad 24 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 32.624,
+                        "y": -15.082
+                    },
+                    "uuid": "694c777c-bb4f-4ae2-a65f-4f4efe3f2fd4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C2-Pad1)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 26.924,
+                        "y": -11.684
+                    },
+                    "uuid": "5051f9be-e7f0-4163-aeb6-0ff5e3a7f91a"
+                },
+                {
+                    "description": "Pad 2 [GND] of U2 on B.Cu",
+                    "pos": {
+                        "x": 25.974,
+                        "y": -11.684
+                    },
+                    "uuid": "c54e47da-5261-4ca7-81fa-5dbc892f18f8"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U2 on B.Cu",
+                    "pos": {
+                        "x": 25.974,
+                        "y": -11.684
+                    },
+                    "uuid": "c54e47da-5261-4ca7-81fa-5dbc892f18f8"
+                },
+                {
+                    "description": "Pad 3 [Net-(C2-Pad1)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 25.024,
+                        "y": -11.684
+                    },
+                    "uuid": "18f7673d-7fd1-4d3c-ad06-9718691d7e43"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of JP4 on B.Cu",
+                    "pos": {
+                        "x": 26.924,
+                        "y": -36.083
+                    },
+                    "uuid": "642e302f-4d1c-4b14-98d1-a70df7c728cd"
+                },
+                {
+                    "description": "Pad 2 [/D_SEL] of JP4 on B.Cu",
+                    "pos": {
+                        "x": 26.924,
+                        "y": -34.783
+                    },
+                    "uuid": "a19a8368-17fd-4205-9e29-3eb6a2a8febc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [/DP] of U1 on B.Cu",
+                    "pos": {
+                        "x": 21.844,
+                        "y": -22.286
+                    },
+                    "uuid": "aa9f9184-e570-41a1-a336-ea24d73168d0"
+                },
+                {
+                    "description": "Pad 2 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 21.844,
+                        "y": -21.336
+                    },
+                    "uuid": "74a77010-7fa3-4bdc-b8f6-8430cf245ff5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 21.844,
+                        "y": -21.336
+                    },
+                    "uuid": "74a77010-7fa3-4bdc-b8f6-8430cf245ff5"
+                },
+                {
+                    "description": "Pad 3 [/DM] of U1 on B.Cu",
+                    "pos": {
+                        "x": 21.844,
+                        "y": -20.386
+                    },
+                    "uuid": "1e37f77c-948a-498b-8bdb-a1d7cf920afa"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [/D-] of U1 on B.Cu",
+                    "pos": {
+                        "x": 19.644,
+                        "y": -20.386
+                    },
+                    "uuid": "0589f812-ff28-4a5a-b085-cc1a54f3dbbd"
+                },
+                {
+                    "description": "Pad 5 [/VBUS] of U1 on B.Cu",
+                    "pos": {
+                        "x": 19.644,
+                        "y": -21.336
+                    },
+                    "uuid": "fd89628a-e995-478b-a643-52c9c27ca5d9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [/VBUS] of U1 on B.Cu",
+                    "pos": {
+                        "x": 19.644,
+                        "y": -21.336
+                    },
+                    "uuid": "fd89628a-e995-478b-a643-52c9c27ca5d9"
+                },
+                {
+                    "description": "Pad 6 [/D+] of U1 on B.Cu",
+                    "pos": {
+                        "x": 19.644,
+                        "y": -22.286
+                    },
+                    "uuid": "cec3e8fa-7a1d-451a-b26c-45e236d3d26b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D4",
+                    "pos": {
+                        "x": 19.558,
+                        "y": -33.306
+                    },
+                    "uuid": "5f3aebca-4a2a-4c81-a5d2-46fdc529f909"
+                },
+                {
+                    "description": "Pad 1 [Net-(D4-Pad1)] of D4 on B.Cu",
+                    "pos": {
+                        "x": 19.558,
+                        "y": -35.306
+                    },
+                    "uuid": "250bb08d-ec46-472b-a54e-2466ef4d6f8f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of D4",
+                    "pos": {
+                        "x": 19.558,
+                        "y": -33.306
+                    },
+                    "uuid": "5f3aebca-4a2a-4c81-a5d2-46fdc529f909"
+                },
+                {
+                    "description": "Pad 2 [/GEO_STAT] of D4 on B.Cu",
+                    "pos": {
+                        "x": 19.558,
+                        "y": -31.306
+                    },
+                    "uuid": "448d71b1-574a-4215-a962-7f2990c24afe"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP4",
+                    "pos": {
+                        "x": 26.924,
+                        "y": -35.433
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005ec50c08"
+                },
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 26.035,
+                        "y": -37.973
+                    },
+                    "uuid": "f581e5be-1fd6-48e9-be78-6c3e9d77dc0d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

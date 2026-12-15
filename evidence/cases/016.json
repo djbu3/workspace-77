@@ -1,0 +1,260 @@
+{
+ "fallback": {
+  "d896a891-cadf-4fef-b6bd-f57b025424c7": "legacy pad resolved by unique reference, number, position and hole type"
+ },
+ "id": "openeew__openeew-sensor__pcb",
+ "index": 76,
+ "marker": {
+  "description": "Clearance violation (zone clearance 0.1500 mm; actual 0.1493 mm)",
+  "items": [
+   {
+    "description": "Pad 1 [/VDD1_2A] of R9 on F.Cu",
+    "pos": {
+     "x": 157.625,
+     "y": 92.435
+    },
+    "uuid": "d896a891-cadf-4fef-b6bd-f57b025424c7"
+   },
+   {
+    "description": "Zone [GND] on F.Cu, priority 0",
+    "pos": {
+     "x": 123.5,
+     "y": 70.0
+    },
+    "uuid": "00000000-0000-0000-0000-00005fbe8331"
+   }
+  ],
+  "severity": "error",
+  "type": "clearance"
+ },
+ "objects": {
+  "00000000-0000-0000-0000-00005f7e9b6a": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        158.09,
+        91.0
+       ],
+       [
+        158.09,
+        92.85
+       ],
+       [
+        157.16,
+        92.85
+       ],
+       [
+        157.16,
+        91.0
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "d4a3ddaa-45d1-4b52-97fc-51a8285547fc",
+    "dde1d316-a2b6-4306-bcb5-a9ed3d75a0aa"
+   ],
+   "pos": [
+    157.625,
+    91.925
+   ],
+   "ref": "R9",
+   "value": "49.9k"
+  },
+  "00000000-0000-0000-0000-00005fbe8331": {
+   "box": [
+    100.0,
+    65.0,
+    175.0,
+    115.0
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       123.5,
+       70.0
+      ],
+      [
+       151.5,
+       70.0
+      ],
+      [
+       151.5,
+       65.0
+      ],
+      [
+       175.0,
+       65.0
+      ],
+      [
+       175.0,
+       115.0
+      ],
+      [
+       100.0,
+       115.0
+      ],
+      [
+       100.0,
+       65.0
+      ],
+      [
+       123.5,
+       65.0
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "d896a891-cadf-4fef-b6bd-f57b025424c7": {
+   "box": [
+    157.305,
+    92.165,
+    157.945,
+    92.705
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "/VDD1_2A",
+   "parent": "00000000-0000-0000-0000-00005f7e9b6a",
+   "polygon": [
+    [
+     [
+      [
+       157.426703,
+       92.705
+      ],
+      [
+       157.387326,
+       92.697167
+      ],
+      [
+       157.34267,
+       92.66733
+      ],
+      [
+       157.312833,
+       92.622674
+      ],
+      [
+       157.305001,
+       92.583296
+      ],
+      [
+       157.305,
+       92.286703
+      ],
+      [
+       157.312833,
+       92.247326
+      ],
+      [
+       157.34267,
+       92.20267
+      ],
+      [
+       157.387326,
+       92.172833
+      ],
+      [
+       157.426704,
+       92.165001
+      ],
+      [
+       157.823297,
+       92.165
+      ],
+      [
+       157.862674,
+       92.172833
+      ],
+      [
+       157.90733,
+       92.20267
+      ],
+      [
+       157.937167,
+       92.247326
+      ],
+      [
+       157.944999,
+       92.286704
+      ],
+      [
+       157.945,
+       92.583297
+      ],
+      [
+       157.937167,
+       92.622674
+      ],
+      [
+       157.90733,
+       92.66733
+      ],
+      [
+       157.862674,
+       92.697167
+      ],
+      [
+       157.823296,
+       92.704999
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    157.625,
+    92.435
+   ],
+   "ref": "R9",
+   "smd": true
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0005,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.15,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.6,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/openeew/openeew-sensor/blob/b1fae4e89ca090c37aefb8ce166741464834da3f/pcb/pcb.kicad_pcb"
+}

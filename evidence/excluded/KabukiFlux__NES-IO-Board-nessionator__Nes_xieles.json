@@ -1,0 +1,106 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:22+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'.",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 153.6,
+                        "y": 86.2
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005e8d13d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 71.4
+                    },
+                    "uuid": "e36988d2-ecb2-461b-a443-7006f447e828"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 121.928,
+                        "y": 79.1
+                    },
+                    "uuid": "5edcefbe-9766-42c8-9529-28d0ec865573"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 121.9872,
+                        "y": 88.2016
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005e8cc5c4"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 121.928,
+                        "y": 88.3
+                    },
+                    "uuid": "a4f86a46-3bc8-4daa-9125-a63f297eb114"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 139.0
+                    },
+                    "uuid": "7c411b3e-aca2-424f-b644-2d21c9d80fa7"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 130.728,
+                        "y": 88.3
+                    },
+                    "uuid": "22999e73-da32-43a5-9163-4b3a41614f25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

@@ -1,0 +1,141 @@
+{
+ "fallback": {},
+ "id": "siderakb__rp-micro__rp-micro",
+ "index": 7,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint C14",
+    "pos": {
+     "x": 145.542,
+     "y": 69.088
+    },
+    "uuid": "1f731631-7f8c-489f-901b-df0e911e204e"
+   },
+   {
+    "description": "Footprint D1",
+    "pos": {
+     "x": 145.161,
+     "y": 66.294
+    },
+    "uuid": "365e4feb-f8ce-4a87-a63f-abd06f5f9356"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "1f731631-7f8c-489f-901b-df0e911e204e": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        145.997,
+        68.183
+       ],
+       [
+        145.997,
+        69.993
+       ],
+       [
+        145.087,
+        69.993
+       ],
+       [
+        145.087,
+        68.183
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "C_0402_1005Metric",
+   "locked": false,
+   "pads": [
+    "ac48ff0a-dbc5-45d0-a229-9a666b3d5ae6",
+    "98f495a6-0f39-49e1-b43f-f126e6e1af3d"
+   ],
+   "pos": [
+    145.542,
+    69.088
+   ],
+   "ref": "C14",
+   "value": "1uF"
+  },
+  "365e4feb-f8ce-4a87-a63f-abd06f5f9356": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        146.106,
+        64.399
+       ],
+       [
+        146.106,
+        68.189
+       ],
+       [
+        144.216,
+        68.189
+       ],
+       [
+        144.216,
+        64.399
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "D_SOD-323_HandSoldering",
+   "locked": false,
+   "pads": [
+    "452105bb-7a2f-491b-ab0d-3b17f1b7500d",
+    "87951e3b-c823-418f-a3ba-7ef50803ed51"
+   ],
+   "pos": [
+    145.161,
+    66.294
+   ],
+   "ref": "D1",
+   "value": "B5817"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "courtyards_overlap|144211001|68054001|365e4feb-f8ce-4a87-a63f-abd06f5f9356|b58cfce9-5dd9-4a4e-a102-19c84770876b",
+  "courtyards_overlap|145082001|68178001|365e4feb-f8ce-4a87-a63f-abd06f5f9356|1f731631-7f8c-489f-901b-df0e911e204e",
+  "courtyards_overlap|145899999|64394001|365e4feb-f8ce-4a87-a63f-abd06f5f9356|3359f9ec-2111-402b-873d-a6784aa4eef1"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.5,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/siderakb/rp-micro/blob/a7baf36025b974ed55b4676ad1e9f7e79f16bba1/hardware/rp-micro.kicad_pcb"
+}

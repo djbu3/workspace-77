@@ -1,0 +1,266 @@
+{
+ "fallback": {},
+ "id": "Jana-Marie__ligra__ligra_back",
+ "index": 4,
+ "marker": {
+  "description": "Clearance violation ( clearance 0.1270 mm; actual 0.1061 mm)",
+  "items": [
+   {
+    "description": "Pad 1 [+12V] of JP1 on B.Cu",
+    "pos": {
+     "x": 208.3,
+     "y": -90.4
+    },
+    "uuid": "045b93c5-dcc9-4f27-b9a5-011cd3020857"
+   },
+   {
+    "description": "Pad 2 [Net-(J8-Pin_2)] of JP1 on B.Cu",
+    "pos": {
+     "x": 207.8,
+     "y": -92.15
+    },
+    "uuid": "5210ab76-8ddf-4db0-8d2f-30f586b44c1f"
+   }
+  ],
+  "severity": "error",
+  "type": "clearance"
+ },
+ "objects": {
+  "045b93c5-dcc9-4f27-b9a5-011cd3020857": {
+   "box": [
+    207.9,
+    -91.4,
+    208.7,
+    -89.9
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "1",
+   "net": "+12V",
+   "parent": "b318cc53-8451-4635-8164-dcafd8f1f8e0",
+   "polygon": [
+    [
+     [
+      [
+       208.703536,
+       -91.403536
+      ],
+      [
+       208.705,
+       -91.4
+      ],
+      [
+       208.705,
+       -89.9
+      ],
+      [
+       208.703536,
+       -89.896464
+      ],
+      [
+       208.7,
+       -89.895
+      ],
+      [
+       207.9,
+       -89.895
+      ],
+      [
+       207.896464,
+       -89.896464
+      ],
+      [
+       207.895,
+       -89.9
+      ],
+      [
+       207.895,
+       -91.4
+      ],
+      [
+       207.896464,
+       -91.403536
+      ],
+      [
+       207.9,
+       -91.405
+      ],
+      [
+       207.903536,
+       -91.403536
+      ],
+      [
+       208.3,
+       -91.007072
+      ],
+      [
+       208.696464,
+       -91.403536
+      ],
+      [
+       208.7,
+       -91.405
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    208.3,
+    -90.4
+   ],
+   "ref": "JP1",
+   "smd": true
+  },
+  "5210ab76-8ddf-4db0-8d2f-30f586b44c1f": {
+   "box": [
+    206.8,
+    -92.65,
+    208.8,
+    -91.15
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "2",
+   "net": "Net-(J8-Pin_2)",
+   "parent": "b318cc53-8451-4635-8164-dcafd8f1f8e0",
+   "polygon": [
+    [
+     [
+      [
+       208.803536,
+       -92.653536
+      ],
+      [
+       208.805,
+       -92.65
+      ],
+      [
+       208.805,
+       -91.65
+      ],
+      [
+       208.803536,
+       -91.646464
+      ],
+      [
+       208.303536,
+       -91.146464
+      ],
+      [
+       208.3,
+       -91.145
+      ],
+      [
+       208.296464,
+       -91.146464
+      ],
+      [
+       207.8,
+       -91.642928
+      ],
+      [
+       207.303536,
+       -91.146464
+      ],
+      [
+       207.3,
+       -91.145
+      ],
+      [
+       207.296464,
+       -91.146464
+      ],
+      [
+       206.796464,
+       -91.646464
+      ],
+      [
+       206.795,
+       -91.65
+      ],
+      [
+       206.795,
+       -92.65
+      ],
+      [
+       206.796464,
+       -92.653536
+      ],
+      [
+       206.8,
+       -92.655
+      ],
+      [
+       208.8,
+       -92.655
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    207.8,
+    -92.15
+   ],
+   "ref": "JP1",
+   "smd": true
+  },
+  "b318cc53-8451-4635-8164-dcafd8f1f8e0": {
+   "court": {
+    "B": [],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "JMP_2_1",
+   "locked": false,
+   "pads": [
+    "045b93c5-dcc9-4f27-b9a5-011cd3020857",
+    "5210ab76-8ddf-4db0-8d2f-30f586b44c1f",
+    "88bb54e9-8421-4887-bfcc-38dc34d639d2"
+   ],
+   "pos": [
+    207.8,
+    -91.4
+   ],
+   "ref": "JP1",
+   "value": "jmp"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.2,
+  "min_hole_to_hole": 0.2,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.3,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/Jana-Marie/ligra/blob/8a98f3938c20fe3ed07bfb34e7d43f243e21f519/ligra_back/ligra_back.kicad_pcb"
+}

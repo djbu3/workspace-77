@@ -1,0 +1,135 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:48:25+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 149.9108,
+                        "y": 102.6922
+                    },
+                    "uuid": "4ecd6774-4e68-43a2-b66e-c4621a9ed4ad"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-D--PadA7)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.5354,
+                        "y": 91.1606
+                    },
+                    "uuid": "fe1d01ec-432a-43ba-82e9-9d550bc87c53"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-D+-PadA6)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 144.8054,
+                        "y": 91.7956
+                    },
+                    "uuid": "ea8c844d-cd4d-42d1-bafe-f31bbb265b52"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [~{SSPND}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.4084,
+                        "y": 109.3724
+                    },
+                    "uuid": "0274bb98-bea4-4ee1-8ed8-d69dbe1b42d4"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [~{SSPND}] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 141.7574,
+                        "y": 98.7806
+                    },
+                    "uuid": "e85934d9-a8d0-4265-87b7-1853664ec945"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2750 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.305399,
+                        "y": 111.146647
+                    },
+                    "uuid": "8d72b8e5-55e4-438b-b950-8cbec4d302b5"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of J3",
+                    "pos": {
+                        "x": 138.4304,
+                        "y": 107.4474
+                    },
+                    "uuid": "019290b6-b988-42bb-bad7-c53233921cf0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2750 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 137.305399,
+                        "y": 111.146647
+                    },
+                    "uuid": "8d72b8e5-55e4-438b-b950-8cbec4d302b5"
+                },
+                {
+                    "description": "PTH pad 2 [VBUS] of J3",
+                    "pos": {
+                        "x": 138.4304,
+                        "y": 104.9074
+                    },
+                    "uuid": "a8524edb-4e41-4370-b89b-4b6a0e618d3f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        }
+    ]
+}

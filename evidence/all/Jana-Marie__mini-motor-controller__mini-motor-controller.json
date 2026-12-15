@@ -1,0 +1,106 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:47:33+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 1",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 101.0
+                    },
+                    "uuid": "6c7223f5-3a13-4ccb-82bf-cd25d60b9307"
+                },
+                {
+                    "description": "Pad 1 [GND] of R6 on F.Cu",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 89.53
+                    },
+                    "uuid": "e40038aa-5775-43b1-937a-f22e94c1fb91"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.2,
+                        "y": 81.25
+                    },
+                    "uuid": "4b83be1f-4ab9-4643-bbdd-d8f7b81d4f70"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 81.25
+                    },
+                    "uuid": "7f375ce7-2479-45b6-b1cb-45914f71fed1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.2,
+                        "y": 82.75
+                    },
+                    "uuid": "2ee2d91b-181b-4857-8ff4-129a69a71d27"
+                },
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 82.75
+                    },
+                    "uuid": "43eb8bd6-8921-4520-9a88-09084b20560a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.75,
+                        "y": 76.8
+                    },
+                    "uuid": "b6961ed9-e066-4d73-adcc-da46fddae37c"
+                },
+                {
+                    "description": "Via [VBUS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 77.05
+                    },
+                    "uuid": "d6cc331a-a6eb-4f6e-90b5-3c5a5aacfa2b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        }
+    ]
+}

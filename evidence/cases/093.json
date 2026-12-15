@@ -1,0 +1,182 @@
+{
+ "fallback": {},
+ "id": "tzarc__keyboards__ghoul",
+ "index": 23,
+ "marker": {
+  "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+  "items": [
+   {
+    "description": "Zone 'GND' [GND] on F.Cu and B.Cu, priority 0",
+    "pos": {
+     "x": 253.008025,
+     "y": 101.20321
+    },
+    "uuid": "697ec3f0-3939-45d1-970d-84a92c33b8d9"
+   },
+   {
+    "description": "Pad 8 [GND] of RN2 on B.Cu",
+    "pos": {
+     "x": 60.818748,
+     "y": 58.333544
+    },
+    "uuid": "87e9fc6b-c8fd-4388-8f3b-884ef8c04854"
+   }
+  ],
+  "severity": "error",
+  "type": "starved_thermal"
+ },
+ "objects": {
+  "697ec3f0-3939-45d1-970d-84a92c33b8d9": {
+   "box": [
+    19.645329,
+    13.692199,
+    253.008025,
+    101.20321
+   ],
+   "keepout": false,
+   "kind": "zone",
+   "layer": "F.Cu",
+   "net": "GND",
+   "polygon": [
+    [
+     [
+      [
+       253.008025,
+       101.20321
+      ],
+      [
+       19.645329,
+       101.20321
+      ],
+      [
+       19.645329,
+       13.692199
+      ],
+      [
+       253.008025,
+       13.692199
+      ]
+     ]
+    ]
+   ],
+   "priority": 0
+  },
+  "87e9fc6b-c8fd-4388-8f3b-884ef8c04854": {
+   "box": [
+    60.568748,
+    57.933544,
+    61.068748,
+    58.733544
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "F.Cu",
+   "locked": false,
+   "name": "8",
+   "net": "GND",
+   "parent": "d5a6731b-22ad-4a8a-97d4-8767ca5652df",
+   "polygon": [
+    [
+     [
+      [
+       60.568748,
+       58.733544
+      ],
+      [
+       60.568748,
+       57.933544
+      ],
+      [
+       61.068748,
+       57.933544
+      ],
+      [
+       61.068748,
+       58.733544
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    60.818748,
+    58.333544
+   ],
+   "ref": "RN2",
+   "smd": true
+  },
+  "d5a6731b-22ad-4a8a-97d4-8767ca5652df": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        61.463748,
+        57.688544
+       ],
+       [
+        61.463748,
+        60.778544
+       ],
+       [
+        57.773748,
+        60.778544
+       ],
+       [
+        57.773748,
+        57.688544
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "B.Cu",
+   "lib": "R_Array_Convex_4x0603",
+   "locked": false,
+   "pads": [
+    "0c05a558-978f-4201-b510-a9b2496d33d5",
+    "45827fb6-012e-483e-b823-2864816a72b1",
+    "2fff4563-28ae-40e5-a71f-d21da1b4b48d",
+    "4fd45f77-3ed4-4f28-b4f7-876ff958a540",
+    "806549dc-f38a-4b87-a26d-23b096133683",
+    "869f6a81-7a03-4dd3-9743-e6256de47d46",
+    "4c8027f3-915c-4853-a53c-bc426a9ca6f1",
+    "87e9fc6b-c8fd-4388-8f3b-884ef8c04854"
+   ],
+   "pos": [
+    59.618748,
+    59.233544
+   ],
+   "ref": "RN2",
+   "value": "4x10k"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.127,
+  "min_copper_edge_clearance": 0.09999999999999999,
+  "min_hole_clearance": 0.254,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_silk_clearance": 0.0,
+  "min_through_hole_diameter": 0.19999999999999998,
+  "min_track_width": 0.127,
+  "min_via_annular_width": 0.15,
+  "min_via_diameter": 0.6,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "implicit / legacy key",
+ "source": "https://github.com/tzarc/keyboards/blob/21dd586153f70b0247c3c38f8a8070891e49041d/Ghoul/v1.0/ghoul.kicad_pcb"
+}

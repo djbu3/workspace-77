@@ -1,0 +1,566 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:48:54+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of C11 on B.Cu",
+                    "pos": {
+                        "x": 150.4,
+                        "y": 114.3
+                    },
+                    "uuid": "40967179-725d-4b9f-85c4-a62d4bfc9e2a"
+                },
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 146.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "4e9d4b3d-9d86-404b-bcec-dda2bc8a2ede"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 146.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "4e9d4b3d-9d86-404b-bcec-dda2bc8a2ede"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C7-Pad1)] of RV1",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 115.4
+                    },
+                    "uuid": "cb82a97e-d3bf-475f-9e22-904fbaf27340"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of C11 on B.Cu",
+                    "pos": {
+                        "x": 150.4,
+                        "y": 114.3
+                    },
+                    "uuid": "40967179-725d-4b9f-85c4-a62d4bfc9e2a"
+                },
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 149.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5c1225c8-8457-4dda-847b-ddd28aeb8ba5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C7-Pad1)] of C7 on B.Cu",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 117.9
+                    },
+                    "uuid": "1fdc0925-4977-48de-8f48-b31b544dfc16"
+                },
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 149.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5c1225c8-8457-4dda-847b-ddd28aeb8ba5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(C11-Pad2)] of C11 on B.Cu",
+                    "pos": {
+                        "x": 150.4,
+                        "y": 117.3
+                    },
+                    "uuid": "0076537d-6cae-42dd-bf86-fab13bb362c1"
+                },
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 149.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5c1225c8-8457-4dda-847b-ddd28aeb8ba5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C8-Pad1)] of RV2",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 97.4
+                    },
+                    "uuid": "e4e5d5bd-087d-4f10-b611-cdc157b4ed34"
+                },
+                {
+                    "description": "Track [Net-(IC2B-IN-)] on B.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 148.85,
+                        "y": 94.85
+                    },
+                    "uuid": "fac33179-5cf1-4305-9537-1f9ff224022b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C25-Pad1)] of RV9",
+                    "pos": {
+                        "x": 169.5,
+                        "y": 115.4
+                    },
+                    "uuid": "36231006-0636-47a4-ae91-cccda7a91290"
+                },
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "505639db-b499-4543-81ee-373c6f290e28"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "505639db-b499-4543-81ee-373c6f290e28"
+                },
+                {
+                    "description": "Pad 1 [GND] of C29 on B.Cu",
+                    "pos": {
+                        "x": 172.4,
+                        "y": 114.3
+                    },
+                    "uuid": "ba44be9f-e35c-4be8-ac17-d8835b96df13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 171.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "836554a5-8efa-4d18-8b92-bf428c726335"
+                },
+                {
+                    "description": "Pad 1 [Net-(C25-Pad1)] of C25 on B.Cu",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 117.9
+                    },
+                    "uuid": "c0fbdbd0-0902-4755-8934-d7f711452a21"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 171.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "836554a5-8efa-4d18-8b92-bf428c726335"
+                },
+                {
+                    "description": "Pad 1 [GND] of C29 on B.Cu",
+                    "pos": {
+                        "x": 172.4,
+                        "y": 114.3
+                    },
+                    "uuid": "ba44be9f-e35c-4be8-ac17-d8835b96df13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(C29-Pad2)] of C29 on B.Cu",
+                    "pos": {
+                        "x": 172.4,
+                        "y": 117.3
+                    },
+                    "uuid": "42190ced-75e2-4172-b43e-a94bd7ca20f2"
+                },
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 171.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "836554a5-8efa-4d18-8b92-bf428c726335"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 127.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "548c31ee-5151-4b2d-89b3-be2a4de72795"
+                },
+                {
+                    "description": "Pad 1 [GND] of C20 on B.Cu",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 114.3
+                    },
+                    "uuid": "59377a8f-b2ae-4f06-9323-9177ac55180a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 127.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "548c31ee-5151-4b2d-89b3-be2a4de72795"
+                },
+                {
+                    "description": "Pad 2 [Net-(C20-Pad2)] of C20 on B.Cu",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 117.3
+                    },
+                    "uuid": "f7272283-74a9-460d-859e-20c04aec99cc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C16-Pad1)] of C16 on B.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 117.9
+                    },
+                    "uuid": "081d2afa-c298-4593-96b7-4ea61ed00c5b"
+                },
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 127.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "548c31ee-5151-4b2d-89b3-be2a4de72795"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of C20 on B.Cu",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 114.3
+                    },
+                    "uuid": "59377a8f-b2ae-4f06-9323-9177ac55180a"
+                },
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 124.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "e83b3677-58bd-4085-9636-415bcf65c5ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C26-Pad1)] of RV10",
+                    "pos": {
+                        "x": 169.5,
+                        "y": 97.4
+                    },
+                    "uuid": "85ad2ea7-fef4-476d-8b15-a1af46ae8cb5"
+                },
+                {
+                    "description": "Track [Net-(IC4B-IN-)] on B.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 170.85,
+                        "y": 94.85
+                    },
+                    "uuid": "e45a3336-bddc-4417-9324-8ee309a130a2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C16-Pad1)] of RV5",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 115.4
+                    },
+                    "uuid": "008930d5-7b48-42bf-b13f-311d1e280276"
+                },
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 124.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "e83b3677-58bd-4085-9636-415bcf65c5ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C17-Pad1)] of RV6",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 97.4
+                    },
+                    "uuid": "6e42a5c3-10ba-418f-a1b2-467ad3485314"
+                },
+                {
+                    "description": "Track [Net-(IC3B-IN-)] on B.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 126.85,
+                        "y": 94.85
+                    },
+                    "uuid": "f357e3fe-11b1-4925-af36-2f83412c2bfb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C34-Pad1)] of RV13",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 115.4
+                    },
+                    "uuid": "249097c3-dd24-43de-86a1-ed026ed338a8"
+                },
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "514ea747-a87c-4c1b-b13f-9bc09cdb41c3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 3.1820 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 112.790811
+                    },
+                    "uuid": "514ea747-a87c-4c1b-b13f-9bc09cdb41c3"
+                },
+                {
+                    "description": "Pad 1 [GND] of C38 on B.Cu",
+                    "pos": {
+                        "x": 106.4,
+                        "y": 114.3
+                    },
+                    "uuid": "d0484e9e-30b1-4e13-9b17-4520fb4cfa0d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2296 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 105.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5d5e3e33-529d-4437-a2f8-7a6e454e480d"
+                },
+                {
+                    "description": "Pad 1 [GND] of C38 on B.Cu",
+                    "pos": {
+                        "x": 106.4,
+                        "y": 114.3
+                    },
+                    "uuid": "d0484e9e-30b1-4e13-9b17-4520fb4cfa0d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(C38-Pad2)] of C38 on B.Cu",
+                    "pos": {
+                        "x": 106.4,
+                        "y": 117.3
+                    },
+                    "uuid": "018605ae-87b3-4a6f-87c8-20a3731adb96"
+                },
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 105.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5d5e3e33-529d-4437-a2f8-7a6e454e480d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2250 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(C34-Pad1)] of C34 on B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 117.9
+                    },
+                    "uuid": "07052512-52f4-44ee-802d-7bcefc718a29"
+                },
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 4.4592 mm",
+                    "pos": {
+                        "x": 105.05,
+                        "y": 115.040811
+                    },
+                    "uuid": "5d5e3e33-529d-4437-a2f8-7a6e454e480d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(IC5B-IN-)] on B.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 104.85,
+                        "y": 94.85
+                    },
+                    "uuid": "d71ff7ac-699f-40cb-a02c-76b813f8eac5"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(C35-Pad1)] of RV14",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 97.4
+                    },
+                    "uuid": "e1268511-38a2-4617-acaf-78b41eeb61dd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

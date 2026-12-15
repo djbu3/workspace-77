@@ -1,0 +1,145 @@
+{
+ "fallback": {},
+ "id": "ziteh__moco__moco-rd501",
+ "index": 3,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint R27",
+    "pos": {
+     "x": 132.4,
+     "y": 80.1
+    },
+    "uuid": "142c628f-d9fa-414d-83f9-585225df4d97"
+   },
+   {
+    "description": "Footprint NT2",
+    "pos": {
+     "x": 130.05,
+     "y": 80.1
+    },
+    "uuid": "58158596-14da-4a52-91ea-934474a63772"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "142c628f-d9fa-414d-83f9-585225df4d97": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        136.215,
+        78.185
+       ],
+       [
+        136.215,
+        82.015
+       ],
+       [
+        128.585,
+        82.015
+       ],
+       [
+        128.585,
+        78.185
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_2512_6332Metric",
+   "locked": false,
+   "pads": [
+    "bcca3f9d-fb20-4b1e-8fa7-27cb73718014",
+    "8d3fdb09-0583-4b9d-ac60-a63d1be8b6d6"
+   ],
+   "pos": [
+    132.4,
+    80.1
+   ],
+   "ref": "R27",
+   "value": "0.5mΩ"
+  },
+  "58158596-14da-4a52-91ea-934474a63772": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        131.045,
+        79.605
+       ],
+       [
+        131.045,
+        80.595
+       ],
+       [
+        129.055,
+        80.595
+       ],
+       [
+        129.055,
+        79.605
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "NetTie-2_SMD_Pad0.5mm",
+   "locked": false,
+   "pads": [
+    "2f0c2512-cdc1-4289-944d-d18b05f7223d",
+    "8d20a90e-edc0-4c66-8005-c2b5035c9c78"
+   ],
+   "pos": [
+    130.05,
+    80.1
+   ],
+   "ref": "NT2",
+   "value": "NetTie_2"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [
+  "courtyards_overlap|129050001|79600001|142c628f-d9fa-414d-83f9-585225df4d97|58158596-14da-4a52-91ea-934474a63772",
+  "courtyards_overlap|133750001|79600001|142c628f-d9fa-414d-83f9-585225df4d97|6c63c51f-6b68-4e1b-ab8f-dca8777a84c6"
+ ],
+ "rules": {
+  "allow_blind_buried_vias": false,
+  "allow_microvias": false,
+  "max_error": 0.005,
+  "min_clearance": 0.19999999999999998,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.0,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.19999999999999998,
+  "min_microvia_drill": 0.09999999999999999,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.7999999999999999,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.19999999999999998,
+  "min_track_width": 0.19999999999999998,
+  "min_via_annular_width": 0.13,
+  "min_via_diameter": 0.44999999999999996,
+  "solder_mask_clearance": 0.0,
+  "solder_mask_min_width": 0.0,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/ziteh/moco/blob/e0caae5762ac5f7731c79ccb5e8fe11ee3f4468e/hardware/moco-rd501/moco-rd501.kicad_pcb"
+}

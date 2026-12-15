@@ -1,0 +1,139 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:11+0900",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of U7 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.947701,
+                        "y": 111.789782
+                    },
+                    "uuid": "39006da7-ce66-4052-a2ae-34c16a4d2d42"
+                },
+                {
+                    "description": "Polygon of U11 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.640941,
+                        "y": 112.211705
+                    },
+                    "uuid": "c9b8dd66-138e-4569-a718-7d43639ec1ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of U11 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.940941,
+                        "y": 115.381705
+                    },
+                    "uuid": "674d67c1-ebd2-4e20-8eaf-0710e721c8b5"
+                },
+                {
+                    "description": "Polygon of U10 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.637178,
+                        "y": 115.809906
+                    },
+                    "uuid": "d4b65053-553f-44a9-9140-5588b9645510"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of U6 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.929479,
+                        "y": 122.579696
+                    },
+                    "uuid": "017751cd-d377-4f92-bdb1-491b1f080b81"
+                },
+                {
+                    "description": "Polygon of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.635315,
+                        "y": 123.00472
+                    },
+                    "uuid": "d9ab3466-c387-4885-88a5-c02beac92b9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.935315,
+                        "y": 126.17472
+                    },
+                    "uuid": "532bbea7-b593-475a-8753-26965cbdc14e"
+                },
+                {
+                    "description": "Polygon of U5 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.633907,
+                        "y": 126.599064
+                    },
+                    "uuid": "96d00f04-9d98-4f41-ab75-edd69ae8644d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen overlap",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "Segment of U8 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.93,
+                        "y": 133.376
+                    },
+                    "uuid": "da9656eb-271a-478c-9b2c-55a1f98944e7"
+                },
+                {
+                    "description": "Polygon of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.626397,
+                        "y": 133.8025
+                    },
+                    "uuid": "e64c0d94-10fa-4702-9028-91b01083ebcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

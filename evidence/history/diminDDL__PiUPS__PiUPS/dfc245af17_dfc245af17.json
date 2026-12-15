@@ -1,0 +1,2011 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:27:43+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 24 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 109.2962
+                    },
+                    "uuid": "e289b562-3d32-4e77-a8c2-5382d1b45af6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 25 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 110.0712
+                    },
+                    "uuid": "dc93214e-3e27-41c3-baf1-349b76c54ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 27 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 109.2962
+                    },
+                    "uuid": "7fb783ec-4b48-4612-b53d-ef72c1c72a76"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 110.0712
+                    },
+                    "uuid": "8370826e-3d3d-47e8-bb33-5d54f302997d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 117.0509,
+                        "y": 110.0462
+                    },
+                    "uuid": "231d883a-6407-4c8f-98ef-bcee40492849"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "Pad 21 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 116.5009,
+                        "y": 109.2962
+                    },
+                    "uuid": "28359520-0576-44c3-b5e1-d2af43ecf963"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 22 [GND] of U5",
+                    "pos": {
+                        "x": 117.7759,
+                        "y": 109.2962
+                    },
+                    "uuid": "f3cf8e9c-1029-4c32-825c-02379d8539a9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 108.5212
+                    },
+                    "uuid": "a0c1535e-8083-4525-9daf-e992644eefd7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 24 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 109.2962
+                    },
+                    "uuid": "e289b562-3d32-4e77-a8c2-5382d1b45af6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 25 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 110.0712
+                    },
+                    "uuid": "dc93214e-3e27-41c3-baf1-349b76c54ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 26 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 108.5212
+                    },
+                    "uuid": "dca3d6b8-2624-4d99-85f6-296580468341"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 27 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 109.2962
+                    },
+                    "uuid": "7fb783ec-4b48-4612-b53d-ef72c1c72a76"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 110.0712
+                    },
+                    "uuid": "8370826e-3d3d-47e8-bb33-5d54f302997d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of U5 on F.Mask",
+                    "pos": {
+                        "x": 118.1279,
+                        "y": 108.8192
+                    },
+                    "uuid": "5ed90f56-56c9-4e6e-b37f-29f0a34aa4bb"
+                },
+                {
+                    "description": "PTH pad 29 [GND] of U5",
+                    "pos": {
+                        "x": 115.2259,
+                        "y": 109.2962
+                    },
+                    "uuid": "6b10e2c9-6d17-4a75-9fa8-e128bf76665b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 22 [GND] of U5",
+                    "pos": {
+                        "x": 117.7759,
+                        "y": 109.2962
+                    },
+                    "uuid": "f3cf8e9c-1029-4c32-825c-02379d8539a9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 108.5212
+                    },
+                    "uuid": "a0c1535e-8083-4525-9daf-e992644eefd7"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "Pad 21 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 116.5009,
+                        "y": 109.2962
+                    },
+                    "uuid": "28359520-0576-44c3-b5e1-d2af43ecf963"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 26 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 108.5212
+                    },
+                    "uuid": "dca3d6b8-2624-4d99-85f6-296580468341"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 29 [GND] of U5",
+                    "pos": {
+                        "x": 115.2259,
+                        "y": 109.2962
+                    },
+                    "uuid": "6b10e2c9-6d17-4a75-9fa8-e128bf76665b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Pad A12 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 81.9908,
+                        "y": 116.5652
+                    },
+                    "uuid": "478e9ace-e09b-41a5-bfe4-48565e916a0f"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Pad B1 [GND] of J1 on F.Cu",
+                    "pos": {
+                        "x": 81.9908,
+                        "y": 116.5652
+                    },
+                    "uuid": "924641ae-0526-4dd1-8f1d-99607bfa435e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 81.4324,
+                        "y": 111.2012
+                    },
+                    "uuid": "2444451f-73f0-43c9-bb3d-e2f493f5b6ac"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'SMD'; actual 'Through hole')",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 144.225,
+                        "y": 104.9
+                    },
+                    "uuid": "2a63a2a7-d8dd-49e0-bb2a-a9c5c70fcf91"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 69.3046,
+                        "y": 111.9374
+                    },
+                    "uuid": "3bf3f930-6606-4a27-b531-fb4d6f05e97d"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 78.7908,
+                        "y": 119.0752
+                    },
+                    "uuid": "b08ff337-df9b-4794-8e6a-d512c61bb1e3"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 76.425,
+                        "y": 108.725
+                    },
+                    "uuid": "0ac2e4ee-a9bd-40bb-9fe3-73a2928adef8"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 81.4324,
+                        "y": 111.2012
+                    },
+                    "uuid": "2444451f-73f0-43c9-bb3d-e2f493f5b6ac"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 76.425,
+                        "y": 108.725
+                    },
+                    "uuid": "0ac2e4ee-a9bd-40bb-9fe3-73a2928adef8"
+                },
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 73.175,
+                        "y": 109.425
+                    },
+                    "uuid": "c03f52ea-1241-45aa-b160-9c3e2867c40c"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 144.225,
+                        "y": 104.9
+                    },
+                    "uuid": "2a63a2a7-d8dd-49e0-bb2a-a9c5c70fcf91"
+                },
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 147.275,
+                        "y": 107.675
+                    },
+                    "uuid": "fe297ca4-fd88-41a6-a06a-8e42b1d3a10d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint BT1",
+                    "pos": {
+                        "x": 110.1236,
+                        "y": 85.1916
+                    },
+                    "uuid": "3847b257-dd2c-4b52-a171-f3ac7b014b97"
+                },
+                {
+                    "description": "Footprint RT1",
+                    "pos": {
+                        "x": 82.8548,
+                        "y": 85.344
+                    },
+                    "uuid": "7837896d-682e-4118-8800-06cffc472b3b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 79.0,
+                        "y": 87.075
+                    },
+                    "uuid": "3b5f8db3-9f39-47bf-9784-676a808e8edc"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 69.315,
+                        "y": 85.075
+                    },
+                    "uuid": "3cca4daa-532e-48e7-870c-0ecc83283923"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 78.05,
+                        "y": 119.85
+                    },
+                    "uuid": "498e113d-b58b-47ef-98f2-a17673fc466a"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 135.8,
+                        "y": 108.375
+                    },
+                    "uuid": "4fc0a176-0c13-43e4-bf6e-71b5330041ce"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 73.05,
+                        "y": 86.925
+                    },
+                    "uuid": "51f49d9a-de9e-474e-9115-bd28f5ae76a9"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R46",
+                    "pos": {
+                        "x": 152.525,
+                        "y": 106.825
+                    },
+                    "uuid": "6f61af0a-24b7-49ed-9edf-873069062204"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 70.595,
+                        "y": 92.575
+                    },
+                    "uuid": "87279fef-054e-42aa-a374-6b8a8c32542b"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 80.05,
+                        "y": 119.85
+                    },
+                    "uuid": "8ff8ff6e-d217-46cc-b48c-9a03cdac2032"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 150.55,
+                        "y": 105.025
+                    },
+                    "uuid": "931ee07c-57da-4ad8-afeb-3c201ff0bd46"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 132.925,
+                        "y": 109.275
+                    },
+                    "uuid": "a8bbd4ef-035b-49c9-b2d3-f9a3cba36793"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R45",
+                    "pos": {
+                        "x": 150.55,
+                        "y": 101.25
+                    },
+                    "uuid": "a9cff340-807b-423b-9a71-4a6e4fe1d03d"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 74.325,
+                        "y": 90.725
+                    },
+                    "uuid": "af97fe9e-da59-4421-9e50-1af23b1a4438"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R49",
+                    "pos": {
+                        "x": 150.55,
+                        "y": 108.8
+                    },
+                    "uuid": "c0549ec4-58f3-4233-a6aa-7710cfe07956"
+                },
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                },
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 78.8,
+                        "y": 91.6375
+                    },
+                    "uuid": "d3abd803-4d03-46e4-b461-b71c8728000f"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                },
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 132.925,
+                        "y": 107.275
+                    },
+                    "uuid": "ea934743-52f1-4434-9301-74737ab23fca"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 98.932,
+                        "y": 70.77
+                    },
+                    "uuid": "c49ab76b-956b-4f91-9162-04575e1380aa"
+                },
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 137.85,
+                        "y": 112.325
+                    },
+                    "uuid": "f957c373-b32a-4d48-95b6-ee2f94d3bb4b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 117.0509,
+                        "y": 110.0462
+                    },
+                    "uuid": "231d883a-6407-4c8f-98ef-bcee40492849"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.6000 mm",
+                    "pos": {
+                        "x": 118.6509,
+                        "y": 110.0462
+                    },
+                    "uuid": "5d13f500-4707-4b8f-b3af-1b119f9ff216"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 24 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 109.2962
+                    },
+                    "uuid": "e289b562-3d32-4e77-a8c2-5382d1b45af6"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 25 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 110.0712
+                    },
+                    "uuid": "dc93214e-3e27-41c3-baf1-349b76c54ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 22 [GND] of U5",
+                    "pos": {
+                        "x": 117.7759,
+                        "y": 109.2962
+                    },
+                    "uuid": "f3cf8e9c-1029-4c32-825c-02379d8539a9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 23 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 108.5212
+                    },
+                    "uuid": "a0c1535e-8083-4525-9daf-e992644eefd7"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 26 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 108.5212
+                    },
+                    "uuid": "dca3d6b8-2624-4d99-85f6-296580468341"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 27 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 109.2962
+                    },
+                    "uuid": "7fb783ec-4b48-4612-b53d-ef72c1c72a76"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 28 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 110.0712
+                    },
+                    "uuid": "8370826e-3d3d-47e8-bb33-5d54f302997d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "PTH pad 29 [GND] of U5",
+                    "pos": {
+                        "x": 115.2259,
+                        "y": 109.2962
+                    },
+                    "uuid": "6b10e2c9-6d17-4a75-9fa8-e128bf76665b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets  and GND)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of U5 on F.Cu",
+                    "pos": {
+                        "x": 118.0259,
+                        "y": 108.9212
+                    },
+                    "uuid": "0e3c9c66-afec-4dd9-bd93-a5214286b0f6"
+                },
+                {
+                    "description": "Pad 21 [GND] of U5 on F.Cu",
+                    "pos": {
+                        "x": 116.5009,
+                        "y": 109.2962
+                    },
+                    "uuid": "28359520-0576-44c3-b5e1-d2af43ecf963"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [V_UPS] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 133.625,
+                        "y": 106.175
+                    },
+                    "uuid": "082a7888-23b9-4a87-86f6-3197b5ecfa89"
+                },
+                {
+                    "description": "Zone [V_UPS] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 134.9,
+                        "y": 101.2
+                    },
+                    "uuid": "6736340f-ed2f-46e3-961c-893bf0e4afdc"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [Net-(C18-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 105.925174,
+                        "y": 97.675132
+                    },
+                    "uuid": "0e0d08f6-cc72-439c-ba74-e7bddb221486"
+                },
+                {
+                    "description": "Zone [Net-(C18-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 113.775,
+                        "y": 103.95
+                    },
+                    "uuid": "e7c24ae9-92a0-4ba5-97af-e0a4ebaf7d13"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1997 mm)",
+            "items": [
+                {
+                    "description": "Zone [Net-(C18-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 105.925174,
+                        "y": 97.675132
+                    },
+                    "uuid": "0e0d08f6-cc72-439c-ba74-e7bddb221486"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1997 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [VOUT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 116.8,
+                        "y": 119.475
+                    },
+                    "uuid": "422b541e-7914-427d-88d1-5ab4085e1ffa"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [V_UPS] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 134.9,
+                        "y": 101.2
+                    },
+                    "uuid": "6736340f-ed2f-46e3-961c-893bf0e4afdc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1979 mm)",
+            "items": [
+                {
+                    "description": "Zone [Net-(F1-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 102.775,
+                        "y": 98.65
+                    },
+                    "uuid": "1149b70d-a876-491a-9c03-c70d3ffdde75"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1999 mm)",
+            "items": [
+                {
+                    "description": "Zone [V_UPS] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 133.625,
+                        "y": 106.175
+                    },
+                    "uuid": "082a7888-23b9-4a87-86f6-3197b5ecfa89"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2 mm; actual 0.199999 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [+5V] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 76.7,
+                        "y": 110.35
+                    },
+                    "uuid": "7f208d41-102e-495f-acf2-64a311e10bc2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1997 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [GND1] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 94.0308,
+                        "y": 117.4496
+                    },
+                    "uuid": "83d9ccdf-7d37-436d-a840-7a698735fdf4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(F3-Pad2)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 138.35,
+                        "y": 98.075
+                    },
+                    "uuid": "b799ee18-b208-4d50-84a1-d55112aa3871"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1993 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [+BATT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 74.4728,
+                        "y": 88.3666
+                    },
+                    "uuid": "d9314aa1-e2e4-44b7-aa36-4c8f8f621434"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1994 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(C18-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 113.775,
+                        "y": 103.95
+                    },
+                    "uuid": "e7c24ae9-92a0-4ba5-97af-e0a4ebaf7d13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [V_UPS] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 78.675,
+                        "y": 78.125
+                    },
+                    "uuid": "f393f125-b1d2-4113-83cf-61e2ab0a6f34"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(C25-Pad1)] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 121.7,
+                        "y": 103.375
+                    },
+                    "uuid": "f3b4f588-8f64-450f-b9e1-04b528945dd6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [VOUT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 116.8,
+                        "y": 119.475
+                    },
+                    "uuid": "422b541e-7914-427d-88d1-5ab4085e1ffa"
+                },
+                {
+                    "description": "Zone [VOUT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 116.875,
+                        "y": 111.25
+                    },
+                    "uuid": "6f193cd9-a680-475b-89d7-449d7206424f"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [+BATT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 74.4728,
+                        "y": 88.3666
+                    },
+                    "uuid": "d9314aa1-e2e4-44b7-aa36-4c8f8f621434"
+                },
+                {
+                    "description": "Zone [+BATT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 94.5,
+                        "y": 96.35
+                    },
+                    "uuid": "f51ab854-ff0e-4b5a-951d-18cc7cca39d3"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1982 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [+BATT] on F.Cu, priority 1",
+                    "pos": {
+                        "x": 94.5,
+                        "y": 96.35
+                    },
+                    "uuid": "f51ab854-ff0e-4b5a-951d-18cc7cca39d3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1980 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [GND1] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 82.7786,
+                        "y": 113.157
+                    },
+                    "uuid": "01bf764a-71aa-4772-99be-f9f34982d169"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1983 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(Q1-Pad1)] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 71.55,
+                        "y": 91.075
+                    },
+                    "uuid": "1a93bd92-d8db-469a-9dce-8441fc40f698"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1992 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [VOUT] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 130.475,
+                        "y": 113.225
+                    },
+                    "uuid": "21081867-84d4-484c-bcff-8ddb9940663c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(F3-Pad2)] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 135.125,
+                        "y": 98.1
+                    },
+                    "uuid": "31e8b7cc-52f1-4707-8638-bf98c3ab6414"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1969 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [Net-(C8-Pad1)] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 129.175,
+                        "y": 108.275
+                    },
+                    "uuid": "7f3ed382-1187-4177-bb04-4a2f81485722"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [V_UPS] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 78.675,
+                        "y": 70.625
+                    },
+                    "uuid": "9aa2e4d4-89fc-40d2-8a2f-1c6318f8278c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1962 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [+5V] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 73.325,
+                        "y": 96.275
+                    },
+                    "uuid": "cb6c87cf-9dc4-41f9-bd9e-2731dba5d947"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1978 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [+BATT] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 87.7316,
+                        "y": 108.6612
+                    },
+                    "uuid": "8a8380e3-465c-41e5-ab27-40f2ca595d51"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Copper zones intersect (intersecting zones must have distinct priorities)",
+            "items": [
+                {
+                    "description": "Zone [V_UPS] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 78.675,
+                        "y": 70.625
+                    },
+                    "uuid": "9aa2e4d4-89fc-40d2-8a2f-1c6318f8278c"
+                },
+                {
+                    "description": "Zone [V_UPS] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 125.95,
+                        "y": 94.625
+                    },
+                    "uuid": "eb83f28c-9e6b-449c-992c-47940dfa15ca"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1992 mm)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 157.15,
+                        "y": 65.2
+                    },
+                    "uuid": "338b6000-0446-4b83-a99c-6ccf78d831b6"
+                },
+                {
+                    "description": "Zone [V_UPS] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 125.95,
+                        "y": 94.625
+                    },
+                    "uuid": "eb83f28c-9e6b-449c-992c-47940dfa15ca"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 22 [GND] of U5",
+                    "pos": {
+                        "x": 117.7759,
+                        "y": 109.2962
+                    },
+                    "uuid": "f3cf8e9c-1029-4c32-825c-02379d8539a9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 23 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 108.5212
+                    },
+                    "uuid": "a0c1535e-8083-4525-9daf-e992644eefd7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 24 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 109.2962
+                    },
+                    "uuid": "e289b562-3d32-4e77-a8c2-5382d1b45af6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 25 [GND] of U5",
+                    "pos": {
+                        "x": 117.0259,
+                        "y": 110.0712
+                    },
+                    "uuid": "dc93214e-3e27-41c3-baf1-349b76c54ac1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 26 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 108.5212
+                    },
+                    "uuid": "dca3d6b8-2624-4d99-85f6-296580468341"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 27 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 109.2962
+                    },
+                    "uuid": "7fb783ec-4b48-4612-b53d-ef72c1c72a76"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 28 [GND] of U5",
+                    "pos": {
+                        "x": 115.9759,
+                        "y": 110.0712
+                    },
+                    "uuid": "8370826e-3d3d-47e8-bb33-5d54f302997d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1300 mm; actual 0.0500 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 29 [GND] of U5",
+                    "pos": {
+                        "x": 115.2259,
+                        "y": 109.2962
+                    },
+                    "uuid": "6b10e2c9-6d17-4a75-9fa8-e128bf76665b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

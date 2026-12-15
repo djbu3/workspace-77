@@ -1,0 +1,150 @@
+{
+ "fallback": {},
+ "id": "byrantech__laptop__power",
+ "index": 212,
+ "marker": {
+  "description": "Courtyards overlap",
+  "items": [
+   {
+    "description": "Footprint Q4",
+    "pos": {
+     "x": 177.8,
+     "y": 108.65
+    },
+    "uuid": "28bc046d-dc9c-4892-8da9-33b5981c3c63"
+   },
+   {
+    "description": "Footprint R44",
+    "pos": {
+     "x": 174.3,
+     "y": 108.3
+    },
+    "uuid": "9767d29d-0c1a-4216-b772-5f40d6e3b281"
+   }
+  ],
+  "severity": "error",
+  "type": "courtyards_overlap"
+ },
+ "objects": {
+  "28bc046d-dc9c-4892-8da9-33b5981c3c63": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        180.625,
+        105.075
+       ],
+       [
+        180.625,
+        112.225
+       ],
+       [
+        174.975,
+        112.225
+       ],
+       [
+        174.975,
+        105.075
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "TDSON-8-1",
+   "locked": false,
+   "pads": [
+    "ba80bf7d-89c1-4072-ac71-affbc0db68aa",
+    "947d6e75-b748-48fc-9b61-8d0bb04825be",
+    "498db1a2-6e7d-4278-843b-e7adc022b154",
+    "6811fbe9-6bcf-4bd8-a995-c71418262b90",
+    "66943e6b-171d-48eb-b695-719541347bdb",
+    "0d933174-c388-42ac-b8aa-f69b1f915ffe",
+    "7ccdf4e5-3c78-432c-9820-5f9612f1b780",
+    "10b5ae82-7039-4f87-b3ea-d7767777eaea",
+    "ac275c86-bcab-4877-a96e-9f044a3c125c",
+    "78fa75ed-9fec-4349-ba57-83da10e9294c",
+    "81572d0d-af7d-461f-b1ae-c68f6b22e8bb",
+    "35808c3c-0e91-49b6-9b74-2d16af82bd08",
+    "1a85fccf-5eed-424b-97a4-acb486185f88",
+    "f15fffcd-4047-4cb3-b943-09d6c9f675c2"
+   ],
+   "pos": [
+    177.8,
+    108.65
+   ],
+   "ref": "Q4",
+   "value": "CSD18534Q5A"
+  },
+  "9767d29d-0c1a-4216-b772-5f40d6e3b281": {
+   "court": {
+    "B": [],
+    "F": [
+     [
+      [
+       [
+        175.025,
+        106.825
+       ],
+       [
+        175.025,
+        109.775
+       ],
+       [
+        173.575,
+        109.775
+       ],
+       [
+        173.575,
+        106.825
+       ]
+      ]
+     ]
+    ]
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "F.Cu",
+   "lib": "R_0603_1608Metric",
+   "locked": false,
+   "pads": [
+    "b9b8b63e-51e7-4dc8-82f8-6e3095c01024",
+    "07f0d9cc-5602-4f79-ae84-ec7fcaae9125"
+   ],
+   "pos": [
+    174.3,
+    108.3
+   ],
+   "ref": "R44",
+   "value": "10R"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.0,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.5,
+  "min_hole_clearance": 0.25,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.3,
+  "min_track_width": 0.0,
+  "min_via_annular_width": 0.1,
+  "min_via_diameter": 0.5,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/byrantech/laptop/blob/007e853d2f83b203596a4d7961429e91b77840d3/power/power.kicad_pcb"
+}

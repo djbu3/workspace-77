@@ -1,0 +1,496 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:48:32+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 34.339758,
+                        "y": 127.294414
+                    },
+                    "uuid": "5763b395-8c97-4c85-9e2a-96c9a3bcfd70"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 148.48967,
+                        "y": 65.42697
+                    },
+                    "uuid": "d0029c24-e61f-4deb-9955-c6094b93ccf3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 34.339758,
+                        "y": 127.294414
+                    },
+                    "uuid": "5763b395-8c97-4c85-9e2a-96c9a3bcfd70"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 148.48967,
+                        "y": 74.06697
+                    },
+                    "uuid": "0a1a0b5c-0b95-4ddc-a65c-9fb0e97f14dd"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 34.339758,
+                        "y": 127.294414
+                    },
+                    "uuid": "5763b395-8c97-4c85-9e2a-96c9a3bcfd70"
+                },
+                {
+                    "description": "Pad 1 [GND] of R1 on B.Cu",
+                    "pos": {
+                        "x": 139.473684,
+                        "y": 72.628104
+                    },
+                    "uuid": "67bd7915-3426-41d9-86d4-483d4e0baf82"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
+                    "pos": {
+                        "x": 34.339758,
+                        "y": 127.294414
+                    },
+                    "uuid": "5763b395-8c97-4c85-9e2a-96c9a3bcfd70"
+                },
+                {
+                    "description": "Pad 1 [GND] of LED2 on B.Cu",
+                    "pos": {
+                        "x": 93.353724,
+                        "y": 64.889048
+                    },
+                    "uuid": "e3bda3c1-483d-4abb-b49f-73623520f2c2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW25",
+                    "pos": {
+                        "x": 134.669678,
+                        "y": 117.769422
+                    },
+                    "uuid": "06bd1d1b-7a9e-42ae-a64f-0aaf4baddc19"
+                },
+                {
+                    "description": "NPTH pad of SW26",
+                    "pos": {
+                        "x": 134.03467,
+                        "y": 117.769422
+                    },
+                    "uuid": "0f5b4570-3c66-4776-83b8-4e3f593b755a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW25",
+                    "pos": {
+                        "x": 124.509678,
+                        "y": 117.769422
+                    },
+                    "uuid": "25990d90-f6ec-4d96-b58b-62aa91a903ef"
+                },
+                {
+                    "description": "NPTH pad of SW24",
+                    "pos": {
+                        "x": 125.144686,
+                        "y": 117.769422
+                    },
+                    "uuid": "bbad776c-f50a-4455-8d4e-c46664fa7e65"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW20",
+                    "pos": {
+                        "x": 58.469742,
+                        "y": 117.769422
+                    },
+                    "uuid": "57a73a83-ba6c-4e70-a0b1-69fa82a6fe2b"
+                },
+                {
+                    "description": "NPTH pad of SW21",
+                    "pos": {
+                        "x": 57.834734,
+                        "y": 117.769422
+                    },
+                    "uuid": "bd1e0bec-c044-485d-9811-23231e3ed1d3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW20",
+                    "pos": {
+                        "x": 48.309742,
+                        "y": 117.769422
+                    },
+                    "uuid": "558f2c27-dbd7-44f5-a131-39d9bd400c48"
+                },
+                {
+                    "description": "NPTH pad of SW19",
+                    "pos": {
+                        "x": 48.94475,
+                        "y": 117.769422
+                    },
+                    "uuid": "f3786cbe-ad0c-438e-b41e-e4dbbe0c485b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2859 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 94.763926,
+                        "y": 68.358526
+                    },
+                    "uuid": "39da7d11-d139-493a-b2be-b34d2678d403"
+                },
+                {
+                    "description": "Pad MP [<no net>] of SW28 on B.Cu",
+                    "pos": {
+                        "x": 95.18971,
+                        "y": 68.994462
+                    },
+                    "uuid": "9b075d35-81ad-4c43-9e56-c6a2718bbc98"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3750 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 88.51315,
+                        "y": 65.97727
+                    },
+                    "uuid": "5492ac37-4c4d-4652-a009-57f2e91e4b86"
+                },
+                {
+                    "description": "Pad MP [<no net>] of SW28 on B.Cu",
+                    "pos": {
+                        "x": 87.78971,
+                        "y": 68.994462
+                    },
+                    "uuid": "2b5d4b23-0c8f-4fac-b7d1-e251a722a7fa"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3743 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 149.43342,
+                        "y": 64.58822
+                    },
+                    "uuid": "83b5055c-4d3b-4d90-815d-a44215898b2b"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 148.48967,
+                        "y": 65.42697
+                    },
+                    "uuid": "d0029c24-e61f-4deb-9955-c6094b93ccf3"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3644 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 149.0366,
+                        "y": 75.3039
+                    },
+                    "uuid": "9127534a-8cea-4d66-9e15-d8042f41d7fe"
+                },
+                {
+                    "description": "PTH pad S1 [GND] of J1",
+                    "pos": {
+                        "x": 148.48967,
+                        "y": 74.06697
+                    },
+                    "uuid": "0a1a0b5c-0b95-4ddc-a65c-9fb0e97f14dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 129.589678,
+                        "y": 117.769422
+                    },
+                    "uuid": "0c5c56de-3499-4807-93ab-1c74f8ff290d"
+                },
+                {
+                    "description": "Footprint SW26",
+                    "pos": {
+                        "x": 139.11467,
+                        "y": 117.769422
+                    },
+                    "uuid": "75f7a1fb-1c1c-40a7-bee2-696585b6bf88"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 129.589678,
+                        "y": 117.769422
+                    },
+                    "uuid": "0c5c56de-3499-4807-93ab-1c74f8ff290d"
+                },
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 129.589678,
+                        "y": 108.24443
+                    },
+                    "uuid": "82ab8e27-5a74-4c1a-8fb0-84beffffc9a4"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW25",
+                    "pos": {
+                        "x": 129.589678,
+                        "y": 117.769422
+                    },
+                    "uuid": "0c5c56de-3499-4807-93ab-1c74f8ff290d"
+                },
+                {
+                    "description": "Footprint SW24",
+                    "pos": {
+                        "x": 120.064686,
+                        "y": 117.769422
+                    },
+                    "uuid": "c83d9cc9-b56e-454d-8e97-137b6487a227"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW20",
+                    "pos": {
+                        "x": 53.389742,
+                        "y": 117.769422
+                    },
+                    "uuid": "0fa8d464-8450-40a6-a1d5-d48623d1770e"
+                },
+                {
+                    "description": "Footprint SW21",
+                    "pos": {
+                        "x": 62.914734,
+                        "y": 117.769422
+                    },
+                    "uuid": "4c3e4bba-dab9-47bd-aa87-0df820183191"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint SW20",
+                    "pos": {
+                        "x": 53.389742,
+                        "y": 117.769422
+                    },
+                    "uuid": "0fa8d464-8450-40a6-a1d5-d48623d1770e"
+                },
+                {
+                    "description": "Footprint SW19",
+                    "pos": {
+                        "x": 43.86475,
+                        "y": 117.769422
+                    },
+                    "uuid": "a725b167-21fb-4b5b-a0e5-44603976a456"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0417 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [c1] of SW21",
+                    "pos": {
+                        "x": 65.454734,
+                        "y": 112.689422
+                    },
+                    "uuid": "8faf79c4-80db-4891-b59c-3d40c85db4f4"
+                },
+                {
+                    "description": "NPTH pad of S2",
+                    "pos": {
+                        "x": 65.295992,
+                        "y": 109.507784
+                    },
+                    "uuid": "e4ef9ba7-4d85-4130-983a-0c2c1f9faf98"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0351 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [c5] of SW26",
+                    "pos": {
+                        "x": 141.65467,
+                        "y": 112.689422
+                    },
+                    "uuid": "381f6ec8-5df5-4db0-b3d8-192c001e6d0c"
+                },
+                {
+                    "description": "NPTH pad of S1",
+                    "pos": {
+                        "x": 141.495928,
+                        "y": 109.514422
+                    },
+                    "uuid": "0f6916a1-415d-4528-a85a-ec059831de78"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW12",
+                    "pos": {
+                        "x": 139.11467,
+                        "y": 79.669454
+                    },
+                    "uuid": "ea47ea42-179a-407d-a27a-0d05b4125431"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW12",
+                    "pos": {
+                        "x": 139.11467,
+                        "y": 84.749454
+                    },
+                    "uuid": "8967b35e-0c2e-4670-abcd-d73c0626745e"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area)",
+            "items": [
+                {
+                    "description": "NPTH pad of SW18",
+                    "pos": {
+                        "x": 139.11467,
+                        "y": 98.719438
+                    },
+                    "uuid": "a5b43ca7-3643-4466-b851-ee651ae696c1"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        }
+    ]
+}

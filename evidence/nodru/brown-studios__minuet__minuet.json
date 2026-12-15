@@ -1,0 +1,5253 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:37:38+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4071 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.05,
+                        "y": 56.8
+                    },
+                    "uuid": "6d77a475-d09c-4300-8789-2dcd5680c2ef"
+                },
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.55,
+                        "y": 57.3
+                    },
+                    "uuid": "d19d02f2-3c52-498f-8d2c-eac46874cb5c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4071 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.05,
+                        "y": 53.8
+                    },
+                    "uuid": "6f98567a-2db1-4e64-b9c0-fdb047a3ec30"
+                },
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.55,
+                        "y": 53.3
+                    },
+                    "uuid": "8871adbe-a3c6-4020-a04f-06a3694af6ad"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4071 mm)",
+            "items": [
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.55,
+                        "y": 57.3
+                    },
+                    "uuid": "d19d02f2-3c52-498f-8d2c-eac46874cb5c"
+                },
+                {
+                    "description": "Via [Net-(VR1-SW)] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.05,
+                        "y": 57.8
+                    },
+                    "uuid": "e2abe8ce-0307-4640-9f79-2a2b3dc3e178"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.4000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 33.0
+                    },
+                    "uuid": "17bd4029-ac95-4b11-ad79-cb2ffae7105e"
+                },
+                {
+                    "description": "Track [/12V_IN] on F.Cu, length 0.7180 mm",
+                    "pos": {
+                        "x": 95.006985,
+                        "y": 34.4
+                    },
+                    "uuid": "2bc8b5be-596c-423b-8345-de5d4040d223"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.4000 mm; actual 0.3000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 33.0
+                    },
+                    "uuid": "17bd4029-ac95-4b11-ad79-cb2ffae7105e"
+                },
+                {
+                    "description": "Track [/12V_IN] on F.Cu, length 0.2150 mm",
+                    "pos": {
+                        "x": 94.792096,
+                        "y": 34.407904
+                    },
+                    "uuid": "9ce5c637-079f-42e1-a60c-c3723b1af907"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.4000 mm; actual 0.3082 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 33.0
+                    },
+                    "uuid": "17bd4029-ac95-4b11-ad79-cb2ffae7105e"
+                },
+                {
+                    "description": "Track [/12V_IN] on F.Cu, length 12.5916 mm",
+                    "pos": {
+                        "x": 85.888467,
+                        "y": 43.311533
+                    },
+                    "uuid": "f575cca3-4f73-43e6-9ba3-afc5edf49ad8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1678 mm)",
+            "items": [
+                {
+                    "description": "Track [+12V] on F.Cu, length 1.2500 mm",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 40.0
+                    },
+                    "uuid": "15c896a2-17e0-4ac7-bdc8-1141d3eb094e"
+                },
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 0.4875 mm",
+                    "pos": {
+                        "x": 99.825,
+                        "y": 39.15
+                    },
+                    "uuid": "48c2109f-16bf-4997-8cad-b32e7acacd48"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO5] on B.Cu, length 4.1127 mm",
+                    "pos": {
+                        "x": 61.65,
+                        "y": 69.587256
+                    },
+                    "uuid": "0d3f5d44-bd89-47ff-9526-c8e5d7b60f88"
+                },
+                {
+                    "description": "Track [XIO3] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.25,
+                        "y": 73.85
+                    },
+                    "uuid": "2106b874-618c-4ab1-b948-1e93189a916b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO5] on B.Cu, length 14.0800 mm",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 79.35
+                    },
+                    "uuid": "1c6e6964-31bc-4078-ab9d-0dd857bc98a1"
+                },
+                {
+                    "description": "Track [XIO2] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 67.7,
+                        "y": 79.2
+                    },
+                    "uuid": "ab6c97ad-604e-4d4d-b865-bba3d7267b9d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on B.Cu, length 14.2500 mm",
+                    "pos": {
+                        "x": 66.9,
+                        "y": 79.5
+                    },
+                    "uuid": "41e60f85-b8e2-4040-a654-10f4de043f65"
+                },
+                {
+                    "description": "Track [XIO5] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.65,
+                        "y": 73.7
+                    },
+                    "uuid": "4e95f4dd-021b-4c91-9789-8aae1908eb4d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1303 mm)",
+            "items": [
+                {
+                    "description": "Track [UART_TXD] on F.Cu, length 17.2826 mm",
+                    "pos": {
+                        "x": 68.095638,
+                        "y": 63.904362
+                    },
+                    "uuid": "78dd82a7-0a79-4fae-974a-45f7d7d6e60a"
+                },
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 1.7500 mm",
+                    "pos": {
+                        "x": 59.75,
+                        "y": 69.75
+                    },
+                    "uuid": "8ceb30b5-a220-41fe-879a-cb88bd92070d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1303 mm)",
+            "items": [
+                {
+                    "description": "Track [UART_TXD] on F.Cu, length 3.9822 mm",
+                    "pos": {
+                        "x": 72.077872,
+                        "y": 63.904362
+                    },
+                    "uuid": "83814953-ba1b-4cef-88aa-da625f224556"
+                },
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 14.3189 mm",
+                    "pos": {
+                        "x": 71.625,
+                        "y": 59.625
+                    },
+                    "uuid": "ec9f5009-a6aa-4e19-93c8-cfb7b2d84168"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1875 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 7.6795 mm",
+                    "pos": {
+                        "x": 39.9375,
+                        "y": 102.379468
+                    },
+                    "uuid": "5936ee8d-4dd4-4a7e-a5ec-5c27383e13ba"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 6.3250 mm",
+                    "pos": {
+                        "x": 39.55,
+                        "y": 102.124999
+                    },
+                    "uuid": "85cf4f30-5c73-4f67-b637-e7d3f2153b71"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 55.35
+                    },
+                    "uuid": "013f495f-725e-4a7f-bb20-9442f910d246"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 2.2500 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 52.95
+                    },
+                    "uuid": "a2864995-c761-48c5-b6b8-f97df7552eb0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO5] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 91.95,
+                        "y": 55.05
+                    },
+                    "uuid": "06e0eedd-31d3-4c2b-b0b8-6b65867865d6"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 3.1000 mm",
+                    "pos": {
+                        "x": 91.4,
+                        "y": 56.15
+                    },
+                    "uuid": "de300eca-212f-4b22-b392-34de10ef3678"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1875 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 7.6795 mm",
+                    "pos": {
+                        "x": 39.9375,
+                        "y": 102.379468
+                    },
+                    "uuid": "5936ee8d-4dd4-4a7e-a5ec-5c27383e13ba"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.6278 mm",
+                    "pos": {
+                        "x": 38.399,
+                        "y": 94.649
+                    },
+                    "uuid": "f0769e7f-89f8-4e16-ae1b-50a4dad0ce8a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1678 mm)",
+            "items": [
+                {
+                    "description": "Track [+12V] on F.Cu, length 6.3569 mm",
+                    "pos": {
+                        "x": 95.505025,
+                        "y": 44.494975
+                    },
+                    "uuid": "2dd9bb65-83b8-408b-a800-e93188085879"
+                },
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 0.4875 mm",
+                    "pos": {
+                        "x": 99.825,
+                        "y": 39.15
+                    },
+                    "uuid": "48c2109f-16bf-4997-8cad-b32e7acacd48"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Track [/lid/OUT2] on F.Cu, length 4.3841 mm",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 71.15
+                    },
+                    "uuid": "51cc6149-8335-4ac2-abc5-6d4a9c6525b4"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 4.6280 mm",
+                    "pos": {
+                        "x": 108.878,
+                        "y": 69.422
+                    },
+                    "uuid": "70baa974-cc9f-4a3d-811f-3b4f2b048564"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1811 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-A2)] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 100.775001,
+                        "y": 37.646999
+                    },
+                    "uuid": "421a0ec5-e405-4b77-8fe6-0eb1ef0eb377"
+                },
+                {
+                    "description": "Track [+12V] on F.Cu, length 6.0000 mm",
+                    "pos": {
+                        "x": 107.25,
+                        "y": 40.0
+                    },
+                    "uuid": "72754c02-708a-4595-bf45-6f32246cdc2a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on B.Cu, length 5.5000 mm",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 93.2
+                    },
+                    "uuid": "234a1b43-938d-46ee-84e5-3b737fe0c20a"
+                },
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 11.1723 mm",
+                    "pos": {
+                        "x": 55.2,
+                        "y": 85.8
+                    },
+                    "uuid": "dd67c739-24fd-4a6d-87d8-84eb451309db"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 1.1500 mm",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 85.8
+                    },
+                    "uuid": "5adf40cf-0caa-4ca3-932a-3a08cc2d0a57"
+                },
+                {
+                    "description": "Track [I2C_SDA] on B.Cu, length 0.3536 mm",
+                    "pos": {
+                        "x": 56.05,
+                        "y": 85.45
+                    },
+                    "uuid": "9879721d-f197-4461-a31c-b807675dbff4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 1.1500 mm",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 85.8
+                    },
+                    "uuid": "5adf40cf-0caa-4ca3-932a-3a08cc2d0a57"
+                },
+                {
+                    "description": "Track [I2C_SDA] on B.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 47.25,
+                        "y": 93.2
+                    },
+                    "uuid": "b5ee4cff-ad67-470e-8e80-b229a12b6908"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 1.1500 mm",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 85.8
+                    },
+                    "uuid": "5adf40cf-0caa-4ca3-932a-3a08cc2d0a57"
+                },
+                {
+                    "description": "Track [I2C_SDA] on B.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 85.45
+                    },
+                    "uuid": "bcf7da10-a20c-4ef1-b324-9a0c0d15e158"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO3] on F.Cu, length 6.3640 mm",
+                    "pos": {
+                        "x": 47.4,
+                        "y": 89.25
+                    },
+                    "uuid": "4f1c8fbf-74b8-4fc2-bf9f-1d8a7e80f557"
+                },
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 1.1405 mm",
+                    "pos": {
+                        "x": 49.151472,
+                        "y": 89.311018
+                    },
+                    "uuid": "8ba40081-4d00-41a1-a6bd-86344354c43f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Track [+12V] on F.Cu, length 4.6280 mm",
+                    "pos": {
+                        "x": 108.878,
+                        "y": 69.422
+                    },
+                    "uuid": "70baa974-cc9f-4a3d-811f-3b4f2b048564"
+                },
+                {
+                    "description": "Track [/lid/OUT2] on F.Cu, length 4.2000 mm",
+                    "pos": {
+                        "x": 101.7,
+                        "y": 71.15
+                    },
+                    "uuid": "ab6aa206-7237-4a1f-97a0-ca1466c52f9d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [/keypad/LED_RAIN] on B.Cu, length 12.5000 mm",
+                    "pos": {
+                        "x": 68.5,
+                        "y": 78.9
+                    },
+                    "uuid": "3011dd43-f931-403d-9e7a-c1f0f367dd1d"
+                },
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 73.1
+                    },
+                    "uuid": "576b72c8-a479-4b1f-8fc2-5c9740ad2d73"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO8] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.65,
+                        "y": 72.95
+                    },
+                    "uuid": "938a0c52-39c7-40be-b882-26563c4bbf3d"
+                },
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 12.3500 mm",
+                    "pos": {
+                        "x": 68.9,
+                        "y": 78.75
+                    },
+                    "uuid": "a1c26771-b6ee-45bd-a2d5-85e1f6422bb8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [/keypad/LED_RAIN] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 62.85,
+                        "y": 73.25
+                    },
+                    "uuid": "3ed4982a-aa0f-442c-a30c-13aa84a43958"
+                },
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 2.8500 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 70.25
+                    },
+                    "uuid": "a6fb156b-be7f-47fa-b3c7-e4f62167cc73"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO4] on B.Cu, length 3.4814 mm",
+                    "pos": {
+                        "x": 62.45,
+                        "y": 69.918628
+                    },
+                    "uuid": "0236a0e2-fcac-4642-9dc1-f31765554d19"
+                },
+                {
+                    "description": "Track [XIO2] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 67.7,
+                        "y": 79.2
+                    },
+                    "uuid": "ab6c97ad-604e-4d4d-b865-bba3d7267b9d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO4] on B.Cu, length 12.6400 mm",
+                    "pos": {
+                        "x": 68.1,
+                        "y": 79.05
+                    },
+                    "uuid": "0fa68c02-71b9-442c-9cbe-2a7c672123ec"
+                },
+                {
+                    "description": "Track [/keypad/LED_RAIN] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 62.85,
+                        "y": 73.25
+                    },
+                    "uuid": "3ed4982a-aa0f-442c-a30c-13aa84a43958"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO2] on B.Cu, length 12.9000 mm",
+                    "pos": {
+                        "x": 67.7,
+                        "y": 92.1
+                    },
+                    "uuid": "803a6313-c17f-44a4-a3ef-1b7c47a5758d"
+                },
+                {
+                    "description": "Track [XIO4] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 62.45,
+                        "y": 73.4
+                    },
+                    "uuid": "c8bd0d78-c07d-4753-8858-a351e32ca387"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1303 mm)",
+            "items": [
+                {
+                    "description": "Track [UART_TXD] on F.Cu, length 17.2826 mm",
+                    "pos": {
+                        "x": 68.095638,
+                        "y": 63.904362
+                    },
+                    "uuid": "78dd82a7-0a79-4fae-974a-45f7d7d6e60a"
+                },
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 14.3189 mm",
+                    "pos": {
+                        "x": 71.625,
+                        "y": 59.625
+                    },
+                    "uuid": "ec9f5009-a6aa-4e19-93c8-cfb7b2d84168"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 10.1823 mm",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 92.55
+                    },
+                    "uuid": "3c194df4-4fa2-4cfe-96bc-adfb72b15c57"
+                },
+                {
+                    "description": "Track [GPIO3] on F.Cu, length 6.4500 mm",
+                    "pos": {
+                        "x": 98.15,
+                        "y": 85.75
+                    },
+                    "uuid": "6a1711a6-29cf-4176-8289-d64df40eb3a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO3] on F.Cu, length 10.1823 mm",
+                    "pos": {
+                        "x": 90.95,
+                        "y": 92.95
+                    },
+                    "uuid": "c6b48f73-5afc-43f3-a268-91a8376da3e2"
+                },
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 17.8000 mm",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 92.55
+                    },
+                    "uuid": "d83fc02f-ba8f-4c9b-ad09-819f26494cb1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO8] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 63.65,
+                        "y": 70.45
+                    },
+                    "uuid": "373f9e46-0253-4111-8bb7-473476e38a9c"
+                },
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 73.1
+                    },
+                    "uuid": "576b72c8-a479-4b1f-8fc2-5c9740ad2d73"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 73.1
+                    },
+                    "uuid": "576b72c8-a479-4b1f-8fc2-5c9740ad2d73"
+                },
+                {
+                    "description": "Track [XIO8] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.65,
+                        "y": 72.95
+                    },
+                    "uuid": "938a0c52-39c7-40be-b882-26563c4bbf3d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO11] on F.Cu, length 3.3740 mm",
+                    "pos": {
+                        "x": 97.976,
+                        "y": 80.9
+                    },
+                    "uuid": "28e8ca01-80fb-4373-a9af-e9c065ada3d1"
+                },
+                {
+                    "description": "Track [XIO10] on F.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 92.15
+                    },
+                    "uuid": "5c4c8bca-ff96-4892-93a5-1b6a9afa2d99"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO10] on F.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 92.15
+                    },
+                    "uuid": "5c4c8bca-ff96-4892-93a5-1b6a9afa2d99"
+                },
+                {
+                    "description": "Track [XIO11] on F.Cu, length 10.5727 mm",
+                    "pos": {
+                        "x": 97.976,
+                        "y": 84.274
+                    },
+                    "uuid": "8c57fa6a-0270-4792-b2f9-016c7918386e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [/keypad/LED_RAIN] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 62.85,
+                        "y": 73.25
+                    },
+                    "uuid": "3ed4982a-aa0f-442c-a30c-13aa84a43958"
+                },
+                {
+                    "description": "Track [/keypad/LED_AUTO] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 63.25,
+                        "y": 73.1
+                    },
+                    "uuid": "576b72c8-a479-4b1f-8fc2-5c9740ad2d73"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO4] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 62.45,
+                        "y": 73.4
+                    },
+                    "uuid": "c8bd0d78-c07d-4753-8858-a351e32ca387"
+                },
+                {
+                    "description": "Track [/keypad/LED_RAIN] on B.Cu, length 3.1657 mm",
+                    "pos": {
+                        "x": 62.85,
+                        "y": 70.084314
+                    },
+                    "uuid": "d0130303-522a-460d-814a-9917f7e76eb6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1919 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on F.Cu, length 1.2625 mm",
+                    "pos": {
+                        "x": 59.191899,
+                        "y": 93.679421
+                    },
+                    "uuid": "4828d5ff-000f-479d-80ae-8ed2c0092f77"
+                },
+                {
+                    "description": "Track [XIO2] on F.Cu, length 1.8172 mm",
+                    "pos": {
+                        "x": 58.8,
+                        "y": 95.181371
+                    },
+                    "uuid": "6c416562-1909-432e-9b49-b86d097ad4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1919 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on F.Cu, length 2.9813 mm",
+                    "pos": {
+                        "x": 59.191899,
+                        "y": 94.941899
+                    },
+                    "uuid": "49b6ea54-a365-4961-af81-8608512c5a71"
+                },
+                {
+                    "description": "Track [XIO2] on F.Cu, length 1.8172 mm",
+                    "pos": {
+                        "x": 58.8,
+                        "y": 95.181371
+                    },
+                    "uuid": "6c416562-1909-432e-9b49-b86d097ad4f5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1919 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO2] on F.Cu, length 1.8172 mm",
+                    "pos": {
+                        "x": 58.8,
+                        "y": 95.181371
+                    },
+                    "uuid": "6c416562-1909-432e-9b49-b86d097ad4f5"
+                },
+                {
+                    "description": "Track [XIO3] on F.Cu, length 0.5356 mm",
+                    "pos": {
+                        "x": 59.570621,
+                        "y": 93.300699
+                    },
+                    "uuid": "c37f2010-1992-4b26-a797-9f015e64f7c1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.25,
+                        "y": 73.85
+                    },
+                    "uuid": "2106b874-618c-4ab1-b948-1e93189a916b"
+                },
+                {
+                    "description": "Track [XIO6] on B.Cu, length 15.5200 mm",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 79.65
+                    },
+                    "uuid": "d4aad8d5-d0a9-4512-bd35-206548a0128c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on B.Cu, length 4.4284 mm",
+                    "pos": {
+                        "x": 61.25,
+                        "y": 69.42157
+                    },
+                    "uuid": "8f01dc37-69a0-4c99-b00d-6bafff94633e"
+                },
+                {
+                    "description": "Track [XIO6] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 60.85,
+                        "y": 74.0
+                    },
+                    "uuid": "a6a84f27-23a8-4f0a-9f53-55703ec3d38b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO3] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.25,
+                        "y": 73.85
+                    },
+                    "uuid": "2106b874-618c-4ab1-b948-1e93189a916b"
+                },
+                {
+                    "description": "Track [XIO6] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 60.85,
+                        "y": 74.0
+                    },
+                    "uuid": "a6a84f27-23a8-4f0a-9f53-55703ec3d38b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO2] on B.Cu, length 3.7971 mm",
+                    "pos": {
+                        "x": 62.05,
+                        "y": 73.55
+                    },
+                    "uuid": "177ec583-fe15-4a52-a898-4664ecb1b901"
+                },
+                {
+                    "description": "Track [XIO5] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.65,
+                        "y": 73.7
+                    },
+                    "uuid": "4e95f4dd-021b-4c91-9789-8aae1908eb4d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO5] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 61.65,
+                        "y": 73.7
+                    },
+                    "uuid": "4e95f4dd-021b-4c91-9789-8aae1908eb4d"
+                },
+                {
+                    "description": "Track [XIO2] on B.Cu, length 7.9903 mm",
+                    "pos": {
+                        "x": 67.7,
+                        "y": 79.2
+                    },
+                    "uuid": "ab6c97ad-604e-4d4d-b865-bba3d7267b9d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1510 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 0.4875 mm",
+                    "pos": {
+                        "x": 99.825,
+                        "y": 39.15
+                    },
+                    "uuid": "48c2109f-16bf-4997-8cad-b32e7acacd48"
+                },
+                {
+                    "description": "Track [Net-(D2-A2)] on F.Cu, length 1.9960 mm",
+                    "pos": {
+                        "x": 98.501,
+                        "y": 37.699
+                    },
+                    "uuid": "b8acaa28-20fd-43cf-9604-95a705dc3344"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1510 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D1-A)] on F.Cu, length 1.2021 mm",
+                    "pos": {
+                        "x": 99.3375,
+                        "y": 39.15
+                    },
+                    "uuid": "a2db0638-1906-4c3a-8439-d5a748f02bf0"
+                },
+                {
+                    "description": "Track [Net-(D2-A2)] on F.Cu, length 1.9960 mm",
+                    "pos": {
+                        "x": 98.501,
+                        "y": 37.699
+                    },
+                    "uuid": "b8acaa28-20fd-43cf-9604-95a705dc3344"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO10] on F.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 92.15
+                    },
+                    "uuid": "5c4c8bca-ff96-4892-93a5-1b6a9afa2d99"
+                },
+                {
+                    "description": "Track [XIO11] on F.Cu, length 16.9000 mm",
+                    "pos": {
+                        "x": 90.5,
+                        "y": 91.75
+                    },
+                    "uuid": "f23c6843-c93b-49be-b8b3-24d23e14efc8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 10.1823 mm",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 92.55
+                    },
+                    "uuid": "3c194df4-4fa2-4cfe-96bc-adfb72b15c57"
+                },
+                {
+                    "description": "Track [XIO10] on F.Cu, length 17.4000 mm",
+                    "pos": {
+                        "x": 73.25,
+                        "y": 92.15
+                    },
+                    "uuid": "3e5f0018-3b56-4708-94d7-feea45362243"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO10] on F.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 92.15
+                    },
+                    "uuid": "5c4c8bca-ff96-4892-93a5-1b6a9afa2d99"
+                },
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 2.5500 mm",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 85.35
+                    },
+                    "uuid": "b25a38da-1fe8-46f5-b8e4-540d0aa1423e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 4.7000 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 56.75
+                    },
+                    "uuid": "40ff95e5-33b1-4eca-836f-3361ae587a8a"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 1.6263 mm",
+                    "pos": {
+                        "x": 92.6,
+                        "y": 56.6
+                    },
+                    "uuid": "48c25558-1fd2-41bc-a693-5c3c262aa03a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 4.9497 mm",
+                    "pos": {
+                        "x": 91.25,
+                        "y": 78.8
+                    },
+                    "uuid": "50840e28-6ce4-468f-beea-10d2b7ca69c8"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 5.3033 mm",
+                    "pos": {
+                        "x": 87.9,
+                        "y": 82.7
+                    },
+                    "uuid": "7289acad-f8ba-49c7-805e-477d2c07b8d1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO13] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 91.65,
+                        "y": 60.7
+                    },
+                    "uuid": "766539de-2dc1-4fa3-b8d7-36ab59b86efe"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 92.2,
+                        "y": 56.45
+                    },
+                    "uuid": "ebf803a4-a772-4c94-a38d-163c8adeb161"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 55.5
+                    },
+                    "uuid": "7f2b729a-64b2-4f5d-bfd3-616b4c36c0d1"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 1.4500 mm",
+                    "pos": {
+                        "x": 93.75,
+                        "y": 55.45
+                    },
+                    "uuid": "9601e3df-f00e-4634-a994-9c34e17aa4c2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 93.15,
+                        "y": 55.5
+                    },
+                    "uuid": "4e529c08-cb30-42a6-b697-e432e945e623"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 92.6,
+                        "y": 59.75
+                    },
+                    "uuid": "f65e0c65-9858-4022-850e-2405ee40bbe4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 10.1823 mm",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 92.55
+                    },
+                    "uuid": "3c194df4-4fa2-4cfe-96bc-adfb72b15c57"
+                },
+                {
+                    "description": "Track [XIO10] on F.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 92.15
+                    },
+                    "uuid": "5c4c8bca-ff96-4892-93a5-1b6a9afa2d99"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO3] on F.Cu, length 6.3640 mm",
+                    "pos": {
+                        "x": 47.4,
+                        "y": 89.25
+                    },
+                    "uuid": "4f1c8fbf-74b8-4fc2-bf9f-1d8a7e80f557"
+                },
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 1.3500 mm",
+                    "pos": {
+                        "x": 51.85,
+                        "y": 93.15
+                    },
+                    "uuid": "6b74a495-6e64-456a-bf50-327d2174ab7f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO3] on F.Cu, length 6.3640 mm",
+                    "pos": {
+                        "x": 47.4,
+                        "y": 89.25
+                    },
+                    "uuid": "4f1c8fbf-74b8-4fc2-bf9f-1d8a7e80f557"
+                },
+                {
+                    "description": "Track [GPIO4] on F.Cu, length 3.8163 mm",
+                    "pos": {
+                        "x": 49.151472,
+                        "y": 90.451472
+                    },
+                    "uuid": "ad23c65c-5a2c-491c-9a98-4461929c9c96"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 55.35
+                    },
+                    "uuid": "013f495f-725e-4a7f-bb20-9442f910d246"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 93.15,
+                        "y": 55.5
+                    },
+                    "uuid": "4e529c08-cb30-42a6-b697-e432e945e623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 0.3228 mm",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 53.35
+                    },
+                    "uuid": "0442ada2-f74c-4a8e-8b9e-248949f3de96"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.0285 mm",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 53.027226
+                    },
+                    "uuid": "3acdbf25-e51e-4dab-9d3f-f0527538cc8b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 2.3361 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 53.013862
+                    },
+                    "uuid": "127499c3-806c-4ae7-a93d-f9905dc9b2ce"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 52.3
+                    },
+                    "uuid": "31de6df9-b92d-43b5-8545-f714b5087a4e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 55.2
+                    },
+                    "uuid": "1681bc7a-bfa0-4753-a026-a5584adff754"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 91.8,
+                        "y": 56.3
+                    },
+                    "uuid": "4aa098cf-6d0c-43d2-af3c-4df1a3c1d041"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 52.3
+                    },
+                    "uuid": "31de6df9-b92d-43b5-8545-f714b5087a4e"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 0.4439 mm",
+                    "pos": {
+                        "x": 93.063862,
+                        "y": 52.7
+                    },
+                    "uuid": "55884e74-6a9f-46e0-a764-a8f66a0d0614"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.0285 mm",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 53.027226
+                    },
+                    "uuid": "3acdbf25-e51e-4dab-9d3f-f0527538cc8b"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 2.3589 mm",
+                    "pos": {
+                        "x": 95.422774,
+                        "y": 52.7
+                    },
+                    "uuid": "56eca2c6-723d-47c5-b478-55f9c707235a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1875 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.5303 mm",
+                    "pos": {
+                        "x": 39.174999,
+                        "y": 102.5
+                    },
+                    "uuid": "1e367fc4-45f6-433a-908c-8fd759bfe784"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 7.6795 mm",
+                    "pos": {
+                        "x": 39.9375,
+                        "y": 102.379468
+                    },
+                    "uuid": "5936ee8d-4dd4-4a7e-a5ec-5c27383e13ba"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 18.2500 mm",
+                    "pos": {
+                        "x": 91.25,
+                        "y": 60.55
+                    },
+                    "uuid": "5151ed0b-cd50-4be5-ae21-5bf6dc00f680"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 91.8,
+                        "y": 59.45
+                    },
+                    "uuid": "abfa188b-93d3-44f0-959f-89e63d37f9b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.2,
+                        "y": 59.6
+                    },
+                    "uuid": "b8b2c260-10e2-4645-971e-e76fdbc79516"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 18.2500 mm",
+                    "pos": {
+                        "x": 91.65,
+                        "y": 78.95
+                    },
+                    "uuid": "f8184d6d-2dc6-4965-a845-fe70838a0d18"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.0285 mm",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 53.027226
+                    },
+                    "uuid": "3acdbf25-e51e-4dab-9d3f-f0527538cc8b"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 0.4628 mm",
+                    "pos": {
+                        "x": 95.75,
+                        "y": 53.027226
+                    },
+                    "uuid": "c35c84f8-e0cd-4384-8bd5-b29387a6aae8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on B.Cu, length 10.9602 mm",
+                    "pos": {
+                        "x": 47.25,
+                        "y": 93.2
+                    },
+                    "uuid": "b5ee4cff-ad67-470e-8e80-b229a12b6908"
+                },
+                {
+                    "description": "Track [I2C_SCL] on B.Cu, length 11.1723 mm",
+                    "pos": {
+                        "x": 55.2,
+                        "y": 85.8
+                    },
+                    "uuid": "dd67c739-24fd-4a6d-87d8-84eb451309db"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO5] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 91.95,
+                        "y": 55.05
+                    },
+                    "uuid": "06e0eedd-31d3-4c2b-b0b8-6b65867865d6"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 55.2
+                    },
+                    "uuid": "1681bc7a-bfa0-4753-a026-a5584adff754"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 55.2
+                    },
+                    "uuid": "1681bc7a-bfa0-4753-a026-a5584adff754"
+                },
+                {
+                    "description": "Track [GPIO5] on F.Cu, length 4.2707 mm",
+                    "pos": {
+                        "x": 91.95,
+                        "y": 50.77929
+                    },
+                    "uuid": "74b359ad-bd23-47fe-b101-968428b6f9b1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(NT1-Pad1)] on F.Cu, length 5.5247 mm",
+                    "pos": {
+                        "x": 77.216637,
+                        "y": 52.966637
+                    },
+                    "uuid": "aea1de2b-751b-4bb5-aee0-61dba9bb639e"
+                },
+                {
+                    "description": "Track [Net-(NT2-Pad2)] on F.Cu, length 1.5740 mm",
+                    "pos": {
+                        "x": 78.635708,
+                        "y": 52.311724
+                    },
+                    "uuid": "b83d8b16-f6c8-41e1-9222-fe6a0f300b83"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 4.7000 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 56.75
+                    },
+                    "uuid": "40ff95e5-33b1-4eca-836f-3361ae587a8a"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 93.4,
+                        "y": 61.6
+                    },
+                    "uuid": "491c25a2-ddfb-47e7-9601-12fae4a752b0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 55.35
+                    },
+                    "uuid": "013f495f-725e-4a7f-bb20-9442f910d246"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 55.2
+                    },
+                    "uuid": "1681bc7a-bfa0-4753-a026-a5584adff754"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1280 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 52.3
+                    },
+                    "uuid": "31de6df9-b92d-43b5-8545-f714b5087a4e"
+                },
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 2.3589 mm",
+                    "pos": {
+                        "x": 95.422774,
+                        "y": 52.7
+                    },
+                    "uuid": "56eca2c6-723d-47c5-b478-55f9c707235a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 61.45
+                    },
+                    "uuid": "4f0b5f31-9c8b-40cd-aef4-b523a3a57cb0"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 5.7000 mm",
+                    "pos": {
+                        "x": 92.85,
+                        "y": 62.15
+                    },
+                    "uuid": "bf2abba8-ce3e-432e-9496-ccc563a0083a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1728 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 55.5
+                    },
+                    "uuid": "7f2b729a-64b2-4f5d-bfd3-616b4c36c0d1"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 4.7228 mm",
+                    "pos": {
+                        "x": 93.4,
+                        "y": 56.877226
+                    },
+                    "uuid": "fa6c6aa9-f788-4801-9218-e4c5aaa9bd10"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 1.2406 mm",
+                    "pos": {
+                        "x": 94.277226,
+                        "y": 56.0
+                    },
+                    "uuid": "1e846f25-036e-4813-a549-3804706e73c3"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2/SOX)] on F.Cu, length 4.7978 mm",
+                    "pos": {
+                        "x": 93.8,
+                        "y": 56.977226
+                    },
+                    "uuid": "dc4f83ff-07be-4741-88dd-dcc71e74f6ec"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 93.4,
+                        "y": 61.6
+                    },
+                    "uuid": "491c25a2-ddfb-47e7-9601-12fae4a752b0"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 61.45
+                    },
+                    "uuid": "4f0b5f31-9c8b-40cd-aef4-b523a3a57cb0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1728 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT1)] on F.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 94.25,
+                        "y": 55.5
+                    },
+                    "uuid": "7f2b729a-64b2-4f5d-bfd3-616b4c36c0d1"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 0.3228 mm",
+                    "pos": {
+                        "x": 94.6,
+                        "y": 56.0
+                    },
+                    "uuid": "8e482158-f764-4baf-833a-70cb68ad06a8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 1.2406 mm",
+                    "pos": {
+                        "x": 94.277226,
+                        "y": 56.0
+                    },
+                    "uuid": "1e846f25-036e-4813-a549-3804706e73c3"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2/SOX)] on F.Cu, length 0.3228 mm",
+                    "pos": {
+                        "x": 94.6,
+                        "y": 56.5
+                    },
+                    "uuid": "4662b29c-32fc-48fb-9cac-cd52fd642c32"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-DACOUT2)] on F.Cu, length 1.2406 mm",
+                    "pos": {
+                        "x": 94.277226,
+                        "y": 56.0
+                    },
+                    "uuid": "1e846f25-036e-4813-a549-3804706e73c3"
+                },
+                {
+                    "description": "Track [Net-(U4-DACOUT2/SOX)] on F.Cu, length 0.6749 mm",
+                    "pos": {
+                        "x": 94.277226,
+                        "y": 56.5
+                    },
+                    "uuid": "fce4a3f7-2ef6-4c0b-b80c-ddc80c01b498"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 2.3361 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 53.013862
+                    },
+                    "uuid": "127499c3-806c-4ae7-a93d-f9905dc9b2ce"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 93.15,
+                        "y": 55.5
+                    },
+                    "uuid": "4e529c08-cb30-42a6-b697-e432e945e623"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 18.2500 mm",
+                    "pos": {
+                        "x": 91.25,
+                        "y": 60.55
+                    },
+                    "uuid": "5151ed0b-cd50-4be5-ae21-5bf6dc00f680"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 5.3033 mm",
+                    "pos": {
+                        "x": 87.9,
+                        "y": 82.7
+                    },
+                    "uuid": "7289acad-f8ba-49c7-805e-477d2c07b8d1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 24.9500 mm",
+                    "pos": {
+                        "x": 87.75,
+                        "y": 82.3
+                    },
+                    "uuid": "5cf0e8ab-e3f4-450b-b613-201dc9a6de61"
+                },
+                {
+                    "description": "Track [XIO13] on F.Cu, length 5.3033 mm",
+                    "pos": {
+                        "x": 87.9,
+                        "y": 82.7
+                    },
+                    "uuid": "7289acad-f8ba-49c7-805e-477d2c07b8d1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [XIO13] on F.Cu, length 1.6263 mm",
+                    "pos": {
+                        "x": 92.6,
+                        "y": 56.6
+                    },
+                    "uuid": "48c25558-1fd2-41bc-a693-5c3c262aa03a"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.7500 mm",
+                    "pos": {
+                        "x": 93.15,
+                        "y": 53.75
+                    },
+                    "uuid": "966efbee-ff1f-4d90-8f2a-d700594dbe02"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 91.8,
+                        "y": 56.3
+                    },
+                    "uuid": "4aa098cf-6d0c-43d2-af3c-4df1a3c1d041"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.2,
+                        "y": 59.6
+                    },
+                    "uuid": "b8b2c260-10e2-4645-971e-e76fdbc79516"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [I2C_SCL] on F.Cu, length 1.3435 mm",
+                    "pos": {
+                        "x": 92.75,
+                        "y": 55.35
+                    },
+                    "uuid": "013f495f-725e-4a7f-bb20-9442f910d246"
+                },
+                {
+                    "description": "Track [GPIO22] on F.Cu, length 3.1500 mm",
+                    "pos": {
+                        "x": 92.2,
+                        "y": 56.45
+                    },
+                    "uuid": "ebf803a4-a772-4c94-a38d-163c8adeb161"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1712 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO21] on F.Cu, length 1.4496 mm",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 79.275
+                    },
+                    "uuid": "01bd2f59-98d6-4c25-a6bf-6b621229c4a2"
+                },
+                {
+                    "description": "Track [GPIO20] on F.Cu, length 1.8031 mm",
+                    "pos": {
+                        "x": 97.575,
+                        "y": 79.15
+                    },
+                    "uuid": "a363519b-666b-467e-9e78-d7b8b506d481"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1712 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO21] on F.Cu, length 1.4496 mm",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 79.275
+                    },
+                    "uuid": "01bd2f59-98d6-4c25-a6bf-6b621229c4a2"
+                },
+                {
+                    "description": "Track [GPIO20] on F.Cu, length 2.1000 mm",
+                    "pos": {
+                        "x": 96.3,
+                        "y": 80.425
+                    },
+                    "uuid": "d9c2f285-0e52-480c-9a51-fcb1e22b6d60"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1712 mm)",
+            "items": [
+                {
+                    "description": "Track [GPIO21] on F.Cu, length 0.8750 mm",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 78.4
+                    },
+                    "uuid": "161b4437-79b9-4c11-98ea-008863ca97c7"
+                },
+                {
+                    "description": "Track [GPIO20] on F.Cu, length 1.8031 mm",
+                    "pos": {
+                        "x": 97.575,
+                        "y": 79.15
+                    },
+                    "uuid": "a363519b-666b-467e-9e78-d7b8b506d481"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(NT2-Pad2)] on F.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 80.95,
+                        "y": 56.2
+                    },
+                    "uuid": "31cbd71f-1f9c-4def-a5e5-7d84b19c8938"
+                },
+                {
+                    "description": "Track [Net-(NT1-Pad1)] on F.Cu, length 5.5247 mm",
+                    "pos": {
+                        "x": 77.216637,
+                        "y": 52.966637
+                    },
+                    "uuid": "aea1de2b-751b-4bb5-aee0-61dba9bb639e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1536 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(NT1-Pad1)] on F.Cu, length 5.5247 mm",
+                    "pos": {
+                        "x": 77.216637,
+                        "y": 52.966637
+                    },
+                    "uuid": "aea1de2b-751b-4bb5-aee0-61dba9bb639e"
+                },
+                {
+                    "description": "Track [Net-(NT2-Pad2)] on F.Cu, length 3.2729 mm",
+                    "pos": {
+                        "x": 78.635708,
+                        "y": 53.885708
+                    },
+                    "uuid": "b3d3ab4d-f5fb-4435-9604-844b26f011c2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(J6-VBUS-PadA4)_3 and unconnected-(J6-VBUS-PadA4))",
+            "items": [
+                {
+                    "description": "Pad A4 [unconnected-(J6-VBUS-PadA4)_3] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "fff0b843-68eb-409c-a2cd-d5957618b7e3"
+                },
+                {
+                    "description": "Pad B9 [unconnected-(J6-VBUS-PadA4)] of J6 on F.Cu",
+                    "pos": {
+                        "x": 53.1,
+                        "y": 104.57
+                    },
+                    "uuid": "5c161d11-97f2-4bb0-bd2d-3f5e6933fc97"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(J6-VBUS-PadA4)_2 and unconnected-(J6-VBUS-PadA4)_1)",
+            "items": [
+                {
+                    "description": "Pad A9 [unconnected-(J6-VBUS-PadA4)_2] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "c5ebc38b-6cc2-4599-826b-fe658fe8715c"
+                },
+                {
+                    "description": "Pad B4 [unconnected-(J6-VBUS-PadA4)_1] of J6 on F.Cu",
+                    "pos": {
+                        "x": 57.9,
+                        "y": 104.57
+                    },
+                    "uuid": "6a1a5b4b-822a-475d-8be6-fd64ef527554"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 79.8,
+                        "y": 56.75
+                    },
+                    "uuid": "025ece05-2bb0-4b19-92c6-b75fad88a8ab"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 42.0
+                    },
+                    "uuid": "0264f8df-b84d-4ec1-84fe-3a1b8aa9d177"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 59.5
+                    },
+                    "uuid": "029755be-dcf8-4947-8a24-f87042625c19"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 108.0
+                    },
+                    "uuid": "02a112f1-47ef-4f67-8122-a4f33fcf360e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.25,
+                        "y": 67.05
+                    },
+                    "uuid": "0316f7f1-5c74-44f5-bb26-4331a167c239"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 48.0
+                    },
+                    "uuid": "03684657-8c49-48d6-a15f-8e61556824c7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 108.0
+                    },
+                    "uuid": "03b30f09-05fb-4da6-ba3c-231f5efb7a74"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 48.0
+                    },
+                    "uuid": "0448130a-74da-4834-9157-5b0bed86a4c7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 50.0
+                    },
+                    "uuid": "077a262d-0591-4281-b96c-c4279a0166a6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 86.0
+                    },
+                    "uuid": "081b9ccc-a0a2-4b25-bb87-0c90cb1886c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 104.0
+                    },
+                    "uuid": "082265c0-990d-422b-88f8-ea65f97320f2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 92.0
+                    },
+                    "uuid": "08a4f580-e314-4019-8ad5-3d38171410bb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 78.5
+                    },
+                    "uuid": "092b6450-afad-4574-9327-c53c8a4102a5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 75.4875
+                    },
+                    "uuid": "09ef28f8-be53-49e7-bef9-43f408f1b9bb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.763864,
+                        "y": 91.753903
+                    },
+                    "uuid": "0a02080d-b8b1-4279-be61-2f4b4bfbc5c5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 83.7
+                    },
+                    "uuid": "0a3320df-3bff-400d-9b83-054e13b7cadc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 34.0
+                    },
+                    "uuid": "0a3b07e6-4e92-4d1a-a0ad-9b1fb63e3f5f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 76.7375
+                    },
+                    "uuid": "0a8bd006-8999-4604-9e9b-6885715e973f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 48.0
+                    },
+                    "uuid": "0b2ad37b-0f24-4a1b-b7ba-dff39df8e2c9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 61.413864,
+                        "y": 92.403903
+                    },
+                    "uuid": "0c449af7-8373-4d50-83ac-2c5a42baed85"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 98.0
+                    },
+                    "uuid": "0d8ac46c-d676-4bff-bcd7-57791c589fea"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.0
+                    },
+                    "uuid": "0d95b588-da26-450a-b9d9-d5a40bc470c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.95,
+                        "y": 54.2
+                    },
+                    "uuid": "0ee9de61-d577-40c1-a657-0a8e943d3ba0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 98.0
+                    },
+                    "uuid": "0fa762ac-c88f-4f40-9ba1-3f3b1a8b73a2"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 80.0
+                    },
+                    "uuid": "10fbd132-3326-4be2-9fa9-066ed5dfb3cb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 42.0
+                    },
+                    "uuid": "1139246f-1f40-45d2-93cf-7d6aec7f6f52"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 106.0
+                    },
+                    "uuid": "12823369-bf3f-45dd-b120-2e2df7f5c22d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 106.0
+                    },
+                    "uuid": "13422db4-a941-4415-8efb-479e5420a84f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 75.4875
+                    },
+                    "uuid": "134e2267-d678-444c-b097-e1e8e806b5be"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.05,
+                        "y": 61.1
+                    },
+                    "uuid": "135a13c2-ed6b-439b-b513-2c80dc13c6d0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.05,
+                        "y": 58.6
+                    },
+                    "uuid": "146af6e8-0848-4616-a93c-3cee03a76884"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 59.0
+                    },
+                    "uuid": "148e845d-cddb-4452-8783-4b2f004bb9e1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 94.65
+                    },
+                    "uuid": "14e52246-5609-41f8-b9c3-a43306e6f0d7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 110.0
+                    },
+                    "uuid": "151eb39e-f4e6-462e-b849-dee468a8463e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 84.5
+                    },
+                    "uuid": "15aa76ce-48ea-4b2c-b6d0-198960af069e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 88.0
+                    },
+                    "uuid": "1605e794-5dbc-4cf1-af94-8efaf286f791"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 110.0
+                    },
+                    "uuid": "191c98c9-89d4-4d2d-80f7-30bec76da1c5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 42.3,
+                        "y": 85.7
+                    },
+                    "uuid": "1d3e6b13-2142-4813-8406-e7dc90ef1cf7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 90.0
+                    },
+                    "uuid": "1d84e007-92cd-4c87-a781-1151e47f4211"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.25,
+                        "y": 37.0
+                    },
+                    "uuid": "1db35ea3-df2f-4373-a79a-ed87e92d3db7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 51.91,
+                        "y": 84.55
+                    },
+                    "uuid": "1e0a4302-ac91-49eb-b351-a420b6468209"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 60.0
+                    },
+                    "uuid": "1e0defec-0336-4a9e-8d55-62f247fd9ebd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 82.0
+                    },
+                    "uuid": "1e24d3f5-4ede-4600-aec4-319b589273d5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 100.0
+                    },
+                    "uuid": "1eb5fb0e-ea62-4d95-9253-37d6dd3a74bc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 94.55
+                    },
+                    "uuid": "1f6915ee-f802-4a0a-9a1a-23dbf802bb5f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 74.0
+                    },
+                    "uuid": "1fe331e1-8ced-4fdb-91f1-aa43fbefc11c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 96.0
+                    },
+                    "uuid": "1fe7fce6-9f6e-4fb3-9b45-75cac4902e8b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 34.0
+                    },
+                    "uuid": "20ea13cd-a0fb-4ade-a34a-813e03e506c6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 106.0
+                    },
+                    "uuid": "21989c9d-beac-41a6-b475-422b3e9c7535"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 48.0
+                    },
+                    "uuid": "21da9342-f55b-4869-b0c6-01598a145dd1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 102.0
+                    },
+                    "uuid": "22988a19-f879-4756-8fd5-3489079126a3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 108.0
+                    },
+                    "uuid": "232e68d1-e2b8-40cd-b154-adc64a1ab670"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 72.15
+                    },
+                    "uuid": "23a5ac05-ea10-427d-8e0c-7e956ccb2e10"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 88.0
+                    },
+                    "uuid": "2421e49a-c64f-4fae-a9f1-4f864a23d36e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.15,
+                        "y": 62.7
+                    },
+                    "uuid": "24bdaffa-3954-4db6-9aed-d26335ebdace"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 76.0
+                    },
+                    "uuid": "25140e25-7675-4dea-843e-bf97d37dfd74"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 41.5,
+                        "y": 89.3
+                    },
+                    "uuid": "25556e41-1a78-4aae-a2f9-2ec295a42c25"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 70.25,
+                        "y": 83.4
+                    },
+                    "uuid": "259c8dd7-2025-4132-93c1-4f13b35b613b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.6,
+                        "y": 58.4
+                    },
+                    "uuid": "25ba3485-1361-46fc-8243-24685ec3abb7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 72.0
+                    },
+                    "uuid": "25e2fce5-aab6-4772-ab6f-0bdfc324b5cf"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 46.0
+                    },
+                    "uuid": "2705d4b4-2d37-4d9b-81ec-1e00c2ca040e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 34.0
+                    },
+                    "uuid": "274b7a55-d3ec-4d74-867e-92a37bce57f4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 83.75
+                    },
+                    "uuid": "2793f062-454a-4c73-92b5-2fcb17f9e129"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 96.0
+                    },
+                    "uuid": "27ad4098-f394-438a-b6a8-fcc9b02c0f2b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 100.0
+                    },
+                    "uuid": "27dc77fb-9a4b-43af-bec4-a91c19aad594"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 106.0
+                    },
+                    "uuid": "28385440-ef9f-40ed-874b-8cacaf2d9868"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.25,
+                        "y": 64.75
+                    },
+                    "uuid": "285c495a-0be0-438a-ad3a-f43ea5388895"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 103.25,
+                        "y": 74.0
+                    },
+                    "uuid": "288db771-dec5-4fc1-81a4-9d99d2389a43"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 80.0
+                    },
+                    "uuid": "28a8c7a7-a7d2-48e7-9533-618919570525"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.1,
+                        "y": 98.0
+                    },
+                    "uuid": "28e4f5c7-0563-481d-92dd-f4f5427f728d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 40.0
+                    },
+                    "uuid": "29121a1e-2cd1-4ca3-9a27-d95a30b7e7e9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.35,
+                        "y": 94.35
+                    },
+                    "uuid": "29ae9c91-4721-4d2c-a9e4-ee15f2685db0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 83.75
+                    },
+                    "uuid": "29f7e8d1-78a5-45cc-8b95-8128e9e8f5bc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 106.0
+                    },
+                    "uuid": "2a66f898-e990-4bc5-aef9-6afdc2a37a9f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 110.0
+                    },
+                    "uuid": "2a93dadd-9f3b-4b93-84e6-cccbbbd01c06"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.25,
+                        "y": 74.0
+                    },
+                    "uuid": "2ab8c1d9-79fd-4ea5-87f9-db730981b631"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 86.0
+                    },
+                    "uuid": "2af244e1-e1a2-4953-ab54-f1d44692a929"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.4,
+                        "y": 92.2
+                    },
+                    "uuid": "2beacb79-0d24-48c2-8f74-3db5549cc95b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 92.2
+                    },
+                    "uuid": "2bf902b4-4f3b-469c-977c-3a5673cd0005"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 94.55
+                    },
+                    "uuid": "2c70efc8-7c13-4492-92c3-490d2dabf976"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 34.0
+                    },
+                    "uuid": "2d3ba685-0b56-4fc7-a286-d09dfbf4a179"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 110.0
+                    },
+                    "uuid": "2effc9d6-1605-4da4-acb8-976e511f24c9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 74.0
+                    },
+                    "uuid": "2f46f062-16e8-4e81-9d2b-1b9c64f80577"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 78.0
+                    },
+                    "uuid": "2f8ecb9e-6c45-4d23-b2b1-90df0182d029"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 84.5
+                    },
+                    "uuid": "2ff27cd7-5e83-479c-b35d-7e2ab88e2e52"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 110.0
+                    },
+                    "uuid": "315f4081-5e2e-46f8-b764-e8fe1ddfeac4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 104.0
+                    },
+                    "uuid": "33b03ac2-89bd-4fea-ba52-607698eb7712"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 100.0
+                    },
+                    "uuid": "33c4d0c4-0f21-4392-bc98-d8e238829405"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 102.0
+                    },
+                    "uuid": "34c9eac3-d725-44f0-9f99-5ecca265083c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 67.05
+                    },
+                    "uuid": "35b3c1d2-11c0-48e0-a0b0-4e5ba21143e1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 66.0
+                    },
+                    "uuid": "3653d084-51ba-4329-9f72-92435c2f597a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 44.8,
+                        "y": 90.3
+                    },
+                    "uuid": "369e8eb0-555f-4c33-b8d3-302b0b2b1bea"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 44.0
+                    },
+                    "uuid": "373fb92f-b868-47b2-bad5-7920cd54e316"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 84.0
+                    },
+                    "uuid": "37a008fa-ff4d-4db5-99e3-775278972da6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.85,
+                        "y": 56.2
+                    },
+                    "uuid": "38afff56-a5cb-4467-8bdc-35e32db1f16b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 42.0
+                    },
+                    "uuid": "39a29c02-d1bb-479f-85c2-fcf6467f5aec"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.35,
+                        "y": 54.9
+                    },
+                    "uuid": "39a9edde-bab9-426b-bc6c-b780295e28c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 51.95,
+                        "y": 91.35
+                    },
+                    "uuid": "3bb56423-faf3-48e5-abf4-ff9163317146"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.1,
+                        "y": 53.75
+                    },
+                    "uuid": "3c9060d0-029c-46de-a455-f1ed6430167b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 110.0
+                    },
+                    "uuid": "3da65141-9e5e-436a-b7e1-e686fbc8b4bb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 72.6
+                    },
+                    "uuid": "3e42a943-0f57-4d26-8bcd-ca60a792254b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 83.75
+                    },
+                    "uuid": "3e8cf5d8-b4dc-4672-a7b1-ab5788f747e8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 96.0
+                    },
+                    "uuid": "3ea91e84-7b84-4879-abd0-12daf0805a81"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 55.35,
+                        "y": 98.0
+                    },
+                    "uuid": "3f039af0-1621-4f35-a534-48e4aeda930b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 88.0
+                    },
+                    "uuid": "3f1058f1-86f1-4eff-a1a3-a51191b83832"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.55,
+                        "y": 83.4
+                    },
+                    "uuid": "3f353ded-66af-4fed-bf6c-24398ad93ba4"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 86.0
+                    },
+                    "uuid": "404a2754-7b4b-4b5e-abe6-bae185b3be07"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.2,
+                        "y": 60.1
+                    },
+                    "uuid": "407968cf-6a79-4387-8365-265eef32ccfb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.75,
+                        "y": 67.65
+                    },
+                    "uuid": "40ea1e0e-5f9b-4cf8-bcea-d50a32673e50"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 106.0
+                    },
+                    "uuid": "410a4163-9330-48ed-b158-4130c5b19ed5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 52.0
+                    },
+                    "uuid": "430b0463-2fc9-4944-8c51-0b30372c308e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 70.0
+                    },
+                    "uuid": "44268f62-caf3-42d4-ad39-bf9591ba634a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 60.0
+                    },
+                    "uuid": "44fd9c54-8e43-45ca-acfa-b7f6fa68d447"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 82.0
+                    },
+                    "uuid": "45e5dcca-0e93-4bf1-9a5a-56e500523aff"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 80.0
+                    },
+                    "uuid": "46186c9a-f74c-42fd-9409-62c8f6366e91"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 90.0
+                    },
+                    "uuid": "46d61d87-4e83-4620-a4ab-a575b1841124"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 39.5,
+                        "y": 88.5
+                    },
+                    "uuid": "46ef67a6-f365-4362-bec1-a90a677e5073"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.35,
+                        "y": 91.35
+                    },
+                    "uuid": "4726c7ec-75a0-4555-82f5-0214ad793a36"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 106.0
+                    },
+                    "uuid": "4731ca69-610f-4a4b-b88a-4f0846265d02"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 70.0
+                    },
+                    "uuid": "48a6ac97-6a3f-4981-af4f-123f2c0131b9"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 110.0
+                    },
+                    "uuid": "48d7bdf9-c0bd-443b-8c55-c697c755a1fa"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 88.05
+                    },
+                    "uuid": "48edd745-af38-46a2-af73-98a4ee1dd48c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 64.9,
+                        "y": 86.1
+                    },
+                    "uuid": "49b999df-52c7-4d52-9887-858927edf2da"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.35,
+                        "y": 96.0
+                    },
+                    "uuid": "4b378524-0108-498a-b25b-dd98855ecd0b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 110.0
+                    },
+                    "uuid": "4bb3afb3-d772-4a0a-913b-ff707a52bcec"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 68.5
+                    },
+                    "uuid": "4c22b5eb-bae5-47f4-9200-63f2d1ee47ae"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 70.3,
+                        "y": 75.6
+                    },
+                    "uuid": "4c73b893-6be1-4270-bcdb-bcf4d39c473e"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 46.0
+                    },
+                    "uuid": "4d8dd789-f228-4454-876f-5ba4b3ce0b42"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 106.0
+                    },
+                    "uuid": "4e725de5-3d46-4ae6-858f-77412b4ef9c8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 48.0
+                    },
+                    "uuid": "4ee38f83-ab44-4c03-801f-4dfec45826c5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.25,
+                        "y": 89.4
+                    },
+                    "uuid": "4f9396a9-3b36-4641-a8f1-adeedd065b25"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 110.0
+                    },
+                    "uuid": "4f99c463-0c97-4e36-bd91-82f6cc8f7dbd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 76.0
+                    },
+                    "uuid": "50bec8aa-88a9-41a2-83f5-b4e852f5e44a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 110.0
+                    },
+                    "uuid": "50e0d596-fc59-4289-b73e-548b62876e54"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 102.0
+                    },
+                    "uuid": "51a2dccc-ccc5-43f0-a941-7150096404a8"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 110.0
+                    },
+                    "uuid": "51d37044-0db2-4155-91dc-c694a289b58d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 53.0
+                    },
+                    "uuid": "5356404a-441e-4367-a65a-d13bc2961a69"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 102.0
+                    },
+                    "uuid": "536d3bc2-6016-4a15-8400-a42a4b3e0764"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 86.0
+                    },
+                    "uuid": "555df0af-9d2c-4572-89db-594bfaae1523"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 85.9,
+                        "y": 50.25
+                    },
+                    "uuid": "56054138-3be3-4fb7-867c-40788062c4fc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 46.0
+                    },
+                    "uuid": "568c65cc-e924-433b-aedf-02136d1957d5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 38.0
+                    },
+                    "uuid": "56b82636-4b57-45fd-a9ed-37db54a46892"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 108.0
+                    },
+                    "uuid": "5764f28d-2f1a-483b-aa0a-d3deb18e1d31"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 110.0
+                    },
+                    "uuid": "579f2af9-dece-4d97-959e-39cfd2810cc0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 50.0
+                    },
+                    "uuid": "5849f9ac-5124-47d6-839b-462613740eda"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 104.0
+                    },
+                    "uuid": "59343750-3347-48c3-840e-d795e33a1fb1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 91.75,
+                        "y": 44.5
+                    },
+                    "uuid": "59a262e5-ebce-4db4-bb91-8e55fe46972f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 36.0
+                    },
+                    "uuid": "5a14240b-ab4b-42cb-afc5-011e3c7b8991"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 96.0
+                    },
+                    "uuid": "5cea6271-e5ca-446b-9380-575bc73941f1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 90.0
+                    },
+                    "uuid": "5cff83a1-58cc-4a7e-89cd-70e77992805b"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 104.0
+                    },
+                    "uuid": "5d0edc07-11b7-491f-837c-5922b227fda1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 96.0
+                    },
+                    "uuid": "5d57ac22-0097-4fd3-8c35-f17d7ba8dc47"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 106.0
+                    },
+                    "uuid": "5dbc846e-44b7-411e-9f7a-dc7b56001a5d"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 80.0
+                    },
+                    "uuid": "5ea64dee-d824-4fd1-a8d9-006513fdddf6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 102.0
+                    },
+                    "uuid": "5ec9aa22-d1d4-4db0-944d-c54827002ff7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 102.0
+                    },
+                    "uuid": "5ef31d8c-91ac-4256-88e6-1310a70a6aa3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.25,
+                        "y": 74.2375
+                    },
+                    "uuid": "5fd9fb15-9657-4dab-8bba-51ec8ed496a0"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 104.0
+                    },
+                    "uuid": "5fe66b45-3302-4af2-809e-914303352b12"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 110.0
+                    },
+                    "uuid": "60041d3e-2e5a-42bd-8670-06525ae3a47f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 86.25
+                    },
+                    "uuid": "6059bfbc-94f8-42d3-8657-c3238a9d3195"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 104.0
+                    },
+                    "uuid": "60dfa13c-9ffd-43c8-9c1b-dd15d7ffdfab"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 72.0
+                    },
+                    "uuid": "61920fff-3379-4b30-9b00-00078e08d355"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 108.0
+                    },
+                    "uuid": "64c60f67-32f0-4816-b2a7-fee134cf494c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.31,
+                        "y": 83.16
+                    },
+                    "uuid": "6554d389-f4fe-4cce-b5e9-9c267cff0727"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 87.85,
+                        "y": 61.4
+                    },
+                    "uuid": "65aabd92-b661-441a-9e60-bb6dbe2d2518"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 110.0
+                    },
+                    "uuid": "65ef3e9c-7598-47d7-afa9-fddc9a9b9c2c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 94.55
+                    },
+                    "uuid": "6600ca92-5463-4b2f-b218-eadd7f60d2a1"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 98.0
+                    },
+                    "uuid": "66a61c08-5a4e-4e92-b770-6529977d9722"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 98.0
+                    },
+                    "uuid": "66d0285a-c5fe-4559-abe6-3240fa616889"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 76.0
+                    },
+                    "uuid": "68a7c662-c9b9-4d4d-b0c1-bd177cd13b44"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 72.0
+                    },
+                    "uuid": "68c68d10-c78c-4c7a-8690-02a5f93abf89"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 70.0
+                    },
+                    "uuid": "68fae573-4b0f-44ec-ad72-6b22082312b6"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.9,
+                        "y": 50.15
+                    },
+                    "uuid": "68ff0584-bea4-4a51-85cf-50c72b66747a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6a0ee7e3-7506-4dd1-9149-f729304121c3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 96.0
+                    },
+                    "uuid": "6a4c8e35-5f0e-47ce-bf92-54a2fbea03e5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 42.6,
+                        "y": 88.2
+                    },
+                    "uuid": "6aaf585d-cfe7-4fae-9bf3-4d3b1737239c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 74.5
+                    },
+                    "uuid": "6abf7b91-820d-4c8b-b219-1e2892a23f65"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.7,
+                        "y": 67.05
+                    },
+                    "uuid": "6b0cb8cd-765f-4faa-a0c6-73ec6b57d6fe"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 88.75
+                    },
+                    "uuid": "6b0cf50b-c806-4ecf-b2d3-1fd2cd042507"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.15,
+                        "y": 51.9
+                    },
+                    "uuid": "6bace86b-d3c6-4188-87de-ee460c727bc5"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 100.0
+                    },
+                    "uuid": "6d460d64-6da9-4eaf-bd3d-a538a9aa7cbe"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 50.0
+                    },
+                    "uuid": "6d70b460-5c3e-4047-bf59-2d2988254f12"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 88.0
+                    },
+                    "uuid": "6d96fa2b-54fb-4887-a76a-7a97e7c179e7"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 106.5
+                    },
+                    "uuid": "6e7bc55c-9c97-4360-9fcd-49cf2bf82374"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 98.0
+                    },
+                    "uuid": "6eb2edc7-e604-4ea9-a1b3-bc290a531194"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 90.0
+                    },
+                    "uuid": "6f75f79f-ea86-472c-a354-8d5b5492786c"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 38.0
+                    },
+                    "uuid": "70818318-c56b-4097-a39c-f337bb778926"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 70.0
+                    },
+                    "uuid": "70abdee4-230a-4091-9744-78837fe3b00f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 96.0
+                    },
+                    "uuid": "7105fef8-45bd-4457-a83a-5357dda198fc"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.9,
+                        "y": 71.0
+                    },
+                    "uuid": "7122641a-8461-4356-916a-a2da33878b08"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 72.0
+                    },
+                    "uuid": "712c2cd1-dbcc-4da2-a6aa-e5cca1ce42f3"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 94.55
+                    },
+                    "uuid": "7218aa45-b368-47a5-a1a1-078111d45057"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 49.1,
+                        "y": 106.0
+                    },
+                    "uuid": "73189214-0561-4589-9a29-600bf674635f"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 90.0
+                    },
+                    "uuid": "760673d9-07f7-4109-8268-76450b8410ec"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 83.75
+                    },
+                    "uuid": "768c9632-96f4-4dc0-81fd-acb799a6e7de"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 94.55
+                    },
+                    "uuid": "77b136d7-f7f9-4ac8-9146-2544dfb20fcd"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 88.0
+                    },
+                    "uuid": "77d64844-69d4-4c25-ab2b-44b9acfbea00"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 74.0
+                    },
+                    "uuid": "780b647b-d587-4e50-9528-60eaf12a4beb"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 106.0
+                    },
+                    "uuid": "78b36fcd-26e8-4788-82b8-c7d4c91d3175"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        }
+    ]
+}

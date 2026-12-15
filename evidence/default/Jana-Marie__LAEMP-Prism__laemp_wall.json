@@ -1,0 +1,4039 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T19:39:45+0900",
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 203.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cc9e59"
+                },
+                {
+                    "description": "Pad 2 [GND] of C14 on B.Cu",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 65.93
+                    },
+                    "uuid": "b5922a52-d402-4825-ba38-7f557029daa8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 203.0
+                    },
+                    "uuid": "00000000-0000-0000-0000-000061cc9e59"
+                },
+                {
+                    "description": "Pad 2 [GND] of C41 on B.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 122.73
+                    },
+                    "uuid": "d4a77696-ae92-4294-9ff1-63fb96cac304"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1814 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 4.3577 mm",
+                    "pos": {
+                        "x": 100.281389,
+                        "y": 164.908707
+                    },
+                    "uuid": "2babf0b2-4f51-471c-886e-e5ff6f4f1378"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1770 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1770 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 0.0325 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 79.196803
+                    },
+                    "uuid": "abf3043a-36ad-4076-bce4-3989cd97e5a5"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1770 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 0.0062 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 164.904328
+                    },
+                    "uuid": "b3ff1bd9-d82e-4db5-ac79-06e6e801f7bd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 3.3941 mm",
+                    "pos": {
+                        "x": 102.7,
+                        "y": 21.1
+                    },
+                    "uuid": "bba46489-7b74-4703-b079-c6da14b4e863"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1814 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 19.999999
+                    },
+                    "uuid": "d4212305-3dc3-427d-90f6-2d904326a3ae"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 20.8153 mm",
+                    "pos": {
+                        "x": 100.281389,
+                        "y": 169.266389
+                    },
+                    "uuid": "c8ca8449-ce34-4edf-884f-36f2d9f0d2a8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 4.5086 mm",
+                    "pos": {
+                        "x": 139.7,
+                        "y": 61.991398
+                    },
+                    "uuid": "06a7a676-9f28-49a1-91bc-e60db1e42891"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 139.7,
+                        "y": 66.5
+                    },
+                    "uuid": "2871322f-193f-431d-9797-157df3b17ebf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.1192 mm",
+                    "pos": {
+                        "x": 138.908602,
+                        "y": 61.2
+                    },
+                    "uuid": "849c2cd7-61ec-4127-bf7a-346503effcde"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4327 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 108.25
+                    },
+                    "uuid": "45c04b57-8c28-403e-8d12-402e26bb8c35"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.8205 mm",
+                    "pos": {
+                        "x": 129.519841,
+                        "y": 107.280159
+                    },
+                    "uuid": "0fc12fbe-b257-46aa-b7d1-35c7887c0417"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3044 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.0
+                    },
+                    "uuid": "5f8bb8ea-8d5d-4f73-8f16-cc75542239ef"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 7.7206 mm",
+                    "pos": {
+                        "x": 100.877009,
+                        "y": 101.922991
+                    },
+                    "uuid": "18a6a6fa-7e7e-4839-abf8-d8ab2a813e55"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3675 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.6500 mm",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 123.7
+                    },
+                    "uuid": "21a4aa40-a413-4728-b54b-2a273a10a6e1"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2015 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.3748 mm",
+                    "pos": {
+                        "x": 131.038383,
+                        "y": 60.038384
+                    },
+                    "uuid": "27a921bb-fbc4-43c3-b7a1-7bf781fdf0ed"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4761 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 59.75
+                    },
+                    "uuid": "b11c56cf-7728-4653-85c7-0d5976738dfc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.2486 mm",
+                    "pos": {
+                        "x": 106.77,
+                        "y": 64.07
+                    },
+                    "uuid": "2df330af-f16f-4354-91aa-247f37aa3af7"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3137 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 42.0
+                    },
+                    "uuid": "d8fbb4bc-6c45-4923-8268-5e7f57072650"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.5478 mm",
+                    "pos": {
+                        "x": 110.487335,
+                        "y": 34.087335
+                    },
+                    "uuid": "36567b2b-b167-4eca-8b7e-c9ae4cffc61d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2314 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.0
+                    },
+                    "uuid": "5f8bb8ea-8d5d-4f73-8f16-cc75542239ef"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.6000 mm",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 105.8
+                    },
+                    "uuid": "3bbe6a1d-96f1-494a-b935-f7bb68461f0f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4679 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.0,
+                        "y": 70.0
+                    },
+                    "uuid": "d5a5948f-7931-41d6-8fd5-e74e7218ad6a"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 66.87
+                    },
+                    "uuid": "48dc974a-e1b5-4656-b1ee-1ed4f0c2896b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2172 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 126.0
+                    },
+                    "uuid": "d86667a5-9a10-430f-a40e-3466fec93016"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4000 mm",
+                    "pos": {
+                        "x": 127.022999,
+                        "y": 119.877001
+                    },
+                    "uuid": "4c9b0041-c237-4508-b32d-becd7ef44f6e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2849 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.0
+                    },
+                    "uuid": "5f8bb8ea-8d5d-4f73-8f16-cc75542239ef"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.7232 mm",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 94.158602
+                    },
+                    "uuid": "514e2018-feed-4760-81b4-3215fcc3bfa9"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3645 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.6300 mm",
+                    "pos": {
+                        "x": 124.53,
+                        "y": 84.6
+                    },
+                    "uuid": "527e84da-102a-4240-b27d-cf722b8e917f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2035 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.7419 mm",
+                    "pos": {
+                        "x": 130.513779,
+                        "y": 59.51378
+                    },
+                    "uuid": "6ae02bcb-3604-41e5-b2db-a152d39f147b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2054 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.7031 mm",
+                    "pos": {
+                        "x": 117.9,
+                        "y": 84.6
+                    },
+                    "uuid": "6bce7f86-eee2-4bd5-8ac3-4129582583ea"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3544 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 116.4,
+                        "y": 129.5
+                    },
+                    "uuid": "743073e6-fb42-4935-b0ad-3b453235ec35"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2120 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2235 mm",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 60.376519
+                    },
+                    "uuid": "749ed42b-adb8-413f-8052-91629915e47a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2093 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 83.75
+                    },
+                    "uuid": "60cc0ff5-6c6e-447a-94d0-f2097a7a55c7"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9886 mm",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 84.611398
+                    },
+                    "uuid": "77ea4a78-74d0-4ca7-bb89-2feb3d67e6c2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4665 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.1300 mm",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 123.67
+                    },
+                    "uuid": "7dfb1e42-571f-40d6-acff-2364f507ce9a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3675 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.1213 mm",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 124.35
+                    },
+                    "uuid": "81187da5-505d-4fd2-a9a7-f668bef8b9ee"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2172 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 126.0
+                    },
+                    "uuid": "d86667a5-9a10-430f-a40e-3466fec93016"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0888 mm",
+                    "pos": {
+                        "x": 128.5,
+                        "y": 118.4
+                    },
+                    "uuid": "850dfbc5-b138-4432-9e62-f81eb0f8d171"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2093 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 83.75
+                    },
+                    "uuid": "60cc0ff5-6c6e-447a-94d0-f2097a7a55c7"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.8646 mm",
+                    "pos": {
+                        "x": 110.611398,
+                        "y": 84.0
+                    },
+                    "uuid": "87961e6b-e09b-4093-9030-7369f46a2b2d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4002 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 59.75
+                    },
+                    "uuid": "b11c56cf-7728-4653-85c7-0d5976738dfc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0223 mm",
+                    "pos": {
+                        "x": 106.77,
+                        "y": 62.821398
+                    },
+                    "uuid": "8e026fee-5cf2-4f90-93b9-f250090d8b37"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4327 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 108.25
+                    },
+                    "uuid": "45c04b57-8c28-403e-8d12-402e26bb8c35"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.8000 mm",
+                    "pos": {
+                        "x": 130.1,
+                        "y": 106.7
+                    },
+                    "uuid": "92203fd9-b513-46a3-9b65-c104359a857e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4490 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 126.0
+                    },
+                    "uuid": "d86667a5-9a10-430f-a40e-3466fec93016"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4849 mm",
+                    "pos": {
+                        "x": 133.35,
+                        "y": 117.35
+                    },
+                    "uuid": "94d10b04-1002-452e-908f-bb06334cc0f8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2056 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.5860 mm",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 122.905993
+                    },
+                    "uuid": "95fd8d91-72dc-4f67-8cbd-49bc9c606d87"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3859 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9705 mm",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 56.8
+                    },
+                    "uuid": "a191ed31-8906-4d89-86cf-70c1c0f91c5c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4600 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0276 mm",
+                    "pos": {
+                        "x": 130.513779,
+                        "y": 57.486221
+                    },
+                    "uuid": "a6ddbc9c-4b7a-4b63-b418-68f12bfa3eca"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2015 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.2307 mm",
+                    "pos": {
+                        "x": 117.402835,
+                        "y": 84.102835
+                    },
+                    "uuid": "a6fcc0eb-3087-4d44-8615-401871c7210a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2142 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 42.0
+                    },
+                    "uuid": "d8fbb4bc-6c45-4923-8268-5e7f57072650"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.6263 mm",
+                    "pos": {
+                        "x": 117.75,
+                        "y": 41.6
+                    },
+                    "uuid": "a7d98c78-5051-4634-adae-c05a1e77e006"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2500 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 104.75,
+                        "y": 59.75
+                    },
+                    "uuid": "b11c56cf-7728-4653-85c7-0d5976738dfc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.1914 mm",
+                    "pos": {
+                        "x": 108.2,
+                        "y": 61.391398
+                    },
+                    "uuid": "ac0e8ce3-0c4f-43f9-9ab9-0ad4d5de4711"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4316 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 108.25
+                    },
+                    "uuid": "45c04b57-8c28-403e-8d12-402e26bb8c35"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2347 mm",
+                    "pos": {
+                        "x": 131.1,
+                        "y": 110.8
+                    },
+                    "uuid": "b4a9260f-2432-4ff1-b6a0-42aca1d10fcf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2142 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 42.0
+                    },
+                    "uuid": "d8fbb4bc-6c45-4923-8268-5e7f57072650"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.8286 mm",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 40.45
+                    },
+                    "uuid": "b7ff882f-f8ad-44d1-b071-a8ec3c1fc82b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2061 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 42.0
+                    },
+                    "uuid": "d8fbb4bc-6c45-4923-8268-5e7f57072650"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 13.7917 mm",
+                    "pos": {
+                        "x": 101.414866,
+                        "y": 49.993468
+                    },
+                    "uuid": "c1fe91a2-0647-4090-ad56-d89d9241486b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4427 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 70.0
+                    },
+                    "uuid": "7e3b3cf8-4aae-4b66-854b-9074464bdcac"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 4.7414 mm",
+                    "pos": {
+                        "x": 113.7,
+                        "y": 72.141398
+                    },
+                    "uuid": "c2351a36-f7de-49a2-98f2-25f842e89a80"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 7.6345 mm",
+                    "pos": {
+                        "x": 134.001601,
+                        "y": 144.222999
+                    },
+                    "uuid": "c2ee29a3-6080-4f91-a494-2f55d3ebde39"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3268 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 126.0
+                    },
+                    "uuid": "d86667a5-9a10-430f-a40e-3466fec93016"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 16.8660 mm",
+                    "pos": {
+                        "x": 138.8,
+                        "y": 139.4246
+                    },
+                    "uuid": "c2f66d6a-847a-47a7-b437-610af356cccf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2849 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.0
+                    },
+                    "uuid": "5f8bb8ea-8d5d-4f73-8f16-cc75542239ef"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 4.1586 mm",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 90.0
+                    },
+                    "uuid": "c8b29e06-4b17-4bf6-bdbd-dace57e07aaf"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3544 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.6263 mm",
+                    "pos": {
+                        "x": 116.4,
+                        "y": 127.0
+                    },
+                    "uuid": "c90f81af-6b36-409b-9ff6-3fcb16f11f97"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3768 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 126.0
+                    },
+                    "uuid": "d86667a5-9a10-430f-a40e-3466fec93016"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.8000 mm",
+                    "pos": {
+                        "x": 132.3,
+                        "y": 118.4
+                    },
+                    "uuid": "ca4fb951-33c5-41a7-ad60-ef171d3db06f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3075 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 113.25
+                    },
+                    "uuid": "c19a2b30-add0-46a9-9c13-d7e894817f81"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.2527 mm",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 112.9
+                    },
+                    "uuid": "d0df5f81-4fcf-4bc9-a1dd-e56e02c93b9c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2015 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.3572 mm",
+                    "pos": {
+                        "x": 115.736205,
+                        "y": 123.236205
+                    },
+                    "uuid": "d12cf073-e07e-4d46-840d-47e4948a2c76"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2023 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.6135 mm",
+                    "pos": {
+                        "x": 116.17,
+                        "y": 123.67
+                    },
+                    "uuid": "d295a690-bb27-4289-9e93-aee65068cbdb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 25.5786 mm",
+                    "pos": {
+                        "x": 139.4,
+                        "y": 149.621398
+                    },
+                    "uuid": "d95735c2-955f-42a8-b97a-fef6874c47dd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 200.0
+                    },
+                    "uuid": "dad3c410-69ad-426e-8b45-2f441ffadba3"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 14.7078 mm",
+                    "pos": {
+                        "x": 139.4,
+                        "y": 175.2
+                    },
+                    "uuid": "ded0a55b-1073-495b-813b-b8779f1b8ce2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2019 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.5849 mm",
+                    "pos": {
+                        "x": 117.196312,
+                        "y": 84.0
+                    },
+                    "uuid": "e9acd5b3-b3b2-484f-88a5-5f6bfd678bd0"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3137 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 42.0
+                    },
+                    "uuid": "d8fbb4bc-6c45-4923-8268-5e7f57072650"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.2214 mm",
+                    "pos": {
+                        "x": 115.708733,
+                        "y": 34.087335
+                    },
+                    "uuid": "ee538547-bb5f-40a5-bb1d-baae95959f85"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4778 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 70.0
+                    },
+                    "uuid": "7e3b3cf8-4aae-4b66-854b-9074464bdcac"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.9598 mm",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 73.0
+                    },
+                    "uuid": "f13d4e02-809d-452f-86c6-ea89c35b24ca"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3859 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.3500 mm",
+                    "pos": {
+                        "x": 131.2,
+                        "y": 54.45
+                    },
+                    "uuid": "f8d3e818-1bd3-47e9-8c88-fecde07281d8"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3990 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 108.25
+                    },
+                    "uuid": "45c04b57-8c28-403e-8d12-402e26bb8c35"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.9397 mm",
+                    "pos": {
+                        "x": 129.519841,
+                        "y": 109.21984
+                    },
+                    "uuid": "f90dd64e-e035-4457-84f4-4f888110d1ab"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4461 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 168.0
+                    },
+                    "uuid": "7812cfb6-9655-42c5-97dc-1ae1bd2610cf"
+                },
+                {
+                    "description": "Track [Net-(D1-Pad4)] on B.Cu, length 12.9000 mm",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 162.3
+                    },
+                    "uuid": "1a2a518a-11f3-445b-a431-3b8544b4367d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4814 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 154.0
+                    },
+                    "uuid": "2e60a6b8-0592-46af-8fc0-71697dd9b196"
+                },
+                {
+                    "description": "Track [Net-(D5-Pad4)] on B.Cu, length 3.7712 mm",
+                    "pos": {
+                        "x": 127.928759,
+                        "y": 146.1
+                    },
+                    "uuid": "664921bf-52b8-4f86-a2ed-b7be9f05a58d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4942 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 154.0
+                    },
+                    "uuid": "2e60a6b8-0592-46af-8fc0-71697dd9b196"
+                },
+                {
+                    "description": "Track [Net-(D5-Pad4)] on B.Cu, length 1.4142 mm",
+                    "pos": {
+                        "x": 131.7,
+                        "y": 146.1
+                    },
+                    "uuid": "f701ea11-d4b2-4bc5-bbc3-bce8718e5582"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 112.0
+                    },
+                    "uuid": "312b948d-560c-499f-8ccb-4f435888d06f"
+                },
+                {
+                    "description": "Track [Net-(D11-Pad4)] on B.Cu, length 8.9000 mm",
+                    "pos": {
+                        "x": 122.250012,
+                        "y": 115.449988
+                    },
+                    "uuid": "fffde78e-232d-4d75-86b2-7cb8b2ab5c7c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2745 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 112.0
+                    },
+                    "uuid": "312b948d-560c-499f-8ccb-4f435888d06f"
+                },
+                {
+                    "description": "Track [Net-(D14-Pad4)] on B.Cu, length 2.9698 mm",
+                    "pos": {
+                        "x": 116.727722,
+                        "y": 110.5
+                    },
+                    "uuid": "38a8d673-3133-47d4-9231-4f27b5b074f4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4000 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 98.0
+                    },
+                    "uuid": "5058348c-32f3-4102-a4e4-1e82f2768116"
+                },
+                {
+                    "description": "Track [Net-(D17-Pad4)] on B.Cu, length 7.0000 mm",
+                    "pos": {
+                        "x": 133.1,
+                        "y": 102.5
+                    },
+                    "uuid": "0b721e08-bfbc-4046-9d5f-57d3fb91f928"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3903 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 98.0
+                    },
+                    "uuid": "5058348c-32f3-4102-a4e4-1e82f2768116"
+                },
+                {
+                    "description": "Track [Net-(D17-Pad4)] on B.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 134.4,
+                        "y": 101.2
+                    },
+                    "uuid": "548d2b1d-9058-4427-a075-506f31f257c6"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3903 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 98.0
+                    },
+                    "uuid": "5058348c-32f3-4102-a4e4-1e82f2768116"
+                },
+                {
+                    "description": "Track [Net-(D17-Pad4)] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 136.9,
+                        "y": 101.2
+                    },
+                    "uuid": "a8eab870-43b6-4dd6-9b7f-8109745f4041"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2801 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 98.0
+                    },
+                    "uuid": "5058348c-32f3-4102-a4e4-1e82f2768116"
+                },
+                {
+                    "description": "Track [Net-(D19-Pad4)] on B.Cu, length 4.8083 mm",
+                    "pos": {
+                        "x": 130.944353,
+                        "y": 91.5
+                    },
+                    "uuid": "83729ae3-4826-4f1d-b586-4c8b49368d6b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2801 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 98.0
+                    },
+                    "uuid": "5058348c-32f3-4102-a4e4-1e82f2768116"
+                },
+                {
+                    "description": "Track [Net-(D19-Pad4)] on B.Cu, length 1.9056 mm",
+                    "pos": {
+                        "x": 134.344353,
+                        "y": 94.9
+                    },
+                    "uuid": "f8554684-0257-40c0-85d3-ed80ed8a3cbb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4456 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 83.75
+                    },
+                    "uuid": "60cc0ff5-6c6e-447a-94d0-f2097a7a55c7"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 1.7387 mm",
+                    "pos": {
+                        "x": 109.9,
+                        "y": 82.3
+                    },
+                    "uuid": "07d67354-2f31-4688-84f9-c78d8173f73f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4933 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 83.75
+                    },
+                    "uuid": "60cc0ff5-6c6e-447a-94d0-f2097a7a55c7"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 4.0086 mm",
+                    "pos": {
+                        "x": 113.908602,
+                        "y": 82.3
+                    },
+                    "uuid": "af5e082c-f6a7-4c63-acc5-3277d420b4ae"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4645 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 3.0086 mm",
+                    "pos": {
+                        "x": 114.9,
+                        "y": 78.3
+                    },
+                    "uuid": "b93b30c9-1988-4940-b0de-e5c0fbe9e6cb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2105 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 80.5
+                    },
+                    "uuid": "4479a794-2d7b-4540-9a0a-be6a92485855"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 5.7080 mm",
+                    "pos": {
+                        "x": 122.254012,
+                        "y": 76.654012
+                    },
+                    "uuid": "c4d97e29-4300-4520-9366-edbdee93f48a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3877 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "826678d4-fd2b-4d09-bb53-99f6558414e0"
+                },
+                {
+                    "description": "Track [Net-(D33-Pad4)] on B.Cu, length 4.3348 mm",
+                    "pos": {
+                        "x": 115.134763,
+                        "y": 59.5
+                    },
+                    "uuid": "5189d377-778c-440f-8ce4-0c39fab3f57e"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3094 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "826678d4-fd2b-4d09-bb53-99f6558414e0"
+                },
+                {
+                    "description": "Track [Net-(D33-Pad4)] on B.Cu, length 4.2426 mm",
+                    "pos": {
+                        "x": 118.134763,
+                        "y": 62.5
+                    },
+                    "uuid": "c56b6365-3459-4cbe-b0bc-a0398a1e14b2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3340 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "826678d4-fd2b-4d09-bb53-99f6558414e0"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 6.3640 mm",
+                    "pos": {
+                        "x": 122.5,
+                        "y": 50.1
+                    },
+                    "uuid": "43d0dacf-812a-40f6-90e1-0fcae7e00427"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2943 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 56.0
+                    },
+                    "uuid": "826678d4-fd2b-4d09-bb53-99f6558414e0"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 6.7254 mm",
+                    "pos": {
+                        "x": 115.774594,
+                        "y": 50.1
+                    },
+                    "uuid": "636a4512-9a94-4eb5-b725-e92f9d774343"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4322 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 58.75
+                    },
+                    "uuid": "fbf6765f-99ac-49ff-a3ee-4ff2293ac27c"
+                },
+                {
+                    "description": "Pad 1 [VBUS] of C11 on B.Cu",
+                    "pos": {
+                        "x": 136.83,
+                        "y": 61.2
+                    },
+                    "uuid": "1ba23b8e-8c34-4209-92e2-70eabba6ee14"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3288 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 131.0,
+                        "y": 70.0
+                    },
+                    "uuid": "d5a5948f-7931-41d6-8fd5-e74e7218ad6a"
+                },
+                {
+                    "description": "Pad 1 [VBUS] of C14 on B.Cu",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 66.87
+                    },
+                    "uuid": "223120eb-27cf-4d07-b127-2a6490e26bae"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4773 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.0
+                    },
+                    "uuid": "5f8bb8ea-8d5d-4f73-8f16-cc75542239ef"
+                },
+                {
+                    "description": "Pad 4 [Net-(D16-Pad4)] of D16 on B.Cu",
+                    "pos": {
+                        "x": 115.648959,
+                        "y": 103.136218
+                    },
+                    "uuid": "a3c979ab-3262-4a16-9b70-5cc13681c97b"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4317 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 126.0
+                    },
+                    "uuid": "81098c9e-f8f8-4907-b197-22ff875f1d98"
+                },
+                {
+                    "description": "Pad 1 [VBUS] of C41 on B.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 123.67
+                    },
+                    "uuid": "eb0f2663-bfdf-4a46-b286-213d23e3d3cd"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4853 mm)",
+            "items": [
+                {
+                    "description": "Circle on Edge.Cuts",
+                    "pos": {
+                        "x": 133.25,
+                        "y": 29.5
+                    },
+                    "uuid": "212e52b2-9c83-412d-94d8-a5194a1c19d5"
+                },
+                {
+                    "description": "Pad 1 [GND] of J2 on B.Cu",
+                    "pos": {
+                        "x": 128.25,
+                        "y": 28.515
+                    },
+                    "uuid": "9e321569-1454-43aa-97b2-3a9d88a70a1c"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.9779 mm",
+                    "pos": {
+                        "x": 100.772999,
+                        "y": 144.042999
+                    },
+                    "uuid": "8fd93906-40cb-4d39-a0d6-8d0f5fcf5c01"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.3740 mm",
+                    "pos": {
+                        "x": 104.6,
+                        "y": 105.8
+                    },
+                    "uuid": "697fe063-3f61-4af8-9e92-d4f79be169d4"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1642 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.1032 mm",
+                    "pos": {
+                        "x": 100.772999,
+                        "y": 81.501601
+                    },
+                    "uuid": "1e4a1739-fbcb-4101-8bb4-4a741cb898fb"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 0.0325 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 79.196803
+                    },
+                    "uuid": "abf3043a-36ad-4076-bce4-3989cd97e5a5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4343 mm",
+                    "pos": {
+                        "x": 100.72701,
+                        "y": 50.681324
+                    },
+                    "uuid": "d6703df1-6255-40dc-9729-439d5a4a2bc1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0586 mm",
+                    "pos": {
+                        "x": 116.341398,
+                        "y": 64.7
+                    },
+                    "uuid": "6fb03655-143d-4db6-a7d3-37b732b3823c"
+                },
+                {
+                    "description": "Pad 2 [GND] of C23 on B.Cu",
+                    "pos": {
+                        "x": 116.87,
+                        "y": 65.4
+                    },
+                    "uuid": "e0a187dd-5070-4a7f-92a5-5f01dc0d6a21"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.6175 mm",
+                    "pos": {
+                        "x": 129.07,
+                        "y": 49.2
+                    },
+                    "uuid": "3865a852-8375-4606-809e-f25068e998fb"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 129.9,
+                        "y": 49.591398
+                    },
+                    "uuid": "49f4d4d4-7474-4bb9-a342-6776d934aa8f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.8746 mm",
+                    "pos": {
+                        "x": 133.927001,
+                        "y": 78.848399
+                    },
+                    "uuid": "7b5eb791-14dd-4f8b-9d81-55fbfb0198a8"
+                },
+                {
+                    "description": "Pad 4 [Net-(D24-Pad4)] of D24 on B.Cu",
+                    "pos": {
+                        "x": 132.8,
+                        "y": 79.65
+                    },
+                    "uuid": "aebbe4a9-8276-47f3-ab49-db454bafd386"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D31-Pad4)] of D31 on B.Cu",
+                    "pos": {
+                        "x": 138.8,
+                        "y": 62.75
+                    },
+                    "uuid": "7ced5e86-299f-4bb5-bb14-7833375ffcd6"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.1192 mm",
+                    "pos": {
+                        "x": 138.908602,
+                        "y": 61.2
+                    },
+                    "uuid": "849c2cd7-61ec-4127-bf7a-346503effcde"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-Pad4)] on B.Cu, length 5.3860 mm",
+                    "pos": {
+                        "x": 108.662991,
+                        "y": 165.777011
+                    },
+                    "uuid": "51458af1-0643-4ade-b9d0-234b616f4f15"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 108.35,
+                        "y": 165.3
+                    },
+                    "uuid": "7b633069-15e7-469d-9ced-ad8bd45a7acd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 129.9,
+                        "y": 49.591398
+                    },
+                    "uuid": "49f4d4d4-7474-4bb9-a342-6776d934aa8f"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.5132 mm",
+                    "pos": {
+                        "x": 129.07,
+                        "y": 49.817514
+                    },
+                    "uuid": "d2a19b39-e1c6-425f-94f0-0090ae45c9e4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9786 mm",
+                    "pos": {
+                        "x": 110.1,
+                        "y": 33.7
+                    },
+                    "uuid": "7c608f39-4640-4cc3-b254-1a97a6bf5f8c"
+                },
+                {
+                    "description": "Track [Net-(D40-Pad4)] on B.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 110.7,
+                        "y": 33.6
+                    },
+                    "uuid": "872f5fbc-c003-40e8-8433-33531beae166"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.0382 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 81.528602
+                    },
+                    "uuid": "0105d941-5d5a-4d59-affb-f30e1bb44e51"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-Pad4)] on B.Cu, length 5.3860 mm",
+                    "pos": {
+                        "x": 108.662991,
+                        "y": 165.777011
+                    },
+                    "uuid": "51458af1-0643-4ade-b9d0-234b616f4f15"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.4286 mm",
+                    "pos": {
+                        "x": 104.271398,
+                        "y": 165.3
+                    },
+                    "uuid": "861243cf-399d-4bb0-a8b4-33c9e4e5ed9d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.1746 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 105.174594
+                    },
+                    "uuid": "04f2e26f-5c63-4ec2-ac3e-3302b942de6d"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 24.4160 mm",
+                    "pos": {
+                        "x": 100.772999,
+                        "y": 119.627001
+                    },
+                    "uuid": "c9cfdd33-cfc4-4169-89a0-5ca24235548d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-Pad4)] on B.Cu, length 5.3860 mm",
+                    "pos": {
+                        "x": 108.662991,
+                        "y": 165.777011
+                    },
+                    "uuid": "51458af1-0643-4ade-b9d0-234b616f4f15"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0809 mm",
+                    "pos": {
+                        "x": 102.8,
+                        "y": 163.828602
+                    },
+                    "uuid": "cd14c8e2-f8cd-4719-b2b7-20427483d189"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.9554 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 94.125406
+                    },
+                    "uuid": "8d7ce083-660c-4822-a9fe-7a9920cea1aa"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1416 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.3572 mm",
+                    "pos": {
+                        "x": 115.736205,
+                        "y": 123.236205
+                    },
+                    "uuid": "d12cf073-e07e-4d46-840d-47e4948a2c76"
+                },
+                {
+                    "description": "Pad 2 [GND] of C41 on B.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 122.73
+                    },
+                    "uuid": "d4a77696-ae92-4294-9ff1-63fb96cac304"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.0223 mm",
+                    "pos": {
+                        "x": 106.77,
+                        "y": 62.821398
+                    },
+                    "uuid": "8e026fee-5cf2-4f90-93b9-f250090d8b37"
+                },
+                {
+                    "description": "Pad 4 [Net-(D32-Pad4)] of D32 on B.Cu",
+                    "pos": {
+                        "x": 109.3,
+                        "y": 60.9
+                    },
+                    "uuid": "d8a92c96-71c8-45a2-b09a-34112cb1a1a5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1677 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.6135 mm",
+                    "pos": {
+                        "x": 116.17,
+                        "y": 123.67
+                    },
+                    "uuid": "d295a690-bb27-4289-9e93-aee65068cbdb"
+                },
+                {
+                    "description": "Pad 2 [GND] of C41 on B.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 122.73
+                    },
+                    "uuid": "d4a77696-ae92-4294-9ff1-63fb96cac304"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1642 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.2403 mm",
+                    "pos": {
+                        "x": 100.772999,
+                        "y": 79.398399
+                    },
+                    "uuid": "90cb83dc-1a11-45a5-97ad-621fae129bf9"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.8463 mm",
+                    "pos": {
+                        "x": 101.321398,
+                        "y": 108.6
+                    },
+                    "uuid": "93f9a4ec-6178-4177-96ea-b1e29968ed97"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D35-Pad4)] of D35 on B.Cu",
+                    "pos": {
+                        "x": 101.85,
+                        "y": 51.4
+                    },
+                    "uuid": "0e15ff48-3859-4519-ab74-b60c0295e4a5"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4343 mm",
+                    "pos": {
+                        "x": 100.72701,
+                        "y": 50.681324
+                    },
+                    "uuid": "d6703df1-6255-40dc-9729-439d5a4a2bc1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1373 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D40-Pad4)] on B.Cu, length 13.0500 mm",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 33.6
+                    },
+                    "uuid": "72dc69d7-cb08-41fc-8f51-d52fd24fc6d7"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.8363 mm",
+                    "pos": {
+                        "x": 118.421398,
+                        "y": 36.8
+                    },
+                    "uuid": "957c3c6b-7d30-414d-8d06-ae7da1e49865"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9728 mm",
+                    "pos": {
+                        "x": 101.414866,
+                        "y": 49.993468
+                    },
+                    "uuid": "d721a77a-1676-4f8f-b608-96c1d2063666"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 12.5968 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 94.125406
+                    },
+                    "uuid": "980124dd-3bf4-462f-9ff4-1300576a994a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 7.9000 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 88.17
+                    },
+                    "uuid": "0731282d-d301-44e9-9695-aa41790843fa"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1642 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.1032 mm",
+                    "pos": {
+                        "x": 100.772999,
+                        "y": 81.501601
+                    },
+                    "uuid": "1e4a1739-fbcb-4101-8bb4-4a741cb898fb"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1677 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.8061 mm",
+                    "pos": {
+                        "x": 108.8,
+                        "y": 87.6
+                    },
+                    "uuid": "253b9a93-2e8d-4cf3-ba9b-71ba91ed7a3a"
+                },
+                {
+                    "description": "Pad 2 [GND] of C34 on B.Cu",
+                    "pos": {
+                        "x": 109.5,
+                        "y": 87.23
+                    },
+                    "uuid": "9f8fb3b3-4c1e-4be1-92c7-385b47625b20"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of D27 on B.Cu",
+                    "pos": {
+                        "x": 113.85,
+                        "y": 80.7
+                    },
+                    "uuid": "1287f64d-a4ec-464d-998f-4b7673ec164e"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 1.4020 mm",
+                    "pos": {
+                        "x": 114.9,
+                        "y": 81.308602
+                    },
+                    "uuid": "3171fe3f-4895-44e6-af54-c9611ed456f1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2535 mm",
+                    "pos": {
+                        "x": 115.206532,
+                        "y": 49.993468
+                    },
+                    "uuid": "26aecd4f-800f-4370-9489-53492efcd53e"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 13.4246 mm",
+                    "pos": {
+                        "x": 101.979521,
+                        "y": 50.470479
+                    },
+                    "uuid": "fe77b70b-a98d-432a-aee9-8459b913e691"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 2.3278 mm",
+                    "pos": {
+                        "x": 116.545988,
+                        "y": 76.654012
+                    },
+                    "uuid": "7e2fc4bb-4899-47ab-b0f8-cb21f1b1b29a"
+                },
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 7.3125 mm",
+                    "pos": {
+                        "x": 115.077001,
+                        "y": 76.327001
+                    },
+                    "uuid": "b2548020-3ce4-4fdc-9a64-8fcd2e6de413"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.5478 mm",
+                    "pos": {
+                        "x": 110.487335,
+                        "y": 34.087335
+                    },
+                    "uuid": "36567b2b-b167-4eca-8b7e-c9ae4cffc61d"
+                },
+                {
+                    "description": "Track [Net-(D40-Pad4)] on B.Cu, length 13.0500 mm",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 33.6
+                    },
+                    "uuid": "72dc69d7-cb08-41fc-8f51-d52fd24fc6d7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of D26 on B.Cu",
+                    "pos": {
+                        "x": 104.85,
+                        "y": 80.45
+                    },
+                    "uuid": "13827540-b9cc-43c1-8c88-0ab2663b2b3c"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 4.1960 mm",
+                    "pos": {
+                        "x": 105.872999,
+                        "y": 81.427001
+                    },
+                    "uuid": "8660f1d6-3316-4de4-a570-31f9d07e46b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C40 on B.Cu",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 131.33
+                    },
+                    "uuid": "11da1bb9-4f69-4b5f-971f-e779a6acea21"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.3046 mm",
+                    "pos": {
+                        "x": 115.322999,
+                        "y": 131.881601
+                    },
+                    "uuid": "dfb91d3a-5384-4e08-9474-65c74d6855bd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.0281 mm",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 118.9
+                    },
+                    "uuid": "9991f477-d48e-4c57-a7a3-f973b717bdbb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.1089 mm",
+                    "pos": {
+                        "x": 100.877009,
+                        "y": 94.202415
+                    },
+                    "uuid": "e8afcab6-de9c-4817-8bef-e17660351ece"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1770 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-Pad4)] on B.Cu, length 5.3860 mm",
+                    "pos": {
+                        "x": 108.662991,
+                        "y": 165.777011
+                    },
+                    "uuid": "51458af1-0643-4ade-b9d0-234b616f4f15"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 165.3
+                    },
+                    "uuid": "a6a9442d-fd87-4a0b-b033-66e2cf87c64c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D22-Pad4)] on B.Cu, length 1.0932 mm",
+                    "pos": {
+                        "x": 116.967822,
+                        "y": 84.427011
+                    },
+                    "uuid": "677eb441-07e4-425e-8392-d8213b082473"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.5849 mm",
+                    "pos": {
+                        "x": 117.196312,
+                        "y": 84.0
+                    },
+                    "uuid": "e9acd5b3-b3b2-484f-88a5-5f6bfd678bd0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1843 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D22-Pad4)] on B.Cu, length 1.0932 mm",
+                    "pos": {
+                        "x": 116.967822,
+                        "y": 84.427011
+                    },
+                    "uuid": "677eb441-07e4-425e-8392-d8213b082473"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.2307 mm",
+                    "pos": {
+                        "x": 117.402835,
+                        "y": 84.102835
+                    },
+                    "uuid": "a6fcc0eb-3087-4d44-8615-401871c7210a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1373 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D40-Pad4)] on B.Cu, length 13.0500 mm",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 33.6
+                    },
+                    "uuid": "72dc69d7-cb08-41fc-8f51-d52fd24fc6d7"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.2214 mm",
+                    "pos": {
+                        "x": 115.708733,
+                        "y": 34.087335
+                    },
+                    "uuid": "ee538547-bb5f-40a5-bb1d-baae95959f85"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.7500 mm",
+                    "pos": {
+                        "x": 100.722999,
+                        "y": 108.001601
+                    },
+                    "uuid": "f071bfb5-e07a-4f59-8d46-49a52b27889f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1884 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C3 on B.Cu",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 101.13
+                    },
+                    "uuid": "2563cd78-41fb-4588-9900-bd5ffb6d88a6"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.7354 mm",
+                    "pos": {
+                        "x": 118.57,
+                        "y": 102.07
+                    },
+                    "uuid": "a82aead3-1c28-4bb1-af24-ec0cc6d09193"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D2-Pad4)] on B.Cu, length 5.3860 mm",
+                    "pos": {
+                        "x": 108.662991,
+                        "y": 165.777011
+                    },
+                    "uuid": "51458af1-0643-4ade-b9d0-234b616f4f15"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.6500 mm",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 165.3
+                    },
+                    "uuid": "aa4d1d72-ad48-4aa1-b9f7-02a884bb13e1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 1.9035 mm",
+                    "pos": {
+                        "x": 123.6,
+                        "y": 78.0
+                    },
+                    "uuid": "ab78d70f-0ac6-42cf-babb-82f736222679"
+                },
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 7.3125 mm",
+                    "pos": {
+                        "x": 115.077001,
+                        "y": 76.327001
+                    },
+                    "uuid": "b2548020-3ce4-4fdc-9a64-8fcd2e6de413"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 7.3125 mm",
+                    "pos": {
+                        "x": 115.077001,
+                        "y": 76.327001
+                    },
+                    "uuid": "b2548020-3ce4-4fdc-9a64-8fcd2e6de413"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 5.7080 mm",
+                    "pos": {
+                        "x": 122.254012,
+                        "y": 76.654012
+                    },
+                    "uuid": "c4d97e29-4300-4520-9366-edbdee93f48a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1843 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.2307 mm",
+                    "pos": {
+                        "x": 117.402835,
+                        "y": 84.102835
+                    },
+                    "uuid": "a6fcc0eb-3087-4d44-8615-401871c7210a"
+                },
+                {
+                    "description": "Track [Net-(D22-Pad4)] on B.Cu, length 4.9448 mm",
+                    "pos": {
+                        "x": 112.022989,
+                        "y": 84.427011
+                    },
+                    "uuid": "e27f3734-6699-4eaf-9bec-969dfdcd8c6a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.5849 mm",
+                    "pos": {
+                        "x": 117.196312,
+                        "y": 84.0
+                    },
+                    "uuid": "e9acd5b3-b3b2-484f-88a5-5f6bfd678bd0"
+                },
+                {
+                    "description": "Track [Net-(D22-Pad4)] on B.Cu, length 1.0225 mm",
+                    "pos": {
+                        "x": 111.3,
+                        "y": 85.15
+                    },
+                    "uuid": "eae523f7-ed4a-40e8-ac0d-595450787a5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1448 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 3.1875 mm",
+                    "pos": {
+                        "x": 122.562463,
+                        "y": 76.5
+                    },
+                    "uuid": "0f726bd6-60c5-40ae-afa3-84d5e8133630"
+                },
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 5.7080 mm",
+                    "pos": {
+                        "x": 122.254012,
+                        "y": 76.654012
+                    },
+                    "uuid": "c4d97e29-4300-4520-9366-edbdee93f48a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D14-Pad4)] on B.Cu, length 6.3600 mm",
+                    "pos": {
+                        "x": 102.9,
+                        "y": 106.3
+                    },
+                    "uuid": "1644925e-e166-433d-b194-7b2a1786cc77"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.6000 mm",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 105.8
+                    },
+                    "uuid": "3bbe6a1d-96f1-494a-b935-f7bb68461f0f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.3586 mm",
+                    "pos": {
+                        "x": 128.541398,
+                        "y": 48.5
+                    },
+                    "uuid": "4083ed00-38ae-4d5a-8dd6-363f798fdc84"
+                },
+                {
+                    "description": "Pad 2 [GND] of C20 on B.Cu",
+                    "pos": {
+                        "x": 129.07,
+                        "y": 49.2
+                    },
+                    "uuid": "b3188816-09d3-439c-98ae-910a6de4a3be"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1743 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.8284 mm",
+                    "pos": {
+                        "x": 108.8,
+                        "y": 110.6
+                    },
+                    "uuid": "46b2da9b-f25f-40d0-bae8-be60a1cafa29"
+                },
+                {
+                    "description": "Pad 2 [Net-(D13-Pad4)] of D14 on B.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 110.35
+                    },
+                    "uuid": "7da6d787-a27d-4ba6-aa89-7b9426753ff2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1889 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 129.9,
+                        "y": 49.591398
+                    },
+                    "uuid": "49f4d4d4-7474-4bb9-a342-6776d934aa8f"
+                },
+                {
+                    "description": "Pad 4 [Net-(D36-Pad4)] of D36 on B.Cu",
+                    "pos": {
+                        "x": 130.2,
+                        "y": 50.95
+                    },
+                    "uuid": "9772b5f0-9f33-4297-93ab-ede2902124cb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 3.6046 mm",
+                    "pos": {
+                        "x": 128.922999,
+                        "y": 103.722999
+                    },
+                    "uuid": "4a1bd042-7ac8-4709-9cee-293dac02aec2"
+                },
+                {
+                    "description": "Pad 2 [GND] of C6 on B.Cu",
+                    "pos": {
+                        "x": 125.87,
+                        "y": 104.4
+                    },
+                    "uuid": "e6d99182-9a21-4506-a8ec-fcce3c9d563f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4000 mm",
+                    "pos": {
+                        "x": 127.022999,
+                        "y": 119.877001
+                    },
+                    "uuid": "4c9b0041-c237-4508-b32d-becd7ef44f6e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C31 on B.Cu",
+                    "pos": {
+                        "x": 126.27,
+                        "y": 119.2
+                    },
+                    "uuid": "98a4e441-3ec5-4e2f-8a52-6cf7a9f3002e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.1914 mm",
+                    "pos": {
+                        "x": 108.2,
+                        "y": 61.391398
+                    },
+                    "uuid": "ac0e8ce3-0c4f-43f9-9ab9-0ad4d5de4711"
+                },
+                {
+                    "description": "Pad 4 [Net-(D32-Pad4)] of D32 on B.Cu",
+                    "pos": {
+                        "x": 109.3,
+                        "y": 60.9
+                    },
+                    "uuid": "d8a92c96-71c8-45a2-b09a-34112cb1a1a5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1460 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.1089 mm",
+                    "pos": {
+                        "x": 100.722999,
+                        "y": 105.251595
+                    },
+                    "uuid": "4df56c8b-25a5-4126-8166-df335c02d879"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1914 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.6175 mm",
+                    "pos": {
+                        "x": 129.07,
+                        "y": 49.2
+                    },
+                    "uuid": "3865a852-8375-4606-809e-f25068e998fb"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.1586 mm",
+                    "pos": {
+                        "x": 129.2,
+                        "y": 50.291398
+                    },
+                    "uuid": "add87cee-43bb-44b4-8860-5664c2ec7b77"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2000 mm",
+                    "pos": {
+                        "x": 100.822999,
+                        "y": 165.05
+                    },
+                    "uuid": "53eb90bf-6a0a-4e24-a8e2-69d730088d65"
+                },
+                {
+                    "description": "Pad 2 [Net-(D2-Pad4)] of D25 on B.Cu",
+                    "pos": {
+                        "x": 101.65,
+                        "y": 163.95
+                    },
+                    "uuid": "f4ceb004-ffb4-472e-8b5a-9c4d4cce3bc8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.8286 mm",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 40.45
+                    },
+                    "uuid": "b7ff882f-f8ad-44d1-b071-a8ec3c1fc82b"
+                },
+                {
+                    "description": "Pad 4 [Net-(D39-Pad4)] of D39 on B.Cu",
+                    "pos": {
+                        "x": 117.75,
+                        "y": 39.4
+                    },
+                    "uuid": "d6947100-58b3-4c9c-b7d9-dfc4b6f58c45"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.1089 mm",
+                    "pos": {
+                        "x": 100.8,
+                        "y": 102.0
+                    },
+                    "uuid": "bf3f2f8b-374a-402c-9535-545bd1c1e241"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 13.7917 mm",
+                    "pos": {
+                        "x": 101.414866,
+                        "y": 49.993468
+                    },
+                    "uuid": "c1fe91a2-0647-4090-ad56-d89d9241486b"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 13.4246 mm",
+                    "pos": {
+                        "x": 101.979521,
+                        "y": 50.470479
+                    },
+                    "uuid": "fe77b70b-a98d-432a-aee9-8459b913e691"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [VBUS] of D28 on B.Cu",
+                    "pos": {
+                        "x": 121.05,
+                        "y": 75.6
+                    },
+                    "uuid": "4f988239-4dbd-4c14-941e-0d84d3f7896e"
+                },
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 7.3125 mm",
+                    "pos": {
+                        "x": 115.077001,
+                        "y": 76.327001
+                    },
+                    "uuid": "b2548020-3ce4-4fdc-9a64-8fcd2e6de413"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D24-Pad4)] on B.Cu, length 5.7080 mm",
+                    "pos": {
+                        "x": 122.254012,
+                        "y": 76.654012
+                    },
+                    "uuid": "c4d97e29-4300-4520-9366-edbdee93f48a"
+                },
+                {
+                    "description": "Track [Net-(D27-Pad4)] on B.Cu, length 0.2447 mm",
+                    "pos": {
+                        "x": 122.389464,
+                        "y": 76.327001
+                    },
+                    "uuid": "d7a79bc6-421a-42d8-892f-d45f994c34d6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D30-Pad4)] on B.Cu, length 6.3286 mm",
+                    "pos": {
+                        "x": 127.351401,
+                        "y": 65.379999
+                    },
+                    "uuid": "631af932-3037-42ba-bbda-83f0e7a592d3"
+                },
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 6.6343 mm",
+                    "pos": {
+                        "x": 127.165699,
+                        "y": 65.000001
+                    },
+                    "uuid": "76f23176-fc6d-4462-81b1-b704fb0868ad"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 6.6343 mm",
+                    "pos": {
+                        "x": 127.165699,
+                        "y": 65.000001
+                    },
+                    "uuid": "76f23176-fc6d-4462-81b1-b704fb0868ad"
+                },
+                {
+                    "description": "Track [Net-(D30-Pad4)] on B.Cu, length 2.7153 mm",
+                    "pos": {
+                        "x": 133.679999,
+                        "y": 65.379999
+                    },
+                    "uuid": "82030ebe-2af2-4ff6-97a8-7ff9a754f77b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1948 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-Pad4)] of D25 on B.Cu",
+                    "pos": {
+                        "x": 101.65,
+                        "y": 163.95
+                    },
+                    "uuid": "f4ceb004-ffb4-472e-8b5a-9c4d4cce3bc8"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.4730 mm",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 165.127001
+                    },
+                    "uuid": "f8279a6e-65d3-4912-8230-d2becd35c380"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1948 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D2-Pad4)] of D25 on B.Cu",
+                    "pos": {
+                        "x": 101.65,
+                        "y": 163.95
+                    },
+                    "uuid": "f4ceb004-ffb4-472e-8b5a-9c4d4cce3bc8"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.6230 mm",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 161.15
+                    },
+                    "uuid": "f941df0b-ee4b-43bf-bf78-09491735ff0c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 55.6968 mm",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 23.5
+                    },
+                    "uuid": "b8cb5eb5-87cd-4471-a625-03431e4ba8bc"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.4467 mm",
+                    "pos": {
+                        "x": 100.72701,
+                        "y": 52.115612
+                    },
+                    "uuid": "fc664991-bdd1-4a7c-a677-b90bd87e6986"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1475 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D10-Pad4)] of D10 on B.Cu",
+                    "pos": {
+                        "x": 125.55,
+                        "y": 114.15
+                    },
+                    "uuid": "9fbb68e6-7b65-4823-be61-83e9759a12a8"
+                },
+                {
+                    "description": "Track [Net-(D11-Pad4)] on B.Cu, length 2.8991 mm",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 115.4
+                    },
+                    "uuid": "bf1bdcbf-3b63-4a0b-9878-6795b1a110d4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 6.6343 mm",
+                    "pos": {
+                        "x": 127.165699,
+                        "y": 65.000001
+                    },
+                    "uuid": "76f23176-fc6d-4462-81b1-b704fb0868ad"
+                },
+                {
+                    "description": "Track [Net-(D30-Pad4)] on B.Cu, length 0.5940 mm",
+                    "pos": {
+                        "x": 126.931377,
+                        "y": 65.800023
+                    },
+                    "uuid": "d9426f91-3e1e-4907-88cc-691e39c354ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 120.937538,
+                        "y": 64.1
+                    },
+                    "uuid": "19ba00c8-c3cb-4198-adbb-026273b6dbd1"
+                },
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 2.9325 mm",
+                    "pos": {
+                        "x": 120.2264,
+                        "y": 62.9264
+                    },
+                    "uuid": "8ffe5735-c448-42be-9af3-1db110f19998"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1985 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 2.8500 mm",
+                    "pos": {
+                        "x": 133.8,
+                        "y": 65.0
+                    },
+                    "uuid": "34fc283c-3828-47a6-bc3b-8bce577e68e8"
+                },
+                {
+                    "description": "Track [Net-(D30-Pad4)] on B.Cu, length 6.3286 mm",
+                    "pos": {
+                        "x": 127.351401,
+                        "y": 65.379999
+                    },
+                    "uuid": "631af932-3037-42ba-bbda-83f0e7a592d3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 6.7375 mm",
+                    "pos": {
+                        "x": 114.2,
+                        "y": 64.1
+                    },
+                    "uuid": "4cdfcfb8-0292-4c3a-a2f8-c36090b7799c"
+                },
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 2.9325 mm",
+                    "pos": {
+                        "x": 120.2264,
+                        "y": 62.9264
+                    },
+                    "uuid": "8ffe5735-c448-42be-9af3-1db110f19998"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1299 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D16-Pad4)] of D16 on B.Cu",
+                    "pos": {
+                        "x": 115.648959,
+                        "y": 103.136218
+                    },
+                    "uuid": "a3c979ab-3262-4a16-9b70-5cc13681c97b"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 10.5448 mm",
+                    "pos": {
+                        "x": 124.93,
+                        "y": 104.4
+                    },
+                    "uuid": "c5a8c846-48c9-4a26-9445-99a5c0a6dcce"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [Net-(D13-Pad4)] of D13 on B.Cu",
+                    "pos": {
+                        "x": 101.3,
+                        "y": 113.9
+                    },
+                    "uuid": "0c6fa95d-11fe-4812-bbeb-55af491bcade"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 1.8746 mm",
+                    "pos": {
+                        "x": 102.427001,
+                        "y": 114.972999
+                    },
+                    "uuid": "c8d5c8c9-0bfe-451e-a015-5a7f0612ea85"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1293 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 6.6343 mm",
+                    "pos": {
+                        "x": 127.165699,
+                        "y": 65.000001
+                    },
+                    "uuid": "76f23176-fc6d-4462-81b1-b704fb0868ad"
+                },
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 1.1314 mm",
+                    "pos": {
+                        "x": 126.699999,
+                        "y": 65.000001
+                    },
+                    "uuid": "d4a4f306-49bb-4931-8c4f-d73c39f332c3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1293 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 1.1314 mm",
+                    "pos": {
+                        "x": 126.699999,
+                        "y": 65.000001
+                    },
+                    "uuid": "d4a4f306-49bb-4931-8c4f-d73c39f332c3"
+                },
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 0.5657 mm",
+                    "pos": {
+                        "x": 126.765688,
+                        "y": 65.400012
+                    },
+                    "uuid": "da018ba4-889e-4b5e-8406-7a5a7e733786"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1781 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 4.1386 mm",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 60.0
+                    },
+                    "uuid": "20e2c0b4-e001-4da0-871f-4df92a319e8f"
+                },
+                {
+                    "description": "Track [Net-(D33-Pad4)] on B.Cu, length 5.2652 mm",
+                    "pos": {
+                        "x": 123.4,
+                        "y": 62.5
+                    },
+                    "uuid": "ed09add8-c7e7-4b3f-b6a3-7cf690f6d9a3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1781 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 4.7000 mm",
+                    "pos": {
+                        "x": 110.4,
+                        "y": 60.0
+                    },
+                    "uuid": "b5aee1d9-d747-4ce4-8890-f20ae8ca301e"
+                },
+                {
+                    "description": "Track [Net-(D33-Pad4)] on B.Cu, length 4.2426 mm",
+                    "pos": {
+                        "x": 118.134763,
+                        "y": 62.5
+                    },
+                    "uuid": "c56b6365-3459-4cbe-b0bc-a0398a1e14b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D31-Pad4)] on B.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 120.937538,
+                        "y": 64.1
+                    },
+                    "uuid": "19ba00c8-c3cb-4198-adbb-026273b6dbd1"
+                },
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 4.4000 mm",
+                    "pos": {
+                        "x": 122.300001,
+                        "y": 65.000001
+                    },
+                    "uuid": "c074938f-395f-4823-824b-e08a260127b0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1781 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D32-Pad4)] on B.Cu, length 4.1386 mm",
+                    "pos": {
+                        "x": 115.1,
+                        "y": 60.0
+                    },
+                    "uuid": "20e2c0b4-e001-4da0-871f-4df92a319e8f"
+                },
+                {
+                    "description": "Track [Net-(D33-Pad4)] on B.Cu, length 4.2426 mm",
+                    "pos": {
+                        "x": 118.134763,
+                        "y": 62.5
+                    },
+                    "uuid": "c56b6365-3459-4cbe-b0bc-a0398a1e14b2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1960 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D34-Pad4)] on B.Cu, length 2.0580 mm",
+                    "pos": {
+                        "x": 111.60402,
+                        "y": 51.00402
+                    },
+                    "uuid": "60916f34-aea8-4e75-a14a-0ed17de7f102"
+                },
+                {
+                    "description": "Pad 1 [VBUS] of C21 on B.Cu",
+                    "pos": {
+                        "x": 109.93,
+                        "y": 51.6
+                    },
+                    "uuid": "a748923f-4a31-471d-8037-d911656272a3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D13-Pad4)] on B.Cu, length 2.6916 mm",
+                    "pos": {
+                        "x": 100.62701,
+                        "y": 112.52701
+                    },
+                    "uuid": "0b15c878-aeb6-49de-938e-c3b42059a5b7"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D13-Pad4)] on B.Cu, length 0.9518 mm",
+                    "pos": {
+                        "x": 101.3,
+                        "y": 113.2
+                    },
+                    "uuid": "6e005a60-efab-443d-9a08-b512be1da9e3"
+                },
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [DOUT] on B.Cu, length 85.6845 mm",
+                    "pos": {
+                        "x": 100.27701,
+                        "y": 79.219793
+                    },
+                    "uuid": "8fe1b51c-813d-483d-9b3a-b42a4834d162"
+                },
+                {
+                    "description": "Track [Net-(D13-Pad4)] on B.Cu, length 0.6158 mm",
+                    "pos": {
+                        "x": 100.62701,
+                        "y": 109.835452
+                    },
+                    "uuid": "f555cc33-a925-464f-aea8-9204ad392aef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D14-Pad4)] on B.Cu, length 6.3600 mm",
+                    "pos": {
+                        "x": 102.9,
+                        "y": 106.3
+                    },
+                    "uuid": "1644925e-e166-433d-b194-7b2a1786cc77"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 5.3740 mm",
+                    "pos": {
+                        "x": 104.6,
+                        "y": 105.8
+                    },
+                    "uuid": "697fe063-3f61-4af8-9e92-d4f79be169d4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D14-Pad4)] on B.Cu, length 5.9397 mm",
+                    "pos": {
+                        "x": 109.260002,
+                        "y": 106.3
+                    },
+                    "uuid": "30e3a218-e2f0-49db-af9b-92e65a6cb40f"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 6.6000 mm",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 105.8
+                    },
+                    "uuid": "3bbe6a1d-96f1-494a-b935-f7bb68461f0f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 0.5239 mm",
+                    "pos": {
+                        "x": 115.404116,
+                        "y": 50.470479
+                    },
+                    "uuid": "0c4e795d-81ef-40e6-9113-2d59145a1bcb"
+                },
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2535 mm",
+                    "pos": {
+                        "x": 115.206532,
+                        "y": 49.993468
+                    },
+                    "uuid": "26aecd4f-800f-4370-9489-53492efcd53e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 2.2535 mm",
+                    "pos": {
+                        "x": 115.206532,
+                        "y": 49.993468
+                    },
+                    "uuid": "26aecd4f-800f-4370-9489-53492efcd53e"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 6.7254 mm",
+                    "pos": {
+                        "x": 115.774594,
+                        "y": 50.1
+                    },
+                    "uuid": "636a4512-9a94-4eb5-b725-e92f9d774343"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1270 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 13.7917 mm",
+                    "pos": {
+                        "x": 101.414866,
+                        "y": 49.993468
+                    },
+                    "uuid": "c1fe91a2-0647-4090-ad56-d89d9241486b"
+                },
+                {
+                    "description": "Track [Net-(D35-Pad4)] on B.Cu, length 0.3246 mm",
+                    "pos": {
+                        "x": 101.75,
+                        "y": 50.7
+                    },
+                    "uuid": "f5541830-ea8e-4c69-bcdb-ae388d91e8b4"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)",
+            "items": [
+                {
+                    "description": "Track [VBUS] on B.Cu, length 0.5478 mm",
+                    "pos": {
+                        "x": 110.487335,
+                        "y": 34.087335
+                    },
+                    "uuid": "36567b2b-b167-4eca-8b7e-c9ae4cffc61d"
+                },
+                {
+                    "description": "Track [Net-(D40-Pad4)] on B.Cu, length 1.2728 mm",
+                    "pos": {
+                        "x": 110.7,
+                        "y": 33.6
+                    },
+                    "uuid": "872f5fbc-c003-40e8-8433-33531beae166"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

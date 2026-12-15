@@ -1,0 +1,286 @@
+{
+ "fallback": {},
+ "id": "brenocq__bldc-motor__BLDCM-MCU",
+ "index": 0,
+ "marker": {
+  "description": "Rear solder mask aperture bridges items with different nets",
+  "items": [
+   {
+    "description": "NPTH pad of K1",
+    "pos": {
+     "x": 141.158048,
+     "y": 111.458348
+    },
+    "uuid": "56bc05e9-8b73-4681-b82c-0725ee0fe597"
+   },
+   {
+    "description": "Pad NC [unconnected-(K1-PadNC)_2] of K1 on Bottom Layer",
+    "pos": {
+     "x": 138.348728,
+     "y": 109.088834
+    },
+    "uuid": "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+   }
+  ],
+  "severity": "error",
+  "type": "solder_mask_bridge"
+ },
+ "objects": {
+  "1c74d6d7-618e-4f47-9325-8e00c4d12842": {
+   "box": [
+    138.336028,
+    109.076134,
+    138.361428,
+    109.101534
+   ],
+   "drill": [
+    0.0,
+    0.0
+   ],
+   "kind": "pad",
+   "layer": "Top Layer",
+   "locked": false,
+   "name": "NC",
+   "net": "unconnected-(K1-PadNC)_2",
+   "parent": "8d7cf6a3-57e0-46a3-857e-6905684d4e60",
+   "polygon": [
+    [
+     [
+      [
+       138.361428,
+       109.086308
+      ],
+      [
+       138.359495,
+       109.08164
+      ],
+      [
+       138.355922,
+       109.078067
+      ],
+      [
+       138.351254,
+       109.076134
+      ],
+      [
+       138.346202,
+       109.076134
+      ],
+      [
+       138.341534,
+       109.078067
+      ],
+      [
+       138.337961,
+       109.08164
+      ],
+      [
+       138.336028,
+       109.086308
+      ],
+      [
+       138.336028,
+       109.09136
+      ],
+      [
+       138.337961,
+       109.096028
+      ],
+      [
+       138.341534,
+       109.099601
+      ],
+      [
+       138.346202,
+       109.101534
+      ],
+      [
+       138.351254,
+       109.101534
+      ],
+      [
+       138.355922,
+       109.099601
+      ],
+      [
+       138.359495,
+       109.096028
+      ],
+      [
+       138.361428,
+       109.09136
+      ],
+      [
+       138.361428,
+       109.086308
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    138.348728,
+    109.088834
+   ],
+   "ref": "K1",
+   "smd": true
+  },
+  "56bc05e9-8b73-4681-b82c-0725ee0fe597": {
+   "box": [
+    139.948428,
+    111.027748,
+    141.716198,
+    112.381138
+   ],
+   "drill": [
+    0.55,
+    0.55
+   ],
+   "kind": "pad",
+   "layer": "Top Layer",
+   "locked": false,
+   "name": "",
+   "net": "",
+   "parent": "8d7cf6a3-57e0-46a3-857e-6905684d4e60",
+   "polygon": [
+    [
+     [
+      [
+       141.320608,
+       111.023914
+      ],
+      [
+       141.320934,
+       111.024212
+      ],
+      [
+       141.719734,
+       111.423012
+      ],
+      [
+       141.721198,
+       111.426548
+      ],
+      [
+       141.719734,
+       111.430084
+      ],
+      [
+       140.765134,
+       112.384674
+      ],
+      [
+       140.761598,
+       112.386138
+      ],
+      [
+       140.758062,
+       112.384674
+      ],
+      [
+       139.944892,
+       111.571504
+      ],
+      [
+       139.943428,
+       111.567968
+      ],
+      [
+       139.944892,
+       111.564432
+      ],
+      [
+       140.404512,
+       111.104812
+      ],
+      [
+       140.407607,
+       111.103368
+      ],
+      [
+       141.316957,
+       111.022768
+      ]
+     ]
+    ]
+   ],
+   "pos": [
+    141.158048,
+    111.458348
+   ],
+   "ref": "K1",
+   "smd": false
+  },
+  "8d7cf6a3-57e0-46a3-857e-6905684d4e60": {
+   "court": {
+    "B": [
+     [
+      [
+       [
+        143.166229,
+        110.645174
+       ],
+       [
+        140.627717,
+        113.183687
+       ],
+       [
+        136.887123,
+        109.443093
+       ],
+       [
+        139.425636,
+        106.904581
+       ]
+      ]
+     ]
+    ],
+    "F": []
+   },
+   "group": false,
+   "kind": "fp",
+   "layer": "Bottom Layer",
+   "lib": "EVPAKE31A",
+   "locked": false,
+   "pads": [
+    "56bc05e9-8b73-4681-b82c-0725ee0fe597",
+    "fce1c7da-73df-4642-94fb-ea2695b88ba6",
+    "c9cb2d04-8a86-42ac-a846-6ae49d29bb6f",
+    "57d3feef-86cc-4ab3-89ba-9d43bb30b91f",
+    "1c74d6d7-618e-4f47-9325-8e00c4d12842",
+    "1c74d6d7-618e-4f47-9325-8e00c4d12842",
+    "1c74d6d7-618e-4f47-9325-8e00c4d12842"
+   ],
+   "pos": [
+    139.8499,
+    110.1502
+   ],
+   "ref": "K1",
+   "value": "EVPAKE31A"
+  }
+ },
+ "outline_valid": true,
+ "related_exclusions": [],
+ "rules": {
+  "max_error": 0.005,
+  "min_clearance": 0.1,
+  "min_connection": 0.0,
+  "min_copper_edge_clearance": 0.2,
+  "min_groove_width": 0.0,
+  "min_hole_clearance": 0.2,
+  "min_hole_to_hole": 0.25,
+  "min_microvia_diameter": 0.2,
+  "min_microvia_drill": 0.1,
+  "min_resolved_spokes": 2,
+  "min_silk_clearance": 0.0,
+  "min_text_height": 0.8,
+  "min_text_thickness": 0.08,
+  "min_through_hole_diameter": 0.2,
+  "min_track_width": 0.1,
+  "min_via_annular_width": 0.05,
+  "min_via_diameter": 0.4,
+  "solder_mask_to_copper_clearance": 0.0,
+  "use_height_for_length_calcs": true
+ },
+ "setting": "error",
+ "source": "https://github.com/brenocq/bldc-motor/blob/b74fb1d7a4637e437ef5a33e78a36db7c28fac7e/electronics/BLDCM-MCU/BLDCM-MCU.kicad_pcb"
+}
